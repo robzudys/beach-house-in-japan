@@ -91,7 +91,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
 const colour=d=>d.status_code==='gone'?'#666':d.category==='beachfront'?'#d62828':d.category==='seaview'?'#0077b6':d.allin_usd_k<100?'#11875d':d.allin_usd_k<=150?'#c27a00':'#5b5f97';
-const SHOW=['Building','Beach','Living there','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
+const SHOW=['Building','Beach','Sea view','Living there','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null;
 const card=document.getElementById('card');
 const today=new Date();const daysAgo=s=>(today-new Date(s+'T00:00:00'))/864e5;

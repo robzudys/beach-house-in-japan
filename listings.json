@@ -1324,6 +1324,41 @@
     "Risk": "Landslide warning zone, partly special warning zone (cliff behind). Pre-1981 timber house: get an inspection. Quasi-industrial zone.",
     "Agent": "Kigawa Sekiyu Co., real estate dept., Kure, 0823-24-9800"
    }
+  },
+  {
+   "id": "S1",
+   "title": "Hokota Kamihataki (上幡木), Ibaraki: 2018 house above a surf beach",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Kashimanada coast, Ibaraki",
+   "area_notes": "",
+   "lat": 36.0877405,
+   "lng": 140.6069896,
+   "price_yen_m": 15.0,
+   "price_usd_k": 93,
+   "allin_yen_m": 16.7,
+   "allin_usd_k": 103,
+   "links": [
+    {
+     "label": "resort-bukken 4782",
+     "url": "https://resort-bukken.com/detail/4782"
+    }
+   ],
+   "photo": "https://resort-bukken.com/img/bukken/2/4782_1.jpg",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥15.0M ($93k) / ≈¥16.7M ($103k)** with ≈¥1.2M buying costs (broker sale) and a ≈¥0.5M allowance for small works (2018 house).",
+    "Building": "Main house wood 2018, 2 storeys, 2LDK 110.5 m², plus an older house (1988, 62.5 m²) on the same 281 m² lot, sold together.",
+    "Sea view": "Open Pacific view from the living room and 2nd-floor balcony; the listing photos show surf over low lots and the coast road. Not front row: an empty lot and the coast road sit between it and the beach.",
+    "Living there": "Rural Kashimanada coast. Listing: surf spot 'Top Sante-shita' about 1 min walk; Kashimanada station about 2.8 km (car needed); a hot spring with pool and gym nearby. Straight-line distances: Ibaraki Airport about 20 km, Narita about 40 km, Tokyo about 1 h 45 by car. Winters are cold but with little snow; water is about 10–13°C in winter, so a thick wetsuit. Check the nearest supermarket and hospital before buying.",
+    "Surf": "Kashimanada beach break, one of Ibaraki's main surf areas; consistent Pacific swell.",
+    "Rental": "Second house on the lot could be a guest unit or small rental; surfer weekend demand from Tokyo.",
+    "Risk": "The view depends on the empty lot in front staying empty: new houses were being built next door in the photos. Low coastal land: check the tsunami hazard map. Tokai nuclear plant about 42 km north. Salt exposure. The pin is approximate.",
+    "Agent": "Nihon Mount Co., Ltd. (日本マウント), 03-6451-3960"
+   }
   }
  ]
 }
