@@ -1359,6 +1359,73 @@
     "Risk": "The view depends on the empty lot in front staying empty: new houses were being built next door in the photos. Low coastal land: check the tsunami hazard map. Tokai nuclear plant about 42 km north. Salt exposure. The pin is approximate.",
     "Agent": "Nihon Mount Co., Ltd. (日本マウント), 03-6451-3960"
    }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "area_notes": "",
+   "id": "B9",
+   "title": "Shima Daio-cho Funakoshi (船越), Mie: old house facing Funakoshi beach",
+   "category": "beachfront",
+   "area": "Beachfront: Ise-Shima Pacific coast, Mie",
+   "lat": 34.270611,
+   "lng": 136.868111,
+   "price_yen_m": 1.5,
+   "price_usd_k": 9,
+   "allin_yen_m": 8.0,
+   "allin_usd_k": 49,
+   "links": [
+    {
+     "label": "Seishindo ko-7535",
+     "url": "https://seishindo.jp/coat/ko-7535.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/coat/img/7535-01.jpg",
+   "fields": {
+    "Price / all-in": "**¥1.5M ($9k) / ≈¥8.0M ($49k)** with ≈¥0.5M buying costs (minimum broker fee on a cheap house) and a ≈¥6M allowance for a full renovation (1964 building).",
+    "Building": "Wood 1964, 2 storeys, 128.6 m² (former Showa-era restaurant, registered as a residence), on 102.8 m² of sloping residential land; road on the east side. Natural park area (general) and a buried-cultural-property site, so works may need notices.",
+    "Beach": "Beach-facing: front row behind the coast road and sea wall of Funakoshi beach (satellite check, agent's exact map pin). Listing: the beach is right in front, you can walk to swim barefoot; sunrise over the horizon. The beach looks like coarse sand/shingle.",
+    "Living there": "Fishing village on the Daio peninsula, Shima city. Funakoshi-hama bus stop about 240 m; Ugata station (Kintetsu) about 10.7 km, so a car is needed. Nagoya is about 2.5 h by car. Mild winters. Small, older community: expect to join neighbourhood duties. Check the nearest supermarket and hospital before buying.",
+    "Risk": "Very old building (pre-1981 code): budget for a full renovation or rebuild, get an inspection. Elevation about 5 m on a Pacific coast in the Nankai Trough zone: high tsunami risk, check the hazard map and evacuation route. Typhoon exposure and salt. Small 103 m² lot.",
+    "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
+   }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "area_notes": "",
+   "id": "S2",
+   "title": "Shima Daio-cho Nakiri (波切), Mie: 2009 house with Pacific view",
+   "category": "seaview",
+   "area": "Sea view: Ise-Shima Pacific coast, Mie",
+   "lat": 34.277167,
+   "lng": 136.892583,
+   "price_yen_m": 20.0,
+   "price_usd_k": 123,
+   "allin_yen_m": 21.9,
+   "allin_usd_k": 135,
+   "links": [
+    {
+     "label": "Seishindo wfb-0206",
+     "url": "https://seishindo.jp/water_front/wfb-0206.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0206-01.jpg",
+   "fields": {
+    "Price / all-in": "**¥20.0M ($123k) / ≈¥21.9M ($135k)** with ≈¥1.6M buying costs and a ≈¥0.3M allowance for small works (2009 house).",
+    "Building": "Wood 2009, 2 storeys, 2LDK 65.4 m² (+6.1 m² other), on 250.8 m² of land; deck facing the sea.",
+    "Sea view": "Open Pacific view from the living room, the deck and the bath (listing photos). On the cliff edge above the shore at Nakiri (satellite check, agent's exact map pin).",
+    "Living there": "Nakiri is the main village of Daio-cho, near Daiozaki lighthouse; Nakiri primary school bus stop about 300 m. A car is needed (Ugata station on the Kintetsu line is the nearest railhead). Nagoya about 2.5 h by car. Mild winters. Funakoshi beach is a few km away; check the nearest swimmable beach.",
+    "Rental": "Ise-Shima is a busy domestic holiday area; small house, so modest rental use.",
+    "Risk": "Cliff-top lot: the satellite image shows a slope collapse right next to the house, so get the hazard map (landslide/steep-slope zone) and a geotechnical opinion. High wind and salt exposure in typhoons. Small 2LDK.",
+    "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
+   }
   }
  ]
 }
