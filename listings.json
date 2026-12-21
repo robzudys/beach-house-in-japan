@@ -1024,6 +1024,72 @@
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/070/N010000/img/585/22235585/22235585_0001.jpg",
    "category": "surfdive"
+  },
+  {
+   "id": "B1",
+   "title": "Miura Kikuna (菊名), Kanagawa",
+   "region": "Mainland",
+   "category": "beachfront",
+   "area": "Beachfront: Miura peninsula, Tokyo Bay side",
+   "area_notes": "",
+   "lat": 35.176479,
+   "lng": 139.654188,
+   "price_yen_m": 22.8,
+   "price_usd_k": 141,
+   "allin_yen_m": 25.6,
+   "allin_usd_k": 158,
+   "fields": {
+    "Price / all-in": "**¥22.8M ($141k) / ≈¥25.6M ($158k)** with ≈8% buying costs and a ¥1M refresh",
+    "Building": "Wood 1995, 2 storeys, 3LDK+S 89 m² on 92 m², category-2 residential zone. Access: 2.5 m frontage onto a 7.5 m road.",
+    "Beach": "Beach-facing: front row, only the coast road between the house and the sand (satellite check and the listing's \"view from the house\" photo). Listing: \"sea right in front, view across Tokyo Bay\". Beach is the south end of the Miura-kaigan / Kikuna shore.",
+    "Surf": "Tokyo Bay side, mostly flat; not a surf house.",
+    "Risk": "Listing info dated 11 Aug 2026: confirm it is still for sale. Narrow 2.5 m frontage (check rebuild rules). Small plot. Tsunami and salt exposure on the first row.",
+    "Agent": "Saito Jutaku (broker)"
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_21484873",
+     "url": "https://suumo.jp/chukoikkodate/kanagawa/sc_miura/nc_21484873/"
+    }
+   ],
+   "photo": "https://img01.suumo.com/front/gazo/bukken/030/N010000/img/873/21484873/21484873_0001.jpg",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false
+  },
+  {
+   "id": "B2",
+   "title": "Matsuyama Kominami-area seaside townhouse (小川), Ehime",
+   "region": "Mainland",
+   "category": "beachfront",
+   "area": "Beachfront: Seto Inland Sea, north Matsuyama",
+   "area_notes": "",
+   "lat": 33.924136,
+   "lng": 132.75732,
+   "price_yen_m": 2.0,
+   "price_usd_k": 12,
+   "allin_yen_m": 7.3,
+   "allin_usd_k": 45,
+   "fields": {
+    "Price / all-in": "**¥2.0M ($12k) / ≈¥7.3M ($45k)** with ≈¥0.3M buying costs and a ¥5M renovation (listing says renovation is required)",
+    "Building": "Wood 1983 single storey, 2DK 83 m². A unit in a 21-unit terraced townhouse (\"Seaside Villa Awanoi\"); land is shared, 1/20 share of 2,163 m². Common fee ¥3,000/month.",
+    "Beach": "Beach-facing: the row sits right behind the sea wall of a sandy beach (satellite check). Listing: \"1 minute to the sea\".",
+    "Surf": "Seto Inland Sea, calm; no surf.",
+    "Risk": "**Purchase conditions: buyer must be 40 or older; renting and subletting are banned; no pets.** So no holiday-rental income. Shared land: resale and repairs depend on the owners' association.",
+    "Agent": "K's House, Matsuyama, 089-913-1313"
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_21636808",
+     "url": "https://suumo.jp/chukoikkodate/ehime/sc_matsuyama/nc_21636808/"
+    }
+   ],
+   "photo": "https://img01.suumo.com/front/gazo/bukken/070/N010000/img/808/21636808/21636808_0001.jpg",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false
   }
  ]
 }
