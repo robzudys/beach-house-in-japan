@@ -38,7 +38,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.e-uchina.net/media/pic/medium/5064/5658f832bac6f454205816c956e928b2bafc126a.jpg"
+   "photo": "https://cdn.e-uchina.net/media/pic/medium/5064/5658f832bac6f454205816c956e928b2bafc126a.jpg",
+   "category": "surfdive"
   },
   {
    "id": "2",
@@ -76,7 +77,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://www.kokuwacity.co.jp/images/2020/09/IMG_9403.jpg"
+   "photo": "https://www.kokuwacity.co.jp/images/2020/09/IMG_9403.jpg",
+   "category": "surfdive"
   },
   {
    "id": "3",
@@ -117,7 +119,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/304/20329304/20329304_0022.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/304/20329304/20329304_0022.jpg",
+   "category": "surfdive"
   },
   {
    "id": "4",
@@ -155,7 +158,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.e-uchina.net/media/pic/medium/6315/250e523cbae45209d3173c18fd8c141e40aeba0f.jpg"
+   "photo": "https://cdn.e-uchina.net/media/pic/medium/6315/250e523cbae45209d3173c18fd8c141e40aeba0f.jpg",
+   "category": "surfdive"
   },
   {
    "id": "5",
@@ -193,7 +197,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.e-uchina.net/media/pic/medium/6512/43f16137011be39b531cff5bb14a5ff9c7410e43.jpg"
+   "photo": "https://cdn.e-uchina.net/media/pic/medium/6512/43f16137011be39b531cff5bb14a5ff9c7410e43.jpg",
+   "category": "surfdive"
   },
   {
    "id": "6",
@@ -230,7 +235,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.e-uchina.net/media/pic/medium/5397/24d6257b5f39f1f8fbf97bde86f96af4841169d8.jpg"
+   "photo": "https://cdn.e-uchina.net/media/pic/medium/5397/24d6257b5f39f1f8fbf97bde86f96af4841169d8.jpg",
+   "category": "surfdive"
   },
   {
    "id": "7",
@@ -268,7 +274,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.e-uchina.net/media/pic/medium/5064/4e49440013d19501e97728151e4a4dd47b86f962.jpg"
+   "photo": "https://cdn.e-uchina.net/media/pic/medium/5064/4e49440013d19501e97728151e4a4dd47b86f962.jpg",
+   "category": "surfdive"
   },
   {
    "id": "8",
@@ -304,7 +311,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://www.kokuwacity.co.jp/images/2023/11/IMG_1124-2.jpg"
+   "photo": "https://www.kokuwacity.co.jp/images/2023/11/IMG_1124-2.jpg",
+   "category": "surfdive"
   },
   {
    "id": "9",
@@ -341,7 +349,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/012/78876012/78876012_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/012/78876012/78876012_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K1",
@@ -375,7 +384,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/970/22350970/22350970_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/970/22350970/22350970_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K2",
@@ -410,7 +420,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/793/22375793/22375793_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/793/22375793/22375793_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K3",
@@ -446,7 +457,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/667/22356667/22356667_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/667/22356667/22356667_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K4",
@@ -481,7 +493,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/305/21625305/21625305_0023.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/305/21625305/21625305_0023.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K5",
@@ -516,7 +529,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/360/21112360/21112360_0037.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/360/21112360/21112360_0037.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K6",
@@ -550,7 +564,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/509/20830509/20830509_0139.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/509/20830509/20830509_0139.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K7a",
@@ -584,7 +599,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/779/22307779/22307779_0046.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/779/22307779/22307779_0046.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K7b",
@@ -618,7 +634,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/319/22023319/22023319_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/319/22023319/22023319_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K8",
@@ -653,7 +670,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/069/21947069/21947069_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/069/21947069/21947069_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K9",
@@ -687,7 +705,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": ""
+   "photo": "",
+   "category": "surfdive"
   },
   {
    "id": "K10",
@@ -722,7 +741,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/231/22095231/22095231_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/231/22095231/22095231_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K11",
@@ -756,7 +776,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/932/96102932/96102932_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/932/96102932/96102932_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K12a",
@@ -790,7 +811,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/809/21876809/21876809_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/809/21876809/21876809_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K12b",
@@ -824,7 +846,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/828/20833828/20833828_0026.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/828/20833828/20833828_0026.jpg",
+   "category": "surfdive"
   },
   {
    "id": "K13",
@@ -858,7 +881,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/710/21211710/21211710_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/710/21211710/21211710_0001.jpg",
+   "category": "surfdive"
   },
   {
    "id": "M1",
@@ -892,7 +916,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/030/N010000/img/980/20090980/20090980_0033.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/030/N010000/img/980/20090980/20090980_0033.jpg",
+   "category": "surfdive"
   },
   {
    "id": "M2",
@@ -926,7 +951,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/050/N010000/img/223/20692223/20692223_0032.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/050/N010000/img/223/20692223/20692223_0032.jpg",
+   "category": "surfdive"
   },
   {
    "id": "M3",
@@ -960,7 +986,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/060/N010000/img/896/22108896/22108896_0003.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/060/N010000/img/896/22108896/22108896_0003.jpg",
+   "category": "surfdive"
   },
   {
    "id": "M4",
@@ -995,7 +1022,8 @@
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img01.suumo.com/front/gazo/bukken/070/N010000/img/585/22235585/22235585_0001.jpg"
+   "photo": "https://img01.suumo.com/front/gazo/bukken/070/N010000/img/585/22235585/22235585_0001.jpg",
+   "category": "surfdive"
   }
  ]
 }

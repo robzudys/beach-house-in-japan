@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Satellite check</title>
+<style>body{margin:0;font:12px sans-serif}#g{display:grid;grid-template-columns:repeat(var(--c,3),1fr);gap:3px}.c{position:relative;height:var(--h,240px)}.m{height:100%}.l{position:absolute;top:2px;left:2px;background:#ff0;padding:1px 4px;z-index:5}.x{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border:2px solid red;border-radius:50%;z-index:5;pointer-events:none}.r{position:absolute;left:50%;top:50%;border:1px dashed #0ff;border-radius:50%;z-index:4;pointer-events:none}</style>
+<script src="../config.js"></script></head><body><div id="g"></div>
+<script>
+// usage: check.html#z=19&c=3&h=240&p=label,lat,lng;label,lat,lng  (cyan circle = 20 m radius)
+const q=Object.fromEntries(location.hash.slice(1).split('&').map(s=>s.split('=')));
+const z=+(q.z||19);document.documentElement.style.setProperty('--c',q.c||3);document.documentElement.style.setProperty('--h',(q.h||240)+'px');
+const pts=decodeURIComponent(q.p||'').split(';').filter(Boolean).map(s=>s.split(','));
+const g=document.getElementById('g');
+g.innerHTML=pts.map(([l],i)=>`<div class="c"><div class="m" id="m${i}"></div><span class="l">${l}</span><span class="x"></span><span class="r" id="r${i}"></span></div>`).join('');
+(g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));m.head.append(a)}));d[l]?0:d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({key:SITE_CONFIG.mapsKey,v:"weekly"});
+google.maps.importLibrary('maps').then(({Map})=>{pts.forEach(([l,la,ln],i)=>{const lat=+la;new Map(document.getElementById('m'+i),{center:{lat,lng:+ln},zoom:z,mapTypeId:'satellite',disableDefaultUI:true,tilt:0});
+const mpp=156543.03392*Math.cos(lat*Math.PI/180)/2**z;const px=2*20/mpp;const r=document.getElementById('r'+i);r.style.width=r.style.height=px+'px';r.style.margin=(-px/2)+'px'})});
+</script></body></html>
