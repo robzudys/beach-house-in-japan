@@ -24,6 +24,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 .item{display:block;width:100%;text-align:left;padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;cursor:pointer;min-height:auto;border-radius:0}
 .item:hover,.item.sel{background:#fff}
 .item b{font-weight:600}
+.item{display:grid!important;grid-template-columns:84px minmax(0,1fr);gap:10px;align-items:start}
+.th{width:84px;height:64px;object-fit:cover;border-radius:6px;background:#b9d9e4}
+.nop{display:flex;align-items:center;justify-content:center;font-size:11px;color:#3d5a66;text-align:center}
 .row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .price{font-size:13px;color:var(--muted)}
 .tag{font-size:12px;padding:1px 7px;border-radius:10px;color:#fff;white-space:nowrap}
@@ -32,6 +35,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 .legend{display:flex;gap:14px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .iw{max-width:420px;font:14px/1.45 Inter,system-ui,sans-serif;color:#06222e}
+.iw .ph{display:block;width:100%;max-height:240px;object-fit:cover;border-radius:6px;margin:0 0 8px;background:#dff1f7}
 .iw h2{font:500 18px/1.2 "Space Grotesk",Inter,sans-serif;margin:0 0 6px}
 .iw .big{font-size:15px;margin:4px 0 8px}
 .iw dl{margin:0;display:grid;grid-template-columns:88px 1fr;gap:4px 10px}
@@ -79,7 +83,8 @@ function popup(d){
   const f=d.fields||{};
   const rows=SHOW.filter(k=>f[k]).map(k=>`<dt>${esc(k)}</dt><dd>${md(f[k])}</dd>`).join('');
   const links=(d.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ');
-  return `<div class="iw"><h2>${esc(d.id)}. ${esc(d.title)}</h2>
+  const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>`:'<p class="price">No photo on the listing.</p>';
+  return `<div class="iw">${ph}<h2>${esc(d.id)}. ${esc(d.title)}</h2>
   <div class="big"><b>Price ¥${d.price_yen_m}M ($${d.price_usd_k}k)</b> · <b>All-in ≈¥${d.allin_yen_m}M ($${d.allin_usd_k}k)</b></div>
   <div class="price">${md(f['Price / all-in']||'')}</div>
   <p class="price">${esc(d.status||'')}</p>
@@ -91,10 +96,10 @@ function render(){
   let v=data.filter(d=>(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
   if(s==='allin')v=[...v].sort((a,b)=>a.allin_usd_k-b.allin_usd_k);
   if(s==='new')v=[...v].sort((a,b)=>(b.added||'').localeCompare(a.added||''));
-  document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">
+  document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈$${d.allin_usd_k}k</span></div>
-    <div class="price">${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></button>`).join('');
+    <div class="price">${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
 }
