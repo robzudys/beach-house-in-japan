@@ -113,7 +113,7 @@ async function initMap(){
   map=new Map(document.getElementById('map'),{center:{lat:31.5,lng:132},zoom:5,mapId:(window.SITE_CONFIG&&SITE_CONFIG.mapId)||'DEMO_MAP_ID',mapTypeControl:true});
   info=new InfoWindow();
   for(const d of data){
-    const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:'#fff',glyph:d.id.replace(/^K|^M/,'')});
+    const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:'#fff',glyph:d.id});
     const m=new AdvancedMarkerElement({position:{lat:d.lat,lng:d.lng},title:`${d.id}. ${d.title} – ¥${d.price_yen_m}M / all-in $${d.allin_usd_k}k`,content:pin.element,gmpClickable:true});
     m.addListener('click',()=>choose(d.id,false));
     markers[d.id]=m;
