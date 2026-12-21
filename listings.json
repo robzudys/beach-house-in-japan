@@ -829,10 +829,10 @@
    "allin_usd_k": 106,
    "lat": 32.46,
    "lng": 130.19,
-   "status": "listed (checked 20 Dec 2026)",
+   "status": "sold/removed (checked 21 Dec 2026: SUUMO page returns 404)",
    "added": "2026-12-20",
    "over_budget": false,
-   "status_code": "live",
+   "status_code": "gone",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/809/21876809/21876809_0001.jpg",
    "category": "surfdive"
   },
