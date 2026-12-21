@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "fx_yen_per_usd": 162,
  "budget_usd_allin": 150000,
  "listings": [
@@ -1154,6 +1154,176 @@
    "status_code": "live",
    "added": "2026-12-21",
    "over_budget": false
+  },
+  {
+   "id": "B4",
+   "title": "Okinoerabu, China-cho Yakomo (知名町 屋子母), Kagoshima",
+   "region": "Kyushu",
+   "category": "beachfront",
+   "area": "Beachfront: Amami islands, Okinoerabu",
+   "area_notes": "",
+   "lat": 27.340355,
+   "lng": 128.540978,
+   "price_yen_m": 13.8,
+   "price_usd_k": 85,
+   "allin_yen_m": 14.9,
+   "allin_usd_k": 92,
+   "links": [
+    {
+     "label": "athome 6991968637",
+     "url": "https://www.athome.co.jp/kodate/6991968637/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/eVo815ZJEufUWV3y5Psk_w==?width=572&height=418&margin=false",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥13.8M ($85k) / ≈¥14.9M ($92k)** with ≈4.5% buying costs (the agent is the seller, so no broker fee) and a ¥0.5M refresh. Already renovated and furnished.",
+    "Building": "Wood 1988, single storey, 1LDK 72 m² (23-mat LDK) on 223 m², renovated and furnished, vacant. 3 m road. Outside city-planning zoning.",
+    "Living there": "Small coral island (about 13,000 people) between Amami and Okinawa. Aコープ China about 4 km and the island's hospital (Okinoerabu Tokushukai) about 4 km, around 10 min; the convenience-store chains are mostly on the Wadomari side. Okinoerabu airport is about 30 min (flights to Kagoshima, Naha and Amami), and A-Line ferries run to Kagoshima and Naha. Hardly any traffic. Strong typhoons Jul–Oct and boarding up is normal; a timber house needs upkeep against salt and termites. Goods cost more than on the mainland. Very close-knit island community: you will be known by everyone.",
+    "Beach": "Beach-facing: the house sits at the back of a reef beach with sand, with only trees and a track between (satellite check). Listing: \"sea 0 min walk, the whole sea from the windows\"; photos show a deck looking straight onto the sea.",
+    "Surf": "Reef coast; little regular surf. Okinoerabu is known for cave and reef diving.",
+    "Risk": "Timber house on a typhoon-exposed coast: check roof, shutters and termites. Small island: medical care beyond the local hospital means a flight. 3 m access road.",
+    "Agent": "Total Homes Co., Ltd. (seller, no broker fee), 0985-31-1399"
+   }
+  },
+  {
+   "id": "B5",
+   "title": "Hitachi Kawajiri-cho 1-chome (川尻町), Ibaraki",
+   "region": "Mainland",
+   "category": "beachfront",
+   "area": "Beachfront: north Ibaraki Pacific coast",
+   "area_notes": "",
+   "lat": 36.65265,
+   "lng": 140.699801,
+   "price_yen_m": 2.48,
+   "price_usd_k": 15,
+   "allin_yen_m": 6.2,
+   "allin_usd_k": 38,
+   "links": [
+    {
+     "label": "athome 6993006270",
+     "url": "https://www.athome.co.jp/kodate/6993006270/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/CKCtvEJIizPYYqWBr3XOgQ==?width=572&height=418&margin=false",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥2.48M ($15k) / ≈¥6.2M ($38k)** with ≈¥0.7M buying costs and a ≈¥3M allowance for repairs (the seller lists it as being refurbished; scope unknown).",
+    "Building": "Wood 1969, single storey, 3K 111 m² on 232 m², vacant, sold as-is with boundaries not marked. Commercial zone.",
+    "Living there": "Small town on the Joban coast. A 7-Eleven is about 400 m away, a supermarket about 2.5 km, and hospitals in Hitachi within about 3–10 km (Hitachi General Hospital is the main emergency hospital, about 20 min). JR Juo station about 2.5 km: limited express to Tokyo in about 1 h 45. Winters are cold (around 0°C at night) but with little snow. The Tokai nuclear plant is about 22 km south, inside its 30 km planning zone. This coast was hit by the 2011 tsunami, so check the hazard map. Quiet; very few foreigners.",
+    "Beach": "Beach-facing: front row behind the coast road and sea wall of a wide sandy swimming beach (satellite check). Listing: \"目の前が海水浴場\" (the swimming beach right in front); the listing photo shows the beach.",
+    "Surf": "Open Pacific coast; north Ibaraki gets regular swell. Check the local break.",
+    "Risk": "Pre-1981 timber house (old seismic code): get an inspection. Sold as-is; boundaries not marked. Tsunami zone. Salt exposure on the first row.",
+    "Agent": "AlbaLink Co., Ltd., Tsukuba branch, 029-875-8750"
+   }
+  },
+  {
+   "id": "B6",
+   "title": "Tsu Fujikata (藤方), Mie",
+   "region": "Mainland",
+   "category": "beachfront",
+   "area": "Beachfront: Ise Bay, Tsu",
+   "area_notes": "",
+   "lat": 34.690618,
+   "lng": 136.520748,
+   "price_yen_m": 5.0,
+   "price_usd_k": 31,
+   "allin_yen_m": 11.7,
+   "allin_usd_k": 72,
+   "links": [
+    {
+     "label": "athome 6991363889",
+     "url": "https://www.athome.co.jp/kodate/6991363889/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/sGiY-kZOPQ3OfVUB2-tSew==?width=572&height=418&margin=false",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥5.0M ($31k) / ≈¥11.7M ($72k)** with ≈¥0.7M buying costs and a ≈¥6M renovation (listed as a DIY house).",
+    "Building": "Reinforced concrete 1966, 2 storeys, 3DK 86 m² on 366 m² (a large plot), vacant. Category-1 low-rise residential zone. Listed as a DIY house beside the sea wall.",
+    "Living there": "Suburban Tsu, the prefectural capital: a home centre about 800 m away, supermarkets and a convenience store within about 2 km, and hospitals about 2 km. Mie University Hospital about 20 min. Nagoya is about 1 h by Kintetsu train or car, and a fast ferry from Tsu port reaches Chubu (Nagoya) airport in about 45 min. Easy everyday life with little traffic outside rush hour. Ise Bay is calm. Nankai Trough tsunami risk: check the hazard map.",
+    "Beach": "Beach-facing: on the sea-wall road with the sandy Ise Bay beach directly beyond (satellite check). Listing: \"堤防沿い\" (along the sea wall), \"前面海岸\" (coast in front).",
+    "Surf": "Ise Bay, calm; no surf.",
+    "Risk": "1966 concrete: test the concrete and rebar (carbonation), and check seismic strength before buying. Renovation cost is an estimate. Tsunami zone.",
+    "Agent": "Noro Fudosan, Tsu, 059-226-8332"
+   }
+  },
+  {
+   "id": "B7",
+   "title": "Kure Kurahashi-cho Kaigoe (倉橋町 海越), Hiroshima",
+   "region": "Mainland",
+   "category": "beachfront",
+   "area": "Beachfront: Seto Inland Sea, Kurahashi island",
+   "area_notes": "",
+   "lat": 34.090023,
+   "lng": 132.547993,
+   "price_yen_m": 4.0,
+   "price_usd_k": 25,
+   "allin_yen_m": 10.1,
+   "allin_usd_k": 62,
+   "links": [
+    {
+     "label": "HOME'S b-32126690000111",
+     "url": "https://www.homes.co.jp/kodate/b-32126690000111/"
+    }
+   ],
+   "photo": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3212669%2Fsale%2F111%2F2%2F2%2F5pk0.jpg&width=480&height=360",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥4.0M ($25k) / ≈¥10.1M ($62k)** with ≈¥0.6M buying costs, ≈¥0.5M to clear the contents and a ≈¥5M renovation.",
+    "Building": "Wood 1975, 2 storeys, 126 m² on 359 m², parking for 2, vacant. South-west 8 m public road with 11 m frontage. Sold as-is with contents; an annex is unregistered.",
+    "Living there": "Fishing village on the south of Kurahashi island, joined to the mainland by bridges. A clinic about 1 km away; bigger shops and hospitals are in Kure, about 50 min by car (the listing says the same). Hardly any traffic. The Seto Inland Sea climate is mild and dry, with few typhoons and little snow. An ageing village; very quiet and very local.",
+    "Beach": "Beach-facing: across the coast road and a low sea wall from a sand-and-rock foreshore with an offshore breakwater (listing photos and satellite). Listing: \"目の前は海, 徒歩1分\" (sea right in front).",
+    "Surf": "Seto Inland Sea, calm; no surf.",
+    "Risk": "Landslide warning zone. Unregistered annex (register or remove). Sold as-is with contents. Remote from hospitals (about 50 min to Kure).",
+    "Agent": "Sanritsu Kaihatsu Ltd., Etajima (via HOME'S)"
+   }
+  },
+  {
+   "id": "B8",
+   "title": "Kure Keigoya 9-chome (警固屋), Hiroshima",
+   "region": "Mainland",
+   "category": "beachfront",
+   "area": "Beachfront: Seto Inland Sea, Kure",
+   "area_notes": "",
+   "lat": 34.196613,
+   "lng": 132.554586,
+   "price_yen_m": 3.8,
+   "price_usd_k": 23,
+   "allin_yen_m": 9.4,
+   "allin_usd_k": 58,
+   "links": [
+    {
+     "label": "athome 6992366686",
+     "url": "https://www.athome.co.jp/kodate/6992366686/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/AtO0OJ--ONzN1np5rBzSCw==?width=572&height=418&margin=false",
+   "status": "listed (checked 21 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-21",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥3.8M ($23k) / ≈¥9.4M ($58k)** with ≈¥0.6M buying costs and a ≈¥5M renovation.",
+    "Building": "Wood 1969, 2 storeys, 4DK 70 m² on 158 m², parking, vacant. 8.9 m public road in front (7.5 m frontage). Quasi-industrial zone.",
+    "Living there": "Edge of Kure city, near the Ondo bridge. A convenience store about 1.3 km away; supermarkets, Kure station and Kure's big hospitals are about 5–6 km, around 15 min. A bus stop is right outside. Hiroshima airport about 1 h. Kure is a navy and shipbuilding city, so expect some industrial activity nearby. Mild Seto Inland Sea climate.",
+    "Beach": "Beach-facing: front row on the coast road, facing a small sandy cove (satellite check). Listing: \"ocean view\" and the dining-kitchen window photo shows the sea and the beach across the road.",
+    "Surf": "Seto Inland Sea, calm; no surf.",
+    "Risk": "Landslide warning zone, partly special warning zone (cliff behind). Pre-1981 timber house: get an inspection. Quasi-industrial zone.",
+    "Agent": "Kigawa Sekiyu Co., real estate dept., Kure, 0823-24-9800"
+   }
   }
  ]
 }
