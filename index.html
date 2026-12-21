@@ -63,12 +63,13 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
     <span><i class="dot" style="background:var(--mid)"></i>$100k to $150k</span>
     <span><i class="dot" style="background:#5b5f97"></i>Over $150k</span>
     <span><i class="dot" style="background:#d62828"></i>Beachfront (up to $200k all-in)</span>
+    <span><i class="dot" style="background:#0077b6"></i>Sea view (up to $200k all-in)</span>
   </span>
 </header>
 <main>
   <aside>
     <div class="controls">
-      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option></select>
+      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view</option></select>
       <select id="region" aria-label="Region"><option value="">All regions</option><option>Okinawa</option><option>Kyushu</option><option>Mainland</option><option>Hokkaido</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
@@ -89,7 +90,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
-const colour=d=>d.status_code==='gone'?'#666':d.category==='beachfront'?'#d62828':d.allin_usd_k<100?'#11875d':d.allin_usd_k<=150?'#c27a00':'#5b5f97';
+const colour=d=>d.status_code==='gone'?'#666':d.category==='beachfront'?'#d62828':d.category==='seaview'?'#0077b6':d.allin_usd_k<100?'#11875d':d.allin_usd_k<=150?'#c27a00':'#5b5f97';
 const SHOW=['Building','Beach','Living there','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null;
 const card=document.getElementById('card');
@@ -115,7 +116,7 @@ function render(){
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈$${d.allin_usd_k}k</span></div>
-    <div class="price">${d.category==='beachfront'?'<b style="color:#d62828">Beachfront</b> · ':''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></div></button>`).join('');
+    <div class="price">${d.category==='beachfront'?'<b style="color:#d62828">Beachfront</b> · ':d.category==='seaview'?'<b style="color:#0077b6">Sea view</b> · ':''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
 }
