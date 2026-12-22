@@ -33,7 +33,11 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 .tag{font-size:12px;padding:1px 7px;border-radius:10px;color:#fff;white-space:nowrap}
 .new{background:var(--acc)}
 .gone{background:#666}
-.legend{display:flex;gap:14px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.legend{display:flex;gap:6px;flex-wrap:wrap}
+.legend button{font-size:13px;min-height:34px;padding:0 10px;color:var(--ink);border-radius:17px}
+.legend button:hover{border-color:var(--ink)}
+.legend button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.legend .dot{border:1px solid rgba(6,34,46,.5)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .card{position:absolute;top:10px;right:10px;width:min(420px,calc(100% - 20px));max-height:calc(100% - 20px);display:flex;flex-direction:column;background:#fff;border-radius:10px;box-shadow:0 6px 24px rgba(6,34,46,.35);z-index:5}
 .card[hidden]{display:none}
@@ -58,25 +62,18 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 <header>
   <h1>Japan surf and dive houses</h1>
   <span class="meta" id="meta">Loading listings…</span>
-  <span class="legend">
-    <span><i class="dot" style="background:var(--ok)"></i>All-in under $100k</span>
-    <span><i class="dot" style="background:var(--mid)"></i>$100k to $150k</span>
-    <span><i class="dot" style="background:#5b5f97"></i>Over $150k</span>
-    <span><i class="dot" style="background:#d62828"></i>Beachfront (up to $200k all-in)</span>
-    <span><i class="dot" style="background:#0077b6"></i>Sea view (up to $200k all-in)</span>
-    <span><i class="dot" style="background:#8e24aa"></i>Beachfront, over $200k</span>
-  </span>
+  <div class="legend" id="legend" role="group" aria-label="Colour legend: click a colour to show only those houses"></div>
 </header>
 <main>
   <aside>
     <div class="controls">
-      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view</option><option value="beachfront_over">Beachfront, over $200k</option></select>
+      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachfront_over">Beachfront, over $200k</option></select>
       <select id="region" aria-label="Region"><option value="">All regions</option><option>Okinawa</option><option>Kyushu</option><option>Mainland</option><option>Hokkaido</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
     </div>
     <div id="list"></div>
-    <p class="note">Pins sit at the village or district named on the listing, not the exact house: portals don't publish street addresses. All-in = price + about 8% buying costs + renovation estimate, at ¥162 per US$. Budget is $150k all-in per house.</p>
+    <p class="note">Pins sit at the village or district named on the listing, not the exact house: portals don't publish street addresses. All-in = price + about 8% buying costs + renovation estimate, at ¥162 per US$. Budget is $150k all-in for surf and dive houses, $200k for beachfront and sea view.</p>
   </aside>
   <div id="mapwrap">
     <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list on the left still works.</div></div>
@@ -91,8 +88,21 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
-const colour=d=>d.status_code==='gone'?'#666':d.category==='beachfront'?'#d62828':d.category==='seaview'?'#0077b6':d.category==='beachfront_over'?'#8e24aa':d.allin_usd_k<100?'#11875d':d.allin_usd_k<=150?'#c27a00':'#5b5f97';
-const SHOW=['Building','Beach','Sea view','Living there','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
+// One entry per pin colour; the legend, pins, list and filter all read this table.
+const GROUPS=[
+  ['sd1','#11875d','Surf/dive, under $100k'],
+  ['sd2','#c27a00','Surf/dive, $100k to $150k'],
+  ['sd3','#5b5f97','Surf/dive, over $150k'],
+  ['beachfront','#d62828','Beachfront (up to $200k)'],
+  ['beachfront_over','#8e24aa','Beachfront, over $200k'],
+  ['seaview','#0077b6','Sea view, open'],
+  ['seaview_partial','#ffe100','Sea view, partial']];
+const GC=Object.fromEntries(GROUPS.map(g=>[g[0],g]));
+const group=d=>d.status_code==='gone'?'gone':GC[d.category]?d.category:d.allin_usd_k<100?'sd1':d.allin_usd_k<=150?'sd2':'sd3';
+const colour=d=>(GC[group(d)]||[0,'#666'])[1];
+const glyphColour=d=>group(d)==='seaview_partial'?'#06222e':'#fff';
+let leg='';
+const SHOW=['Building','Beach','Sea view','Living there','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null;
 const card=document.getElementById('card');
 const today=new Date();const daysAgo=s=>(today-new Date(s+'T00:00:00'))/864e5;
@@ -111,16 +121,32 @@ function popup(d){
 }
 function render(){
   const c=document.getElementById('cat').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked;
-  let v=data.filter(d=>(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
+  let v=data.filter(d=>(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
   if(s==='allin')v=[...v].sort((a,b)=>a.allin_usd_k-b.allin_usd_k);
   if(s==='new')v=[...v].sort((a,b)=>(b.added||'').localeCompare(a.added||''));
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈$${d.allin_usd_k}k</span></div>
-    <div class="price">${d.category==='beachfront'?'<b style="color:#d62828">Beachfront</b> · ':d.category==='seaview'?'<b style="color:#0077b6">Sea view</b> · ':d.category==='beachfront_over'?'<b style="color:#8e24aa">Beachfront, over $200k</b> · ':''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></div></button>`).join('');
+    <div class="price">${GC[d.category]?`<i class="dot" style="background:${GC[d.category][1]}"></i><b>${esc(GC[d.category][2])}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
+  if(sel&&!ids.has(sel))closeCard();
+  document.getElementById('legend').innerHTML=GROUPS.map(([k,col,label])=>[k,col,label,data.filter(d=>group(d)===k).length]).filter(g=>g[3]).map(([k,col,label,n])=>`<button type="button" data-g="${k}" aria-pressed="${leg===k}" title="${leg===k?'Show all houses again':'Show only these houses'}"><i class="dot" style="background:${col}"></i>${esc(label)} (${n})</button>`).join('')+(leg?'<button type="button" data-g="">Show all</button>':'');
+  return v;
 }
+function fit(v){
+  if(!map||!v.length)return;
+  const b=new google.maps.LatLngBounds();v.forEach(d=>b.extend({lat:d.lat,lng:d.lng}));
+  map.fitBounds(b,60);
+  google.maps.event.addListenerOnce(map,'idle',()=>{if(map.getZoom()>11)map.setZoom(11)});
+}
+document.getElementById('legend').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const g=b.dataset.g;leg=leg===g?'':g;
+  document.getElementById('cat').value='';document.getElementById('region').value='';
+  fit(render());
+  document.querySelector(`#legend button[data-g="${g}"]`)?.focus();
+});
 function choose(id,pan){
   sel=id;const d=data.find(x=>x.id===id);if(!d)return;
   document.querySelectorAll('.item').forEach(e=>e.classList.toggle('sel',e.dataset.id===id));
@@ -143,6 +169,7 @@ function closeCard(){
 document.getElementById('cardx').addEventListener('click',closeCard);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard()});
 document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b)choose(b.dataset.id,true)});
+document.getElementById('cat').addEventListener('change',()=>{leg=''});
 ['cat','region','sort','hidegone'].forEach(i=>document.getElementById(i).addEventListener('change',render));
 
 async function initMap(){
@@ -151,7 +178,7 @@ async function initMap(){
   map=new Map(document.getElementById('map'),{center:{lat:31.5,lng:132},zoom:5,mapId:(window.SITE_CONFIG&&SITE_CONFIG.mapId)||'DEMO_MAP_ID',mapTypeControl:true});
   map.addListener('click',closeCard);
   for(const d of data){
-    const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:'#fff',glyph:d.id});
+    const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:glyphColour(d),glyph:d.id});
     const m=new AdvancedMarkerElement({position:{lat:d.lat,lng:d.lng},title:`${d.id}. ${d.title} – ¥${d.price_yen_m}M / all-in $${d.allin_usd_k}k`,content:pin.element,gmpClickable:true});
     m.addListener('click',()=>choose(d.id,false));
     markers[d.id]=m;
