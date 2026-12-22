@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "fx_yen_per_usd": 162,
  "budget_usd_allin": 150000,
  "listings": [
@@ -1424,6 +1424,205 @@
     "Living there": "Nakiri is the main village of Daio-cho, near Daiozaki lighthouse; Nakiri primary school bus stop about 300 m. A car is needed (Ugata station on the Kintetsu line is the nearest railhead). Nagoya about 2.5 h by car. Mild winters. Funakoshi beach is a few km away; check the nearest swimmable beach.",
     "Rental": "Ise-Shima is a busy domestic holiday area; small house, so modest rental use.",
     "Risk": "Cliff-top lot: the satellite image shows a slope collapse right next to the house, so get the hazard map (landslide/steep-slope zone) and a geotechnical opinion. High wind and salt exposure in typhoons. Small 2LDK.",
+    "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
+   }
+  },
+  {
+   "region": "Kyushu",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "area_notes": "",
+   "id": "X1",
+   "title": "Itoshima Shima-Funakoshi (志摩船越), Fukuoka: 2024 cabin on a sandy cove",
+   "category": "beachfront_over",
+   "over_budget": true,
+   "area": "Beachfront, over budget: Itoshima, Fukuoka",
+   "lat": 33.55204,
+   "lng": 130.12097,
+   "price_yen_m": 34.9,
+   "price_usd_k": 215,
+   "allin_yen_m": 36.8,
+   "allin_usd_k": 227,
+   "links": [
+    {
+     "label": "athome 6992762066",
+     "url": "https://www.athome.co.jp/kodate/6992762066/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/eS8TkvqPR-qXPksaH1u9YA==?width=572&height=418&margin=false",
+   "fields": {
+    "Price / all-in": "**¥34.9M ($215k) / ≈¥36.8M ($227k)**: over the $200k limit by about $27k. Seller-direct, so ≈¥1.6M buying costs, plus ≈¥0.3M for the association joining fee, water joining fee and small works.",
+    "Building": "Wood 2024, single storey, 1LDK 53 m² on 1,190 m² of land. Sauna and outdoor bath. Owner currently lives there.",
+    "Beach": "The terrace photo looks straight onto a sandy cove; the listing says a private beach can be used. Inside the 'Shima Laubenkolonie' managed estate. Exact position on the lot not confirmed by satellite yet.",
+    "Living there": "Itoshima is the most popular coastal area near Fukuoka: Fukuoka Airport about 1 h by car, cafés and surf beaches nearby, many newcomers, some foreigners. Nearest station is 7.8 km away, so a car is needed. Water about 13–15°C in winter. Joining the estate's management association is compulsory and needs an interview; water comes from the association's shared well; monthly association fee.",
+    "Rental": "Itoshima has the best holiday-rental demand in Kyushu outside Okinawa, but check whether the association allows rentals.",
+    "Risk": "Over budget. Only one bedroom (53 m²). Association interview could refuse a buyer or restrict rentals: ask first. Shared well water. Beach-level lot: check typhoon surge and tsunami maps.",
+    "Agent": "S-Port Co., Ltd. (エスポート, the seller), 092-555-8082"
+   }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "area_notes": "",
+   "id": "S3",
+   "title": "Katsuura Ubara (鵜原), Chiba: big house near Ubara cove (partial view)",
+   "category": "seaview",
+   "over_budget": false,
+   "area": "Sea view (partial): Katsuura, Chiba",
+   "lat": 35.13532,
+   "lng": 140.27971,
+   "price_yen_m": 7.4,
+   "price_usd_k": 46,
+   "allin_yen_m": 11.0,
+   "allin_usd_k": 68,
+   "links": [
+    {
+     "label": "athome 6971942878",
+     "url": "https://www.athome.co.jp/kodate/6971942878/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/Ic4trlg__UYjPWJRbFbw5w==?width=572&height=418&margin=false",
+   "fields": {
+    "Price / all-in": "**¥7.4M ($46k) / ≈¥11.0M ($68k)** with ≈¥0.6M buying costs and a ≈¥3M allowance for renovation (1983 house, already cleaned and termite-treated).",
+    "Building": "Wood 1983, 2 storeys, 7DK 148 m² on 143 m². Vacant. Termite treatment with 5-year warranty; has a soundproofed room upstairs.",
+    "Sea view": "PARTIAL: from the upstairs south room and balcony the sea is visible in a gap between cliffs, over a neighbour's roof (listing photos). Not an open view.",
+    "Living there": "Ubara is a small cove village with a sandy swimming beach and the Ubara Risokyo cliffs a short walk away. JR Ubara station 11 min walk (Sotobo line; Tokyo about 1 h 40 by limited express from Katsuura). Katsuura town (supermarkets, hospital) about 5 km. Mild winters; surf at Katsuura (Hebara, Matsube) 10–15 min by car.",
+    "Risk": "Natural park zone 2, steep-slope law area and cliff ordinance: rebuilding and extensions are restricted, and check landslide risk. Built just after the 1981 code change: confirm. Low cove: check the tsunami map.",
+    "Agent": "Boso Life (房総ライフ), 0470-73-0177"
+   }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "area_notes": "",
+   "id": "S4",
+   "title": "Shima Katada (片田), Mie: log-style house, Pacific over trees",
+   "category": "seaview",
+   "over_budget": false,
+   "area": "Sea view (partial): Ise-Shima, Mie",
+   "lat": 34.28726,
+   "lng": 136.79402,
+   "price_yen_m": 7.0,
+   "price_usd_k": 43,
+   "allin_yen_m": 9.6,
+   "allin_usd_k": 59,
+   "links": [
+    {
+     "label": "Seishindo wfb-0337",
+     "url": "https://seishindo.jp/water_front/wfb-0337.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0337-01.jpg",
+   "fields": {
+    "Price / all-in": "**¥7.0M ($43k) / ≈¥9.6M ($59k)** with ≈8% buying costs and a renovation allowance.",
+    "Building": "Wood, slate roof, 2 storeys, 58.6 m² on 165 m², log-cabin interior with a deck. Build year not stated on the listing.",
+    "Sea view": "PARTIAL: Pacific visible over trees from the house (listing photo); the listing says you can walk to a swimming beach.",
+    "Living there": "Ise-Shima, Mie: Nagoya is about 2.5 h by car; a car is needed day to day. Mild winters. Small, ageing communities: expect neighbourhood duties. Check the nearest supermarket and hospital before buying.",
+    "Risk": "Build year unknown: ask, and get an inspection. Trees can grow and close the view. Typhoon and salt exposure; Nankai Trough tsunami area, check elevation. The pin is approximate (village level).",
+    "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
+   }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "area_notes": "",
+   "id": "S5",
+   "title": "Minami-Ise Kiya (木谷), Mie: Gokasho Bay view from upstairs",
+   "category": "seaview",
+   "over_budget": false,
+   "area": "Sea view (partial): Ise-Shima, Mie",
+   "lat": 34.33017,
+   "lng": 136.70989,
+   "price_yen_m": 8.0,
+   "price_usd_k": 49,
+   "allin_yen_m": 10.6,
+   "allin_usd_k": 65,
+   "links": [
+    {
+     "label": "Seishindo wfb-0333",
+     "url": "https://seishindo.jp/water_front/wfb-0333.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0333-01.jpg",
+   "fields": {
+    "Price / all-in": "**¥8.0M ($49k) / ≈¥10.6M ($65k)** with ≈8% buying costs and a renovation allowance.",
+    "Building": "Wood, slate roof, 2 storeys, 1LDK 58.1 m² on 235 m². Build year not stated on the listing.",
+    "Sea view": "PARTIAL: Gokasho Bay (a calm inlet with islands, not open ocean) seen over trees from the upper floor (listing photo).",
+    "Living there": "Ise-Shima, Mie: Nagoya is about 2.5 h by car; a car is needed day to day. Mild winters. Small, ageing communities: expect neighbourhood duties. Check the nearest supermarket and hospital before buying.",
+    "Risk": "Build year unknown. Bay, not a beach: swimming beaches are a drive away. Remote: Shima-Isobe station 14.8 km. Hillside lot, check the landslide map.",
+    "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
+   }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "area_notes": "",
+   "id": "S6",
+   "title": "Ise Futami-cho (二見町), Mie: hillside house, sea through trees",
+   "category": "seaview",
+   "over_budget": false,
+   "area": "Sea view (partial): Ise-Shima, Mie",
+   "lat": 34.48975,
+   "lng": 136.81411,
+   "price_yen_m": 9.8,
+   "price_usd_k": 60,
+   "allin_yen_m": 12.6,
+   "allin_usd_k": 78,
+   "links": [
+    {
+     "label": "Seishindo wfb-0312",
+     "url": "https://seishindo.jp/water_front/wfb-0312.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0312-01.jpg",
+   "fields": {
+    "Price / all-in": "**¥9.8M ($60k) / ≈¥12.6M ($78k)** with ≈8% buying costs and a renovation allowance.",
+    "Building": "Wood, tile roof, 2000, 2 storeys, 3LDK 111 m² on 381 m².",
+    "Sea view": "PARTIAL: Ise Bay seen through tree branches from the balcony (listing photo); the listing calls it a hilltop house with a sea view.",
+    "Living there": "Ise-Shima, Mie: Nagoya is about 2.5 h by car; a car is needed day to day. Mild winters. Small, ageing communities: expect neighbourhood duties. Check the nearest supermarket and hospital before buying.",
+    "Risk": "View is filtered by trees that are not yours to cut unless on the lot: ask. Hillside access road. Ikenoura station 2 km.",
+    "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
+   }
+  },
+  {
+   "region": "Mainland",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "area_notes": "",
+   "id": "S7",
+   "title": "Shima Fuseda (布施田), Mie: horizon from the upstairs living room",
+   "category": "seaview",
+   "over_budget": false,
+   "area": "Sea view (partial): Ise-Shima, Mie",
+   "lat": 34.25313,
+   "lng": 136.81887,
+   "price_yen_m": 10.8,
+   "price_usd_k": 67,
+   "allin_yen_m": 13.2,
+   "allin_usd_k": 81,
+   "links": [
+    {
+     "label": "Seishindo wfb-0264",
+     "url": "https://seishindo.jp/water_front/wfb-0264.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0264-01.jpg",
+   "fields": {
+    "Price / all-in": "**¥10.8M ($67k) / ≈¥13.2M ($81k)** with ≈8% buying costs and a renovation allowance.",
+    "Building": "Wood, slate roof, 1991, 2 storeys, 2LDK 86.1 m² on 212.5 m²; living room upstairs.",
+    "Sea view": "PARTIAL: A strip of sea and horizon from the upstairs living room and balcony, over neighbouring houses (listing photo).",
+    "Living there": "Ise-Shima, Mie: Nagoya is about 2.5 h by car; a car is needed day to day. Mild winters. Small, ageing communities: expect neighbourhood duties. Check the nearest supermarket and hospital before buying.",
+    "Risk": "Narrow view that a taller neighbour could block. Ugata station 15.7 km. Tsunami area, check elevation. The pin is approximate (village level).",
     "Agent": "Seishindo / Itokawa Real Estate (糸川不動産), Ise, 0596-20-1212"
    }
   }
