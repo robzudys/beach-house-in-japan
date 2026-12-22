@@ -2386,6 +2386,166 @@
     "Risk": "The 30%/50% zoning means a rebuilt house could be smaller than this one: ask the agent whether the building is conforming. Nankai Trough tsunami zone: check the height of the plot on the town hazard map. The pin is placed beside Ezura beach from the listing text, NOT the exact house.",
     "Agent": "Japan Total Planning, Osaka, 06-6393-3117"
    }
+  },
+  {
+   "id": "S22",
+   "title": "Higashi-Izu Katase (片瀬), Izu: 1957 house with a wide sea view above Katase beach",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: east Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 34.806827,
+   "lng": 139.064293,
+   "price_yen_m": 19.8,
+   "price_usd_k": 122,
+   "allin_yen_m": 25.3,
+   "allin_usd_k": 156,
+   "links": [
+    {
+     "label": "Izu Mirai Resort H0256H",
+     "url": "https://www.izumirai.com/bkndetail/3320975306/room104876683/"
+    }
+   ],
+   "photo": "https://cdn.img-asp.jp/bkn/104876683_1_0_0_3.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥19.8M ($122k) / ≈¥25.3M ($156k)** with ≈¥1.5M buying costs and a ≈¥4.0M allowance for a structural check and works on a 1957 frame (my figure, not a quote). The interior has already been renovated.",
+    "Building": "Wood, 1957, 2 storeys, 6LDK plus storeroom, 117.08 m² on 238.32 m² of freehold land. Renovated inside and used as a holiday villa; vacant now. Terrace facing the sea. NO parking on the plot: a rented space 100 m away costs ¥2,000 a month. The only road is a 2.0 m public lane.",
+    "Sea view": "Wide open view of Sagami Bay from the terrace and rooms, over the roofs of the village below (listing photos and satellite). Found on a local agent's own site (Izu Mirai Resort), page updated 20 Dec 2026.",
+    "Beach": "Katase beach is 130 m, a 5 minute walk down the lane (listing). It is a sand and pebble beach next to Shirata; swimming in summer.",
+    "Living there": "Katase-Shirata is a small hot-spring village on Route 135 between Atagawa and Inatori. Izukyu Katase-Shirata station is a short walk; Tokyo is about 2 h 20 by Odoriko train. Route 135 is the only coast road and jams on summer weekends and during the Kawazu cherry festival in February. Shopping beyond the local store means Inatori or Ito. The 2 m lane means carrying things in from the parking space.",
+    "School": "Atagawa Elementary, 1.7 km by road; Google 5.0 from 1 review (too few to mean anything). Catchment not confirmed with the town. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Hospital": "Izu Imaihama Hospital, general hospital, 11.6 km, about 19 min by car; Google 2.9 from 47 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Shops": "Hanamaru store, 0.7 km; Google 3.7 from 158 reviews. Village Market Kaneka in Atagawa, about 1.3 km; Google 3.5 from 119 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Surf": "Small beach-break waves at Shirata and Katase on east swells; the main Izu surf is at Shirahama and Shimoda, about 40 min south.",
+    "Dive": "East Izu shore diving at Atagawa and Izu Oceanic Park is 10 to 35 min north.",
+    "Rental": "Already run as a holiday villa. Check which licence it has (minpaku 180 days or ryokan) and whether it passes to a buyer.",
+    "Risk": "Built 1957, far older than the 1981 earthquake code. A 2.0 m road is below the 4 m the Building Standards Act needs, so REBUILDING MAY NOT BE ALLOWED or would need a setback: ask the agent in writing before anything else. No parking on site. Hillside above the coast: check the landslide and tsunami maps.",
+    "Agent": "Izu Mirai Resort"
+   }
+  },
+  {
+   "id": "S23",
+   "title": "Awaji Goshiki Torikaiura (鳥飼浦): 1989 concrete villa with a sunset view above Goshiki-hama beach",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Awaji island west coast, Hyogo",
+   "area_notes": "",
+   "lat": 34.363,
+   "lng": 134.7465,
+   "price_yen_m": 19.8,
+   "price_usd_k": 122,
+   "allin_yen_m": 23.3,
+   "allin_usd_k": 144,
+   "links": [
+    {
+     "label": "Ijyu Awaji (V.C management)",
+     "url": "https://www.ijyu-awajishima.com/property/%e6%b7%a1%e8%b7%af%e5%b3%b6%e3%83%bb%e8%a5%bf%e6%b5%b7%e5%b2%b8%e5%a4%95%e9%99%bd%e3%81%8c%e6%9c%9b%e3%82%81%e3%82%8b%e5%88%a5%e8%8d%98%e5%9c%b0"
+    }
+   ],
+   "photo": "https://www.ijyu-awajishima.com/wp-content/uploads/2026/11/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-11-20-171521.webp",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥19.8M ($122k) / ≈¥23.3M ($144k)** with ≈¥1.5M buying costs and a ≈¥2.0M allowance for small works (my figure). Outside repainted, new deck, living room floor and wood stove in 2011.",
+    "Building": "Reinforced concrete with tile roof, 1989, 2 storeys, 2LDK plus loft, about 110 m² on about 198 m² of freehold land (address Torikaiura 2599-893, in the Richland villa estate). Wood deck, wood stove. Public water, septic tank, propane. Sold as is.",
+    "Sea view": "Open view of the Harima Sea and the sunset from the deck, living room, kitchen and bath (listing photos): the sea sits just below with a few treetops and one roof at the edges. Found on a local agent's own site (Ijyu Awaji).",
+    "Beach": "Goshiki-hama, the pebble and sand beach along the Awaji Sunset Line, lies below the estate. From the west edge of the estate it is roughly 300 to 500 m down the hill; I could not place the exact plot, so walk it on a visit. The listing says swimming in summer and fishing in front.",
+    "Living there": "A villa estate of holiday houses and rental villas on a bluff. A car is needed for everything: Awaji-Chuo interchange is 23 min (listing), Kobe about 1 h 15 over the Akashi bridge, with bridge queues on holiday evenings. Sumoto, the island's town with the big hospital and shops, is 22 min. Villa estates usually charge a yearly management and water fee: ask the amount. West coast winters are windy.",
+    "School": "Torikai Elementary, 2.5 km by road; Google 3.0 from 1 review (too few to mean anything). Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Hospital": "Goshiki Clinic (city clinic), 7.8 km. Hyogo Prefectural Awaji Medical Center in Sumoto, the island's main emergency hospital, 22.8 km, about 22 min; Google 3.2 from 122 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Shops": "Nakano Store (small local shop), 0.9 km; Google 4.5 from 18 reviews. Market Tokuda supermarket, 6.1 km; Google 4.5 from 17 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Surf": "None to speak of: the Seto Inland Sea is flat. Good for SUP, kayak and fishing.",
+    "Dive": "Little recreational diving on this coast.",
+    "Rental": "The agent runs rental-villa management on Awaji and says the area is full of rental villas; demand from Kobe and Osaka is strong.",
+    "Risk": "The pin is placed at the west edge of the estate from the photos, NOT the exact plot. Plot on a bluff: check the landslide map and the retaining walls. Outside the city planning area. General brokerage, so other agents may list it too (R Fudousan shows the same price).",
+    "Agent": "V.C management (Ijyu Awaji), 06-4302-4802"
+   }
+  },
+  {
+   "id": "S24",
+   "title": "Minamiise Pearl Land (南伊勢町), Mie: 1988 house on a point with an open Gokasho Bay view",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Ise-Shima, Mie",
+   "area_notes": "",
+   "lat": 34.32833,
+   "lng": 136.70481,
+   "price_yen_m": 7.5,
+   "price_usd_k": 46,
+   "allin_yen_m": 11.2,
+   "allin_usd_k": 69,
+   "links": [
+    {
+     "label": "Seishindo Wfb-0301",
+     "url": "https://seishindo.jp/water_front/wfb-0301.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0301-01.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥7.5M ($46k) / ≈¥11.2M ($69k)** with ≈¥0.7M buying costs and a ≈¥3.0M allowance for works on an empty 1988 villa (my figure, not a quote).",
+    "Building": "Wood with slate roof, January 1988, 2 storeys, 3DK, 81.69 m². Empty holiday house. Deck facing the bay. NO parking on the plot. West side private road. Public water, propane, septic tank. Altitude 26.4 m.",
+    "Sea view": "Open view over Gokasho Bay and its islands from the deck and the main rooms (listing photos). Found on a local agent's own site (Seishindo, Ise).",
+    "Beach": "A small sandy cove (marked Reiwa Beach on Google Maps) is about 150 to 250 m from the pin inside the estate. It is a calm bay beach, not an official swimming beach: confirm on a visit that owners may use it.",
+    "Living there": "Pearl Land is a holiday-villa estate on a wooded headland in Gokasho Bay, inside Ise-Shima National Park. Very quiet and remote: shops, the school and the hospital are all 10 to 15 min by car in Gokasho-ura, Ise is about 45 min, Nagoya about 2 h 30. Winding coast roads, no train. Villa estates charge management fees: ask the amount.",
+    "School": "Nansei Elementary and Nansei Junior High (named in the listing); the elementary is about 7.7 km by road, 11 min. No Google rating shown. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Hospital": "Minamiise Municipal Hospital, about 10.6 km, 14 min; Google 1.9 from 13 reviews. The nearest large emergency hospital is in Ise, about 45 min. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Shops": "Gyutora Gokasho supermarket, about 9.6 km, 13 min; Google 3.5 from 336 reviews. Nothing on foot. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Surf": "None in the bay. The Shima surf beaches (Kou, Ichigohama) are about an hour away.",
+    "Dive": "Minamiise has shore and boat diving in the bays; check current shops locally.",
+    "Rental": "Several rental villas operate in the estate.",
+    "Risk": "National park special zone (class 3): rebuilding and exterior changes need permission. Embankment regulation zone. No parking on the plot and a private road: ask who maintains it. At 26 m the house is above tsunami height, but the access roads are low. Agent page last updated 17 Apr 2026: confirm it is still for sale.",
+    "Agent": "Seishindo (Itokawa Fudosan), Ise, 0120-35-1188"
+   }
+  },
+  {
+   "id": "S25",
+   "title": "Minamiise Pearl Land (南伊勢町), Mie: 1991 hilltop cabin with a Gokasho Bay view",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Ise-Shima, Mie",
+   "area_notes": "",
+   "lat": 34.32833,
+   "lng": 136.70739,
+   "price_yen_m": 5.9,
+   "price_usd_k": 36,
+   "allin_yen_m": 9.5,
+   "allin_usd_k": 59,
+   "links": [
+    {
+     "label": "Seishindo Wfb-0249",
+     "url": "https://seishindo.jp/water_front/wfb-0249.html"
+    }
+   ],
+   "photo": "https://seishindo.jp/water_front/img/0249-01.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥5.9M ($36k) / ≈¥9.5M ($59k)** with ≈¥0.6M for costs including registering the building, and a ≈¥3.0M allowance for works (my figures). The seller is the agent, so there should be no brokerage fee.",
+    "Building": "Wood with slate roof, June 1991, 2 storeys of 29.81 m² each plus a 14 m² basement store. Outside repainted in 2020. THE BUILDING IS NOT REGISTERED and the land is classed as forest. Private (estate) water, propane, septic tank with soakaway.",
+    "Sea view": "View over the treetops to Gokasho Bay and the hills beyond from the upstairs deck (listing photos). Open from the deck, but trees are growing up in front. Found on a local agent's own site (Seishindo, Ise).",
+    "Beach": "A small sandy cove (marked Reiwa Beach on Google Maps) is about 350 m from the pin inside the estate. It is a calm bay beach, not an official swimming beach: confirm on a visit that owners may use it.",
+    "Living there": "Pearl Land is a holiday-villa estate on a wooded headland in Gokasho Bay, inside Ise-Shima National Park. Very quiet and remote: shops, the school and the hospital are all 10 to 15 min by car in Gokasho-ura, Ise is about 45 min, Nagoya about 2 h 30. Winding coast roads, no train. Villa estates charge management fees: ask the amount.",
+    "School": "Nansei Elementary and Nansei Junior High (named in the listing); the elementary is about 7.7 km by road, 11 min. No Google rating shown. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Hospital": "Minamiise Municipal Hospital, about 10.6 km, 14 min; Google 1.9 from 13 reviews. The nearest large emergency hospital is in Ise, about 45 min. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Shops": "Gyutora Gokasho supermarket, about 9.6 km, 13 min; Google 3.5 from 336 reviews. Nothing on foot. Road distances by OSRM from the map pin; ratings from Google Maps, 22 Dec 2026.",
+    "Surf": "None in the bay. The Shima surf beaches (Kou, Ichigohama) are about an hour away.",
+    "Dive": "Minamiise has shore and boat diving in the bays; check current shops locally.",
+    "Rental": "Small cabin; several rental villas operate in the estate.",
+    "Risk": "Unregistered building: it must be registered before you can prove title or insure it properly, so have a judicial scrivener price that first. National park special zone (class 3). Private water supply: ask the fee and who runs it. Agent page last updated 18 Mar 2026: confirm it is still for sale.",
+    "Agent": "Seishindo (Itokawa Fudosan), Ise, 0120-35-1188 (seller)"
+   }
   }
  ]
 }
