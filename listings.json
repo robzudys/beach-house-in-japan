@@ -2107,6 +2107,320 @@
     "Risk": "At the budget limit before any surprise. Unregistered part of the building has to be registered or removed. Urbanisation control area: rebuilding needs permission. Lanes under 3 m wide. The sea view is partial and could be lost to tree growth or new building. The pin is the portal's map point.",
     "Agent": "Okinawa Fudosan Field Co., Ltd., 080-6481-3323"
    }
+  },
+  {
+   "id": "S14",
+   "title": "Shimoda Shirahama (白浜), Izu: 1975 house with a deck over Shirahama beach",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: south Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 34.686805,
+   "lng": 138.969228,
+   "price_yen_m": 12.8,
+   "price_usd_k": 79,
+   "allin_yen_m": 18.8,
+   "allin_usd_k": 116,
+   "links": [
+    {
+     "label": "Izu Taiyo Home 848559",
+     "url": "https://www.izutaiyo.co.jp/bkndetail/3061924650/room106454837/"
+    }
+   ],
+   "photo": "https://cdn.img-asp.jp/bkn/106454837_16_0_0_3.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥12.8M ($79k) / ≈¥18.8M ($116k)** with ≈¥1.0M buying costs and a ≈¥5.0M allowance: the agent says the outside needs repainting and the decks and interior need renovating (my figure, not a quote).",
+    "Building": "Wood, March 1975, 2 storeys, 4K, 94.19 m² on 189 m² of freehold land (registered as forest, sloping). South 4 m private road. NO parking on the plot: the agent says a space must be rented nearby. Two toilets, wooden decks upstairs and at the entrance. Currently lived in. The seller holds an inn (ryokan) licence that the agent says could pass to a buyer: confirm with the health office.",
+    "Sea view": "Open view from the upstairs deck down onto the white sand and water of Shirahama beach, with green hills to the south (listing photos). Found on a local agent's own site (Izu Taiyo Home, Shimoda).",
+    "Beach": "Shirahama Ohama, the best-known white sand beach in Izu, is a 6 minute walk according to the agent. Lifeguarded swimming in July and August.",
+    "Living there": "Shirahama is the busiest beach in Izu: Route 135 jams on summer weekends and in Golden Week, and beach parking fills early, so having no parking space of your own matters. The station (Izukyu-Shimoda) is 5.2 km: 11 min by car or a bus ride. Tokyo is about 2 h 40 by Odoriko train to Shimoda, or 3 to 3.5 h by car. The house is on a slope reached by steps. Quiet from October to June.",
+    "School": "Elementary: Shirahama Elementary, about 1.5 km. Junior high: Shimoda Junior High. No Google rating shown for these public schools. Catchment not confirmed with the city. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Shimoda Medical Center, general hospital with emergency cover, about 3.2 km; Google 2.7 from 81 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "FamilyMart Shimoda Shirahama 471 m and 7-Eleven 579 m (listing). MaxValu Izu Shimoda supermarket, about 2.4 km; Google 3.7 from 487 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Shirahama is one of the main surf beaches in Izu and works on most swells; crowded in summer.",
+    "Rental": "Strong summer demand at Shirahama; the transferable inn licence would be the valuable part if it is confirmed.",
+    "Risk": "1975 house, before the 1981 earthquake code: budget a structural check. The agent says it is outside the landslide and tsunami warning zones: confirm on the hazard map, since the site is a slope. No parking on the plot. Private road at the front. The agent's map pin may not be the exact house.",
+    "Agent": "Izu Taiyo Home, Shimoda branch, 0800-888-4511 (ordinary brokerage)"
+   }
+  },
+  {
+   "id": "S15",
+   "title": "Kawazu Mitaka (見高), Izu: 1989 house a minute from Tajiri beach",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: east Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 34.755126,
+   "lng": 139.013588,
+   "price_yen_m": 13.0,
+   "price_usd_k": 80,
+   "allin_yen_m": 15.5,
+   "allin_usd_k": 96,
+   "links": [
+    {
+     "label": "Izu Mirai Resort K0191H",
+     "url": "https://www.izumirai.com/bkndetail/2710956913/room108992635/"
+    }
+   ],
+   "photo": "https://cdn.img-asp.jp/bkn/108992635_1_0_0_3.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥13.0M ($80k) / ≈¥15.5M ($96k)** with ≈¥1.0M buying costs and a ≈¥1.5M allowance for small works; the agent describes it as well kept and ready to move into.",
+    "Building": "Wood with tile roof, December 1989, 2 storeys, 3LDK plus storeroom, 135.37 m² on 281.54 m² of freehold land. Built-in garage for 2 cars. East 5 m public road with 19.5 m of frontage. Public water, propane, septic tank. Lived in now; the seller would like to leave the fittings.",
+    "Sea view": "View of Sagami Bay from the balcony and upstairs, over the roofs of the houses in front and some power lines (listing photos). Open, but not a front-row view. Found on a local agent's own site (Izu Mirai Resort, Shimoda).",
+    "Beach": "Tajiri beach is 1 to 2 minutes on foot (listing; the agent's pin is about 70 m from the shore). It is a small sand and pebble beach. Imaihama, a white sand swimming beach with lifeguards in summer, is about 1.5 km.",
+    "Living there": "Small coastal hamlet between Kawazu and Inatori on Route 135. Imaihama-Kaigan station is 1.3 km; Tokyo is about 2 h 30 by Odoriko train. The Kawazu cherry festival in February and summer weekends bring heavy traffic on Route 135, the only coast road. A town-run seaside bath (Funato no Banya) is within walking distance.",
+    "School": "Kawazu Elementary, about 2.0 km. No Google rating shown. Catchment not confirmed with the town. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Izu Imaihama Hospital, general hospital, about 824 m (listing: 1.4 km); Google 2.9 from 47 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "FamilyMart 1.7 km (listing). Food Store Aoki Kawazu supermarket, about 1.9 km (listing: 2.6 to 2.8 km); Google 3.9 from 654 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Imaihama has small beach-break surf; the better Izu surf is at Shirahama and Shimoda, 20 to 30 min south.",
+    "Dive": "East Izu shore diving (Izu Oceanic Park, Futo) is about 40 min north; Shimoda boats about 30 min south.",
+    "Rental": "Summer beach demand plus the February cherry season.",
+    "Risk": "Low-lying spot about 70 m from the shore on a coast with tsunami history (Sagami Trough): check the town hazard map and insurance. 1989 wooden house. The pin is the agent's and may be off by a house or two.",
+    "Agent": "Izu Mirai Resort, Shimoda, 0558-25-1231 (exclusive brokerage)"
+   }
+  },
+  {
+   "id": "S16",
+   "title": "Hokota Kamihataki (上幡木), Ibaraki: 2018 house a minute from the surf",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Kashima-nada coast, Ibaraki",
+   "area_notes": "",
+   "lat": 36.0862,
+   "lng": 140.6058,
+   "price_yen_m": 15.0,
+   "price_usd_k": 93,
+   "allin_yen_m": 17.2,
+   "allin_usd_k": 106,
+   "links": [
+    {
+     "label": "Nihon Mount No. 8478",
+     "url": "https://resort-estate.com/detail/8478"
+    }
+   ],
+   "photo": "https://img.resort-estate.com/img/bukkens/8478_1.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥15.0M ($93k) / ≈¥17.2M ($106k)** with ≈¥1.2M buying costs and a ≈¥1.0M allowance for small works.",
+    "Building": "Main house: wood with metal roof, May 2018, 2 storeys, 2LDK, 110.54 m². A second, older house of 62.54 m² (March 1988) stands on the same plot and is sold with it. 281.49 m² of freehold land plus a share of the private road (4.3 m wide, south side). Well water, propane, septic tank. Parking for 2. Lived in now.",
+    "Sea view": "The sea is visible from the living-room window, the upstairs windows and the balcony, across a car park and low roofs (listing photos). Found on a local agent's own site (Nihon Mount).",
+    "Beach": "The listing says 1 minute on foot to the 'Top Sante shita' surf point on the Kashima-nada beach. A long sandy beach; see the surf note about swimming.",
+    "Living there": "Open Pacific coast between Kashima and Oarai. Tokyo is about 2 h by car, or by highway bus from Kashima. The Oarai-Kashima railway runs about once an hour. A car is needed for everything. Winters are sunny and dry with cold wind off the sea; the coast is quiet outside summer. Top Sante Taiyo (public hot spring, pool and gym; Google 3.9 from 1,042 reviews) is within walking distance. Several whole-house holiday lets are nearby, so expect weekend visitors.",
+    "School": "Taiyo Elementary (Hokota city), about 2.3 km. Catchment not confirmed with the city. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Taiyo Clinic, about 469 m; Google 2.9 from 23 reviews. Nearest general hospital found: Koyama Memorial Hospital in Kashima, about 12.6 km; Google 2.5 from 299 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "Sante Shunsaikan farm shop, about 582 m; Google 3.8 from 323 reviews. Nukaga Store supermarket, about 4.4 km; Google 3.5 from 320 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Kashima-nada is a long beach-break coast that works all year and is far less crowded than Chiba. Strong rip currents: swimming is only sensible at the lifeguarded beaches in July and August.",
+    "Rental": "Surf and beach lets work here in summer; the second house could be let separately once repaired.",
+    "Risk": "This shore was reached by the 2011 tsunami in places: check the city hazard map and the height of the plot. Salt and sand wear on roofs and metal. Well water, not mains. Private road. The old second house (1988) will need money or removal. The pin is placed next to Top Sante from the listing text, not the exact house.",
+    "Agent": "Nihon Mount, Tokyo, 03-6451-3960 (exclusive brokerage)"
+   }
+  },
+  {
+   "id": "S17",
+   "title": "Kashima Arai (荒井), Ibaraki: renovated 1993 house, sea from the ground floor",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Kashima-nada coast, Ibaraki",
+   "area_notes": "",
+   "lat": 36.056,
+   "lng": 140.6195,
+   "price_yen_m": 10.8,
+   "price_usd_k": 67,
+   "allin_yen_m": 12.7,
+   "allin_usd_k": 78,
+   "links": [
+    {
+     "label": "Nihon Mount No. 8348",
+     "url": "https://resort-estate.com/detail/8348"
+    }
+   ],
+   "photo": "https://img.resort-estate.com/img/bukkens/8348_1.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥10.8M ($67k) / ≈¥12.7M ($78k)** with ≈¥0.9M buying costs and a ≈¥1.0M allowance; kitchen, toilet, washroom, wallpaper and roof were redone in May 2023.",
+    "Building": "Wood, March 1993, 2 storeys, 2LDK, 69.55 m² on 336 m² of freehold land on raised ground. Corner plot on a 6 m public road and a 6 m private road. Propane, septic tank. Empty, immediate handover. Price cut from ¥11.3M to ¥10.8M.",
+    "Sea view": "The sea is visible from the ground-floor living room and from the upstairs veranda, over the garden and one neighbouring roof (listing photos). Found on a local agent's own site (Nihon Mount).",
+    "Beach": "About 5 minutes on foot to the Kashima-nada beach (listing). Long sandy beach; see the surf note about swimming.",
+    "Living there": "Open Pacific coast between Kashima and Oarai. Tokyo is about 2 h by car, or by highway bus from Kashima. The Oarai-Kashima railway runs about once an hour. A car is needed for everything. Winters are sunny and dry with cold wind off the sea; the coast is quiet outside summer. Kashima-Ono station is about 14 min on foot.",
+    "School": "Daido Higashi Elementary is in the same district (about 180 m from the pin; the sister listing No. 8551 gives 290 m). Catchment not confirmed with the city. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Matsukura Central Clinic about 1.4 km (from the sister listing). Koyama Memorial Hospital, general hospital in Kashima, about 9.2 km; Google 2.5 from 299 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "7-Eleven about 800 m and Komeri hardware 1.4 km (from the sister listing). Nukaga Store supermarket, about 2.3 km; Google 3.5 from 320 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Kashima-nada is a long beach-break coast that works all year and is far less crowded than Chiba. Strong rip currents: swimming is only sensible at the lifeguarded beaches in July and August.",
+    "Rental": "Modest: surf and summer weekends.",
+    "Risk": "This shore was reached by the 2011 tsunami in places: check the city hazard map and the height of the plot. Salt and sand wear on roofs and metal. The land is in an urbanisation control area: ask the agent to confirm in writing that the house can be rebuilt and by whom. The pin is the district near the school, not the exact house.",
+    "Agent": "Nihon Mount, Tokyo, 03-6451-3960"
+   }
+  },
+  {
+   "id": "S18",
+   "title": "Kashima Arai (荒井), Ibaraki: 1989 steel-frame house with an open ocean view",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Kashima-nada coast, Ibaraki",
+   "area_notes": "",
+   "lat": 36.056,
+   "lng": 140.6195,
+   "price_yen_m": 18.8,
+   "price_usd_k": 116,
+   "allin_yen_m": 21.3,
+   "allin_usd_k": 131,
+   "links": [
+    {
+     "label": "Nihon Mount No. 8551",
+     "url": "https://resort-estate.com/detail/8551"
+    }
+   ],
+   "photo": "https://img.resort-estate.com/img/bukkens/8551_1.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥18.8M ($116k) / ≈¥21.3M ($131k)** with ≈¥1.5M buying costs and a ≈¥1.0M allowance; the seller plans new wallpaper, washstand, toilet and a parking pad before handover.",
+    "Building": "Light steel frame, June 1989, 2 storeys, 2LDK, 94.71 m² on 300 m² of freehold land plus 38 m² of private road. Terraced plot. Living room 19.5 mats, bedroom 10.5 mats, large roof balcony. Shared water supply, propane, septic tank. Empty.",
+    "Sea view": "Open view of the Pacific from the bedroom and the balcony, over trees and a few roofs (listing photos). Found on a local agent's own site (Nihon Mount).",
+    "Beach": "About 9 minutes on foot (680 m) to the Kashima-nada beach (listing). Long sandy beach; see the surf note about swimming.",
+    "Living there": "Open Pacific coast between Kashima and Oarai. Tokyo is about 2 h by car, or by highway bus from Kashima. The Oarai-Kashima railway runs about once an hour. A car is needed for everything. Winters are sunny and dry with cold wind off the sea; the coast is quiet outside summer. Kashima-Ono station is about 14 min on foot.",
+    "School": "Daido Higashi Elementary is in the same district (about 180 m from the pin; the sister listing No. 8551 gives 290 m). Catchment not confirmed with the city. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Matsukura Central Clinic about 1.4 km (from the sister listing). Koyama Memorial Hospital, general hospital in Kashima, about 9.2 km; Google 2.5 from 299 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "7-Eleven about 800 m and Komeri hardware 1.4 km (from the sister listing). Nukaga Store supermarket, about 2.3 km; Google 3.5 from 320 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Kashima-nada is a long beach-break coast that works all year and is far less crowded than Chiba. Strong rip currents: swimming is only sensible at the lifeguarded beaches in July and August.",
+    "Rental": "Modest: surf and summer weekends.",
+    "Risk": "This shore was reached by the 2011 tsunami in places: check the city hazard map and the height of the plot. Salt and sand wear on roofs and metal. Urbanisation control area; the listing says rebuilding is permitted: get that in writing. The seller is correcting a boundary encroachment: make sure it is finished before you pay. Shared water supply. The pin is the district near the school, not the exact house.",
+    "Agent": "Nihon Mount, Tokyo, 03-6451-3960"
+   }
+  },
+  {
+   "id": "S19",
+   "title": "Hokota Iijima (飯島), Ibaraki: 2006 house, sea from upstairs",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Kashima-nada coast, Ibaraki",
+   "area_notes": "",
+   "lat": 36.0905,
+   "lng": 140.602,
+   "price_yen_m": 13.0,
+   "price_usd_k": 80,
+   "allin_yen_m": 15.0,
+   "allin_usd_k": 93,
+   "links": [
+    {
+     "label": "Nihon Mount No. 8566",
+     "url": "https://resort-estate.com/detail/8566"
+    }
+   ],
+   "photo": "https://img.resort-estate.com/img/bukkens/8566_1.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥13.0M ($80k) / ≈¥15.0M ($93k)** with ≈¥1.0M buying costs and a ≈¥1.0M allowance for small works. Price cut by ¥4.0M.",
+    "Building": "Wood, October 2006, 2 storeys, 2LDK, 138.70 m² on 245.78 m² of freehold land plus a 1/6 share of a 60 m² private road (4 m wide, south). Mains water, propane, septic tank. Balcony about 15 m². Empty; the agent describes inside and outside as clean.",
+    "Sea view": "Wide view of the sea from upstairs across open fields (listing photo). Found on a local agent's own site (Nihon Mount).",
+    "Beach": "'A few minutes on foot' to the Kashima-nada beach (listing; no distance given). Long sandy beach; see the surf note about swimming.",
+    "Living there": "Open Pacific coast between Kashima and Oarai. Tokyo is about 2 h by car, or by highway bus from Kashima. The Oarai-Kashima railway runs about once an hour. A car is needed for everything. Winters are sunny and dry with cold wind off the sea; the coast is quiet outside summer. Taiyo station is about 5 km. Top Sante Taiyo (hot spring, pool, gym) is in the next district.",
+    "School": "Taiyo Elementary (Hokota city), about 1.8 km. Catchment not confirmed with the city. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Taiyo Clinic, about 587 m; Google 2.9 from 23 reviews. Koyama Memorial Hospital in Kashima, about 13.2 km; Google 2.5 from 299 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "Sante Shunsaikan farm shop, about 899 m; Google 3.8 from 323 reviews. Nukaga Store supermarket, about 4.8 km; Google 3.5 from 320 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Kashima-nada is a long beach-break coast that works all year and is far less crowded than Chiba. Strong rip currents: swimming is only sensible at the lifeguarded beaches in July and August.",
+    "Rental": "Modest: surf and summer weekends.",
+    "Risk": "This shore was reached by the 2011 tsunami in places: check the city hazard map and the height of the plot. Salt and sand wear on roofs and metal. Private road with shared ownership. The pin is my estimate inside the Iijima district near the shore, NOT the exact house: ask the agent for the lot number before relying on distances.",
+    "Agent": "Nihon Mount, Tokyo, 03-6451-3960"
+   }
+  },
+  {
+   "id": "S20",
+   "title": "Mihama Mio (三尾), Wakayama: 1984 steel-frame house on the shore road",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Hidaka coast, Wakayama",
+   "area_notes": "",
+   "lat": 33.8908,
+   "lng": 135.086,
+   "price_yen_m": 5.5,
+   "price_usd_k": 34,
+   "allin_yen_m": 11.0,
+   "allin_usd_k": 68,
+   "links": [
+    {
+     "label": "Japan Total Planning K-392",
+     "url": "http://www.jtp-re.co.jp/baibai/syousai/0/1210dat.html"
+    }
+   ],
+   "photo": "https://www.jtp-re.co.jp/baibai/13/k1210p13.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥5.5M ($34k) / ≈¥11.0M ($68k)** with ≈¥0.5M buying costs and a ≈¥5.0M renovation allowance; the agent says the price is land value only and recommends ¥4M or more of work.",
+    "Building": "Steel frame, June 1984, 2 storeys, 129.11 m² on 325.25 m² of freehold land. West 6 m public road. Large upstairs living room with wide windows.",
+    "Sea view": "Open view of the sea and the headland from the upstairs living room and balcony (listing photos). The agent states plainly that a sea wall on the front road blocks the view downstairs. Found on a local agent's own site (Japan Total Planning, Osaka, Wakayama coast specialist).",
+    "Beach": "The agent says a small beach is in front of the house. The listing photo of the shore shows a rocky reef flat with some sand, not a bathing beach. The big Enjugahama pebble beach is nearby, but as far as I know swimming is not allowed there because of the steep shelf and currents: confirm locally. So this is a house on the shore with a view, good for snorkelling and fishing, not a swimming-beach house.",
+    "Living there": "Mio is the old emigrant village known as 'America-mura', on the road to Cape Hinomisaki. Gobo town is about 18 min by car; Osaka about 2 h. Convenience store 5 min by car, supermarkets and restaurants 10 min (listing). Very quiet, ageing village; a car is essential. Exposed to typhoon swell.",
+    "School": "Matsubara Elementary (Mihama town), about 5.4 km. Catchment not confirmed with the town. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Hidaka Hospital, Gobo, general hospital, about 6.3 km; Google 2.5 from 55 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "Gyomu Super and Yottette farm market, Mihama, about 6.0 km; Google 3.6 from 288 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Not a surf spot in front. Gobo and Inami have reef and beach breaks 20 to 30 min away on typhoon and winter swells.",
+    "Rental": "Low.",
+    "Risk": "Front row at sea level on the Kii coast, inside the Nankai Trough tsunami zone, where forecast waves are high and arrive fast: read the Mihama town hazard map before anything else. 1984 steel frame needing ¥4M+ of work by the agent's own account. The pin is the village, not the exact house.",
+    "Agent": "Japan Total Planning, Osaka, 06-6393-3117"
+   }
+  },
+  {
+   "id": "S21",
+   "title": "Shirahama Ezura (江津良), Wakayama: renovated 1987 house near Ezura beach",
+   "region": "Mainland",
+   "category": "seaview_partial",
+   "area": "Sea view (partial): Shirahama, Wakayama",
+   "area_notes": "",
+   "lat": 33.6925,
+   "lng": 135.3495,
+   "price_yen_m": 19.8,
+   "price_usd_k": 122,
+   "allin_yen_m": 22.4,
+   "allin_usd_k": 138,
+   "links": [
+    {
+     "label": "Japan Total Planning K-308",
+     "url": "http://www.jtp-re.co.jp/baibai/syousai/0/1065dat.html"
+    }
+   ],
+   "photo": "https://www.jtp-re.co.jp/baibai/4/k1065p4.jpg",
+   "status": "listed (checked 22 Dec 2026)",
+   "status_code": "live",
+   "added": "2026-12-22",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥19.8M ($122k) / ≈¥22.4M ($138k)** with ≈¥1.6M buying costs and a ≈¥1.0M allowance; the agent describes it as renovated and usable without repairs.",
+    "Building": "Wood, August 1987, 3 levels, 4LDK, 150.49 m² on 265.48 m² of freehold land. Southwest 4 m public road. Recessed garage only 1.7 m high (no minivans), balcony above it. Zoned low-rise residential with 30% coverage and 50% floor ratio.",
+    "Sea view": "PARTIAL: the sea is seen from the 10-mat room on the top floor only, over trees and neighbouring buildings (listing text and one photo). Found on a local agent's own site (Japan Total Planning).",
+    "Beach": "Ezura beach is within walking distance according to the agent; no distance is given. It is a small sheltered sand and reef beach used for swimming and snorkelling (Google 4.2 from 249 reviews). The famous Shirarahama beach is about 1.5 km.",
+    "Living there": "Shirahama is a hot-spring resort town with its own airport (flights to Tokyo Haneda) and a JR station 10 min by car; Osaka is about 2.5 h by car or limited express. Busy and expensive to park in July and August, calm the rest of the year. Shops, clinics and baths are close.",
+    "School": "Shirahama Daiichi Elementary, about 315 m. Catchment not confirmed with the town. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Hospital": "Shirahama Hamayu Hospital, general hospital, about 1.2 km; Google 3.3 from 49 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Shops": "Okuwa Shirahama Katata supermarket, about 3.1 km; Google 3.7 from 277 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
+    "Surf": "Little surf in Shirahama itself; breaks at Isonoura and around Susami and Kushimoto are an hour or more away.",
+    "Dive": "Shirahama has shore and boat diving year-round, and Kushimoto (about 1 h south) is the best diving on Honshu's Pacific side.",
+    "Rental": "Good summer and hot-spring demand in Shirahama.",
+    "Risk": "The 30%/50% zoning means a rebuilt house could be smaller than this one: ask the agent whether the building is conforming. Nankai Trough tsunami zone: check the height of the plot on the town hazard map. The pin is placed beside Ezura beach from the listing text, NOT the exact house.",
+    "Agent": "Japan Total Planning, Osaka, 06-6393-3117"
+   }
   }
  ]
 }
