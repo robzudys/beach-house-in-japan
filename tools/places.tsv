@@ -167,3 +167,43 @@ K5	elem	Kazuki Elementary (named on the SUUMO listing)	31.47053	131.09052
 K7b	elem	Kawajiri Elementary (named on the SUUMO listing)	31.18103	130.56026		
 X1	shop	A Coop Shima	33.58227	130.18164	3.6	74
 S4,S7	shop	MaxValu Shima-Wagu	34.25793	136.81292	3.9	64
+B10	elem	Hikitsu Elementary (same as X1)				
+B10	jhs	Shima Junior High (same as X1)				
+B11	elem+jhs	Ryokufu Gakuen (Kushi Elementary/JHS)	26.5531	128.0620		
+B11	hospital	Okinawa Prefectural Hokubu Hospital	26.5924	127.9862	3.0	135
+B11	hospital	Hokubu Medical Association Hospital	26.6079	127.9655	3.2	54
+B11	shop	Wansaka Oura Park	26.5547	128.0406	4.0	970
+B11	shop	San-A Biimata City	26.6084	127.9824	3.8	411
+B12	elem+jhs	Ryokufu Gakuen (Kushi Elementary/JHS)	26.5531	128.0620		
+B12	hospital	Okinawa Prefectural Hokubu Hospital	26.5924	127.9862	3.0	135
+B12	hospital	Hokubu Medical Association Hospital	26.6079	127.9655	3.2	54
+B12	shop	Wansaka Oura Park	26.5547	128.0406	4.0	970
+B12	shop	San-A Biimata City	26.6084	127.9824	3.8	411
+S8	elem	Shirahama Daiichi Elementary	33.6899	135.3482		
+S8	jhs	Shirahama Junior High	33.6800	135.3525		
+S8	hospital	Shirahama Hamayu Hospital	33.6818	135.3482	3.3	49
+S8	hospital	NHO Minami Wakayama Medical Center	33.7006	135.3995	2.8	76
+S8	shop	Okuwa Shirahama Katata	33.6795	135.3787	3.7	277
+S9	elem	Utsumi Elementary	34.7382	136.8705		
+S9	jhs	Minamichita Junior High	34.7461	136.8735		
+S9	hospital	Chita Kosei Hospital	34.7757	136.9060	2.7	81
+S9	shop	Feel Mihama	34.7604	136.9219	3.5	338
+S10	elem	Shirahama Elementary (Nishio)	34.7891	137.0804		
+S10	jhs	Kira Junior High	34.8192	137.0670		
+S10	hospital	Nishio Municipal Hospital	34.8737	137.0682	2.5	166
+S10	shop	Domy Kira	34.8266	137.0713	3.3	194
+S11	elem	Naigo Elementary (catchment unconfirmed)	37.4753	138.6773		
+S11	elem	Arahama Elementary (catchment unconfirmed)	37.4019	138.5796		
+S11	jhs	Nishiyama Junior High	37.4549	138.6618		
+S11	hospital	Kashiwazaki General Medical Center	37.3624	138.5779	2.2	136
+S11	shop	Narus Nishiyama	37.4524	138.6550	3.5	310
+S12	elem	Takuma Elementary	34.2250	133.6672		
+S12	jhs	Takuma Junior High	34.2333	133.6574		
+S12	hospital	Mitoyo City Hospital	34.2129	133.6886	3.1	37
+S12	hospital	Mitoyo General Hospital	34.0820	133.6419	2.6	109
+S12	shop	Kusuri no Aoki Takuma	34.2192	133.6852	3.6	510
+S13	elem	Itoman Minami Elementary (catchment unconfirmed)	26.1199	127.6655		
+S13	jhs	Miwa Junior High (catchment unconfirmed)	26.1034	127.6904		
+S13	hospital	Yuuai Medical Center	26.1708	127.6545	3.7	180
+S13	hospital	Nanbu Tokushukai Hospital	26.1782	127.7154	2.8	217
+S13	shop	San-A Shiozaki City	26.1240	127.6678	4.0	756
