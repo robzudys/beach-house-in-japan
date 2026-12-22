@@ -2,13 +2,12 @@ house	kind	name	lat	lng	google_rating	reviews
 1	elem	Amesoko Elementary	26.67391	127.98249		
 1	jhs	Nakijin Junior High	26.68730	127.97273		
 1	shop	A Coop Nakijin	26.68272	127.97641	3.7	161
-1,7	hospital	Okinawa Prefectural Hokubu Hospital (Nago)	26.59236	127.98619	3.0	135
-1,7	hospital	Hokubu Medical Association Hospital (Nago)	26.60786	127.96552	3.2	54
+1,5,7	hospital	Okinawa Prefectural Hokubu Hospital (Nago)	26.59236	127.98619	3.0	135
+1,5,7	hospital	Hokubu Medical Association Hospital (Nago)	26.60786	127.96552	3.2	54
 2	elem+jhs	Yui-no-Hashi Gakuen (Irabu)	24.83690	125.20581		
 2	shop	A Coop Sarahama	24.84397	125.20905	3.9	78
 2,8	hospital	Okinawa Prefectural Miyako Hospital	24.79954	125.27589	2.4	101
 3	jhs	Chinen Junior High	26.17282	127.81918		
-3	elem	NOT FOUND: only Kudaka island school came back				
 3	shop	Iju Supermarket (Kuhara)	26.18633	127.80479	4.2	71
 3	hospital	Nanbu Tokushukai Hospital (Yaese)	26.17820	127.71540	2.8	217
 4	elem	Inoda Elementary	24.45366	124.24778		
@@ -16,20 +15,15 @@ house	kind	name	lat	lng	google_rating	reviews
 4	shop	Inoda co-op store	24.46580	124.24991	4.3	40
 4	shop	San-A Ishigaki City	24.33765	124.18378	4.0	1445
 4	hospital	Okinawa Prefectural Yaeyama Hospital	24.34350	124.18380	2.4	119
-5	elem	Nakadomari Elementary	26.44112	127.80282		
 5	jhs	Unna Junior High	26.47592	127.84026		
-5	shop	Yamada co-op store	26.43253	127.77701	4.1	22
-5	shop	Kanehide Higashionna	26.41374	127.82499	4.0	290
-5	hospital	Okinawa Prefectural Chubu Hospital	26.35424	127.83558	3.0	254
-6	elem	Sesoko Elementary (check still open)	26.64801	127.86286		
+6	elem	Sesoko Elementary (on the prefecture's FY2025 school list)	26.64801	127.86286		
 6	jhs	Motobu Junior High	26.66078	127.89839		
 6	shop	San-A Motobu	26.65803	127.88867	4.1	702
 6	hospital	Motobu Memorial Hospital	26.69308	127.88300	3.1	7
 7	elem	Kube Elementary	26.52012	128.02384		
-7	elem+jhs	Ryokufu Gakuen (Kushi)	26.55311	128.06197		
-7	shop	Kanehide Nangusuku (Nago)	26.58762	127.98791	3.9	191
-8	elem	Karimata Elementary (check still open)	24.89440	125.27628		
-8	jhs	Karimata Junior High (check still open)	24.88678	125.28144		
+5,7	shop	Kanehide Nangusuku (Nago)	26.58762	127.98791	3.9	191
+8	elem	Karimata Elementary (listed by the prefecture)	24.89440	125.27628		
+8	jhs	Karimata Junior High (very small: confirm it is still open)	24.88678	125.28144		
 8	shop	Karimata Matchers	24.89582	125.27485	4.3	136
 8	shop	MaxValu Miyako Minami	24.78776	125.28018	4.0	1200
 9	elem	Ie Nishi Elementary	26.71255	127.79740		
@@ -41,28 +35,22 @@ K1	jhs	Kibana Junior High	31.83119	131.42703
 K1	shop	A Coop Kibana	31.82856	131.43643	3.7	229
 K1	shop	MaxValu Kibanadai	31.83068	131.41935	3.8	381
 K1,K2,K3	hospital	University of Miyazaki Hospital (only single departments are rated)	31.84030	131.39841		
-K2,K3	elem	Aoshima Elementary	31.78995	131.46832		
 K2,K3	jhs	Aoshima Junior High	31.78652	131.46912		
 K2,K3	shop	Bon Delice Aoshima	31.79787	131.46858	4.0	698
-K4	elem	Zaikoji-minami Elementary	32.39980	131.62618		
-K4	elem	Mimitsu Elementary	32.33676	131.60903		
-K4	jhs	Mimitsu Junior High	32.32841	131.60481		
 K4	shop	Marumiya Tomitaka	32.43133	131.62586	3.6	99
 K4	hospital	Chiyoda Hospital	32.42402	131.65019	2.1	96
 K4	hospital	Saiseikai Hyuga Hospital	32.45817	131.64754	3.1	40
-K5	elem	Anraku Elementary	31.48245	131.07726		
-K5	jhs	Shibushi Junior High	31.48142	131.10180		
+K5	jhs	Shibushi Junior High (named on the SUUMO listing)	31.48142	131.10180		
 K5	shop	Nishimuta Shibushi	31.46885	131.08554	3.7	618
 K5	hospital	Matsushita Hospital	31.47142	131.09046	3.9	14
 K6	elem	Koyama Elementary	31.34551	130.94588		
 K6	jhs	Kunimi Junior High	31.32007	130.94469		
 K6	shop	A Coop Koyama	31.34263	130.94473	3.6	88
 K6	hospital	Ogura Hospital (Kanoya)	31.38670	130.88149	3.0	68
-K7a	elem	Yamagawa Elementary	31.20624	130.60980		
-K7a	jhs	Yamagawa Junior High	31.20336	130.61840		
+K7a	elem	Yamagawa Elementary (named on the SUUMO listing)	31.20624	130.60980		
+K7a	jhs	Yamagawa Junior High (named on the SUUMO listing)	31.20336	130.61840		
 K7a	shop	Taiyo Ibusuki	31.23860	130.64453	3.6	200
 K7a,K7b	hospital	NHO Ibusuki Medical Center	31.22042	130.64598	1.9	33
-K7b	elem	Kaimon Elementary	31.20686	130.53541		
 K7b	jhs	Kaimon Junior High	31.19916	130.53816		
 K7b	shop	A Coop Kaimon	31.20531	130.54162	3.6	111
 K8	elem	Fukue Elementary (location from its pool)	32.68922	128.84472		
@@ -89,8 +77,7 @@ K13	elem+jhs	Kamae Shonan Gakuen	32.80298	131.94306
 K13	shop	Fresh Shop Hamano	32.82426	131.98170	5.0	8
 K13	hospital	Nankai Medical Center (Saiki)	32.96567	131.90036	2.5	38
 K13	hospital	Nagato Memorial Hospital (Saiki)	32.95901	131.88173	2.6	45
-M1	elem	Ichinomiya Elementary	35.37354	140.36152		
-M1	elem	Torami Elementary	35.34890	140.37961		
+M1	elem	Ichinomiya Elementary (named on the SUUMO listing)	35.37354	140.36152		
 M1	jhs	Ichinomiya Junior High (minkou.jp page 9618, 3 reviews, score not captured)	35.37525	140.35589		
 M1	shop	Sendo Ichinomiya	35.38184	140.36330	3.8	625
 M1	hospital	Chosei Public Hospital (Mobara)	35.47687	140.30310	2.5	118
@@ -98,12 +85,11 @@ M2	elem	Shirahama Elementary	34.70034	138.97123
 M2	jhs	Shimoda Junior High	34.68177	138.92953		
 M2	shop	Gyomu Super Izu Shimoda	34.68315	138.94739	3.7	242
 M2	hospital	Shimoda Medical Center	34.67417	138.93806	2.7	81
-M3	elem	Shirahama Daiichi Elementary	33.68988	135.34822		
-M3	jhs	Tonda Junior High (check catchment)	33.65581	135.39188		
+M3	jhs	Tonda Junior High (likely catchment: confirm with the town)	33.65581	135.39188		
 M3	shop	Okuwa Shirahama Katata	33.67949	135.37872	3.7	277
 M3	hospital	Shirahama Hamayu Hospital	33.68182	135.34822	3.3	49
-M4	elem	Higashimata Elementary (ask if Okitsu still has a school)	33.22453	133.19611		
-M4	jhs	Kubokawa Junior High	33.21545	133.12758		
+M4	elem	Higashimata Elementary (Okitsu's own school is on Kochi's list of suspended schools since FY2024)	33.22453	133.19611		
+M4	jhs	Kubokawa Junior High (Okitsu Junior High suspended since FY2025)	33.21545	133.12758		
 M4	shop	Sunshine Shimanto Hamaya	33.21175	133.13251	3.9	418
 M4	hospital	Onishi Hospital (Kubokawa)	33.20926	133.14114	3.3	10
 B1	elem	Minamishitaura Elementary	35.17345	139.65382		
@@ -111,7 +97,6 @@ B1	jhs	Minamishitaura Junior High (minkou.jp 3.73 from 3 reviews)	35.17190	139.6
 B1	shop	Keikyu Store Miurakaigan	35.18740	139.65315	3.4	192
 B1	hospital	Miura City Hospital	35.14482	139.62873	2.1	56
 B2	elem	Awai Elementary	33.93482	132.77604		
-B2	jhs	NOT FOUND				
 B2	shop	Miyoshi Food Store (Horie)	33.90487	132.75057	4.0	1
 B2	shop	Gyomu Super Matsuyama Hirata	33.88254	132.75101	3.9	256
 B2	hospital	Horie Hospital (psychiatric focus, not a general hospital)	33.90448	132.75589	1.7	20
@@ -120,16 +105,13 @@ B3	elem+jhs	Nomozaki Elementary and Junior High	32.58329	129.75967
 B3	shop	Maruyoshi Store Wakimisaki	32.58071	129.77744	4.0	28
 B3	hospital	Nomozaki Clinic (clinic only)	32.57975	129.75342	4.7	3
 B3	hospital	Nagasaki University Hospital (only one department is rated)	32.76859	129.86968		
-B4	elem	Sumiyoshi Elementary (check catchment)	27.36282	128.53602		
-B4	jhs	China Junior High	27.34065	128.58559		
+B4	elem	Sumiyoshi Elementary (nearest; catchment not confirmed)	27.36282	128.53602		
+B4	jhs	China Junior High (catchment not confirmed; Tamina Junior High is the other option)	27.34065	128.58559		
 B4	shop	A Coop China	27.33426	128.57898	3.9	66
 B4	hospital	Okinoerabu Tokushukai Hospital	27.33564	128.57733	3.9	20
-B5	elem	Hitaka Elementary (check catchment)	36.63910	140.68265		
-B5	jhs	Hitaka Junior High (check catchment)	36.64304	140.68099		
 B5	shop	York Benimaru Kawajiri	36.66086	140.68843	3.6	401
 B5	hospital	Hitachi General Hospital	36.59037	140.64476	2.7	278
 B6	elem	Fujimizu Elementary	34.68977	136.51209		
-B6	jhs	NOT FOUND				
 B6	shop	BASIC Tarumi	34.69321	136.50576	3.7	413
 B6	shop	Gyomu Super Tsu-Takachaya	34.67390	136.51785	3.8	564
 B6	hospital	Nagai Hospital (has ER)	34.71904	136.50184	3.1	115
@@ -151,20 +133,37 @@ S1	jhs	Taiyo Junior High	36.10480	140.57222
 S1	shop	Seimiya Hokota Anbo	36.16709	140.52513	3.5	399
 S1	hospital	Koyama Memorial Hospital (Kashima, secondary emergency)	35.97374	140.62631	2.5	299
 S1	hospital	Hokota Hospital	36.16635	140.52698	2.4	35
-S3	elem	Katsuura Elementary (check catchment)	35.15162	140.31527		
-S3	elem	Okitsu Elementary (check still open)	35.13259	140.24288		
-S3	jhs	NOT FOUND				
+S3	elem	Katsuura Elementary (likely; Okitsu Elementary closed in March 2026)	35.15162	140.31527		
 S3	shop	Super Ootaya (Onjuku)	35.18807	140.35776	3.7	562
 S3	hospital	Kameda Medical Center, 24 h ER (Kamogawa)	35.11960	140.12506	3.1	32
-S4,S7	elem	NOT FOUND				
-S4,S7	jhs	Google shows Wagu JHS; minkou.jp lists the area as Shima Junior High: check merger	34.25887	136.81110		
 S4,S7	shop	Gyutora Lovely Shima	34.25770	136.82137	3.8	239
 S5	elem	Nansei Elementary	34.34948	136.70887		
-S5	jhs	NOT FOUND				
 S5	shop	Gyutora Gokasho	34.34676	136.68927	3.5	336
 S5,S6	hospital	Japanese Red Cross Ise Hospital	34.50263	136.71163	2.7	218
 S6	elem	Futaminoura Elementary	34.49844	136.76010		
 S6	jhs	Futami Junior High	34.49843	136.76001		
 S6	shop	Price Cut Ise-Futami	34.50404	136.76411	3.5	282
 X1	elem	Hikitsu Elementary	33.56725	130.13854		
-X1	jhs	Shima Junior High, Itoshima (minkou.jp page 15176, 5 reviews, score and location not captured)				
+3	elem	Chinen Elementary (named on the SUUMO listing)	26.17055	127.81946		
+7	jhs	Kube Junior High (same site as Kube Elementary)	26.52161	128.02378		
+K4	elem+jhs	Hiraiwa Elementary and Junior High (named on the SUUMO listing)	32.37342	131.63397		
+M3	elem	Nishi-Tonda Elementary (likely catchment: confirm with the town)	33.66280	135.38666		
+M4	hospital	Kubokawa Hospital (the town's main hospital)	33.20600	133.14857		
+B2	jhs	Hojo Minami Junior High (likely catchment)	33.94570	132.78044		
+B5	elem	Toyoura Elementary (likely catchment)	36.65590	140.69160		
+B5	jhs	Toyoura Junior High (in Kawajiri-cho)	36.65766	140.70383		
+B6	jhs	Nanko Junior High (likely catchment)	34.66935	136.50900		
+S3	jhs	Katsuura Junior High (the city's only junior high)	35.15423	140.31686		
+S4,S7	elem	Shima Elementary	34.25892	136.81012		
+S4,S7	jhs	Shima Junior High (same campus)	34.25887	136.81115		
+S5	jhs	Nansei Junior High	34.35026	136.68651		
+X1	jhs	Shima Junior High, Itoshima (minkou.jp has 5 reviews; score not captured)	33.59059	130.14584		
+K5,K6	hospital	Kanoya Medical Center (prefectural, emergency centre for the Osumi area)	31.39346	130.86935		
+9	hospital	Okinawa Prefectural Hokubu Hospital (Nago, by ferry)	26.59236	127.98619	3.0	135
+5	elem	Afuso Elementary (nearest; catchment not confirmed)	26.51265	127.89881		
+5	shop	Onna Kyodo Baiten (village co-op store)	26.49748	127.85150	4.0	256
+K2,K3	elem	Uchiumi Elementary (named on the SUUMO listing)	31.75974	131.47214		
+K5	elem	Kazuki Elementary (named on the SUUMO listing)	31.47053	131.09052		
+K7b	elem	Kawajiri Elementary (named on the SUUMO listing)	31.18103	130.56026		
+X1	shop	A Coop Shima	33.58227	130.18164	3.6	74
+S4,S7	shop	MaxValu Shima-Wagu	34.25793	136.81292	3.9	64
