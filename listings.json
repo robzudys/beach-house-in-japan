@@ -298,7 +298,7 @@
    "allin_usd_k": 110,
    "lat": 26.52385,
    "lng": 128.03086,
-   "status": "listed (checked 22 Dec 2026)",
+   "status": "listed, but marked \"under negotiation\" (商談中) by the agent (checked 22 Dec 2026)",
    "added": "2026-12-20",
    "over_budget": false,
    "status_code": "live",
@@ -1302,8 +1302,8 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/CKCtvEJIizPYYqWBr3XOgQ==?width=572&height=418&margin=false",
-   "status": "listed (checked 22 Dec 2026)",
-   "status_code": "live",
+   "status": "sold/removed (checked 22 Dec 2026): the athome page no longer exists",
+   "status_code": "gone",
    "added": "2026-12-21",
    "over_budget": false,
    "fields": {
