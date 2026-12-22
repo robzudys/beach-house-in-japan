@@ -1447,6 +1447,10 @@
     {
      "label": "resort-bukken 4782",
      "url": "https://resort-bukken.com/detail/4782"
+    },
+    {
+     "label": "Nihon Mount No. 8478",
+     "url": "https://resort-estate.com/detail/8478"
     }
    ],
    "photo": "https://resort-bukken.com/img/bukken/2/4782_1.jpg",
@@ -2185,45 +2189,6 @@
     "Rental": "Summer beach demand plus the February cherry season.",
     "Risk": "Low-lying spot about 70 m from the shore on a coast with tsunami history (Sagami Trough): check the town hazard map and insurance. 1989 wooden house. The pin is the agent's and may be off by a house or two.",
     "Agent": "Izu Mirai Resort, Shimoda, 0558-25-1231 (exclusive brokerage)"
-   }
-  },
-  {
-   "id": "S16",
-   "title": "Hokota Kamihataki (上幡木), Ibaraki: 2018 house a minute from the surf",
-   "region": "Mainland",
-   "category": "seaview",
-   "area": "Sea view: Kashima-nada coast, Ibaraki",
-   "area_notes": "",
-   "lat": 36.0862,
-   "lng": 140.6058,
-   "price_yen_m": 15.0,
-   "price_usd_k": 93,
-   "allin_yen_m": 17.2,
-   "allin_usd_k": 106,
-   "links": [
-    {
-     "label": "Nihon Mount No. 8478",
-     "url": "https://resort-estate.com/detail/8478"
-    }
-   ],
-   "photo": "https://img.resort-estate.com/img/bukkens/8478_1.jpg",
-   "status": "listed (checked 22 Dec 2026)",
-   "status_code": "live",
-   "added": "2026-12-22",
-   "over_budget": false,
-   "fields": {
-    "Price / all-in": "**¥15.0M ($93k) / ≈¥17.2M ($106k)** with ≈¥1.2M buying costs and a ≈¥1.0M allowance for small works.",
-    "Building": "Main house: wood with metal roof, May 2018, 2 storeys, 2LDK, 110.54 m². A second, older house of 62.54 m² (March 1988) stands on the same plot and is sold with it. 281.49 m² of freehold land plus a share of the private road (4.3 m wide, south side). Well water, propane, septic tank. Parking for 2. Lived in now.",
-    "Sea view": "The sea is visible from the living-room window, the upstairs windows and the balcony, across a car park and low roofs (listing photos). Found on a local agent's own site (Nihon Mount).",
-    "Beach": "The listing says 1 minute on foot to the 'Top Sante shita' surf point on the Kashima-nada beach. A long sandy beach; see the surf note about swimming.",
-    "Living there": "Open Pacific coast between Kashima and Oarai. Tokyo is about 2 h by car, or by highway bus from Kashima. The Oarai-Kashima railway runs about once an hour. A car is needed for everything. Winters are sunny and dry with cold wind off the sea; the coast is quiet outside summer. Top Sante Taiyo (public hot spring, pool and gym; Google 3.9 from 1,042 reviews) is within walking distance. Several whole-house holiday lets are nearby, so expect weekend visitors.",
-    "School": "Taiyo Elementary (Hokota city), about 2.3 km. Catchment not confirmed with the city. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
-    "Hospital": "Taiyo Clinic, about 469 m; Google 2.9 from 23 reviews. Nearest general hospital found: Koyama Memorial Hospital in Kashima, about 12.6 km; Google 2.5 from 299 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
-    "Shops": "Sante Shunsaikan farm shop, about 582 m; Google 3.8 from 323 reviews. Nukaga Store supermarket, about 4.4 km; Google 3.5 from 320 reviews. Distances are straight lines from the map pin, so the road is a little longer; Google Maps, 22 Dec 2026.",
-    "Surf": "Kashima-nada is a long beach-break coast that works all year and is far less crowded than Chiba. Strong rip currents: swimming is only sensible at the lifeguarded beaches in July and August.",
-    "Rental": "Surf and beach lets work here in summer; the second house could be let separately once repaired.",
-    "Risk": "This shore was reached by the 2011 tsunami in places: check the city hazard map and the height of the plot. Salt and sand wear on roofs and metal. Well water, not mains. Private road. The old second house (1988) will need money or removal. The pin is placed next to Top Sante from the listing text, not the exact house.",
-    "Agent": "Nihon Mount, Tokyo, 03-6451-3960 (exclusive brokerage)"
    }
   },
   {
