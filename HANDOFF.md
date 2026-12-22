@@ -20,3 +20,8 @@ Rob asked for this on 22 Dec and then moved the work into this project. Delete t
 - Schools: Google returned no ratings. minkou.jp has parent reviews for some, usually few and old. Say "no rating found" instead of guessing.
 - Hospitals: Google scores are low across Japan and often reflect waiting times. Put emergency cover and departments first.
 - Ratings with fewer than about 10 reviews mean little: always show the count.
+
+## Rules to add to the daily 3 PM task (Rob, 22 Dec)
+The task prompt could only be changed from the project thread, so it still has the old rules.
+- Categories: add `seaview_partial` (yellow). Open views go in `seaview`; partial views go in `seaview_partial`, with a "Sea view" field that starts "PARTIAL:" and says what blocks the view.
+- Every new house needs `School` (elementary and junior high), `Hospital` (nearest with emergency cover) and `Shops` (nearest real supermarket): name, distance, rating with review count, source and date. Do not write "check the nearest supermarket and hospital" instead.
