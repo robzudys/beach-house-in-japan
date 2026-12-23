@@ -139,7 +139,11 @@ function toggleInt(d){
 function paintInt(d){const b=document.getElementById('cardint'),on=isInt(d);b.setAttribute('aria-pressed',on);b.textContent=on?'★ Interesting':'☆ Interesting';b.title=on?'Remove the interesting mark':'Mark this house as interesting'}
 const card=document.getElementById('card');
 const today=new Date();const daysAgo=s=>(today-new Date(s+'T00:00:00'))/864e5;
-const isNew=d=>d.added&&daysAgo(d.added)<=7&&d.added!=='2026-12-20';
+// New = the owner has not yet opened the original listing from the popup (Rob, 23 Dec 2026).
+// listings.json carries "seen": true once the daily update has copied the marks; SK holds the ids opened in this browser.
+const SK='bhj_seen';
+let seen=new Set();try{seen=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(e){}
+const isNew=d=>!d.seen&&!seen.has(d.id)&&d.status_code!=='gone';
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 // found = the day we first came across the house, not the agent's own listing date
 const foundText=d=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(d.found||'');return m?`Found ${+m[3]} ${MONTHS[m[2]-1]} ${m[1]}`:'Found date not recorded'};
@@ -186,6 +190,17 @@ document.getElementById('delbar').addEventListener('click',e=>{
   if(r){del.delete(r.dataset.restore);saveDel();render();return}
   if(e.target.closest('#deltoggle')){delOpen=!delOpen;renderDel();document.getElementById('deltoggle')?.focus()}
 });
+// a click (or middle click) on any link to the original listing marks the house as seen
+const markSeen=e=>{
+  const a=e.target.closest('a[href]');if(!a||!sel)return;
+  const d=data.find(x=>x.id===sel);if(!d||!(d.links||[]).some(l=>l.url===a.href||l.url===a.getAttribute('href')))return;
+  if(seen.has(d.id))return;
+  seen.add(d.id);try{localStorage.setItem(SK,JSON.stringify([...seen]))}catch(err){}
+  const keep=sel;render();
+  if(sel===keep)document.querySelectorAll('.item').forEach(el=>el.classList.toggle('sel',el.dataset.id===keep));
+};
+document.getElementById('cardbody').addEventListener('click',markSeen);
+document.getElementById('cardbody').addEventListener('auxclick',markSeen);
 document.getElementById('cardint').addEventListener('click',()=>{
   const d=data.find(x=>x.id===sel);if(!d)return;
   toggleInt(d);paintInt(d);const keep=sel;render();
@@ -259,6 +274,8 @@ fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   metaInfo=j;
   // forget local deletions that have become permanent
   const ids=new Set(data.map(d=>d.id));for(const id of [...del])if(!ids.has(id))del.delete(id);saveDel();
+  for(const id of [...seen])if(!data.some(d=>d.id===id&&!d.seen))seen.delete(id);
+  try{localStorage.setItem(SK,JSON.stringify([...seen]))}catch(err){}
   // forget local interesting changes that listings.json already reflects
   const by=Object.fromEntries(data.map(d=>[d.id,d]));
   intCh.add=intCh.add.filter(i=>by[i]&&!by[i].interesting);intCh.remove=intCh.remove.filter(i=>by[i]&&by[i].interesting);saveInt();
