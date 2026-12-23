@@ -53,6 +53,13 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 .iw dt{font-weight:600;color:#3d5a66}
 .iw dd{margin:0}
 .iw a{color:#c2185b}
+.del{background:#fff;color:#b3261e;border-color:#b3261e;font-size:14px}
+.del:hover{background:#b3261e;color:#fff}
+#delbar{display:none;flex-basis:100%;font-size:14px;max-height:40vh;overflow:auto}
+#delbar ul{list-style:none;margin:8px 0 0;padding:0}
+#delbar li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:4px 0}
+#delbar button{font-size:13px;min-height:32px;flex:none}
+.card .del{flex:none;min-height:44px;margin-top:0}
 .note{padding:12px 14px;font-size:13px;color:var(--muted)}
 #nokey{display:none;padding:24px;font-size:15px}
 @media(max-width:800px){main{grid-template-columns:1fr;grid-template-rows:55vh auto}aside{order:2;border-right:0}#mapwrap{order:1;min-height:0}.card{top:6px;right:6px;width:calc(100% - 12px);max-height:calc(100% - 12px)}}
@@ -71,6 +78,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
       <select id="region" aria-label="Region"><option value="">All regions</option><option>Okinawa</option><option>Kyushu</option><option>Mainland</option><option>Hokkaido</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
+      <div id="delbar" aria-live="polite"></div>
     </div>
     <div id="list"></div>
     <p class="note">Pins sit at the village or district named on the listing, not the exact house: portals don't publish street addresses. All-in = price + about 8% buying costs + renovation estimate, at ¥162 per US$. Budget is $150k all-in for surf and dive houses, $200k for beachfront and sea view.</p>
@@ -78,7 +86,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
   <div id="mapwrap">
     <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list on the left still works.</div></div>
     <section class="card" id="card" hidden aria-live="polite">
-      <div class="hd"><h2 id="cardtitle"></h2><button class="x" id="cardx" type="button" aria-label="Close" title="Close (Esc)">×</button></div>
+      <div class="hd"><h2 id="cardtitle"></h2><button class="del" id="carddel" type="button" title="Remove this house from the map">Delete</button><button class="x" id="cardx" type="button" aria-label="Close" title="Close (Esc)">×</button></div>
       <div class="bd" id="cardbody"></div>
     </section>
   </div>
@@ -104,6 +112,11 @@ const glyphColour=d=>group(d)==='seaview_partial'?'#06222e':'#fff';
 let leg='';
 const SHOW=['Building','Beach','Sea view','Living there','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null;
+// Houses the owner deleted in this browser. The daily update reads this list and removes them from listings.json for good.
+const DK='bhj_deleted';
+let del=new Set();try{del=new Set(JSON.parse(localStorage.getItem(DK)||'[]'))}catch(e){}
+const saveDel=()=>{try{localStorage.setItem(DK,JSON.stringify([...del]))}catch(e){}};
+let delOpen=false,metaInfo=null;
 const card=document.getElementById('card');
 const today=new Date();const daysAgo=s=>(today-new Date(s+'T00:00:00'))/864e5;
 const isNew=d=>d.added&&daysAgo(d.added)<=7&&d.added!=='2026-12-20';
@@ -124,7 +137,7 @@ function popup(d){
 }
 function render(){
   const c=document.getElementById('cat').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked;
-  let v=data.filter(d=>(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
+  let v=data.filter(d=>!del.has(d.id)&&(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
   if(s==='allin')v=[...v].sort((a,b)=>a.allin_usd_k-b.allin_usd_k);
   if(s==='new')v=[...v].sort((a,b)=>(b.found||'').localeCompare(a.found||''));
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
@@ -135,9 +148,26 @@ function render(){
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
   if(sel&&!ids.has(sel))closeCard();
-  document.getElementById('legend').innerHTML=GROUPS.map(([k,col,label])=>[k,col,label,data.filter(d=>group(d)===k).length]).filter(g=>g[3]).map(([k,col,label,n])=>`<button type="button" data-g="${k}" aria-pressed="${leg===k}" title="${leg===k?'Show all houses again':'Show only these houses'}"><i class="dot" style="background:${col}"></i>${esc(label)} (${n})</button>`).join('')+(leg?'<button type="button" data-g="">Show all</button>':'');
+  document.getElementById('legend').innerHTML=GROUPS.map(([k,col,label])=>[k,col,label,data.filter(d=>!del.has(d.id)&&group(d)===k).length]).filter(g=>g[3]).map(([k,col,label,n])=>`<button type="button" data-g="${k}" aria-pressed="${leg===k}" title="${leg===k?'Show all houses again':'Show only these houses'}"><i class="dot" style="background:${col}"></i>${esc(label)} (${n})</button>`).join('')+(leg?'<button type="button" data-g="">Show all</button>':'');
+  renderDel();
   return v;
 }
+function renderDel(){
+  const bar=document.getElementById('delbar'),gone=data.filter(d=>del.has(d.id));
+  if(metaInfo){const live=data.filter(d=>!del.has(d.id)&&d.status_code!=='gone').length;document.getElementById('meta').textContent=`${live} houses on the market · last checked ${metaInfo.updated} · ¥${metaInfo.fx_yen_per_usd} per US$`}
+  if(!gone.length){bar.style.display='none';bar.innerHTML='';delOpen=false;return}
+  bar.style.display='block';
+  bar.innerHTML=`<button type="button" id="deltoggle" aria-expanded="${delOpen}">Deleted by you (${gone.length}): ${delOpen?'hide':'show'}</button>`+(delOpen?`<ul>${gone.map(d=>`<li><span>${esc(d.id)}. ${esc(d.title)}</span><button type="button" data-restore="${esc(d.id)}">Restore</button></li>`).join('')}</ul><div class="price">These are removed from the shared map at the next daily update. Until then you can restore them here.</div>`:'');
+}
+document.getElementById('delbar').addEventListener('click',e=>{
+  const r=e.target.closest('[data-restore]');
+  if(r){del.delete(r.dataset.restore);saveDel();render();return}
+  if(e.target.closest('#deltoggle')){delOpen=!delOpen;renderDel();document.getElementById('deltoggle')?.focus()}
+});
+document.getElementById('carddel').addEventListener('click',()=>{
+  if(!sel)return;
+  del.add(sel);saveDel();delOpen=true;closeCard();render();
+});
 function fit(v){
   if(!map||!v.length)return;
   const b=new google.maps.LatLngBounds();v.forEach(d=>b.extend({lat:d.lat,lng:d.lng}));
@@ -195,9 +225,11 @@ function loadMaps(key){
   initMap().catch(err=>{console.error(err);document.getElementById('nokey').style.display='block'});
 }
 fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
-  data=j.listings;
-  const live=data.filter(d=>d.status_code!=='gone').length;
-  document.getElementById('meta').textContent=`${live} houses on the market · last checked ${j.updated} · ¥${j.fx_yen_per_usd} per US$`;
+  // "deleted" is set by the daily update once the owner has deleted a house: it is then hidden on every device
+  data=j.listings.filter(d=>!d.deleted);
+  metaInfo=j;
+  // forget local deletions that have become permanent
+  const ids=new Set(data.map(d=>d.id));for(const id of [...del])if(!ids.has(id))del.delete(id);saveDel();
   render();
   const key=window.SITE_CONFIG&&SITE_CONFIG.mapsKey;
   if(key&&!/^PASTE/.test(key))loadMaps(key);else document.getElementById('nokey').style.display='block';
