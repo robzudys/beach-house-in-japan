@@ -32,6 +32,6 @@ for c in cards:
         base.update(price_yen_m=float(m[0]),price_usd_k=int(m[1]),allin_yen_m=float(m[2]),allin_usd_k=int(m[3]),lat=C[c['id']][0],lng=C[c['id']][1])
         out.append(base)
 for d in out:
-    d['status']='listed (checked 20 Dec 2026)'; d['added']='2026-12-20'; d['over_budget']=d['allin_usd_k']>150
+    d['status']='listed (checked 20 Dec 2026)'; d['found']='2026-12-20'; d['added']='2026-12-20'; d['over_budget']=d['allin_usd_k']>150
 json.dump({'updated':'2026-12-20','fx_yen_per_usd':162,'budget_usd_allin':150000,'listings':out},open(sys.argv[2],'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 for d in out: print(d['id'],d['title'][:30],d['price_yen_m'],d['allin_usd_k'],len(d['links']))

@@ -107,6 +107,9 @@ let data=[],map,markers={},sel=null;
 const card=document.getElementById('card');
 const today=new Date();const daysAgo=s=>(today-new Date(s+'T00:00:00'))/864e5;
 const isNew=d=>d.added&&daysAgo(d.added)<=7&&d.added!=='2026-12-20';
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+// found = the day we first came across the house, not the agent's own listing date
+const foundText=d=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(d.found||'');return m?`Found ${+m[3]} ${MONTHS[m[2]-1]} ${m[1]}`:'Found date not recorded'};
 function popup(d){
   const f=d.fields||{};
   const rows=SHOW.filter(k=>f[k]).map(k=>`<dt>${esc(k)}</dt><dd>${md(f[k])}</dd>`).join('');
@@ -115,7 +118,7 @@ function popup(d){
   return `<div class="iw">${ph}
   <div class="big"><b>Price ¥${d.price_yen_m}M ($${d.price_usd_k}k)</b> · <b>All-in ≈¥${d.allin_yen_m}M ($${d.allin_usd_k}k)</b></div>
   <div class="price">${md(f['Price / all-in']||'')}</div>
-  <p class="price">${esc(d.status||'')}</p>
+  <p class="price"><b>${esc(foundText(d))}</b>${d.status?' · '+esc(d.status):''}</p>
   <dl>${rows}</dl>${d.area_notes?`<details><summary>Area surf and dive notes</summary>${md(d.area_notes).replace(/\n/g,'<br>')}</details>`:''}
   <p>${links}</p></div>`;
 }
@@ -123,11 +126,12 @@ function render(){
   const c=document.getElementById('cat').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked;
   let v=data.filter(d=>(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
   if(s==='allin')v=[...v].sort((a,b)=>a.allin_usd_k-b.allin_usd_k);
-  if(s==='new')v=[...v].sort((a,b)=>(b.added||'').localeCompare(a.added||''));
+  if(s==='new')v=[...v].sort((a,b)=>(b.found||'').localeCompare(a.found||''));
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈$${d.allin_usd_k}k</span></div>
-    <div class="price">${GC[d.category]?`<i class="dot" style="background:${GC[d.category][1]}"></i><b>${esc(GC[d.category][2])}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div></div></button>`).join('');
+    <div class="price">${GC[d.category]?`<i class="dot" style="background:${GC[d.category][1]}"></i><b>${esc(GC[d.category][2])}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
+    <div class="price">${esc(foundText(d))}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
   if(sel&&!ids.has(sel))closeCard();
