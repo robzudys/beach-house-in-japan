@@ -2902,6 +2902,252 @@
     "Risk": "Inside a landslide warning zone. Private estate road and a villa estate: ask about management fees, water supply and road upkeep. Steps up from the road. In October 2018 a ship hit the bridge and cut the island's water for weeks: the island depends on that one bridge and its pipe.",
     "Agent": "Yanai Tochi Tatemono, Yanai, 0820-22-0909"
    }
+  },
+  {
+   "id": "S32",
+   "title": "Suzuka Kita-Wakamatsu (北若松), Mie: 2004 house on a very large plot, Ise Bay from upstairs",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Suzuka, Ise Bay, Mie",
+   "area_notes": "",
+   "lat": 34.871506,
+   "lng": 136.624425,
+   "price_yen_m": 17.5,
+   "price_usd_k": 108,
+   "allin_yen_m": 19.3,
+   "allin_usd_k": 119,
+   "links": [
+    {
+     "label": "Ieichiba P202300874 (owner's own advert)",
+     "url": "https://www.ieichiba.com/project/P202300874"
+    }
+   ],
+   "photo": "https://a.ieichiba.com/storage/cache/properties/P202300874/32289_p202300874_%E9%88%B4%E9%B9%BF%E5%8C%97%E8%8B%A5%E6%9D%BE%E7%94%BA01.jpeg",
+   "status": "listed (checked 23 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-23",
+   "added": "2026-12-23",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥17.5M ($108k) / ≈¥19.3M ($119k)** with ≈¥0.8M buying costs (owner-direct sale through Ieichiba, no broker's 3%) and a ≈¥1.0M allowance for small works (my figures, not a quote).",
+    "Building": "Two-by-four timber frame, March 2004, 2 storeys, four rooms plus living-dining-kitchen, 118.49 m². Land 2,398 m² on the register (the owner measured 2,859 m²): 201 m² is residential land and about 2,197 m² is open land that cannot be built on. A prefab office and a dog run stand beside the house. The owner lives there now.",
+    "Sea view": "The owner writes that the whole of Ise Bay can be seen from upstairs, and listing photos 9 and 10 show open sea beyond a field and the sea embankment. Open view, but from the upper floor only.",
+    "Beach": "The satellite image shows strips of sand between the groynes on the bay shore about 150 to 250 m from the pin, across open land and a solar farm. These are not an official swimming beach and I have not seen them on the ground. The official beach, Chiyozaki, is 2.8 km by road, 3 min by car; Google 3.9 from 425 reviews. THE PIN IS APPROXIMATE (Ieichiba gives the area, not the address).",
+    "Living there": "A flat fishing-village edge of Suzuka city on Ise Bay, with a supermarket under 1 km and the Kintetsu Nagoya line through Wakamatsu, so it is an ordinary commuter area and practical all year. Nagoya is under an hour. The bay is calm and shallow; this is not a resort coast, and the Yokkaichi industrial zone is about 10 km north. For working online a city address like this should have fibre, but confirm with the owner.",
+    "School": "Wakamatsu Elementary, about 1.9 km by road, 2 min. No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Hospital": "Suzuka Chuo General Hospital, about 7.9 km, 9 min; Google 3.1 from 191 reviews. Suzuka Kaisei Hospital, about 13.3 km, 16 min; Google 3.5 from 122 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Shops": "MaxValu Express in Wakamatsu, about 0.9 km, 1 min; Google 3.4 from 199 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Surf": "None to speak of: Ise Bay only gets small wind waves. The nearest real surf is Kou (国府の浜) on the Shima coast, about 1 h 30 south.",
+    "Dive": "None locally. Shima and Kii-Nagashima are the nearest diving, 1 h 30 to 2 h.",
+    "Rental": "Not a holiday area; ordinary long-term letting demand only. No figures checked.",
+    "Risk": "Low, flat land right behind the Ise Bay embankment: this coast was devastated by the 1959 Ise Bay typhoon storm surge and is in the Nankai Trough tsunami zone, so check the city hazard map and the insurance cost before anything else. Most of the plot cannot be built on, and the solar farm and open land towards the sea belong to others, so the view is not protected. Owner-direct sale: no agent has checked the papers. On the market since 2023, so the price should be negotiable.",
+    "Agent": "Sold by the owner through Ieichiba (no agent); enquiries go through the Ieichiba page."
+   }
+  },
+  {
+   "id": "S33",
+   "title": "Ito Usami (宇佐美), Izu: 1988 hillside house looking over Usami bay and beach",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Usami, Ito, east Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 35.009895,
+   "lng": 139.086381,
+   "price_yen_m": 24.8,
+   "price_usd_k": 153,
+   "allin_yen_m": 28.8,
+   "allin_usd_k": 178,
+   "links": [
+    {
+     "label": "ARK NEXT No.1184",
+     "url": "https://ark-next.com/bukken-detail/1184"
+    }
+   ],
+   "photo": "https://firebasestorage.googleapis.com/v0/b/resort-gurashi.firebasestorage.app/o/bukkenImages%2F1184%2Fimage_01.webp?alt=media&token=43a1241e-60da-4c5f-86ca-ca136967b625",
+   "status": "listed (checked 23 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-23",
+   "added": "2026-12-23",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥24.8M ($153k) / ≈¥28.8M ($178k)** with ≈¥1.7M buying costs and a ≈¥2.3M allowance for works on a 1988 house (my figures, not a quote).",
+    "Building": "Wood, January 1988, 2 storeys, 5LDK, 158.74 m² on 275.07 m² of freehold land. Parking. On a private road 5 m wide on the west side. Vacant. Agent page updated 1 Nov 2026.",
+    "Sea view": "Listing photo 3 shows an open view over treetops to Usami bay, the harbour and the long beach. The house stands about 60 m above the sea. Found on a local agent's own site (ARK NEXT).",
+    "Beach": "Usami beach, a long sand beach with summer lifeguards: the agent gives 890 m to the beach car park, about 12 min down on foot and a steep climb back; 1.3 km by road. Google 4.0 from 318 reviews. THE PIN IS APPROXIMATE (taken from the agent's map; no street number is published).",
+    "Living there": "Usami is the northern district of Ito, a real town rather than a villa estate: school, supermarket and JR Usami station are all about 1 km away (the agent gives 23 min on foot to the station). Tokyo is about 1 h 40 by train via Atami and the shinkansen. Route 135 along this coast jams badly on summer weekends and holidays. For working online, Ito town addresses normally have fibre, but confirm it for this house.",
+    "School": "Usami Elementary, about 1.0 km by road, 2 min; Usami Junior High, about 1.5 km. No Google ratings shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Hospital": "Ito Municipal Hospital, about 7.1 km, 12 min; Google 2.7 from 119 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Shops": "Nagaya supermarket in Usami, about 1.0 km, 2 min; Google 3.5 from 440 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Surf": "Usami is the best-known beginner and longboard beach on the east Izu coast, with surf schools; it only works on a south or typhoon swell and is flat much of the time.",
+    "Dive": "Good: Ito, Futo and Izu Ocean Park, the busiest shore-diving sites in eastern Japan, are 20 to 40 min south, and Atami's wreck dive is 25 min north.",
+    "Rental": "Ito is an established onsen and beach town with year-round demand; no figures checked.",
+    "Risk": "Hillside plot: check the landslide and steep-slope zones on the city hazard map. Private road: ask who owns it and whether a share comes with the house. A 1988 house needs a building inspection (roof, termites, hot-water system). Exact address not confirmed. Close to the budget limit.",
+    "Agent": "ARK NEXT, Tokyo, 0120-856-337"
+   }
+  },
+  {
+   "id": "S34",
+   "title": "Atami Shimotaga (下多賀), Izu: 1998 house 3 min from Ajiro station, wide view over Ajiro bay",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Ajiro, Atami, east Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 35.042814,
+   "lng": 139.0817543,
+   "price_yen_m": 23.0,
+   "price_usd_k": 142,
+   "allin_yen_m": 26.4,
+   "allin_usd_k": 163,
+   "links": [
+    {
+     "label": "ARK NEXT No.1152",
+     "url": "https://ark-next.com/bukken-detail/1152"
+    }
+   ],
+   "photo": "https://firebasestorage.googleapis.com/v0/b/resort-gurashi.firebasestorage.app/o/bukkenImages%2F1152%2Fimage_01.webp?alt=media&token=e7ebf916-c504-4100-b54c-3502a1bfa8d6",
+   "status": "listed (checked 23 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-23",
+   "added": "2026-12-23",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥23.0M ($142k) / ≈¥26.4M ($163k)** with ≈¥1.6M buying costs and a ≈¥1.8M allowance for works on a 1998 house (my figures, not a quote).",
+    "Building": "Wood, July 1998, 2 storeys, 4LDK, 99.36 m² on 156.43 m² of freehold land. Concrete carport for 2 cars. Propane, septic tank. A quarter share of the private road comes with it. Vacant. Agent page updated 21 Dec 2026.",
+    "Sea view": "Listing photos 3 and 19 show a wide view over the roofs of the town to Ajiro bay and the open sea. It is a view over a town, not over empty coast. Found on a local agent's own site (ARK NEXT).",
+    "Beach": "Ajiro Onsen beach, a small man-made sand beach open for swimming in summer: the agent gives 858 m, about 10 min on foot; Google 4.0 from 28 reviews. Nagahama beach, the big one, is 2.4 km, 5 min by car; Google 4.2 from 449 reviews.",
+    "Living there": "The most practical house of this batch: JR Ajiro station is 3 min on foot (agent's figure), Atami is three stops away and Tokyo is about 1 h 10 with the shinkansen. A clinic-hospital is 600 m away and a supermarket 1.4 km. The pin, taken from the agent's map, sits right beside the Ito line tracks, so expect train noise: listen for it on a visit. Ajiro is a working fishing port, known for dried fish, quieter than Atami. Route 135 jams on summer weekends. Fibre should be available this close to the station; confirm.",
+    "School": "Taga Elementary, about 2.0 km by road, 5 min. No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Hospital": "Minami-Atami Daiichi Hospital, about 0.6 km, 2 min; Google 2.8 from 12 reviews. International University of Health and Welfare Atami Hospital, the main general hospital, about 8.9 km, 15 min; Google 3.2 from 214 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Shops": "MaxValu Express Atami Taga, about 1.4 km, 3 min; Google 3.4 from 531 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Surf": "None here: the bay is sheltered. Usami, 10 min south, has small beginner waves on a swell.",
+    "Dive": "Good: Atami's wreck and Hatsushima island are close, and Ito, Futo and Izu Ocean Park are 30 to 45 min south.",
+    "Rental": "Atami has strong year-round demand; a house by a station should let. No figures checked.",
+    "Risk": "The plot is inside a land readjustment project area: ask the agent what that means for boundaries, charges and timing. Beside the railway. Hillside town: check the city hazard map for landslide zones (Atami had the fatal Izusan mudslide in 2021, in a different valley). Shared private road.",
+    "Agent": "ARK NEXT, Tokyo, 0120-856-337"
+   }
+  },
+  {
+   "id": "S35",
+   "title": "Atami Shimotaga (下多賀), Izu: 1990 hillside house, sea glimpsed between roofs",
+   "region": "Mainland",
+   "category": "seaview_partial",
+   "area": "Sea view (partial): Taga, Atami, east Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 35.0423671,
+   "lng": 139.0698279,
+   "price_yen_m": 8.8,
+   "price_usd_k": 54,
+   "allin_yen_m": 12.6,
+   "allin_usd_k": 78,
+   "links": [
+    {
+     "label": "ARK NEXT No.1086",
+     "url": "https://ark-next.com/bukken-detail/1086"
+    }
+   ],
+   "photo": "https://firebasestorage.googleapis.com/v0/b/resort-gurashi.firebasestorage.app/o/bukkenImages%2F1086%2Fimage_01.webp?alt=media&token=4c99ec3c-df2a-4beb-93b8-e2e3ce1f17ef",
+   "status": "listed (checked 23 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-23",
+   "added": "2026-12-23",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥8.8M ($54k) / ≈¥12.6M ($78k)** with ≈¥0.8M buying costs and a ≈¥3.0M allowance for works on a 1990 house (my figures, not a quote).",
+    "Building": "Light steel frame, May 1990, 2 storeys, 5 rooms plus storeroom and dining-kitchen, 96.44 m² on 150.82 m² of freehold land. Propane, septic tank. Vacant. Agent page updated 2 Nov 2026.",
+    "Sea view": "PARTIAL: the agent's title says panorama of sea and mountains, but the one view photo shows the sea only in the gap between neighbouring roofs. Treat it as a glimpse until seen from the upstairs windows.",
+    "Beach": "Nakano beach, a small swimming beach: the agent gives 877 m, about 12 min down on foot and a steep climb back (the house is about 63 m up); Google 3.1 from 14 reviews. Nagahama beach is 1.9 km, 4 min by car; Google 4.2 from 449 reviews.",
+    "Living there": "A hillside residential pocket above Taga, between Atami and Ajiro. The supermarket and school are about 1 km away by road, but everything is downhill and the walk back is steep; the agent gives 22 min on foot to Ajiro station. A car makes life much easier. Tokyo is about 1 h 15 via Atami. Confirm fibre for working online.",
+    "School": "Taga Elementary, about 1.1 km by road, 3 min. No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Hospital": "Minami-Atami Daiichi Hospital, about 1.6 km, 4 min; Google 2.8 from 12 reviews. International University of Health and Welfare Atami Hospital, about 8.5 km, 15 min; Google 3.2 from 214 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Shops": "MaxValu Express Atami Taga, about 1.0 km, 2 min; Google 3.4 from 531 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Surf": "None here. Usami, 15 min south, has small beginner waves on a swell.",
+    "Dive": "Good: Atami and Hatsushima are close; Ito, Futo and Izu Ocean Park are 30 to 45 min south.",
+    "Rental": "Cheap enough to work as a simple let in the Atami area; no figures checked.",
+    "Risk": "The plot touches its 4 m private road along only 2 m, the legal minimum for rebuilding: have the rebuild right confirmed in writing, and ask about parking. Steep hillside: check landslide zones on the city hazard map. Light steel houses of 1990 need a check for rust and for the roof. Septic tank.",
+    "Agent": "ARK NEXT, Tokyo, 0120-856-337"
+   }
+  },
+  {
+   "id": "S36",
+   "title": "Kamogawa Futomi-hama (太海浜), Chiba: 1955 cottage in a hillside fishing village, no car access",
+   "region": "Mainland",
+   "category": "seaview_partial",
+   "area": "Sea view (partial): Futomi, Kamogawa, Boso, Chiba",
+   "area_notes": "",
+   "lat": 35.077273,
+   "lng": 140.100971,
+   "price_yen_m": 2.0,
+   "price_usd_k": 12,
+   "allin_yen_m": 6.3,
+   "allin_usd_k": 39,
+   "links": [
+    {
+     "label": "Ieichiba P202600432 (owner's own advert)",
+     "url": "https://www.ieichiba.com/project/P202600432"
+    }
+   ],
+   "photo": "https://a.ieichiba.com/storage/cache/properties/P202600432/58726_p202600432_%E9%B4%A8%E5%B7%9D%E5%A4%AA%E6%B5%B7%E6%B5%9Co01.jpg",
+   "status": "listed (checked 23 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-23",
+   "added": "2026-12-23",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥2.0M ($12k) / ≈¥6.3M ($39k)** with ≈¥0.3M buying costs (owner-direct sale through Ieichiba) and a ≈¥4.0M allowance for renovating a 1955 house (my figures, not a quote).",
+    "Building": "Wood, December 1955, single storey, two 6-mat rooms and a kitchen, 50.82 m² on 66.11 m² of freehold land. Vacant. The owner bought it as a holiday cottage and says the structure is sound.",
+    "Sea view": "PARTIAL: the owner calls it an ocean view, but the photo taken at the house shows the sea and harbour in the gap between the neighbouring houses. The wide view in the advert is taken from the rocks below, not from the house.",
+    "Beach": "Futomi beach, a small sheltered sand beach beside the harbour, is about 370 m in a straight line, 5 to 6 min down the lanes; Google 4.4 from 69 reviews. THE PIN IS APPROXIMATE (Ieichiba gives the area, not the address).",
+    "Living there": "Futomi-hama is a steep, tightly packed fishing village facing Niemon island, one of the prettiest corners of the Boso coast. The owner's own words: it is a \"land island\", you cannot park at the house. Everything is carried in on foot along a 1.2 m path. JR Futomi station is 11 min on foot; Tokyo is over 2 h. Kameda Medical Center, one of the best-known hospitals in Japan, is 10 min by car. For working online, ask whether fibre reaches the lane.",
+    "School": "Emi Elementary, about 2.7 km by road, 3 min; Kamogawa Elementary, about 3.3 km. No Google ratings shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Hospital": "Kameda Medical Center, about 7.0 km, 10 min; Google 3.3 from 381 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Shops": "7-Eleven Kamogawa Futomi, about 1.7 km, 3 min; Google 3.6 from 65 reviews. Beisia Kamogawa supermarket, about 4.1 km, 5 min; Google 3.8 from 1,260 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Surf": "Good: the Kamogawa beaches, 5 to 10 min by car, are among the best-known surf spots in Chiba.",
+    "Dive": "Limited locally; Katsuura and Tateyama, each about 40 min, have dive shops. Cool water outside July to October.",
+    "Rental": "Not suited: no car access and a 1955 building.",
+    "Risk": "The only access is a public path 1.2 m wide, so the house almost certainly CANNOT BE REBUILT and no bank will lend on it: you are buying the existing building only. No parking; renovation costs more when materials are carried by hand. Built in 1955: no earthquake standard, expect structural work. Hillside above the sea: check landslide and tsunami zones on the city hazard map. Owner-direct sale with no agent's checks.",
+    "Agent": "Sold by the owner through Ieichiba (no agent); enquiries go through the Ieichiba page."
+   }
+  },
+  {
+   "id": "S37",
+   "title": "Higashi Gesashi (東村 慶佐次), Okinawa: 2010 two-storey house, sea view from the upstairs deck",
+   "region": "Okinawa",
+   "category": "seaview",
+   "area": "Sea view: Higashi village, Yanbaru, Okinawa",
+   "area_notes": "",
+   "lat": 26.6022,
+   "lng": 128.1376,
+   "price_yen_m": 25.0,
+   "price_usd_k": 154,
+   "allin_yen_m": 27.5,
+   "allin_usd_k": 170,
+   "links": [
+    {
+     "label": "Okinawa Kariyushi Fudosan",
+     "url": "https://kariyushi2103.com/fudo/%E6%9D%B1%E6%9D%91%E6%85%B6%E4%BD%90%E6%AC%A1%E6%88%B8%E5%BB%BA2ldk/"
+    }
+   ],
+   "photo": "https://kariyushi2103.com/images/2026/10/91aeb0fbb7ff1ce54a12e10e39a7a236-500x375.jpg",
+   "status": "listed (checked 23 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-23",
+   "added": "2026-12-23",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥25.0M ($154k) / ≈¥27.5M ($170k)** with ≈¥1.7M buying costs and a ≈¥0.8M allowance for small works (my figures, not a quote).",
+    "Building": "Wood, August 2010, 2 storeys, 2LDK (rooms of 12.2 and 9.1 mats, living-dining-kitchen 21.4 mats), 117.96 m² on 333.81 m² of freehold land. Induction kitchen, public water. Vacant, handover at once.",
+    "Sea view": "The photo from the covered upstairs deck shows a band of sea and the far headland of the bay over the low roofs of the hamlet, a few hundred metres away. Open, but a view over a village, not a waterfront. Found on a local agent's own site (Okinawa Kariyushi Fudosan).",
+    "Beach": "The satellite image shows a small sand beach at the foot of the hamlet, roughly 250 m from the pin; I have not seen it on the ground and this east coast has a shallow reef flat, so swimming depends on the tide. Gesashi Uppama beach is 1.7 km, 4 min by car; Google 4.5 from 143 reviews. THE PIN IS APPROXIMATE: the agent gives only the village and the bus stop (Gesashi 6-han, 3 min on foot), and I placed the pin in the hamlet beside that stop.",
+    "Living there": "Higashi is one of the least populated villages on Okinawa's main island, on the quiet east coast of the Yanbaru forest; Gesashi is known for its mangrove river and kayaking. It is remote: the village co-op shop is 1 km away, but the nearest hospital and proper supermarkets are in Nago, about 40 min by car, and Naha airport is about 2 h. A car is essential. The east coast takes typhoons head on. For working online, ask the agent whether the village fibre line is connected to the house before anything else.",
+    "School": "Higashi Elementary and Junior High, about 6.6 km by road, 13 min. No Google rating shown. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Hospital": "Higashi village Taira Clinic, about 5.6 km, 11 min; Google shows a single review, which says nothing. Okinawa Prefectural Hokubu Hospital in Nago, about 20.5 km, 37 min; Google 3.0 from 135 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Shops": "Gesashi co-op shop, about 0.9 km, 2 min; Google 4.5 from 22 reviews. A small supermarket in Kawata, about 6.4 km, 12 min; Google 4.0 from 25 reviews. Full shopping is in Nago. Road distances by OSRM from the map pin; ratings from Google Maps, 23 Dec 2026.",
+    "Surf": "Reef breaks on this east coast work on typhoon and winter swells but need local knowledge and the right tide; not a beginner coast.",
+    "Dive": "Little organised diving on this coast. Motobu, Sesoko and the Kerama boats from the west side are about 1 h away.",
+    "Rental": "The agent suggests holiday letting; Higashi has few visitors compared with the west coast. No figures checked.",
+    "Risk": "A wooden house on Okinawa's typhoon coast: have termites, the roof and the deck checked, and price the insurance. The road frontage is not stated on the listing: ask. Exact address not confirmed. Remoteness is the main cost: every errand is a drive to Nago.",
+    "Agent": "Okinawa Kariyushi Fudosan, Motobu, 0980-43-0590"
+   }
   }
  ]
 }

@@ -270,3 +270,29 @@ S31	school	Kuka Elementary School	33.9466764	132.2641823
 S31	hospital	Suo-Oshima Municipal Oshima Hospital	33.9435292	132.1876457	2.5	15
 S31	shop	Chuo Food Oshima	33.947211	132.260717	3.6	175
 S31	shop	7-Eleven Suo-Oshima Kuga	33.9483946	132.2630852	3.4	32
+S32	school	Wakamatsu Elementary School	34.859632	136.613429		
+S32	hospital	Suzuka Chuo General Hospital	34.865958	136.569992	3.1	191
+S32	hospital	Suzuka Kaisei Hospital	34.8603381	136.4952654	3.5	122
+S32	shop	MaxValu Express Wakamatsu	34.867424	136.6202087	3.4	199
+S33	school	Usami Elementary School	35.007871	139.081208		
+S33	school	Usami Junior High School	35.0067853	139.0775843		
+S33	hospital	Ito Municipal Hospital	34.960398	139.087837	2.7	119
+S33	shop	Nagaya Usami	35.0093848	139.0802474	3.5	440
+S34	school	Taga Elementary School	35.049393	139.070044		
+S34	hospital	Minami-Atami Daiichi Hospital	35.045811	139.081101	2.8	12
+S34	hospital	IUHW Atami Hospital	35.103678	139.083559	3.2	214
+S34	shop	MaxValu Express Atami Taga	35.0492117	139.0714908	3.4	531
+S35	school	Taga Elementary School	35.049393	139.070044		
+S35	hospital	Minami-Atami Daiichi Hospital	35.045811	139.081101	2.8	12
+S35	hospital	IUHW Atami Hospital	35.103678	139.083559	3.2	214
+S35	shop	MaxValu Express Atami Taga	35.0492117	139.0714908	3.4	531
+S36	school	Emi Elementary School	35.0914672	140.0849122		
+S36	school	Kamogawa Elementary School	35.0991729	140.1008706		
+S36	hospital	Kameda Medical Center	35.1204927	140.1265691	3.3	381
+S36	shop	7-Eleven Kamogawa Futomi	35.0866569	140.0923931	3.6	65
+S36	shop	Beisia Kamogawa	35.1031641	140.0972582	3.8	1260
+S37	school	Higashi Elementary and Junior High School	26.629901	128.166061		
+S37	hospital	Higashi-son Taira Clinic	26.6331462	128.1558641	1.0	1
+S37	hospital	Okinawa Prefectural Hokubu Hospital	26.5923593	127.9861902	3.0	135
+S37	shop	Gesashi Kyodo Baiten	26.6035727	128.1445722	4.5	22
+S37	shop	Kawata 908 store	26.6291105	128.1653952	4.0	25
