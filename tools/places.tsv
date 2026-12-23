@@ -237,3 +237,36 @@ S24	shop	Gyutora Gokasho	34.346762	136.689273	3.5	336
 S25	school	Nansei Elementary School	34.3494779	136.7088712		
 S25	hospital	Minamiise Municipal Hospital	34.3567788	136.688406	1.9	13
 S25	shop	Gyutora Gokasho	34.346762	136.689273	3.5	336
+B13	school	Yura Elementary School	33.960806	135.121343		
+B13	hospital	Saiseikai Arida Hospital	34.0458974	135.1931429	1.9	40
+B13	hospital	Hidaka Hospital	33.8952343	135.1540822	2.5	55
+B13	shop	A Coop Yura	33.9601539	135.1221586	3.4	180
+B13	shop	Lawson Yuracho Monzen	33.9703861	135.1296833	3.4	24
+S26	school	Namihana Elementary School	35.222632	140.384764		
+S26	hospital	Isumi Medical Center	35.284794	140.315127	3.2	57
+S26	shop	7-Eleven Ohara Namihana	35.2212664	140.3815647	2.9	46
+S26	shop	Super Ootaya Onjuku	35.1880674	140.3577601	3.7	563
+S27	school	Amatsu Kominato Elementary School	35.1246702	140.1542732		
+S27	hospital	Kameda Medical Center	35.1204927	140.1265691	3.3	381
+S27	shop	Lawson Kameda Sogo Byoin	35.1200454	140.1258992	3.8	35
+S27	shop	Odoya Hiroba	35.1145783	140.1127336	3.7	360
+S27	shop	Beisia Kamogawa	35.1031641	140.0972582	3.8	1260
+S28	school	Shiromae Elementary School	26.4242508	127.8230735		
+S28	hospital	Okinawa Chubu Hospital	26.354237	127.8355766	3.0	254
+S28	hospital	Ishikawa Iin	26.4266027	127.8253141	3.4	14
+S28	shop	San-A Ishikawa City	26.4216479	127.8240861	4.2	945
+S28	shop	Town Plaza Kanehide Ishikawa	26.4274907	127.8262053	3.7	310
+S29	school	Tsuna-higashi Elementary School	34.4541561	134.9157566		
+S29	hospital	Seirei Awaji Hospital	34.5693109	135.0167631	3.0	26
+S29	hospital	Hyogo Prefectural Awaji Medical Center	34.3471052	134.8957392	3.2	122
+S29	shop	Lawson	34.4566358	134.9240596	3.5	38
+S29	shop	Aeon Awaji	34.4259787	134.9059768	3.2	640
+S30	school	Kawazu Elementary School	34.7479473	138.9932258		
+S30	hospital	Izu Imaihama Hospital	34.7540358	139.0046643	2.9	47
+S30	shop	Food Store Aoki Kawazu	34.7465389	138.9960868	3.9	654
+S30	shop	7-Eleven Kawazu-ekimae	34.7468831	138.9960751	3.6	26
+S30	shop	MaxValu Express Kawazu	34.7464111	138.9952633	3.6	310
+S31	school	Kuka Elementary School	33.9466764	132.2641823		
+S31	hospital	Suo-Oshima Municipal Oshima Hospital	33.9435292	132.1876457	2.5	15
+S31	shop	Chuo Food Oshima	33.947211	132.260717	3.6	175
+S31	shop	7-Eleven Suo-Oshima Kuga	33.9483946	132.2630852	3.4	32
