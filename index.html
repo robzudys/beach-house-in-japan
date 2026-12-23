@@ -32,6 +32,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 .price{font-size:13px;color:var(--muted)}
 .tag{font-size:12px;padding:1px 7px;border-radius:10px;color:#fff;white-space:nowrap;flex:none}
 .new{background:var(--acc)}
+.tag.int{background:#b8860b}
+.card .int{flex:none;min-height:44px;font-size:14px;background:#fff;color:#7a5a00;border-color:#b8860b}
+.card .int[aria-pressed=true]{background:#b8860b;color:#fff}
 .gone{background:#666}
 .legend{display:flex;gap:6px;flex-wrap:wrap}
 .legend button{font-size:13px;min-height:34px;padding:0 10px;color:var(--ink);border-radius:17px}
@@ -80,6 +83,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
       <select id="region" aria-label="Region"><option value="">All regions</option><option>Okinawa</option><option>Kyushu</option><option>Mainland</option><option>Hokkaido</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
+      <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="intnew" style="min-height:auto">Interesting and new</label>
       <div id="delbar" aria-live="polite"></div>
     </div>
     <div id="list"></div>
@@ -88,7 +92,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
   <div id="mapwrap">
     <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list on the left still works.</div></div>
     <section class="card" id="card" hidden aria-live="polite">
-      <div class="hd"><h2 id="cardtitle"></h2><button class="del" id="carddel" type="button" title="Remove this house from the map">Delete</button><button class="x" id="cardx" type="button" aria-label="Close" title="Close (Esc)">×</button></div>
+      <div class="hd"><h2 id="cardtitle"></h2><button class="int" id="cardint" type="button" aria-pressed="false" title="Mark this house as interesting">Interesting</button><button class="del" id="carddel" type="button" title="Remove this house from the map">Delete</button><button class="x" id="cardx" type="button" aria-label="Close" title="Close (Esc)">×</button></div>
       <div class="bd" id="cardbody"></div>
     </section>
   </div>
@@ -119,6 +123,20 @@ const DK='bhj_deleted';
 let del=new Set();try{del=new Set(JSON.parse(localStorage.getItem(DK)||'[]'))}catch(e){}
 const saveDel=()=>{try{localStorage.setItem(DK,JSON.stringify([...del]))}catch(e){}};
 let delOpen=false,metaInfo=null;
+// Houses the owner marked as interesting. listings.json carries "interesting": true once the daily update has copied the marks;
+// IK holds the changes made in this browser since then: {add:[ids],remove:[ids]}.
+const IK='bhj_interesting';
+let intCh={add:[],remove:[]};try{const o=JSON.parse(localStorage.getItem(IK)||'{}');intCh={add:o.add||[],remove:o.remove||[]}}catch(e){}
+const saveInt=()=>{try{localStorage.setItem(IK,JSON.stringify(intCh))}catch(e){}};
+const isInt=d=>intCh.add.includes(d.id)||(!!d.interesting&&!intCh.remove.includes(d.id));
+function toggleInt(d){
+  const on=isInt(d);
+  intCh.add=intCh.add.filter(i=>i!==d.id);intCh.remove=intCh.remove.filter(i=>i!==d.id);
+  if(on&&d.interesting)intCh.remove.push(d.id);
+  if(!on&&!d.interesting)intCh.add.push(d.id);
+  saveInt();
+}
+function paintInt(d){const b=document.getElementById('cardint'),on=isInt(d);b.setAttribute('aria-pressed',on);b.textContent=on?'★ Interesting':'☆ Interesting';b.title=on?'Remove the interesting mark':'Mark this house as interesting'}
 const card=document.getElementById('card');
 const today=new Date();const daysAgo=s=>(today-new Date(s+'T00:00:00'))/864e5;
 const isNew=d=>d.added&&daysAgo(d.added)<=7&&d.added!=='2026-12-20';
@@ -140,12 +158,12 @@ function popup(d){
   <p>${links}</p></div>`;
 }
 function render(){
-  const c=document.getElementById('cat').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked;
-  let v=data.filter(d=>!del.has(d.id)&&(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
+  const c=document.getElementById('cat').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked,inw=document.getElementById('intnew').checked;
+  let v=data.filter(d=>!del.has(d.id)&&(!inw||isInt(d)||isNew(d))&&(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
   if(s==='allin')v=[...v].sort((a,b)=>a.allin_usd_k-b.allin_usd_k);
   if(s==='new')v=[...v].sort((a,b)=>(b.found||'').localeCompare(a.found||''));
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
-    <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
+    <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isInt(d)?'<span class="tag int">Interesting</span>':''}${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈$${d.allin_usd_k}k</span></div>
     <div class="price">${GC[d.category]?`<i class="dot" style="background:${GC[d.category][1]}"></i><b>${esc(GC[d.category][2])}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
     <div class="price">${esc(foundText(d))}</div></div></button>`).join('');
@@ -167,6 +185,11 @@ document.getElementById('delbar').addEventListener('click',e=>{
   const r=e.target.closest('[data-restore]');
   if(r){del.delete(r.dataset.restore);saveDel();render();return}
   if(e.target.closest('#deltoggle')){delOpen=!delOpen;renderDel();document.getElementById('deltoggle')?.focus()}
+});
+document.getElementById('cardint').addEventListener('click',()=>{
+  const d=data.find(x=>x.id===sel);if(!d)return;
+  toggleInt(d);paintInt(d);const keep=sel;render();
+  if(sel===keep)document.querySelectorAll('.item').forEach(e=>e.classList.toggle('sel',e.dataset.id===keep));
 });
 document.getElementById('carddel').addEventListener('click',()=>{
   if(!sel)return;
@@ -190,6 +213,7 @@ function choose(id,pan){
   document.querySelectorAll('.item').forEach(e=>e.classList.toggle('sel',e.dataset.id===id));
   document.getElementById('cardtitle').textContent=`${d.id}. ${d.title}`;
   const body=document.getElementById('cardbody');body.innerHTML=popup(d);body.scrollTop=0;
+  paintInt(d);
   card.style.borderTop=`8px solid ${colour(d)}`;
   card.hidden=false;
   if(map&&pan){
@@ -209,7 +233,7 @@ document.getElementById('cardx').addEventListener('click',closeCard);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard()});
 document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b)choose(b.dataset.id,true)});
 document.getElementById('cat').addEventListener('change',()=>{leg=''});
-['cat','region','sort','hidegone'].forEach(i=>document.getElementById(i).addEventListener('change',render));
+['cat','region','sort','hidegone','intnew'].forEach(i=>document.getElementById(i).addEventListener('change',render));
 
 async function initMap(){
   const {Map}=await google.maps.importLibrary('maps');
@@ -235,6 +259,9 @@ fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   metaInfo=j;
   // forget local deletions that have become permanent
   const ids=new Set(data.map(d=>d.id));for(const id of [...del])if(!ids.has(id))del.delete(id);saveDel();
+  // forget local interesting changes that listings.json already reflects
+  const by=Object.fromEntries(data.map(d=>[d.id,d]));
+  intCh.add=intCh.add.filter(i=>by[i]&&!by[i].interesting);intCh.remove=intCh.remove.filter(i=>by[i]&&by[i].interesting);saveInt();
   render();
   const key=window.SITE_CONFIG&&SITE_CONFIG.mapsKey;
   if(key&&!/^PASTE/.test(key))loadMaps(key);else document.getElementById('nokey').style.display='block';
