@@ -2759,8 +2759,8 @@
     }
    ],
    "photo": "https://cdn.e-uchina.net/media/pic/large/6395/948909c58081ea0769f7772a9476b5da065610cb.jpg",
-   "status": "listed (checked 23 Dec 2026)",
-   "status_code": "live",
+   "status": "removed from e-uchina: the page now says not found (checked 23 Dec 2026, evening)",
+   "status_code": "gone",
    "found": "2026-12-23",
    "added": "2026-12-23",
    "over_budget": false,
