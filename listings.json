@@ -3445,6 +3445,88 @@
     "Agent": "ALPHA Co. (株式会社ALPHA), Setagaya, Tokyo; phone on the SUUMO page.",
     "Live link": "[SUUMO nc_22479245](https://suumo.jp/chukoikkodate/chiba/sc_tateyama/nc_22479245/)"
    }
+  },
+  {
+   "id": "S42",
+   "title": "Ishinomaki Ayukawa (鮎川浜), Miyagi: 2015 timber house on a huge plot with a panorama over the bay",
+   "region": "Mainland",
+   "category": "seaview",
+   "area": "Sea view: Ayukawa, Oshika peninsula, Miyagi",
+   "area_notes": "",
+   "lat": 38.29254,
+   "lng": 141.51107,
+   "price_yen_m": 24.8,
+   "price_usd_k": 153,
+   "allin_yen_m": 27.1,
+   "allin_usd_k": 167,
+   "links": [
+    {
+     "label": "athome 1081489388",
+     "url": "https://www.athome.co.jp/kodate/1081489388/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/BsQDQM6yXiNEBkDhuHUs6g==?width=600&height=450",
+   "status": "listed (checked 25 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-25",
+   "added": "2026-12-25",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥24.8M ($153k) / ≈¥27.1M ($167k)** with ≈¥1.8M buying costs and a ≈¥0.5M allowance (my figures, not a quote). On athome since March 2024, so the price should be open to negotiation.",
+    "Building": "Wood, 2 storeys, December 2015, built by BESS (a log and timber house maker), 3 rooms plus storeroom and living-dining-kitchen, 103.3 m² on 2,395 m² of land. Wood stove, covered deck and balcony. Parking. On a 10 m public road. Outside the city planning area. Vacant; the agent says the inside is in good condition.",
+    "Sea view": "Listing photos 4, 6, 7 and 14 show an open view of Ayukawa bay and the islands from the balcony and from the edge of the garden, over a few palms and low scrub. The house stands on a bluff above the port.",
+    "Beach": "NOT CONFIRMED. The satellite image shows a small strip of sand below the bluff about 150 m south-west of the pin, but I have not found a path to it or a named swimming beach within a 10 minute walk, so this house meets your view rule and may not meet the beach-on-foot rule. The sea here is cold: about 20 to 22°C at its warmest in August. The pin is athome's, which can be off by a block.",
+    "Living there": "Ayukawa is the old whaling port at the tip of the Oshika peninsula. The town centre was destroyed by the 2011 tsunami and rebuilt; this house, built in 2015, is on high ground. It is remote: Ishinomaki, the nearest city, is about 40 km of winding peninsula road, roughly an hour, and Sendai is close to 2 hours (agent's figure); the bus to Ishinomaki station takes 70 min. The boats to Kinkasan, Ajishima and Tashirojima (the cat island) leave from the pier 8 min on foot. Winters are cold and windy with occasional snow, though milder than inland Tohoku. A small town clinic-hospital, school and mini-supermarket are within 3 km; everything else is in Ishinomaki. Confirm fibre internet before relying on it for work.",
+    "School": "Ayukawa Elementary, about 2.4 km by road, 3 min; Oshika Junior High, about 1.5 km (both named as the catchment in the listing). No Google ratings shown. Pupil numbers on this peninsula are very small, so ask the city whether the schools are staying open. Road distances by OSRM from the map pin; ratings from Google Maps, 25 Dec 2026.",
+    "Hospital": "Ishinomaki Municipal Oshika Hospital, a small local hospital, about 2.8 km, 4 min; Google 2.5 from 6 reviews (too few to mean much). Japanese Red Cross Ishinomaki Hospital, the regional emergency centre, about 39.6 km, 38 min by the router, nearer an hour on the real road; Google 2.8 from 219 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 25 Dec 2026.",
+    "Shops": "Mini-super Onmart in Ayukawa, about 1.3 km, 2 min; Google 4.2 from 6 reviews. The nearest full supermarket, Ainoya Watanoha in Ishinomaki, is about 28.4 km, 27 min by the router; Google 3.9 from 465 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 25 Dec 2026.",
+    "Surf": "Not checked for this coast. The known Miyagi surf beaches are around Sendai and Shichigahama, 1 h 30 or more away.",
+    "Dive": "Cold-water diving (drysuit most of the year) is run from Onagawa and Ishinomaki, about an hour away; not checked by shop name today.",
+    "Rental": "Visitors come for Kinkasan shrine, the cat islands, whale watching and fishing, and there is little lodging in Ayukawa, but the season is short. No figures checked.",
+    "Risk": "Remote, with one long road in and out. Tsunami: the house is on a bluff, but check the city hazard map and the 2011 inundation line for this exact plot, and the cost of earthquake insurance. Cold sea and short summer, so this is not a swimming house. On the market for almost three years, which says resale is slow. Bluff edge: check erosion and the slope at the end of the garden. 2,395 m² of land means real mowing.",
+    "Agent": "Oshika Kanko (株式会社牡鹿観光); phone on the athome page."
+   }
+  },
+  {
+   "id": "S43",
+   "title": "Awaji Goshiki Torikai-naka (鳥飼中): 1999 Sekisui house near Shin-Goshikihama beach, sunset sea over the hedge",
+   "region": "Mainland",
+   "category": "seaview_partial",
+   "area": "Sea view (partial): Awaji island west coast, Hyogo",
+   "area_notes": "",
+   "lat": 34.38939,
+   "lng": 134.76649,
+   "price_yen_m": 18.0,
+   "price_usd_k": 111,
+   "allin_yen_m": 21.3,
+   "allin_usd_k": 131,
+   "links": [
+    {
+     "label": "athome 6987084241",
+     "url": "https://www.athome.co.jp/kodate/6987084241/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/3MTuM56Epy1RFNJ6gD3lHw==?width=600&height=450",
+   "status": "listed (checked 25 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-25",
+   "added": "2026-12-25",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥18.0M ($111k) / ≈¥21.3M ($131k)** with ≈¥1.3M buying costs and a ≈¥2.0M allowance for works on a 1999 house (my figures, not a quote).",
+    "Building": "Light steel frame by Sekisui House, 2 storeys, October 1999, 4 rooms plus storeroom and living-dining-kitchen, 125.92 m² on 211.31 m² of land. Garage. Building-completion certificate and the original drawings are available (listing), which is unusual and useful. On a 4.9 m public road on the west side. Vacant. On athome since July 2025.",
+    "Sea view": "PARTIAL: listing photos 5 and 6, taken from the west balcony, show a strip of the Harima Sea and the sunset above scrub and trees across the road. The agent calls it a good view.",
+    "Beach": "Shin-Goshikihama, the public swimming beach of Goshiki, is named in the listing as nearby; the shore is about 100 m west of the pin on the satellite image, across the coast road, and looks rocky at that exact point, with the sand beach a few minutes' walk along. Walk it on a visit. The pin is athome's, which can be off by a block.",
+    "Living there": "An ordinary village house on the Awaji Sunset Line coast road, not in a villa estate, so no estate fees. A bus stop is 4 min on foot (listing) but a car is needed in practice: Sumoto, the island's town with the big hospital and shops, is about 20 min; Kobe about 1 h 15 over the Akashi bridge, with queues on holiday evenings. West coast winters are windy. A Sekisui steel-frame house with papers is easier to insure, survey and resell than most houses on this list. Confirm fibre internet for working online.",
+    "School": "Torikai Elementary, about 2.4 km by road, 3 min; Google 3.0 from 1 review (too few to mean anything). Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 25 Dec 2026.",
+    "Hospital": "Hyogo Prefectural Awaji Medical Center in Sumoto, the island's main emergency hospital, about 19.6 km, 20 min; Google 3.2 from 122 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 25 Dec 2026.",
+    "Shops": "Nakano Store (small local shop), about 2.8 km, 3 min; Google 4.5 from 18 reviews. The nearest full supermarket is in Goshiki town, roughly 5 km. Road distances by OSRM from the map pin; ratings from Google Maps, 25 Dec 2026.",
+    "Surf": "None to speak of: the Seto Inland Sea is flat. Good for SUP, kayak and fishing.",
+    "Dive": "Little recreational diving on this coast.",
+    "Rental": "Awaji's west coast is busy with rental villas for Kobe and Osaka visitors; a 4-bedroom house near a swimming beach fits. No figures checked.",
+    "Risk": "Partial view over land that is not yours. Coast-road location: check the tsunami and storm-surge map, and salt wear on a 27-year-old steel frame and its outside panels. No parking count is given beyond the garage: confirm. On the market for 17 months.",
+    "Agent": "Kojima Fudosan (こじま不動産 株式会社KOJIMA); phone on the athome page."
+   }
   }
  ]
 }
