@@ -79,7 +79,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 <main>
   <aside>
     <div class="controls">
-      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachfront_over">Beachfront, over $200k</option></select>
+      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachwalk">Beach on foot, no sea view</option><option value="beachfront_over">Beachfront, over $200k</option></select>
       <select id="region" aria-label="Region"><option value="">All regions</option><option>Okinawa</option><option>Kyushu</option><option>Mainland</option><option>Hokkaido</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
@@ -110,7 +110,8 @@ const GROUPS=[
   ['beachfront','#d62828','Beachfront (up to $200k)'],
   ['beachfront_over','#8e24aa','Beachfront, over $200k'],
   ['seaview','#0077b6','Sea view, open'],
-  ['seaview_partial','#ffe100','Sea view, partial']];
+  ['seaview_partial','#ffe100','Sea view, partial'],
+  ['beachwalk','#ec4899','Beach on foot, no sea view']];
 const GC=Object.fromEntries(GROUPS.map(g=>[g[0],g]));
 const group=d=>d.status_code==='gone'?'gone':GC[d.category]?d.category:d.allin_usd_k<100?'sd1':d.allin_usd_k<=150?'sd2':'sd3';
 const colour=d=>(GC[group(d)]||[0,'#666'])[1];
