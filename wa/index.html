@@ -149,7 +149,7 @@ function popup(d){
   const f=d.fields||{};
   const rows=SHOW.filter(k=>f[k]).map(k=>`<dt>${esc(k)}</dt><dd>${md(f[k])}</dd>`).join('');
   const links=(d.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ');
-  const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>`:'<p class="price">Photos are on the original listing.</p>';
+  const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>${d.photo_note?`<p class="price">${esc(d.photo_note)}</p>`:''}`:'<p class="price">Photos are on the original listing.</p>';
   const g=GC[group(d)];
   const cat=`<div class="catline"><i class="dot" style="background:${g?g[1]:'#666'}"></i><b>${esc(g?g[2]:'Sold or removed')}</b></div>`;
   return `<div class="iw">${cat}${ph}

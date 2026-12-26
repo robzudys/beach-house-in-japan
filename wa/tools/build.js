@@ -14,6 +14,6 @@ const listings=H.map(h=>{
     'Risk':h.k+' Nobody has viewed the house or checked the title, approvals or pool fence.','Agent':h.ag},
    links:[{label:'Original listing (REIWA)',url:R+h.u},...(h.u2?[{label:h.u2[0],url:h.u2[1]}]:[])],
    price_aud:h.p,allin_aud:Math.round(total),price_eur:Math.round(h.p/RATE),allin_eur:Math.round(e),works_eur:0,
-   lat:h.ll[0],lng:h.ll[1],status:'listed (checked 26 Dec 2026)',found:day,added:day,over_budget:e>BUDGET,status_code:'live',photo:h.ph||null};
+   lat:h.ll[0],lng:h.ll[1],status:'listed (checked 26 Dec 2026)',found:day,added:day,over_budget:e>BUDGET,status_code:'live',photo:h.ph||null,photo_note:h.pn||''};
 });
 fs.writeFileSync(path.join(__dirname,'..','listings.json'),JSON.stringify({updated:day,budget_eur_allin:BUDGET,aud_per_eur:RATE,listings},null,1)+'\n');

@@ -26,6 +26,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/2-moondar-parade-dalyellup-5068668/"
+    },
+    {
+     "label": "The Agency",
+     "url": "https://theagency.com.au/property/2-moondar-parade-dalyellup-wa-6230-353722/"
     }
    ],
    "price_aud": 890000,
@@ -40,7 +44,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://storage.malcolm.theagencymiddleware.io/images/2697684/listing_image/KTbGgyhugqd4tZRpzEg3c652ecdFnogTExmjOf1m.jpg",
+   "photo_note": ""
   },
   {
    "id": "2",
@@ -65,6 +70,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/6-morfontaine-parade-port-kennedy-5088766/"
+    },
+    {
+     "label": "Harcourts",
+     "url": "https://harcourts.net/au/office/rockingham/listing/l43904174-6-morfontaine-parade-port-kennedy-wa-6172"
     }
    ],
    "price_aud": 880000,
@@ -79,7 +88,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://listings-photos.cloudhi.io/properties/1218411/21cd2833-26a5-41ad-8ef4-437f8f7b0f90.png/1200x630",
+   "photo_note": ""
   },
   {
    "id": "3",
@@ -104,6 +114,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/66-forty-road-secret-harbour-5033374/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/secret-harbour-6173/66-forty-road-17989432/"
     }
    ],
    "price_aud": 895000,
@@ -118,7 +132,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/5-bedroom-house-in-secret-harbour-wa-6173/600-min/17989432-1-A2313FD.jpg",
+   "photo_note": ""
   },
   {
    "id": "4",
@@ -143,6 +158,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/39-reef-boulevard-drummond-cove-5079674/"
+    },
+    {
+     "label": "RateMyAgent",
+     "url": "https://www.ratemyagent.com.au/property/39-reef-boulevard-drummond-cove-wa-6532-1enfz"
     }
    ],
    "price_aud": 849000,
@@ -157,7 +176,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://cdn.ratemyagent.com.au/c349b501-44e2-f111-8591-06ffe9fef5ff",
+   "photo_note": ""
   },
   {
    "id": "5",
@@ -182,6 +202,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/141-grand-ocean-boulevard-port-kennedy-5083968/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/port-kennedy-6172/141-grand-ocean-boulevard-18304132/"
     }
    ],
    "price_aud": 879000,
@@ -196,7 +220,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/5-bedroom-house-in-port-kennedy-wa-6172/600-min/18304132-1-E4D1C34.jpg",
+   "photo_note": ""
   },
   {
    "id": "6",
@@ -239,7 +264,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn6.ep.dynamics.net/s3/rw-propertyimages/142b-H3633550-234694472__1797560074-68146-18DovePlaceWandina6530.jpg"
+   "photo": "https://cdn6.ep.dynamics.net/s3/rw-propertyimages/142b-H3633550-234694472__1797560074-68146-18DovePlaceWandina6530.jpg",
+   "photo_note": ""
   },
   {
    "id": "7",
@@ -264,6 +290,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/22-avignon--retreat-port-kennedy-5079211/"
+    },
+    {
+     "label": "Elders",
+     "url": "https://rockingham.eldersrealestate.com.au/residential/sale/22-avignon-retreat-port-kennedy-wa-6172-300P204363/"
     }
    ],
    "price_aud": 899000,
@@ -278,7 +308,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://images.sales.reapit.com.au/22359/listing/300P204363/photo/d/179436134071456366.jpg?wm=0",
+   "photo_note": ""
   },
   {
    "id": "8",
@@ -303,6 +334,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/32-ocean-queen-drive-wandina-5079607/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/wandina-6530/32-ocean-queen-drive-18288141/"
     }
    ],
    "price_aud": 850000,
@@ -317,7 +352,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/4-bedroom-house-in-wandina-wa-6530/600-min/18288141-1-22BAE15.jpg",
+   "photo_note": ""
   },
   {
    "id": "9",
@@ -342,6 +378,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/8-flax-road-yanchep-5087275/"
+    },
+    {
+     "label": "HKY",
+     "url": "https://hky.com.au/buy/properties-for-sale/8-flax-road-yanchep-wa-6035/"
     }
    ],
    "price_aud": 850000,
@@ -356,7 +396,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://hky.com.au/wp-content/uploads/94-45-1000x667.jpg",
+   "photo_note": ""
   },
   {
    "id": "10",
@@ -381,6 +422,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/175-mclarty-road-halls-head-5070627/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/halls-head-6210/175-mclarty-road-18235126/"
     }
    ],
    "price_aud": 890000,
@@ -395,7 +440,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/4-bedroom-house-in-halls-head-wa-6210/600-min/18235126-1-4E83A37.JPG",
+   "photo_note": ""
   },
   {
    "id": "11",
@@ -420,6 +466,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/4-garnet-brace-wandina-5084956/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/wandina-6530/4-garnet-brace-18323608/"
     }
    ],
    "price_aud": 899000,
@@ -434,7 +484,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/4-bedroom-house-in-wandina-wa-6530/600-min/18323608-3-17E9DE6.jpg",
+   "photo_note": ""
   },
   {
    "id": "12",
@@ -459,6 +510,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/4-rogart-bend-butler-5087588/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/butler-6036/4-rogart-bend-18339158/"
     }
    ],
    "price_aud": 899000,
@@ -473,7 +528,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/4-bedroom-house-in-butler-wa-6036/600-min/18339158-1-AAE8890.jpg",
+   "photo_note": ""
   },
   {
    "id": "13",
@@ -498,6 +554,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/19-herlihy-way-warnbro-5069596/"
+    },
+    {
+     "label": "RateMyAgent",
+     "url": "https://www.ratemyagent.com.au/property/19-herlihy-way-warnbro-wa-6169-4jk4h"
     }
    ],
    "price_aud": 899000,
@@ -512,7 +572,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://cdn.ratemyagent.com.au/0fc63fc7-53c9-f111-8591-06ffe9fef5ff",
+   "photo_note": ""
   },
   {
    "id": "14",
@@ -537,6 +598,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/77-grand-ocean-boulevard-port-kennedy-5075746/"
+    },
+    {
+     "label": "view.com.au",
+     "url": "https://view.com.au/property/wa/port-kennedy-6172/77-grand-ocean-boulevard-18264063/"
     }
    ],
    "price_aud": 929000,
@@ -551,7 +616,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://view.com.au/viewstatic/images/listing/4-bedroom-house-in-port-kennedy-wa-6172/600-min/18264063-22-7B1AE4C.jpg",
+   "photo_note": ""
   },
   {
    "id": "15",
@@ -569,13 +635,17 @@
     "Shops": "Aldi 2.5 km, about 4 min. Woolworths 2.6 km, 5 min by car.",
     "Dive": "Palm Beach 11 min, Point Peron 12. Churchill Park dive trail at Palm Beach: from shore, all levels. Point Peron: from shore, caves and swim-throughs. Saxon Ranger wreck: by boat. [City of Rockingham](https://rockingham.wa.gov.au/facilities-and-recreation/sports-and-hobbies/snorkelling-and-diving).",
     "Surf": "Secret Harbour 14 min. Secret Harbour is the nearest patrolled surf beach. Golden Bay and Singleton suit all levels; Secret Groyne is for experienced surfers. Summer brings little swell. [Wannasurf](https://en.wannasurf.com/spot/Australia_Pacific/Australia/WA/Perth_South).",
-    "Risk": "No floor area. The page copy read was from 14 October; the house was still on the list on 26 December. Nobody has viewed the house or checked the title, approvals or pool fence.",
+    "Risk": "Call first: the house was not on the agent's own current list on 26 December, though REIWA still showed it for sale. No floor area. The page copy read was from 14 October; the house was still on the list on 26 December. Nobody has viewed the house or checked the title, approvals or pool fence.",
     "Agent": "Nola Tully, Harcourts Elite"
    },
    "links": [
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/23-moreton-crescent-warnbro-5021162/"
+    },
+    {
+     "label": "RateMyAgent",
+     "url": "https://www.ratemyagent.com.au/property/23-moreton-crescent-warnbro-wa-6169-2fv6x"
     }
    ],
    "price_aud": 925000,
@@ -590,7 +660,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://cdn.ratemyagent.com.au/20179473-619b-eb11-aaaa-06938f1b03c8",
+   "photo_note": "Older photo, from when the house was sold in 2021."
   },
   {
    "id": "16",
@@ -615,6 +686,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/1-limosa-glade-warnbro-5069653/"
+    },
+    {
+     "label": "RateMyAgent",
+     "url": "https://www.ratemyagent.com.au/property/1-limosa-glade-warnbro-wa-6169-hep0"
     }
    ],
    "price_aud": 899000,
@@ -629,7 +704,8 @@
    "added": "2026-12-26",
    "over_budget": false,
    "status_code": "live",
-   "photo": null
+   "photo": "https://cdn.ratemyagent.com.au/ba3d61c7-56c9-f111-8591-06ffe9fef5ff",
+   "photo_note": ""
   },
   {
    "id": "17",
@@ -638,7 +714,7 @@
    "area": null,
    "area_notes": "",
    "fields": {
-    "Price / all-in": "**Mid A$900,000s (A$950,000 used here). All-in A$994,041 / ≈€605,679** with A$40,041 transfer duty at the local-buyer rate and A$4,000 for settlement agent, registration and inspections (my estimate). €5,679 over the €600,000 budget.",
+    "Price / all-in": "**Now “all offers considered” on the agent's site; REIWA said mid A$900,000s (A$950,000 used here). All-in A$994,041 / ≈€605,679** with A$40,041 transfer duty at the local-buyer rate and A$4,000 for settlement agent, registration and inspections (my estimate). €5,679 over the €600,000 budget.",
     "Verdict": "The newest and largest house, four minutes from surf, but slightly over budget: it needs an offer of about A$940,000 or less.",
     "Building": "4 bedrooms, 2 bathrooms, 254 m² floor area (approximate), on a 576 m² plot, built 2024.",
     "Pool": "Private pool. The advert says: “In-ground swimming pool”.",
@@ -654,6 +730,10 @@
     {
      "label": "Original listing (REIWA)",
      "url": "https://reiwa.com.au/39-mundaring-crescent-dawesville-5070153/"
+    },
+    {
+     "label": "Century 21",
+     "url": "https://coastrealty.century21.com.au/property/residential/buy/wa/6211/dawesville/636706"
     }
    ],
    "price_aud": 950000,
@@ -668,7 +748,8 @@
    "added": "2026-12-26",
    "over_budget": true,
    "status_code": "live",
-   "photo": null
+   "photo": "https://static2.century21.com.au/872/listing/636706/636706_6626623original.1440x0.jpg",
+   "photo_note": ""
   }
  ]
 }
