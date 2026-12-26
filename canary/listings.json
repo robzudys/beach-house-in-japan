@@ -1,0 +1,746 @@
+{
+ "updated": "2026-12-26",
+ "budget_eur_allin": 600000,
+ "listings": [
+  {
+   "id": "1",
+   "title": "Firgas, Carretera de Cambalud, Gran Canaria",
+   "region": "Gran Canaria",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€450,000 / ≈€489,065** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €25,000 works allowance (my estimate, not a quote): **≈€514,065**.",
+    "Verdict": "Biggest safety margin: a kept-up 1992 house with sea views and several strong schools in reach.",
+    "Building": "3 bedrooms, 4 bathrooms, 323 m² built, on a 802 m² plot, built 1992",
+    "Pool": "Private",
+    "School": "Canterbury 18 min, British School (Tafira) 19 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 16.7 km, about 17 min by car. Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 21.4 km, about 22 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "HiperDino (Cardones): 4.1 km, about 5 min by car. Spar (Santidad Baja): 4.5 km, about 5 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Sardina 34 min, El Cabrón 44",
+    "Surf": "La Cícer 17 min",
+    "Risk": "Only 3 bedrooms today. Ask for the town's planning certificate. North side: more cloud than the south. The map pin is at the street named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 9965530"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 9965530",
+     "url": "https://www.thinkspain.com/property-for-sale/9965530"
+    }
+   ],
+   "price_eur": 450000,
+   "allin_eur": 489065,
+   "works_eur": 25000,
+   "lat": 28.1268,
+   "lng": -15.5509,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/17543/9965530/20261216093530/w1973h1316/s1600x1200/x-297083012.jpg"
+  },
+  {
+   "id": "2",
+   "title": "Tahiche, 5-bed villa, Lanzarote",
+   "region": "Lanzarote",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€498,000 / ≈€540,699** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €30,000 works allowance (my estimate, not a quote): **≈€570,699**.",
+    "Verdict": "Most family space for the money, five minutes from a British school that starts at age 2.",
+    "Building": "5 bedrooms, 3 bathrooms, 343 m² built, on a 535 m² plot, build year not given",
+    "Pool": "Private, out of use",
+    "School": "British School of Lanzarote 5 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 7.5 km, about 10 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Lidl (Arrecife): 6.8 km, about 10 min by car. Lidl (Arrecife): 7.2 km, about 9 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Playa Chica 23 min",
+    "Surf": "Famara 19 min",
+    "Risk": "Get a pool repair quote. An older ad says €575,000. 343 m² includes the basement. Island water supply is unreliable. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 10238051"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 10238051",
+     "url": "https://www.thinkspain.com/property-for-sale/10238051"
+    }
+   ],
+   "price_eur": 498000,
+   "allin_eur": 540699,
+   "works_eur": 30000,
+   "lat": 29.0137,
+   "lng": -13.5399,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/5524/10238051/20261125000313/w1000h665/s1600x1200/x-295321118.jpg"
+  },
+  {
+   "id": "3",
+   "title": "La Orotava, Urb. Humboldt, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€448,500 / ≈€487,451** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €90,000 works allowance (my estimate, not a quote): **≈€577,451**.",
+    "Verdict": "Large house near the British School of Tenerife, with budget left to modernise it.",
+    "Building": "4 bedrooms, 2 bathrooms, 295 m² built, on a 462 m² plot, built 1950",
+    "Pool": "Private",
+    "School": "British School of Tenerife 8 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 28.9 km, about 22 min by car. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 29.5 km, about 22 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Mercadona (Dehesa Alta): 2.4 km, about 3 min by car. Mercadona (Barrio Antonio Afonso): 2.8 km, about 3 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Radazul 30 min",
+    "Surf": "El Socorro 13 min",
+    "Risk": "About 75 years old: full structural, wiring and damp survey before any deposit. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 50399-113125157"
+   },
+   "links": [
+    {
+     "label": "yaencontre 50399-113125157",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-50399-113125157"
+    }
+   ],
+   "price_eur": 448500,
+   "allin_eur": 487451,
+   "works_eur": 90000,
+   "lat": 28.4021,
+   "lng": -16.5071,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/50399/50399-57923656-1535063260.jpg"
+  },
+  {
+   "id": "4",
+   "title": "La Laguna, Guamasa, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€488,700 / ≈€530,695** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €30,000 works allowance (my estimate, not a quote): **≈€560,695**.",
+    "Verdict": "Five bedrooms, renovation nearly finished, between two school areas.",
+    "Building": "5 bedrooms, 4 bathrooms, 250 m² built, on a 500 m² plot, built 1980",
+    "Pool": "Private",
+    "School": "German School 20 min, British School of Tenerife 21 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 12.2 km, about 11 min by car. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 12.8 km, about 11 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Mercadona (El Ortigal): 1.1 km, about 2 min by car. HiperDino (La Cuesta): 4.6 km, about 7 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Radazul 20 min",
+    "Surf": "El Socorro 26 min",
+    "Risk": "About 5 minutes from Tenerife North airport: visit at busy times. Cooler, wetter area. Check works licence. The map pin is at the street named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 84050-112077893"
+   },
+   "links": [
+    {
+     "label": "yaencontre 84050-112077893",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-84050-112077893"
+    }
+   ],
+   "price_eur": 488700,
+   "allin_eur": 530695,
+   "works_eur": 30000,
+   "lat": 28.4864,
+   "lng": -16.3658,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/84050/84050-57247072-1537033140.jpg"
+  },
+  {
+   "id": "5",
+   "title": "Granadilla, El Desierto, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€520,000 / ≈€564,364** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €15,000 works allowance (my estimate, not a quote): **≈€579,364**.",
+    "Verdict": "The best sunny-south option with a confirmed private pool, within reach of Wingate.",
+    "Building": "4 bedrooms, 3 bathrooms, 177 m² built, on a 4,184 m² plot, build year not given",
+    "Pool": "Private, 45 m²",
+    "School": "Wingate 22 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 25.3 km, about 24 min by car. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 62.3 km, about 49 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "HiperDino (Castro): 5.1 km, about 6 min by car. Mercadona (Granadilla de Abona): 6.2 km, about 7 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Abades 21 min",
+    "Surf": "El Médano 14 min",
+    "Risk": "Smaller. One bedroom is probably in a modular house of unknown legality. Land is probably rustic. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 95058-113369573"
+   },
+   "links": [
+    {
+     "label": "yaencontre 95058-113369573",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-95058-113369573"
+    }
+   ],
+   "price_eur": 520000,
+   "allin_eur": 564364,
+   "works_eur": 15000,
+   "lat": 28.1146,
+   "lng": -16.5555,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/95058/95058-58084819-1542268364.jpg"
+  },
+  {
+   "id": "6",
+   "title": "Santa Brígida, El Reventón, Gran Canaria",
+   "region": "Gran Canaria",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€460,000 / ≈€507,167** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €80,000 works allowance (my estimate, not a quote): **≈€587,167**.",
+    "Verdict": "Best school location of the larger houses, on an urban plot.",
+    "Building": "4 bedrooms, 3 bathrooms, 288 m² built, on a 930 m² plot, built 1967",
+    "Pool": "Pool, type not stated",
+    "School": "British School 5 min, Oakley 6 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 12.7 km, about 14 min by car. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 13.7 km, about 15 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Spar (El Palmeral): 0.6 km, about 1 min by car. Spar (Los Laureles): 1.7 km, about 3 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "El Cabrón 32 min",
+    "Surf": "La Cícer 16 min",
+    "Risk": "Needs updating. Tax is charged on the €573,000 reference value. Text says 3 or 4 beds, 2 baths. The map pin is at the street named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 51004-110343556"
+   },
+   "links": [
+    {
+     "label": "yaencontre 51004-110343556",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-51004-110343556"
+    }
+   ],
+   "price_eur": 460000,
+   "allin_eur": 507167,
+   "works_eur": 80000,
+   "lat": 28.0405,
+   "lng": -15.4774,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/51004/51004-56088127-1541716559.jpg"
+  },
+  {
+   "id": "7",
+   "title": "Tinajo, two linked houses, Lanzarote",
+   "region": "Lanzarote",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€495,000 / ≈€537,472** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. With a €15,000 works allowance (my estimate, not a quote): **≈€552,472**.",
+    "Verdict": "Home plus a second unit, closest to La Santa surf.",
+    "Building": "6 bedrooms, 4 bathrooms, 260 m² built, on a 375 m² plot, build year not given",
+    "Pool": "Private",
+    "School": "British School of Lanzarote 24 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 17.8 km, about 23 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "A Unide supermarket is listed on Avenida de Los Volcanes in Tinajo village (OpenStreetMap); distance not measured. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Playa Chica 24 min",
+    "Surf": "La Santa 8 min",
+    "Risk": "Usable area only 133 m². Check land class and whether the tourist licence passes to you. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: Acatife Propiedades 223670"
+   },
+   "links": [
+    {
+     "label": "Acatife Propiedades 223670",
+     "url": "https://www.acatifepropiedades.com/en/For_Sale-Homes-Chalet-Tinajo-Las_Palmas_Lanzarote/223670/"
+    }
+   ],
+   "price_eur": 495000,
+   "allin_eur": 537472,
+   "works_eur": 15000,
+   "lat": 29.06,
+   "lng": -13.68,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://www.acatifepropiedades.com/_dat/1/32/fotos//223670/2-piscina-tn.jpg"
+  },
+  {
+   "id": "8",
+   "title": "Güime, 3,278 m² plot, Lanzarote",
+   "region": "Lanzarote",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€499,000 / ≈€541,774** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €58,226 is left under the €600,000 budget for works.",
+    "Verdict": "Huge house and plot, central for schools and diving.",
+    "Building": "4 bedrooms, 4 bathrooms, 369 m² built, on a 3,278 m² plot, built 1987",
+    "Pool": "Private",
+    "School": "Hispano Británico 13 min, British School 15 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 6.5 km, about 10 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Lidl (San Bartolomé): 4.9 km, about 7 min by car. Mercadona (Playa Honda): 5 km, about 7 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Playa Chica 15 min",
+    "Surf": "Famara 22 min",
+    "Risk": "Needs renovation, and only about €58,000 would be left for it. Airport noise. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 9961871"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 9961871",
+     "url": "https://www.thinkspain.com/property-for-sale/9961871"
+    }
+   ],
+   "price_eur": 499000,
+   "allin_eur": 541774,
+   "works_eur": null,
+   "lat": 28.9725,
+   "lng": -13.614,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/23503/9961871/20260715211355/w675h900/s1600x1200/x-285461494.jpg"
+  },
+  {
+   "id": "9",
+   "title": "Adeje, Playa Paraíso, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€500,000 / ≈€542,850** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €57,150 is left under the €600,000 budget for works.",
+    "Verdict": "Best sun and sea. The nearby school takes babies from 4 months.",
+    "Building": "3 bedrooms, 3 bathrooms, 210 m² built, on a 200 m² plot, built 2001",
+    "Pool": "Private",
+    "School": "Costa Adeje Int. 10 min, Wingate 20 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 15.2 km, about 16 min by car. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 83.8 km, about 60 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Lidl (Barranco de las Torres): 4.4 km, about 7 min by car. Mercadona (Barranco de las Torres): 4.9 km, about 8 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "El Puertito, very close",
+    "Surf": "Las Américas 16 min",
+    "Risk": "Renovation unfinished: get the finishing cost fixed in writing. 3 bedrooms, small plot. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: Kyero 21677617"
+   },
+   "links": [
+    {
+     "label": "Kyero 21677617",
+     "url": "https://www.kyero.com/en/property/21677617-villa-for-sale-adeje"
+    }
+   ],
+   "price_eur": 500000,
+   "allin_eur": 542850,
+   "works_eur": null,
+   "lat": 28.122,
+   "lng": -16.7732,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://img.kyero.com/crop/480x320/properties/21677/21677617/437111063.jpg"
+  },
+  {
+   "id": "10",
+   "title": "Tafira, Calle Piquillo, Gran Canaria",
+   "region": "Gran Canaria",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€475,000 / ≈€515,958** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €84,042 is left under the €600,000 budget for works.",
+    "Verdict": "Guest house, private pool and four schools within 8 minutes.",
+    "Building": "5 bedrooms, 4 bathrooms, 393 m² built, on a 393 m² plot, built 1978",
+    "Pool": "Private",
+    "School": "Oakley 4 min, British School 4 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 9.1 km, about 12 min by car. Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 9.4 km, about 12 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Spar (El Palmeral): 4.3 km, about 5 min by car. Spar (Los Laureles): 4.4 km, about 5 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "El Cabrón 31 min",
+    "Surf": "La Cícer 13 min",
+    "Risk": "Needs renovation and its registry entry is still being regularised. Do not pay a deposit until that is finished. The map pin is at the street named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 44213-111268164"
+   },
+   "links": [
+    {
+     "label": "yaencontre 44213-111268164",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-44213-111268164"
+    }
+   ],
+   "price_eur": 475000,
+   "allin_eur": 515958,
+   "works_eur": null,
+   "lat": 28.0665,
+   "lng": -15.4581,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/44213/44213-56708354-1486396288.jpg"
+  },
+  {
+   "id": "11",
+   "title": "Tabaiba, Calle Tajinaste, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€549,900 / ≈€596,527** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €3,473 is left under the €600,000 budget for works.",
+    "Verdict": "Superb for diving and the German School.",
+    "Building": "5 bedrooms, 4 bathrooms, 330 m² built, on a 539 m² plot, build year not given",
+    "Pool": "Private",
+    "School": "German School 4 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 8 km, about 11 min by car. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 9 km, about 13 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Lidl (La Gallega): 3 km, about 4 min by car. HiperDino (La Gallega): 4.5 km, about 7 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Radazul 7 min",
+    "Surf": "El Médano 39 min",
+    "Risk": "Only about €3,500 left for repairs. Needs a price cut. The map pin is at the street named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 75740-112411580"
+   },
+   "links": [
+    {
+     "label": "yaencontre 75740-112411580",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-75740-112411580"
+    }
+   ],
+   "price_eur": 549900,
+   "allin_eur": 596527,
+   "works_eur": null,
+   "lat": 28.4067,
+   "lng": -16.3298,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/75740/75740-57443761-1515353381.jpg"
+  },
+  {
+   "id": "12",
+   "title": "Casillas del Ángel, Fuerteventura",
+   "region": "Fuerteventura",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€540,000 / ≈€585,878** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €14,122 is left under the €600,000 budget for works.",
+    "Verdict": "Best family house on Fuerteventura, with a tennis court.",
+    "Building": "4 bedrooms, 3 bathrooms, 249 m² built, on a 3,968 m² plot, build year not given",
+    "Pool": "Private",
+    "School": "No international school could be confirmed on Fuerteventura.",
+    "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 12.4 km, about 12 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Lidl (Barrio Buenavista): 9.1 km, about 9 min by car. HiperDino (Los Pozos): 10.5 km, about 11 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Caleta de Fuste 21 min",
+    "Surf": "Corralejo 37 min",
+    "Risk": "No confirmed international school on the island. Check rustic land. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 10001026"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 10001026",
+     "url": "https://www.thinkspain.com/property-for-sale/10001026"
+    }
+   ],
+   "price_eur": 540000,
+   "allin_eur": 585878,
+   "works_eur": null,
+   "lat": 28.4926,
+   "lng": -13.9659,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/35639/10001026/20260904143330/w1600h1200/s1600x1200/x-288676135.jpg"
+  },
+  {
+   "id": "13",
+   "title": "Telde, Cuatro Puertas, Gran Canaria",
+   "region": "Gran Canaria",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€549,000 / ≈€595,559** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €4,441 is left under the €600,000 budget for works.",
+    "Verdict": "Solar and batteries, close to the best shore diving.",
+    "Building": "4 bedrooms, 2 bathrooms, 200 m² built, on a 970 m² plot, build year not given",
+    "Pool": "Private, heated",
+    "School": "Brains Telde 17 min, American School 21 by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 20.4 km, about 24 min by car. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 25.7 km, about 28 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Spar (Lomo del Cementerio): 5 km, about 8 min by car. Mercadona (San José de las Longueras): 5.4 km, about 8 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "El Cabrón 22 min",
+    "Surf": "La Cícer 29 min",
+    "Risk": "Page copy dates from October: recheck. No repair margin. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: yaencontre 78251-111758744"
+   },
+   "links": [
+    {
+     "label": "yaencontre 78251-111758744",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-78251-111758744"
+    }
+   ],
+   "price_eur": 549000,
+   "allin_eur": 595559,
+   "works_eur": null,
+   "lat": 27.9589,
+   "lng": -15.4184,
+   "status": "listed (page copy from 26 Oct 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/78251/78251-57040240-1498975429.jpg"
+  },
+  {
+   "id": "14",
+   "title": "Tejina / Bajamar, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€528,000 / ≈€572,970** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €27,030 is left under the €600,000 budget for works.",
+    "Verdict": "Modern house near north-coast surf.",
+    "Building": "5 bedrooms, 3 bathrooms, 180 m² built, on a 3,076 m² plot, built 2015",
+    "Pool": "Small pool",
+    "School": "British School of Tenerife 29 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 20.7 km, about 23 min by car. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 21.3 km, about 23 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Mercadona (Tejina): 3.8 km, about 5 min by car. Mercadona (El Ortigal): 11.5 km, about 16 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Radazul 31 min",
+    "Surf": "El Socorro 34 min",
+    "Risk": "Large plot beside a rural park: land class and guest-house licence unknown. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 10154109"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 10154109",
+     "url": "https://www.thinkspain.com/property-for-sale/10154109"
+    }
+   ],
+   "price_eur": 528000,
+   "allin_eur": 572970,
+   "works_eur": null,
+   "lat": 28.54,
+   "lng": -16.345,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/28733/10154109/20261125182728/w1600h1200/s1600x1200/x-295411870.jpg"
+  },
+  {
+   "id": "15",
+   "title": "Nazaret, 4-bed villa, Lanzarote",
+   "region": "Lanzarote",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€550,000 / ≈€596,635** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €3,365 is left under the €600,000 budget for works.",
+    "Verdict": "Good family village near the British School.",
+    "Building": "4 bedrooms, 2 bathrooms, floor area not given, build year not given",
+    "Pool": "Private",
+    "School": "British School of Lanzarote 6 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 9.7 km, about 11 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Lidl (Arrecife): 9 km, about 11 min by car. Lidl (Arrecife): 9.3 km, about 10 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Playa Chica 25 min",
+    "Surf": "Famara 14 min",
+    "Risk": "No floor area on either page. No repair margin. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 9191731"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 9191731",
+     "url": "https://www.thinkspain.com/property-for-sale/9191731"
+    }
+   ],
+   "price_eur": 550000,
+   "allin_eur": 596635,
+   "works_eur": null,
+   "lat": 29.0379,
+   "lng": -13.5608,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/11203/9191731/20250826124940/w720h540/s1600x1200/x-260835101.jpg"
+  },
+  {
+   "id": "16",
+   "title": "Playa Blanca, Montaña Roja, Lanzarote",
+   "region": "Lanzarote",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€465,000 / ≈€505,201** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €94,799 is left under the €600,000 budget for works.",
+    "Verdict": "Sea view and a guest apartment.",
+    "Building": "5 bedrooms, 3 bathrooms, 165 m² built, on a 580 m² plot, build year not given",
+    "Pool": "Private",
+    "School": "Hispano Británico 32 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 40.2 km, about 40 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Hiperdino Express (Playa Blanca): 2.5 km, about 4 min by car. Spar (Playa Blanca): 2.5 km, about 3 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Playa Chica 30 min",
+    "Surf": "La Santa 40 min",
+    "Risk": "Six-month-old ad. Long school run. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: Kyero 20971926"
+   },
+   "links": [
+    {
+     "label": "Kyero 20971926",
+     "url": "https://www.kyero.com/en/property/20971926-villa-for-sale-playa-blanca-yaiza"
+    }
+   ],
+   "price_eur": 465000,
+   "allin_eur": 505201,
+   "works_eur": null,
+   "lat": 28.8633,
+   "lng": -13.8544,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://img.kyero.com/crop/480x320/properties/20971/20971926/428455221.jpg"
+  },
+  {
+   "id": "17",
+   "title": "Granadilla town, stone house, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€549,000 / ≈€595,559** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €4,441 is left under the €600,000 budget for works.",
+    "Verdict": "Characterful restoration near Wingate.",
+    "Building": "4 bedrooms, 4 bathrooms, 241 m² built, on a 2,340 m² plot, build year not given",
+    "Pool": "Private",
+    "School": "Wingate 16 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 18.8 km, about 19 min by car. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 62 km, about 47 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Mercadona (Granadilla de Abona): 0.2 km, about 1 min by car. HiperDino (Castro): 5.4 km, about 6 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Abades 19 min",
+    "Surf": "El Médano 12 min",
+    "Risk": "Restoration not finished and no repair margin. Some rooms reached only from outside. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 9163370"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 9163370",
+     "url": "https://www.thinkspain.com/property-for-sale/9163370"
+    }
+   ],
+   "price_eur": 549000,
+   "allin_eur": 595559,
+   "works_eur": null,
+   "lat": 28.1187,
+   "lng": -16.5767,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/3960/9163370/20250807230149/w2050h1500/s1600x1200/x-259868079.jpg"
+  },
+  {
+   "id": "18",
+   "title": "La Esperanza, former rural hotel, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€349,000 / ≈€380,419** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €219,581 is left under the €600,000 budget for works.",
+    "Verdict": "Cheapest large house, with business potential.",
+    "Building": "5 bedrooms, 6 bathrooms, 295 m² built, on a 431 m² plot, build year not given",
+    "Pool": "Pool in garden",
+    "School": "German School 14 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 10.1 km, about 14 min by car. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 13.6 km, about 15 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Mercadona (El Sobradillo): 6.2 km, about 8 min by car. HiperDino (La Gallega): 6.6 km, about 10 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Radazul 18 min",
+    "Surf": "El Socorro 36 min",
+    "Risk": "Ask why it is so cheap. Hotel or home? High, cool and misty. The map pin is at the street named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: NOOW N16-ND-00100"
+   },
+   "links": [
+    {
+     "label": "NOOW N16-ND-00100",
+     "url": "https://noow.es/inmueble/N16-ND-00100/"
+    }
+   ],
+   "price_eur": 349000,
+   "allin_eur": 380419,
+   "works_eur": null,
+   "lat": 28.4381,
+   "lng": -16.3642,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://xaehjyex2p.cloudimg.io/https://moonimages.blob.core.windows.net/properties/5110_photos_A5A1qwECwEqxmFZpqPIC8Q.jpg?w=800&h=600"
+  },
+  {
+   "id": "19",
+   "title": "Alcalá, multi-unit finca, Tenerife",
+   "region": "Tenerife",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€480,000 / ≈€521,336** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €78,664 is left under the €600,000 budget for works.",
+    "Verdict": "Strongest rental layout.",
+    "Building": "7 bedrooms, 5 bathrooms, 245 m² built, on a 4,675 m² plot, built 2017",
+    "Pool": "Pool on property",
+    "School": "Costa Adeje Int. 19 min by car. Drive times routed without traffic from the map pin.",
+    "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 26.3 km, about 25 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Mercadona (Puerto Santiago): 7.8 km, about 14 min by car. Hiperdino (Guía de Isora): 7.9 km, about 18 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Abades 41 min",
+    "Surf": "Las Américas 24 min",
+    "Risk": "Rustic land and five small units, the largest 105 m². Highest legal risk. The map pin is at the district named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 10012631"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 10012631",
+     "url": "https://www.thinkspain.com/property-for-sale/10012631"
+    }
+   ],
+   "price_eur": 480000,
+   "allin_eur": 521336,
+   "works_eur": null,
+   "lat": 28.205,
+   "lng": -16.805,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/28540/10012631/20261019173019/w1401h1051/s1600x1200/x-292490460.jpg"
+  },
+  {
+   "id": "20",
+   "title": "Caleta de Fuste, 5-bed villa, Fuerteventura",
+   "region": "Fuerteventura",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€429,000 / ≈€466,475** with 6.5% transfer tax, about 1.07% lawyer and €5,000 notary, registry and survey. €133,525 is left under the €600,000 budget for works.",
+    "Verdict": "Cheap five-bedroom house beside the diving.",
+    "Building": "5 bedrooms, 3 bathrooms, floor area not given, build year not given",
+    "Pool": "Private",
+    "School": "No international school could be confirmed on Fuerteventura.",
+    "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 12.2 km, about 13 min by car. Road distances by OpenStreetMap routing from the map pin, no traffic, 26 Dec 2026.",
+    "Shops": "Eurospar (Caleta de Fuste): 1.9 km, about 3 min by car. Lidl (Costa de Antigua): 3.3 km, about 5 min by car. OpenStreetMap, 26 Dec 2026.",
+    "Dive": "Caleta de Fuste 2 min",
+    "Surf": "Corralejo 43 min",
+    "Risk": "No floor area given. No confirmed international school. The map pin is at the village named in the advert, not the exact house. Nobody has viewed the house or checked the land registry.",
+    "Agent": "See the advert: thinkSPAIN 9742959"
+   },
+   "links": [
+    {
+     "label": "thinkSPAIN 9742959",
+     "url": "https://www.thinkspain.com/property-for-sale/9742959"
+    }
+   ],
+   "price_eur": 429000,
+   "allin_eur": 466475,
+   "works_eur": null,
+   "lat": 28.3983,
+   "lng": -13.8602,
+   "status": "listed (checked 26 Dec 2026)",
+   "found": "2026-12-26",
+   "added": "2026-12-26",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://cdn.thinkwebcontent.com/property/11203/9742959/20260403101712/w1600h1067/s1600x1200/x-277557889.jpg"
+  }
+ ]
+}
