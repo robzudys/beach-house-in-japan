@@ -335,3 +335,38 @@ S42	shop	Ainoya Watanoha	38.41758	141.36535	3.9	465
 S43	school	Torikai Elementary School	34.3743982	134.7605411	3.0	1
 S43	hospital	Hyogo Prefectural Awaji Medical Center	34.3471052	134.8957392	3.2	122
 S43	shop	Nakano Store	34.3703475	134.7492239	4.5	18
+W1	school	Fujie Elementary School	34.65754	134.95348		
+W1	school	Akashi Bokai Junior High School	34.66298	134.96181		
+W1	hospital	Akashi Medical Center	34.6747	134.93766	3.0	263
+W1	hospital	Sasaki Clinic	34.66477	134.96072	4.1	67
+W1	shop	MaxValu Nishi-Akashi South	34.66319	134.95803	3.4	391
+W1	shop	Gyomu Super	34.66531	134.95127	3.5	311
+W1	shop	7-Eleven	34.65913	134.95846	2.2	23
+W1	shop	Cocokara Fine Nishi-Akashi	34.66525	134.96216	3.3	25
+W2	school	Funakata Elementary School	35.02789	139.84813		
+W2	school	Tateyama Daiichi Junior High School	35.02207	139.85767		
+W2	hospital	Kobayashi Hospital	35.02823	139.84387	3.7	25
+W2	hospital	Awa Regional Medical Center	34.9999042	139.8916838	2.6	98
+W2	shop	Odoya Funakata	35.02758	139.84897	3.5	253
+W2	shop	Aeon Tateyama	35.00606	139.86168	3.7	686
+W2	shop	7-Eleven Tomiura R127	35.03703	139.85057	3.2	28
+W2	shop	Welcia	35.0465	139.83573	3.7	56
+W3	school	Katsuura Elementary School	33.82723	130.48732		
+W3	school	Tsuyazaki Junior High School	33.78525	130.47288		
+W3	hospital	Katsuura Clinic	33.82821	130.48292	4.1	15
+W3	hospital	Munakata Medical Association Hospital	33.8	130.52724	2.8	73
+W3	shop	Lucky Food	33.8264	130.51702	4.2	224
+W3	shop	youme Mart Tsuyazaki	33.79267	130.47133	3.3	113
+W3	shop	7-Eleven	33.82316	130.48707	3.5	58
+W3	shop	Cosmos Munakata Togo	33.79552	130.5276	4.1	39
+W4	school	Taiyo Elementary School	36.09796	140.58474		
+W4	school	Taiyo Junior High School	36.1048	140.57222		
+W4	hospital	Takimoto Clinic	36.11794	140.57904	3.6	44
+W4	hospital	Taiyo Clinic	36.0853255	140.6006935	2.9	23
+W4	hospital	Koyama Memorial Hospital	35.97374	140.62631	2.5	299
+W4	shop	Kasumi Taiyo	36.11685	140.5862	3.6	468
+W4	shop	7-Eleven	36.11696	140.58414	3.7	21
+W4	shop	Seicomart	36.09304	140.59831	4.4	123
+W4	shop	Yac's Drug Hokota	36.11805	140.58671	3.4	20
+W5	school	Hiroshima Elementary and Junior High School	34.36497	133.71603		
+W5	hospital	Marugame Municipal Hiroshima Clinic	34.36893	133.69026		
