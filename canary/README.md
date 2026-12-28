@@ -30,3 +30,12 @@ A copy of the Japan beach-house map in the parent folder, adapted for a family h
 - Height above the sea: Open-Meteo elevation.
 
 This repository is public: no personal details go in these files.
+
+## Sources and how to read them (28 Dec 2026)
+
+- thinkSPAIN: opens in a browser; same-origin fetch of advert pages works.
+- yaencontre: result pages (`/venta/casas/<zone>/t-chalets/f-piscina`, then `/pag-N`) and adverts read with a page fetcher; in a browser the site often shows a bot check that clears by itself after a minute. From a loaded yaencontre page, `https://api.yaencontre.com/v1/real-estates/<id>?lang=es` gives price, previous price, status, photos (`https://media.yaencontre.com/img/photo/w630/<slug>`) and the approximate location (`address.geoLocation`; the other geoLocation in the answer is the agency's office).
+- idealista: search pages cannot be read (bot check in a browser, refused to fetchers). Agency pages `https://www.idealista.com/pro/<agency>/` and their adverts can be read as text, but only one photo each, so a pool cannot be confirmed from idealista alone.
+- fotocasa: result pages read as stored copies, often weeks old and without advert ids. Use them only as leads.
+- Kyero: bot check in a browser; adverts read with a page fetcher.
+- Looked at and rejected on 28 Dec 2026 (no own pool on the photos or in the text): Telde Los Arenales (jacuzzi only), Agüimes Vargas (space for a pool only), Valsequillo Los Almendros (shared estate pool), Antigua corner house (space for a pool only), Tafira Calle Murillo (shell to rebuild, 140 m²), Tamaraceite Los Giles (let to a tenant, no viewings).

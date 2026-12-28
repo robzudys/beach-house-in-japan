@@ -107,8 +107,8 @@
   "market": "The advert photos date from 16 December 2026: a new listing.",
   "ppm": {
    "own": 1393,
-   "median": 1495,
-   "n": 4
+   "median": 1715,
+   "n": 6
   },
   "hazard": {
    "elev": 231,
@@ -900,8 +900,8 @@
   "market": "Advert last edited 21 December 2026.",
   "ppm": {
    "own": 1597,
-   "median": 1495,
-   "n": 4
+   "median": 1715,
+   "n": 6
   },
   "hazard": {
    "elev": 468,
@@ -1538,8 +1538,8 @@
   "market": "Advert last edited 21 December 2026.",
   "ppm": {
    "own": 1209,
-   "median": 1495,
-   "n": 4
+   "median": 1715,
+   "n": 6
   },
   "hazard": {
    "elev": 337,
@@ -2015,8 +2015,8 @@
   "market": "The advert was last edited in November 2026 and the photos look several years old, so it has probably been for sale a long time.",
   "ppm": {
    "own": 2495,
-   "median": 1495,
-   "n": 4
+   "median": 1715,
+   "n": 6
   },
   "hazard": {
    "elev": 292,
@@ -3129,6 +3129,320 @@
    "fire": {
     "pin": null,
     "near": []
+   },
+   "slope": {
+    "pin": null,
+    "near": []
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "21": {
+  "why": "It is inland at about 700 m, half an hour from schools and the beach, on a small 301 m² plot. The price was cut from €410,000 to €400,000 ($428k).",
+  "trade": "A renovated house with a heated pool, solar power and a separate flat for far less than the coast, but every school run and beach trip is a 30-minute drive.",
+  "notfor": "you want to walk to a beach or shops, or dislike cold winter evenings.",
+  "traffic": "The GC-41 down to Telde is a winding two-lane road; from Telde the GC-1 queues towards Las Palmas in the morning.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Confirm the land class and that the downstairs flat is registered as part of the house"
+   ],
+   "struct": [
+    "A",
+    "Build year not given: ask when and how it was renovated"
+   ],
+   "util": [
+    "A",
+    "Ask what the solar and battery system covers, and the community fee of the private estate"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "C",
+    "Heated pool, filled, in the advert photos"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    31500,
+    36500
+   ],
+   "fix": [
+    8000,
+    20000
+   ],
+   "total": [
+    440000,
+    456000
+   ],
+   "year": [
+    6050,
+    14500
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     500,
+     1600
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2000,
+     4800
+    ]
+   ],
+   "estate": true
+  },
+  "climate": {
+   "weather": "About 695 m above the sea. High on the dry side: sunny but clearly cooler than the coast, with cold winter nights. You will want heating.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "earlier",
+    410000
+   ],
+   [
+    "2026-12-28",
+    400000
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 1905,
+   "median": 1715,
+   "n": 6
+  },
+  "hazard": {
+   "elev": 695,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "fire": {
+    "pin": "Medio",
+    "near": [
+     "Muy bajo",
+     "Alto"
+    ]
+   },
+   "slope": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "zari": {
+    "pin": false,
+    "near": true
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "22": {
+  "why": "It is inland, directly on a road, and the advert has been running without a price cut. At this price there is nothing left in the budget for repairs.",
+  "trade": "A large renovated house with a heated salt-water pool and a 6-car garage 20 minutes from the Telde and Tafira schools, but it only fits the budget with a discount.",
+  "notfor": "you want a view or a garden to look out on: the house faces inward behind 3 m walls.",
+  "traffic": "The GC-41 down to Telde is a winding two-lane road; from Telde the GC-1 queues towards Las Palmas in the morning.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Confirm the land class"
+   ],
+   "struct": [
+    "A",
+    "Build year not given: ask when and how it was renovated"
+   ],
+   "util": [
+    "A",
+    "Ask what the solar system covers and whether there is mains water and sewer"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "C",
+    "Heated salt-water pool, filled, in the advert photos"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    42400,
+    48300
+   ],
+   "fix": [
+    8000,
+    20000
+   ],
+   "total": [
+    600000,
+    618000
+   ],
+   "year": [
+    6950,
+    16800
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     650,
+     2100
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2750,
+     6600
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 485 m above the sea. East side: more sun than the north, more wind than the south-west, mild all year.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-28",
+    550000
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 1833,
+   "median": 1715,
+   "n": 6
+  },
+  "hazard": {
+   "elev": 485,
+   "volcano": {
+    "pin": "Bajo",
+    "near": [
+     "Muy bajo"
+    ]
+   },
+   "fire": {
+    "pin": "Alto",
+    "near": [
+     "Medio",
+     "Muy bajo"
+    ]
    },
    "slope": {
     "pin": null,

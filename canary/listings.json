@@ -1004,6 +1004,107 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://cdn.thinkwebcontent.com/property/11203/9742959/20260403101712/w1600h1067/s1600x1200/x-277557889.jpg"
+  },
+  {
+   "id": "21",
+   "title": "Valsequillo, renovated chalet with flat, Gran Canaria",
+   "region": "Gran Canaria",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€400,000 ($428k) / ≈€445,280 ($476k)** = price + €35,280 ($38k) for 6.5% transfer tax, lawyer, notary, registry and survey + a €10,000 ($11k) works allowance (my figure, not a quote). €154,720 ($166k) would be left under the €600,000 ($642k) budget.",
+    "Verdict": "Cheapest house on the map with a pool that the photos confirm, renovated, with a separate flat downstairs and about €155,000 left under the budget. The price to pay is the location: inland hills, 30 minutes from schools and beach.",
+    "Building": "4 bedrooms (3 upstairs and 1 in a separate ground-floor flat with its own entrance), 3 bathrooms, 210 m² built, on a 301 m² plot, build year not given. The advert says fully renovated, with solar panels and batteries, an oil boiler with radiators, air conditioning upstairs and a 10,000-litre drinking-water tank. Energy label A.",
+    "Pool": "Private heated pool, filled, about 3 by 6 m, on artificial grass beside the lower terrace (photos 1 and 12 of 33). How it is heated and what that costs: not confirmed.",
+    "Sea view": "Not confirmed. The advert says you can see 'the sea and the mountains', but no photo shows the sea: the view photo is of the peaks. The coast is about 13 km away.",
+    "Beach": "Playa de Melenara (Telde): about 13 km in a straight line, 17.6 km and about 30 min by car; sheltered family beach. Distances from the map pin, which is approximate. No beach is within a 10-minute walk.",
+    "Living there": "Farming valley in the hills between Telde and the centre of the island, known for almond blossom in late winter. The advert places the house in a private estate '15 minutes from Telde'; from the approximate map pin the routing gives 23. Small supermarkets are 5 to 7 minutes away; anything bigger means Telde. At about 700 m it is clearly cooler than the coast, winter nights are cold, and the house has full heating for that reason. A car for every trip.",
+    "School": "Brains Telde 28 min, American School 31, British School of Gran Canaria 31 by car. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School for a child now under one starts at about age 3: ask each school about nursery places and waiting lists.",
+    "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 26.1 km, about 32 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 31.8 km, about 41 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Spar (on the Tenteniguada road): 2.4 km, about 5 min by car; Google 3.7 from 80 reviews. SPAR Valsequillo (town centre): 3 km, about 7 min by car; Google 3.9 from 360 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 Dec 2026.",
+    "Dive": "Tufia 32 min, El Cabrón 54 min by car (routed, no traffic).",
+    "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
+    "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
+    "Best dive months": "Diving all year. Calmest and warmest from August to November. Angel sharks on the sand from about November to March. The north (Sardina) is often blown out in winter; the east (El Cabrón) is rough in the summer trade winds.",
+    "Dive shops": "Davy Jones Diving (Arinaga, beside El Cabrón marine reserve); Buceo Norte (Sardina del Norte; Google 5.0 from 668 reviews).",
+    "Surf": "La Cícer 42 min by car (routed, no traffic).",
+    "Rental": "Not confirmed for this house. Holiday letting needs a registered 'vivienda vacacional'. Under the Canary holiday-let law in force since late 2025, new registrations are blocked in most places until the town hall's plan allows them, so do not count on holiday income: ask the town hall and a lawyer. Long-term letting is allowed. You plan to live here, so this is a side question. The downstairs flat has its own entrance, so a long-term tenant or family could use it.",
+    "Risk": "The advert gives only the town, so the map pin is approximate and every distance here can be several minutes out. It is in a private estate: the community fee is not given. The plot is small at 301 m². Wildfire: the official maps show a fire zone within 200 m of the pin. Nobody has viewed the house or checked the land registry.",
+    "Agent": "RE/MAX Axis, reference 3387-09368. Advert yaencontre 44634-111848039, last updated 2 Dec 2026"
+   },
+   "links": [
+    {
+     "label": "yaencontre 44634-111848039",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-44634-111848039"
+    }
+   ],
+   "category": null,
+   "price_eur": 400000,
+   "price_usd_k": 428,
+   "price_was_eur": 410000,
+   "buy_costs_eur": 35280,
+   "works_eur": 10000,
+   "allin_eur": 445280,
+   "allin_usd_k": 476,
+   "lat": 27.9851,
+   "lng": -15.5108,
+   "status": "for sale (advert checked 28 Dec 2026)",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/44634/44634-57426700-1515057030.jpg"
+  },
+  {
+   "id": "22",
+   "title": "Valsequillo, walled house with 6-car garage, Gran Canaria",
+   "region": "Gran Canaria",
+   "area": null,
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**€550,000 ($588k) / ≈€606,635 ($649k)** = price + €46,635 ($50k) for 6.5% transfer tax, lawyer, notary, registry and survey + a €10,000 ($11k) works allowance (my figure, not a quote). That is €6,635 ($7k) over the €600,000 ($642k) budget unless the price comes down.",
+    "Verdict": "Big renovated house with a pool the photos confirm, but the asking price leaves no room: all-in it is just over the budget unless about €7,000 comes off.",
+    "Building": "4 bedrooms, 2 bathrooms, 300 m² built, on a 600 m² plot, build year not given. The advert says renovated and in impeccable condition, with 5 m ceilings, a fireplace, a heat pump, double glazing, solar power and a garage for 6 cars. Energy label D.",
+    "Pool": "Private heated salt-water pool, filled and fenced, in the walled courtyard among palm trees (photos 8, 33 and 34 of 41).",
+    "Sea view": "No sea view: the house sits behind 3 m walls and the photos show the courtyard and the street. The advert does not claim one.",
+    "Beach": "Playa de Melenara (Telde): about 10 km in a straight line, 13.2 km and about 21 min by car; sheltered family beach. Distances from the map pin, which is approximate. No beach is within a 10-minute walk.",
+    "Living there": "On a road on the Telde side of Valsequillo, a farming valley in the hills. A Spar is about 2 minutes by car and Telde, Gran Canaria's second town, about 13. The photos show the house directly on a street corner behind high walls: private inside, but expect some road noise. At about 480 m it is cooler than the coast in winter. A car for every trip.",
+    "School": "Brains Telde 20 min, American School 23, British School of Gran Canaria 23, Oakley College 27 by car. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School for a child now under one starts at about age 3: ask each school about nursery places and waiting lists.",
+    "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 18.9 km, about 24 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 27.4 km, about 32 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Spar (La Barrera): 0.9 km, about 2 min by car; Google 4.2 from 376 reviews. SPAR Valsequillo (town centre): 2 km, about 4 min by car; Google 3.9 from 360 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 Dec 2026.",
+    "Dive": "Tufia 23 min, El Cabrón 45 min by car (routed, no traffic).",
+    "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
+    "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
+    "Best dive months": "Diving all year. Calmest and warmest from August to November. Angel sharks on the sand from about November to March. The north (Sardina) is often blown out in winter; the east (El Cabrón) is rough in the summer trade winds.",
+    "Dive shops": "Davy Jones Diving (Arinaga, beside El Cabrón marine reserve); Buceo Norte (Sardina del Norte; Google 5.0 from 668 reviews).",
+    "Surf": "La Cícer 33 min by car (routed, no traffic).",
+    "Rental": "Not confirmed for this house. Holiday letting needs a registered 'vivienda vacacional'. Under the Canary holiday-let law in force since late 2025, new registrations are blocked in most places until the town hall's plan allows them, so do not count on holiday income: ask the town hall and a lawyer. Long-term letting is allowed. You plan to live here, so this is a side question.",
+    "Risk": "No money left for surprises at the asking price. The advert gives only the town, so the map pin is approximate. Build year and the official reference value are not given. Wildfire: the official map rates this spot High. Nobody has viewed the house or checked the land registry.",
+    "Agent": "Neveur Real Estate. Advert yaencontre 52494-109019030, last updated 17 Dec 2026"
+   },
+   "links": [
+    {
+     "label": "yaencontre 52494-109019030",
+     "url": "https://www.yaencontre.com/venta/casa/inmueble-52494-109019030"
+    }
+   ],
+   "category": null,
+   "price_eur": 550000,
+   "price_usd_k": 588,
+   "buy_costs_eur": 46635,
+   "works_eur": 10000,
+   "allin_eur": 606635,
+   "allin_usd_k": 649,
+   "lat": 27.9949,
+   "lng": -15.4789,
+   "status": "for sale (advert checked 28 Dec 2026)",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "over_budget": true,
+   "status_code": "live",
+   "photo": "https://media.yaencontre.com/img/photo/w630/52494/52494-55223756-1433755008.jpg"
   }
  ]
 }
