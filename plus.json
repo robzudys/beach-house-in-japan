@@ -12469,7 +12469,7 @@
  },
  "W4": {
   "why": "A small cottage on an eroding coast that was hit in 2011, sold as it stands.",
-  "trade": "A cheap surf base 100 m from the waves, but little stands between it and the sea.",
+  "trade": "A cheap cottage with the open Pacific right in front, but only a low seawall stands between it and the sea.",
   "notfor": "low ground by the sea worries you.",
   "traffic": "Summer beach traffic builds around Oarai to the north.",
   "car": "need",
@@ -12568,7 +12568,7 @@
    "estate": false
   },
   "away": {
-   "salt": "high",
+   "salt": "very high, front row",
    "storm": "Typhoons can hit from August to October. Have someone check after each one.",
    "who": "No caretaker found yet. Ask the agent to suggest one."
   },

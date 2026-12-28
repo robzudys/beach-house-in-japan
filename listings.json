@@ -4105,10 +4105,10 @@
   },
   {
    "id": "W4",
-   "title": "Hokota Kamisawa (上沢), Ibaraki: 2005 single-storey cottage about 100 m from the Kashima-nada surf beach",
+   "title": "Hokota Kamisawa (上沢), Ibaraki: 2005 single-storey cottage on a lawn right behind the seawall, open Pacific in front",
    "region": "Mainland",
-   "category": "beachwalk",
-   "area": "Beach on foot: Hokota, Ibaraki (Kashima-nada coast)",
+   "category": "beachfront",
+   "area": "Beachfront: Hokota, Ibaraki (Kashima-nada coast)",
    "area_notes": "",
    "lat": 36.10876,
    "lng": 140.59775,
@@ -4122,7 +4122,7 @@
      "url": "https://www.athome.co.jp/kodate/6992183984/"
     }
    ],
-   "photo": "https://www.athome.co.jp/image_files/path/k9C4UeWiOfMAml17tzvLmQ==?width=600&height=450",
+   "photo": "https://www.athome.co.jp/image_files/path/QqRv97l5PWyEM7JltqJs_A==?width=600&height=450",
    "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
@@ -4131,8 +4131,8 @@
    "fields": {
     "Price / all-in": "**¥5.3M ($33k) / ≈¥6.9M ($43k)** with ≈¥0.6M buying costs and a ≈¥1.0M allowance; sold as it stands (my figures, not a quote).",
     "Building": "Wood, single storey, 2005, 1 room plus living-dining-kitchen (with a tatami room), 64 m² on 332.34 m² of land. Parking for 3 or more cars. Sold as it stands.",
-    "Sea view": "None. This house is on the map for the beach, not for a view. The agent writes of a \"private beach spreading out in front\", but pines and the dune hide the sea from the house.",
-    "Beach": "The Kashima-nada beach, a very long open Pacific sand beach, about 100 m away (listing and satellite image). It is a surf and walking beach: strong rip currents, and swimming is only safe at the lifeguarded beaches in summer. The pin is athome's, which can be off by a block.",
+    "Sea view": "Yes, open Pacific. Corrected 28 Dec 2026 after looking at every photo again: the cottage stands on a flat lawn directly behind a low concrete seawall, and two listing photos show the surf from the garden, one of them with the house in the frame. The agent writes \"the Pacific spreads out in front of you; sunrise over the sea\". There is no photo taken from inside, so what you see from the windows of a single-storey house over the wall is not shown: ask for one. My earlier note that pines and a dune hide the sea was wrong.",
+    "Beach": "The Kashima-nada shore is right in front, on the other side of the seawall at the edge of the lawn (listing photos). It is a very long open Pacific sand beach for surfing and walking, with strong rip currents: swimming is only safe at the lifeguarded beaches in summer. The photos show waves but not how much sand is left in front of the wall, and this coast is eroding: check on site. The pin is athome's, which can be off by a block.",
     "Living there": "A plot among holiday cottages and pine woods behind the dunes. Tokyo is roughly 2 hours by car (my estimate, not timed today); Taiyo station on the Kashima Rinkai line is the nearest, with few trains, so a car is essential. A supermarket, convenience store and drugstore are 3 min away. Winters are sunny and dry with cold nights and strong wind; summers are cooler than Tokyo. Many cottages nearby are empty most of the year, so it is quiet and dark at night. Confirm fibre internet for working online: coverage in cottage areas is patchy.",
     "School": "Taiyo Elementary, about 3.2 km by road, 5 min; Taiyo Junior High, about 4.5 km, 6 min. No Google ratings shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 26 Dec 2026.",
     "Hospital": "Takimoto Clinic, about 2.9 km, 5 min; Google 3.6 from 44 reviews. Taiyo Clinic, about 3.0 km, 3 min; 2.9 from 23. Koyama Memorial Hospital in Kashima, the nearest general hospital with emergency care, about 17.2 km, 17 min; 2.5 from 299. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 26 Dec 2026.",
@@ -4144,7 +4144,7 @@
     "Best dive months": "Not applicable here; for Izu or Boso trips, Sep–Dec.",
     "Dive shops": "Nearest on Google Maps (26 Dec 2026; straight-line distance, rating and number of reviews): JAH Diving Club, Mito (27 km, 3.8/13). That is a city school; there is no dive shop on this coast.",
     "Rental": "Small, cheap to run and next to the surf: it could take surfers, but nightly rates on this coast are low. No figures checked; rental is a low priority for this search.",
-    "Risk": "The Kashima-nada shore is eroding in places and the dune is all that stands between the house and the Pacific: check the tsunami map (this coast was hit in 2011), the erosion history of this stretch and the cost of earthquake insurance. Salt wind is hard on a timber cottage. \"As it stands\" means no warranty: check water (many cottages here use wells), septic tank and roof. Cottages in this area resell slowly.",
+    "Risk": "The Kashima-nada shore is eroding in places and a low seawall is all that stands between the house and the Pacific: check the tsunami map (this coast was hit in 2011), the erosion history of this stretch and the cost of earthquake insurance. Salt wind is hard on a timber cottage. \"As it stands\" means no warranty: check water (many cottages here use wells), septic tank and roof. Cottages in this area resell slowly.",
     "Agent": "(株)孝建 不動産事業部 (Koken), 0299-46-5377. Closed Sundays."
    }
   },
