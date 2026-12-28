@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "fx_yen_per_usd": 162,
  "budget_usd_allin": 150000,
  "listings": [
@@ -41,7 +41,7 @@
    "allin_usd_k": 141,
    "lat": 26.67996,
    "lng": 127.99722,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -87,7 +87,7 @@
    "allin_usd_k": 96,
    "lat": 24.8432,
    "lng": 125.211,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -137,7 +137,7 @@
    "allin_usd_k": 142,
    "lat": 26.18517,
    "lng": 127.80414,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -183,7 +183,7 @@
    "allin_usd_k": 132,
    "lat": 24.4737,
    "lng": 124.25573,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -229,7 +229,7 @@
    "allin_usd_k": 116,
    "lat": 26.5268,
    "lng": 127.9285,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -276,7 +276,7 @@
    "allin_usd_k": 135,
    "lat": 26.652,
    "lng": 127.862,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -322,7 +322,7 @@
    "allin_usd_k": 110,
    "lat": 26.52385,
    "lng": 128.03086,
-   "status": "listed, but marked \"under negotiation\" (商談中) by the agent (checked 26 Dec 2026)",
+   "status": "listed, but marked \"under negotiation\" (商談中) by the agent (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -368,7 +368,7 @@
    "allin_usd_k": 148,
    "lat": 24.878,
    "lng": 125.29,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -414,7 +414,7 @@
    "allin_usd_k": 179,
    "lat": 26.712,
    "lng": 127.8068,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": true,
@@ -460,7 +460,7 @@
    "allin_usd_k": 112,
    "lat": 31.803,
    "lng": 131.438,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -506,7 +506,7 @@
    "allin_usd_k": 58,
    "lat": 31.76,
    "lng": 131.4715,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -553,7 +553,7 @@
    "allin_usd_k": 135,
    "lat": 31.7612,
    "lng": 131.4728,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -599,7 +599,7 @@
    "allin_usd_k": 80,
    "lat": 32.352,
    "lng": 131.612,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -645,7 +645,7 @@
    "allin_usd_k": 109,
    "lat": 31.468,
    "lng": 131.077,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -691,7 +691,7 @@
    "allin_usd_k": 96,
    "lat": 31.335,
    "lng": 130.95,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -737,7 +737,7 @@
    "allin_usd_k": 95,
    "lat": 31.20398,
    "lng": 130.60178,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -783,7 +783,7 @@
    "allin_usd_k": 66,
    "lat": 31.18,
    "lng": 130.556,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -829,7 +829,7 @@
    "allin_usd_k": 120,
    "lat": 32.6885,
    "lng": 128.8487,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -875,7 +875,7 @@
    "allin_usd_k": 49,
    "lat": 33.76564,
    "lng": 129.65688,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -922,7 +922,7 @@
    "allin_usd_k": 113,
    "lat": 33.51217,
    "lng": 130.14061,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -968,7 +968,7 @@
    "allin_usd_k": 122,
    "lat": 33.44024,
    "lng": 129.85472,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1060,7 +1060,7 @@
    "allin_usd_k": 120,
    "lat": 32.50123,
    "lng": 130.33311,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1106,7 +1106,7 @@
    "allin_usd_k": 71,
    "lat": 32.76846,
    "lng": 131.86398,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1152,7 +1152,7 @@
    "allin_usd_k": 108,
    "lat": 35.3735,
    "lng": 140.343,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1198,7 +1198,7 @@
    "allin_usd_k": 109,
    "lat": 34.712,
    "lng": 138.975,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1244,7 +1244,7 @@
    "allin_usd_k": 106,
    "lat": 33.67665,
    "lng": 135.38219,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1290,7 +1290,7 @@
    "allin_usd_k": 39,
    "lat": 33.166,
    "lng": 133.211,
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "found": "2026-12-20",
    "added": "2026-12-20",
    "over_budget": false,
@@ -1337,7 +1337,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/front/gazo/bukken/030/N010000/img/873/21484873/21484873_0001.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1382,7 +1382,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/front/gazo/bukken/070/N010000/img/808/21636808/21636808_0001.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1427,7 +1427,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/864/20721864/20721864_0017.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1453,7 +1453,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/eVo815ZJEufUWV3y5Psk_w==?width=572&height=418&margin=false",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1588,7 +1588,7 @@
     }
    ],
    "photo": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3212669%2Fsale%2F111%2F2%2F2%2F5pk0.jpg&width=480&height=360",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1633,7 +1633,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/AtO0OJ--ONzN1np5rBzSCw==?width=572&height=418&margin=false",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1682,7 +1682,7 @@
     }
    ],
    "photo": "https://resort-bukken.com/img/bukken/2/4782_1.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1709,7 +1709,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1754,7 +1754,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-21",
@@ -1799,7 +1799,7 @@
   },
   {
    "region": "Kyushu",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -1844,7 +1844,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -1889,7 +1889,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -1934,7 +1934,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -1979,7 +1979,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -2024,7 +2024,7 @@
   },
   {
    "region": "Mainland",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -2127,16 +2127,12 @@
    "allin_usd_k": 155,
    "links": [
     {
-     "label": "e-uchina h-5845-7260901-0600",
-     "url": "https://www.e-uchina.net/bukken/house/h-5845-7260901-0600/detail.html"
-    },
-    {
      "label": "HOME'S b-32172630000100",
      "url": "https://www.homes.co.jp/kodate/b-32172630000100/"
     }
    ],
    "photo": "https://cdn.e-uchina.net/media/pic/medium/5845/2cd08ea61b5c6a643bc8051c99da59c2a513cbfa.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026): still on HOME'S at the same price. Its page on the Okinawa portal e-uchina has been taken down and the house is no longer listed there, which can be an early sign of a sale: ask the agent before planning around it",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -2181,7 +2177,7 @@
     }
    ],
    "photo": "https://cdn.e-uchina.net/media/pic/medium/5373/0fd32eeff91bd0350d3aab74665338bd18b718b1.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -2226,7 +2222,7 @@
     }
    ],
    "photo": "https://a.ieichiba.com/storage/cache/properties/P202600258/56960_p202600258_%E7%99%BD%E6%B5%9C%E7%94%BA01.jpeg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2271,7 +2267,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F312%2F22034312%2F22034312_0001.jpg&w=452&h=339",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -2316,7 +2312,7 @@
     }
    ],
    "photo": "https://a.ieichiba.com/storage/cache/properties/P202600910/63045_p202600910_%E8%A5%BF%E5%B0%BE%E5%90%89%E8%89%AF%E7%94%BA%E5%AE%AE%E5%B4%8E01.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2361,7 +2357,7 @@
     }
    ],
    "photo": "https://a.ieichiba.com/storage/cache/properties/P202600535/59739_p202600535_%E6%9F%8F%E5%B4%8E%E5%AE%AE%E5%B7%9D_01.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2406,7 +2402,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F070%2FN010000%2Fimg%2F529%2F22411529%2F22411529_0002.jpg&w=452&h=339",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2451,7 +2447,7 @@
     }
    ],
    "photo": "https://cdn.e-uchina.net/media/pic/medium/5568/615904930b902398ff0988042792e5243b3cd89d.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2496,7 +2492,7 @@
     }
    ],
    "photo": "https://cdn.img-asp.jp/bkn/106454837_16_0_0_3.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2541,7 +2537,7 @@
     }
    ],
    "photo": "https://cdn.img-asp.jp/bkn/108992635_1_0_0_3.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2586,7 +2582,7 @@
     }
    ],
    "photo": "https://img.resort-estate.com/img/bukkens/8348_1.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2631,7 +2627,7 @@
     }
    ],
    "photo": "https://img.resort-estate.com/img/bukkens/8551_1.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2676,7 +2672,7 @@
     }
    ],
    "photo": "https://img.resort-estate.com/img/bukkens/8566_1.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2721,7 +2717,7 @@
     }
    ],
    "photo": "https://www.jtp-re.co.jp/baibai/13/k1210p13.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2766,7 +2762,7 @@
     }
    ],
    "photo": "https://www.jtp-re.co.jp/baibai/4/k1065p4.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2815,7 +2811,7 @@
     }
    ],
    "photo": "https://cdn.img-asp.jp/bkn/104876683_1_0_0_3.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2860,7 +2856,7 @@
     }
    ],
    "photo": "https://www.ijyu-awajishima.com/wp-content/uploads/2026/11/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-11-20-171521.webp",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2905,7 +2901,7 @@
     }
    ],
    "photo": "https://seishindo.jp/water_front/img/0301-01.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-22",
@@ -2950,7 +2946,7 @@
     }
    ],
    "photo": "https://seishindo.jp/water_front/img/0249-01.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-22",
@@ -2995,7 +2991,7 @@
     }
    ],
    "photo": "https://www.jtp-re.co.jp/baibai/4/k504p4.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3040,7 +3036,7 @@
     }
    ],
    "photo": "https://img.resort-estate.com/img/bukkens/9861_1.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-23",
@@ -3085,7 +3081,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/S-NwqW_2qc4tSTJu07LQHw==?width=640&height=480&margin=false",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-23",
@@ -3125,12 +3121,12 @@
    "allin_usd_k": 190,
    "links": [
     {
-     "label": "e-uchina h-6395-7261225-0743",
-     "url": "https://www.e-uchina.net/bukken/house/h-6395-7261225-0743/detail.html"
+     "label": "e-uchina h-6395-7261226-0384",
+     "url": "https://www.e-uchina.net/bukken/house/h-6395-7261226-0384/detail.html"
     }
    ],
    "photo": "https://cdn.e-uchina.net/media/pic/large/6395/948909c58081ea0769f7772a9476b5da065610cb.jpg",
-   "status": "listed (checked 26 Dec 2026): same price, same agent. The agent reposts this house under a new page id every day or two, so an old link can die while the house is still for sale",
+   "status": "listed (checked 28 Dec 2026): same price, same agent. The agent reposts this house under a new page id every day or two, so an old link can die while the house is still for sale",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3175,7 +3171,7 @@
     }
    ],
    "photo": "https://www.dir-inc.com/assets/catalog/84d07bfc4fabd2.webp",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-23",
@@ -3220,7 +3216,7 @@
     }
    ],
    "photo": "https://cdn.img-asp.jp/bkn/105132001_1_0_500_3.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-21",
    "added": "2026-12-23",
@@ -3265,7 +3261,7 @@
     }
    ],
    "photo": "https://img.njc-web.jp/wmp/updir/350109/bukken/bai/640_480/2fdbfc26f2f67a65c122ae87533f0717.JPG",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-22",
    "added": "2026-12-23",
@@ -3310,7 +3306,7 @@
     }
    ],
    "photo": "https://a.ieichiba.com/storage/cache/properties/P202300874/32289_p202300874_%E9%88%B4%E9%B9%BF%E5%8C%97%E8%8B%A5%E6%9D%BE%E7%94%BA01.jpeg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3355,7 +3351,7 @@
     }
    ],
    "photo": "https://firebasestorage.googleapis.com/v0/b/resort-gurashi.firebasestorage.app/o/bukkenImages%2F1184%2Fimage_01.webp?alt=media&token=43a1241e-60da-4c5f-86ca-ca136967b625",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3400,7 +3396,7 @@
     }
    ],
    "photo": "https://firebasestorage.googleapis.com/v0/b/resort-gurashi.firebasestorage.app/o/bukkenImages%2F1152%2Fimage_01.webp?alt=media&token=e7ebf916-c504-4100-b54c-3502a1bfa8d6",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3445,7 +3441,7 @@
     }
    ],
    "photo": "https://firebasestorage.googleapis.com/v0/b/resort-gurashi.firebasestorage.app/o/bukkenImages%2F1086%2Fimage_01.webp?alt=media&token=4c99ec3c-df2a-4beb-93b8-e2e3ce1f17ef",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3490,7 +3486,7 @@
     }
    ],
    "photo": "https://a.ieichiba.com/storage/cache/properties/P202600432/58726_p202600432_%E9%B4%A8%E5%B7%9D%E5%A4%AA%E6%B5%B7%E6%B5%9Co01.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3535,7 +3531,7 @@
     }
    ],
    "photo": "https://kariyushi2103.com/images/2026/10/91aeb0fbb7ff1ce54a12e10e39a7a236-500x375.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-23",
    "added": "2026-12-23",
@@ -3580,7 +3576,7 @@
     }
    ],
    "photo": "https://a.ieichiba.com/storage/cache/properties/P202500812/51532_p202500812_%E4%BC%8A%E6%9D%B1%E5%AE%87%E4%BD%90%E7%BE%8Eh01.jpeg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3629,7 +3625,7 @@
     }
    ],
    "photo": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3217381%2Fsale%2F82%2F2%2F1%2F1i91.jpg&width=600&height=600",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3674,7 +3670,7 @@
     }
    ],
    "photo": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3332834%2Fsale%2F200%2F2%2F2%2Fmnuq.jpg&width=600&height=600",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3719,7 +3715,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F060%2FN010000%2Fimg%2F648%2F22452648%2F22452648_0003.jpg&w=452&h=339",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3764,7 +3760,7 @@
     }
    ],
    "photo": "https://cdn.e-uchina.net/media/pic/large/7642/8f94f30c2d5ff701dd143f0b90356155e9098474.jpg",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3810,7 +3806,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F879%2F22459879%2F22459879_0001.jpg&w=452&h=339",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3856,7 +3852,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F030%2FN010000%2Fimg%2F245%2F22479245%2F22479245_0002.jpg&w=452&h=339",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3902,7 +3898,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/BsQDQM6yXiNEBkDhuHUs6g==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3947,7 +3943,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/3MTuM56Epy1RFNJ6gD3lHw==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-25",
@@ -3992,7 +3988,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/GZ2D4hPqYIh_EgNJYF2XXQ==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-26",
@@ -4037,7 +4033,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/GFu8SXq-9O1yiEAinAFiZA==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-26",
@@ -4082,7 +4078,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/mUzV1NX5TbVGu8YjdN1vKQ==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-26",
@@ -4127,7 +4123,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/k9C4UeWiOfMAml17tzvLmQ==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-26",
@@ -4172,7 +4168,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/pOBsqbkqLdMd24E8iIbcXQ==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-26",
@@ -4217,7 +4213,7 @@
     }
    ],
    "photo": "https://www.athome.co.jp/image_files/path/FnrbTa7iFiw9GuhimnshNw==?width=600&height=450",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-25",
    "added": "2026-12-26",
@@ -4262,7 +4258,7 @@
     }
    ],
    "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F060%2FN010000%2Fimg%2F154%2F22509154%2F22509154_0010.jpg&w=452&h=339",
-   "status": "listed (checked 26 Dec 2026)",
+   "status": "listed (checked 28 Dec 2026)",
    "status_code": "live",
    "found": "2026-12-26",
    "added": "2026-12-26",
@@ -4285,6 +4281,51 @@
     "Rental": "A six-room renovated house 8 minutes from a swimming beach and 20 minutes from Kansai airport could suit summer groups, but a residential estate usually means neighbours and zoning limit private lodging: check with Hannan city. No figures checked; rental is a low priority for this search.",
     "Risk": "The sea view is unproven: do not count on it. 1980 timber frame, built before the 1981 earthquake code: the renovation listed is cosmetic and wet rooms, so ask whether any structural strengthening was done. Hillside estate with a cut-in garage: check retaining walls and the landslide hazard map. 24 min walk to the station. New on the market today, so no sign yet of how firm the price is.",
     "Agent": "(株)阪南住宅 (Hannan Jutaku), 0120-100873. Brokerage. Source: SUUMO, 26 Dec 2026."
+   }
+  },
+  {
+   "id": "S45",
+   "title": "Atami Shimotaga (下多賀), Izu: lived-in 1976 house near Ajiro hot-spring beach; sea view from upstairs claimed, not shown",
+   "region": "Mainland",
+   "category": "seaview_partial",
+   "area": "Sea view (partial, not confirmed): Taga and Ajiro, Atami, east Izu, Shizuoka",
+   "area_notes": "",
+   "lat": 35.04413,
+   "lng": 139.08247,
+   "price_yen_m": 13.0,
+   "price_usd_k": 80,
+   "allin_yen_m": 18.0,
+   "allin_usd_k": 111,
+   "links": [
+    {
+     "label": "SUUMO nc_22512867",
+     "url": "https://suumo.jp/chukoikkodate/shizuoka/sc_atami/nc_22512867/"
+    }
+   ],
+   "photo": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F867%2F22512867%2F22512867_0001.jpg&w=452&h=339",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥13.0M ($80k) / ≈¥18.0M ($111k)** with ≈¥1.0M buying costs and a ≈¥4.0M allowance for works on a lived-in 1976 house (my figures, not a quote).",
+    "Building": "Wood, 2 storeys, July 1976, 5 rooms plus kitchen, 92.74 m² on 139.97 m² of freehold land. A toilet on each floor and plenty of storage (listing). Mains water, its own septic tank, propane gas, one car space. No private road share. The owner still lives in the house, so viewings are by appointment and handover is by agreement. The listing has only five photos, all outside. New on SUUMO in the last few days.",
+    "Sea view": "PARTIAL: not confirmed. The agent writes that Sagami Bay can be seen from the upper floor, but the listing has no photo of the view and says houses stand all around, so it may be a glimpse over roofs. Ask for a photo from the upstairs windows before going further.",
+    "Beach": "The agent says you can walk to the sea but gives no distance. From SUUMO's map point, Ajiro Onsen beach (Google 4.0 from 28 reviews) and the Onawa swimming beach (4.5 from 4 reviews) are about 210 to 250 m away in a straight line and about 600 m by road; Nakano beach is about 1.1 km (3.1 from 14). These are small sheltered sand and pebble beaches with summer lifeguards. The map point may be approximate: the listing's 19 min walk to Ajiro station suggests the house could be further from the shore than the pin shows. Confirm the exact address.",
+    "Living there": "Shimotaga and Ajiro form the quiet southern end of Atami: an old fishing port with dried-fish shops, a hot-spring beach and the JR Ito line. Ajiro station is 19 min on foot (listing); Atami is two stops away and Tokyo about 1 h 15 from there by Shinkansen or about 2 h by ordinary train (my estimate, not timed today). A FamilyMart and a clinic are within about 500 m of the map point and a MaxValu supermarket is 2 min by car, so daily life works without long drives. Route 135 along the shore is busy and jams on summer weekends. Mild winters, humid summers. Confirm fibre internet for working online; it is normally available in Atami.",
+    "School": "Taga Elementary, about 1.8 km by road, 4 min. The nearer Ajiro Elementary appears to be closed: Google lists the building as the former school. No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Hospital": "Minami-Atami Daiichi Hospital, about 0.4 km, 1 min; Google 2.8 from 12 reviews. International University of Health and Welfare Atami Hospital, about 8.8 km, 15 min; Google 3.2 from 214 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "FamilyMart, about 0.4 km, 1 min; Google 3.2 from 42 reviews. MaxValu Express Atami Taga, about 1.3 km, 2 min; Google 3.4 from 533 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "None here. Usami, 15 min south, has small beginner waves on a swell.",
+    "Dive": "Good: Taga has its own shore diving and dive services within 2 km, Atami and Hatsushima are close, and Ito, Futo and Izu Ocean Park are 30 to 45 min south.",
+    "Water": "15.9°C in Feb (coldest month) to 27.2°C in Aug. 24°C or more: Jul–Sep. 20°C or more: Jun–Nov. Source: Japan Meteorological Agency coastal sea-surface temperatures for Sagami Bay, monthly averages 2016–2025. Suit: wetsuit Jun–Oct, drysuit Dec–Apr.",
+    "Visibility": "8–15 m in summer, 15–25 m in late autumn and winter on the east Izu coast; PADI notes winter is best for visibility at Futo. General figure for this coast from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "Oct–Dec: clear and still about 20°C. Jul–Sep is warmest. Jan–Mar is clearest but 16°C (drysuit).",
+    "Dive shops": "Nearest on Google Maps (28 Dec 2026; straight-line distance, rating and number of reviews): KAI-YOU (1.3 km, 3.9/12); MARINBOW scuba service (2.0 km, 4.3/16). Diving Service Atami and Usami Diving Center are each roughly 5 km away (4.4/71 and 4.1/60 on 26 Dec; not re-measured from this pin).",
+    "Rental": "A five-room house near a hot-spring beach and a station could suit simple holiday lets, but nothing was checked with the city and the house is lived in today. No figures checked; rental is a low priority for this search.",
+    "Risk": "The sea view is unproven and there are no inside photos: do not count on either until seen. 1976 timber frame, built before the 1981 earthquake code: budget for a structural survey and strengthening. If the map point is right the house stands about 5 m above sea level a few hundred metres from the shore, and the official tsunami map shows 5 to 10 m of water there in the worst case, with storm-surge and landslide zones close by (see the hazard block on this card). That is a serious exposure: check it for the real address. Septic tank. The exact address is not published, so the pin, the beach distance and the hazard reading are provisional.",
+    "Agent": "(有)アースホーム (Earth Home), Atami Shimotaga, 0557-87-1100, open 9:30 to 18:30. Brokerage. Source: SUUMO, 28 Dec 2026."
    }
   }
  ]

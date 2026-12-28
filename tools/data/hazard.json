@@ -2680,5 +2680,36 @@
    "name": "下荘小学校",
    "m": 710
   }
+ },
+ "S45": {
+  "at": [
+   35.04413,
+   139.08247
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 5.0,
+  "shelter": {
+   "name": "白銅跡地",
+   "m": 190
+  }
  }
 }
