@@ -4597,6 +4597,51 @@
     "Risk": "Tsunami is the main one. The listing states the plot is in a tsunami disaster zone at 6.5 m elevation; the national hazard map shows 3 to 5 m of tsunami flooding at the pin and a debris-flow warning zone on it, and official Nankai Trough estimates give Kushimoto some of the shortest tsunami arrival times in Japan, a matter of minutes: check the town hazard map and the walking route to high ground before anything else. 1977 timber frame, built before the 1981 earthquake code: budget for a survey. Pit toilet and no parking. Typhoons hit this coast directly. Very cheap village houses resell slowly, if at all.",
     "Agent": "(株)エステート串本 (Estate Kushimoto), Kushimoto, Wakayama. Brokerage; viewing by appointment. Phone number not copied today: it is on the listing page. Source: the agent's own site, 28 Dec 2026."
    }
+  },
+  {
+   "id": "S48",
+   "title": "Kami-Amakusa, Oyano Noboritate (大矢野町登立), Kumamoto: 2005 villa with an open sea view from the balcony, beach in the bay below",
+   "region": "Kyushu",
+   "category": "seaview",
+   "area": "Sea view: Oyano island, Kami-Amakusa, Kumamoto",
+   "area_notes": "",
+   "lat": 32.612348,
+   "lng": 130.428049,
+   "price_yen_m": 15.8,
+   "price_usd_k": 98,
+   "allin_yen_m": 18.0,
+   "allin_usd_k": 111,
+   "links": [
+    {
+     "label": "athome 6989485278",
+     "url": "https://www.athome.co.jp/kodate/6989485278/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/VRKFbre8zar1Rbr6_jmUyA==?width=600&height=450",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥15.8M ($98k) / ≈¥18.0M ($111k)** with ≈¥1.2M buying costs (agent fee 3% + ¥60,000 plus tax, registration, taxes) and a ≈¥1.0M allowance for small works on a 2005 house (my figures, not a quote). The estate association also charges ¥70,000 a year. The agent notes the price was recently reduced.",
+    "Building": "Wood, 2 storeys, built May 2005, 2 bedrooms plus living-dining-kitchen, 56.09 m², in the \"Marine Park Shiranami\" villa estate. Western style with a double-height living room, exposed beams and a covered balcony. Land 229.38 m² (registered), freehold, on a slope, plus a 1/50 share of the estate's 3,958 m² private roads. Access by a 3 m private road. Parking for two cars. Mains water, septic tank, propane gas. Vacant, and furnished in the photos. Outside the city-planning area. 18 photos: the rooms, kitchen, bath and toilet all look clean and ready to use. On athome since 16 Feb 2026.",
+    "Sea view": "Open. Two listing photos taken from the balcony show the sea across the whole frame: a small bay with a beach directly below, headlands left and right and open water to the horizon. The agent writes that the living room and balcony both have the ocean view, and a window photo from the bathroom also shows sea. Trees below the balcony could grow into the view: ask who may trim them.",
+    "Beach": "Shirato (Shiranami) swimming beach, a small sand beach in the bay below the house, is 536 m away by the agent's figure and about 0.5 km by road from the map pin (about 140 m in a straight line), 6 to 8 minutes on foot, with a climb of about 55 m on the way back (the pin is 55 m above sea level). Google 3.5 from 75 reviews; reviews were not read today. The sea here is the sheltered Shimabara Bay side of Amakusa, calm and shallow, with a large tide range.",
+    "Living there": "Oyano is the first of the Amakusa islands, joined to the Kumamoto mainland by the Tenmon bridge, so no ferry is needed. The estate is on a headland at the north tip of the island: the bus stop is 36 minutes on foot (listing), so a car is essential. Supermarket and drugstore are 5 min by car, the clinics and city office 8 min. Kumamoto city is about 45 km and the airport about 64 km; the route planner gives 40 and 57 minutes, but allow well over an hour because the single road onto the islands (the Amakusa Pearl Line, Routes 57 and 266) backs up on weekends and holidays. Mild winters, hot humid summers, typhoons from July to October. Confirm fibre internet in the estate for working online.",
+    "School": "Noboritate Elementary, about 3.9 km by road, 8 min. No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Hospital": "Mori Clinic, about 4.5 km, 8 min; Google 4.5 from 8 reviews. Saiseikai Misumi Hospital, the nearest general hospital, across the bridge, about 8.5 km, 13 min; 3.0 from 24. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Cosmos drugstore and Hirai, a large take-away and food shop, about 2.3 km, 5 min (Hirai: Google 3.7 from 827 reviews). FamilyMart Kami-Amakusa Oyano, about 4.1 km, 7 min; 3.2 from 31. A full supermarket was not identified in today's search: ask the agent which one residents use. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "None here: this is an inland sea. Amakusa's surf is on the open west coast around Shimoda and Shirotsuru beach, about 1 h 30 away (general knowledge; not checked today).",
+    "Dive": "Limited nearby. Amakusa's known diving is at Ushibuka at the far south end of the islands, 1 h 30 to 2 h by car, with soft coral and good winter visibility (general knowledge; not checked today). Dolphin-watching boats run from Itsuwa, about an hour away. Site names not checked.",
+    "Water": "Not measured for this bay today. The nearest Japan Meteorological Agency series I hold, for the Nagasaki Nomozaki coast about 60 km west, gives 16.7°C in February to 28.7°C in August (2016–2025 averages); the shallow inner bay at Oyano is likely a few degrees colder in winter and as warm or warmer in summer. Comfortable swimming from June to October.",
+    "Visibility": "Not confirmed. The inner bay is usually low, a few metres, because of tide and silt; Ushibuka is commonly quoted at 10 to 20 m. General figures, not measurements.",
+    "Best dive months": "For Ushibuka trips: May–Nov for warm water; winter is clearer but about 15°C.",
+    "Dive shops": "Nearest on Google Maps (28 Dec 2026; straight-line distance, rating and number of reviews): none confirmed close by. \"smile journey\" (0.1 km, 5.0/3) appeared in the search beside the beach but I could not confirm that it is a dive operator. The nearest confirmed dive shops in the results are in Kumamoto city, 26 to 29 km away in a straight line: T-DIVE Tsukada Diving Service (4.0/4) and Bowline Scuba (5.0/32).",
+    "Rental": "A furnished villa with a sea view and a beach below, an hour from Kumamoto, is the kind of house that lets on weekends, but the estate's rules on letting and the licence were not checked. No figures checked; rental is a low priority for this search.",
+    "Risk": "Villa estate with shared private roads: you own a 1/50 share and pay the association, so ask for its rules, accounts and any planned road or water works. The land is on a slope about 55 m above the sea, and the national hazard map shows a steep-slope warning zone at the map pin: ask about retaining walls, who maintains them, and what the zone means for insurance and rebuilding. It is above any tsunami or storm-surge level. Only 56 m²: this is a two-bedroom holiday house, not a family home. The map pin is athome's and may be approximate. It has been on the market since February with a price cut, so ask why and negotiate. Resale of villa-estate houses in rural Kyushu is slow.",
+    "Agent": "(株)Ｅｘ Ｔｅｃｈ (Ex Tech), 0968-82-8315, open 10:00–18:00, closed Wednesdays, Sundays and holidays. General brokerage. Source: athome, 28 Dec 2026."
+   }
   }
  ]
 }

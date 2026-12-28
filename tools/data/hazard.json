@@ -2898,5 +2898,38 @@
    "name": "須江崎の坂",
    "m": 90
   }
+ },
+ "S48": {
+  "at": [
+   32.612348,
+   130.428049
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 54.6,
+  "shelter": {
+   "name": "大矢野農村婦人の家",
+   "m": 2350
+  }
  }
 }

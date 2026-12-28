@@ -1407,8 +1407,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -1554,8 +1554,8 @@
   "market": "",
   "ppm": {
    "own": 80,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -1695,8 +1695,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -1842,8 +1842,8 @@
   "market": "",
   "ppm": {
    "own": 87,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -1985,8 +1985,8 @@
   "market": "",
   "ppm": {
    "own": 103,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -2130,8 +2130,8 @@
   "market": "",
   "ppm": {
    "own": 134,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -2273,8 +2273,8 @@
   "market": "",
   "ppm": {
    "own": 145,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -2418,8 +2418,8 @@
   "market": "",
   "ppm": {
    "own": 79,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -2564,8 +2564,8 @@
   "market": "",
   "ppm": {
    "own": 81,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -2707,8 +2707,8 @@
   "market": "",
   "ppm": {
    "own": 41,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -2852,8 +2852,8 @@
   "market": "",
   "ppm": {
    "own": 151,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -3001,8 +3001,8 @@
   "market": "",
   "ppm": {
    "own": 65,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -3141,8 +3141,8 @@
   "market": "",
   "ppm": {
    "own": 90,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -3288,8 +3288,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -4305,8 +4305,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -4450,8 +4450,8 @@
   "market": "",
   "ppm": {
    "own": 192,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -5327,8 +5327,8 @@
   "market": "",
   "ppm": {
    "own": 658,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -12438,8 +12438,8 @@
   "market": "",
   "ppm": {
    "own": 88,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -13599,8 +13599,8 @@
   "market": "",
   "ppm": {
    "own": 97,
-   "median": 90,
-   "n": 19
+   "median": 94,
+   "n": 20
   },
   "hazard": {
    "tsunami": {
@@ -14067,6 +14067,154 @@
    "shelter": {
     "name": "須江崎の坂",
     "m": 90
+   },
+   "doubt": false
+  }
+ },
+ "S48": {
+  "why": "A small villa on a shared-road estate that has sat unsold since February.",
+  "trade": "A real open sea view with a beach below in a house you could use straight away, but there is no surf and little diving nearby.",
+  "notfor": "diving or surfing from the door matters most to you.",
+  "traffic": "The one road onto the Amakusa islands backs up on weekends and holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold plot plus a 1/50 share of the estate roads (listing)"
+   ],
+   "rebuild": [
+    "A",
+    ""
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Sloping plot: ask about retaining walls and the estate rules"
+   ],
+   "quake": [
+    "C",
+    "Built 2005, after the 1981 and 2000 rules (listing)"
+   ],
+   "util": [
+    "C",
+    "Mains water, septic tank, propane (listing)"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    1.0,
+    1.5
+   ],
+   "fix": [
+    0.8,
+    1.5
+   ],
+   "total": [
+    17.6,
+    18.8
+   ],
+   "year": [
+    440,
+    1300
+   ],
+   "rows": [
+    [
+     "Property tax",
+     95,
+     220
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service",
+     40,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "high",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    15.8
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 282,
+   "median": 94,
+   "n": 20
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": null
+   },
+   "surge": {
+    "pin": null,
+    "near": "0.5 to 3 m",
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [
+     "steep slope"
+    ],
+    "near": [
+     "debris flow",
+     "steep slope"
+    ]
+   },
+   "elev": 54.6,
+   "shelter": {
+    "name": "大矢野農村婦人の家",
+    "m": 2350
    },
    "doubt": false
   }
