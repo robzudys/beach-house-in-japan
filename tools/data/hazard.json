@@ -3120,5 +3120,129 @@
    "name": "たかひら展望公園",
    "m": 940
   }
+ },
+ "S50": {
+  "at": [
+   38.953159,
+   141.693871
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 12.0,
+  "shelter": {
+   "name": "中沢浜貝塚歴史防災公園",
+   "m": 120
+  }
+ },
+ "W11": {
+  "at": [
+   31.734411,
+   130.693915
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 6.9,
+  "shelter": {
+   "name": "小浜小学校（体育館）",
+   "m": 200
+  }
+ },
+ "W12": {
+  "at": [
+   28.174493,
+   129.348271
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 4.2,
+  "shelter": null
+ },
+ "S51": {
+  "at": [
+   34.574222,
+   135.022695
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 13.6,
+  "shelter": {
+   "name": "淡路市立岩屋中学校",
+   "m": 350
+  }
  }
 }

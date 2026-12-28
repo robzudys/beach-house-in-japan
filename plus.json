@@ -1408,7 +1408,7 @@
   "ppm": {
    "own": 126,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -1555,7 +1555,7 @@
   "ppm": {
    "own": 80,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -1696,7 +1696,7 @@
   "ppm": {
    "own": 126,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -1843,7 +1843,7 @@
   "ppm": {
    "own": 87,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -1986,7 +1986,7 @@
   "ppm": {
    "own": 103,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -2131,7 +2131,7 @@
   "ppm": {
    "own": 134,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -2274,7 +2274,7 @@
   "ppm": {
    "own": 145,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -2419,7 +2419,7 @@
   "ppm": {
    "own": 79,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -2565,7 +2565,7 @@
   "ppm": {
    "own": 81,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -2708,7 +2708,7 @@
   "ppm": {
    "own": 41,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -2853,7 +2853,7 @@
   "ppm": {
    "own": 151,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -3002,7 +3002,7 @@
   "ppm": {
    "own": 65,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -3142,7 +3142,7 @@
   "ppm": {
    "own": 90,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -3289,7 +3289,7 @@
   "ppm": {
    "own": 32,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -3429,7 +3429,7 @@
   "ppm": {
    "own": 143,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -3572,7 +3572,7 @@
   "ppm": {
    "own": 144,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -3718,7 +3718,7 @@
   "ppm": {
    "own": 227,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -3864,7 +3864,7 @@
   "ppm": {
    "own": 21,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -4011,7 +4011,7 @@
   "ppm": {
    "own": 256,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -4161,7 +4161,7 @@
   "ppm": {
    "own": 24,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -4306,7 +4306,7 @@
   "ppm": {
    "own": 32,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -4451,7 +4451,7 @@
   "ppm": {
    "own": 192,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -4598,7 +4598,7 @@
   "ppm": {
    "own": 20,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -4746,7 +4746,7 @@
   "ppm": {
    "own": 54,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -4895,7 +4895,7 @@
   "ppm": {
    "own": 136,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -5038,7 +5038,7 @@
   "ppm": {
    "own": 12,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -5183,7 +5183,7 @@
   "ppm": {
    "own": 306,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -5328,7 +5328,7 @@
   "ppm": {
    "own": 658,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -5471,7 +5471,7 @@
   "ppm": {
    "own": 50,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -5620,7 +5620,7 @@
   "ppm": {
    "own": 119,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -5765,7 +5765,7 @@
   "ppm": {
    "own": 138,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -5908,7 +5908,7 @@
   "ppm": {
    "own": 88,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -6054,7 +6054,7 @@
   "ppm": {
    "own": 125,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -6488,7 +6488,7 @@
   "ppm": {
    "own": 153,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -6634,7 +6634,7 @@
   "ppm": {
    "own": 266,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -6779,7 +6779,7 @@
   "ppm": {
    "own": 680,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -6924,7 +6924,7 @@
   "ppm": {
    "own": 20,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -7070,7 +7070,7 @@
   "ppm": {
    "own": 11,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -7362,7 +7362,7 @@
   "ppm": {
    "own": 136,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -7508,7 +7508,7 @@
   "ppm": {
    "own": 96,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -7657,7 +7657,7 @@
   "ppm": {
    "own": 155,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -7802,7 +7802,7 @@
   "ppm": {
    "own": 199,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -7951,7 +7951,7 @@
   "ppm": {
    "own": 94,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8094,7 +8094,7 @@
   "ppm": {
    "own": 43,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8242,7 +8242,7 @@
   "ppm": {
    "own": 132,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8392,7 +8392,7 @@
   "ppm": {
    "own": 169,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8541,7 +8541,7 @@
   "ppm": {
    "own": 180,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8684,7 +8684,7 @@
   "ppm": {
    "own": 92,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8827,7 +8827,7 @@
   "ppm": {
    "own": 99,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -8970,7 +8970,7 @@
   "ppm": {
    "own": 266,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -9115,7 +9115,7 @@
   "ppm": {
    "own": 106,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -9260,7 +9260,7 @@
   "ppm": {
    "own": 31,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -9550,7 +9550,7 @@
   "ppm": {
    "own": 106,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -9693,7 +9693,7 @@
   "ppm": {
    "own": 32,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -9841,7 +9841,7 @@
   "ppm": {
    "own": 106,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -9985,7 +9985,7 @@
   "ppm": {
    "own": 148,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -10128,7 +10128,7 @@
   "ppm": {
    "own": 156,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -10273,7 +10273,7 @@
   "ppm": {
    "own": 231,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -10419,7 +10419,7 @@
   "ppm": {
    "own": 91,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -10565,7 +10565,7 @@
   "ppm": {
    "own": 39,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -10855,7 +10855,7 @@
   "ppm": {
    "own": 147,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -11141,7 +11141,7 @@
   "ppm": {
    "own": 120,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -11286,7 +11286,7 @@
   "ppm": {
    "own": 159,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -11572,7 +11572,7 @@
   "ppm": {
    "own": 154,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -11715,7 +11715,7 @@
   "ppm": {
    "own": 56,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -11860,7 +11860,7 @@
   "ppm": {
    "own": 240,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -12003,7 +12003,7 @@
   "ppm": {
    "own": 143,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -12153,7 +12153,7 @@
   "ppm": {
    "own": 38,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -12296,7 +12296,7 @@
   "ppm": {
    "own": 116,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -12439,7 +12439,7 @@
   "ppm": {
    "own": 88,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -12582,7 +12582,7 @@
   "ppm": {
    "own": 83,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -12725,7 +12725,7 @@
   "ppm": {
    "own": 125,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -12872,7 +12872,7 @@
   "ppm": {
    "own": 75,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -13017,7 +13017,7 @@
   "ppm": {
    "own": 111,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -13163,7 +13163,7 @@
   "ppm": {
    "own": 140,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -13309,7 +13309,7 @@
   "ppm": {
    "own": 316,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -13454,7 +13454,7 @@
   "ppm": {
    "own": 31,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -13600,7 +13600,7 @@
   "ppm": {
    "own": 97,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -13745,7 +13745,7 @@
   "ppm": {
    "own": 12,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -13893,7 +13893,7 @@
   "ppm": {
    "own": 102,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -14038,7 +14038,7 @@
   "ppm": {
    "own": 12,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -14186,7 +14186,7 @@
   "ppm": {
    "own": 282,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -14334,7 +14334,7 @@
   "ppm": {
    "own": 48,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -14482,7 +14482,7 @@
   "ppm": {
    "own": 104,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -14627,7 +14627,7 @@
   "ppm": {
    "own": 156,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -14774,7 +14774,7 @@
   "ppm": {
    "own": 255,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -14917,7 +14917,7 @@
   "ppm": {
    "own": 110,
    "median": 118,
-   "n": 66
+   "n": 68
   },
   "hazard": {
    "tsunami": {
@@ -15067,7 +15067,7 @@
   "ppm": {
    "own": 16,
    "median": 89,
-   "n": 22
+   "n": 24
   },
   "hazard": {
    "tsunami": {
@@ -15094,6 +15094,590 @@
    "shelter": {
     "name": "たかひら展望公園",
     "m": 940
+   },
+   "doubt": false
+  }
+ },
+ "S50": {
+  "why": "A big house in a cold, remote fishing village with no beach on foot.",
+  "trade": "A well-kept 2004 house with a real sea view and a huge plot, on the coldest water on the map.",
+  "notfor": "you want to swim or dive from the house, or mild winters.",
+  "traffic": "Almost none.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 720 m2 by registry (listing)"
+   ],
+   "rebuild": [
+    "A",
+    "Public road on the north, width not stated"
+   ],
+   "reg": [
+    "A",
+    "Vacant-house bank: ask whether a non-resident buyer is accepted"
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "C",
+    "Built 2004, current rules (listing)"
+   ],
+   "util": [
+    "P",
+    "Mains water, sewer, propane; internet not stated"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    0.9,
+    1.4
+   ],
+   "fix": [
+    0.8,
+    1.5
+   ],
+   "total": [
+    16.7,
+    17.9
+   ],
+   "year": [
+    395,
+    1290
+   ],
+   "rows": [
+    [
+     "Property tax",
+     90,
+     210
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service, if it has one",
+     0,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "high",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    15.0
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 83,
+   "median": 118,
+   "n": 68
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": "0.5 to 3 m",
+    "near": "10 to 20 m"
+   },
+   "surge": {
+    "pin": null,
+    "near": null,
+    "covered": false
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [
+     "debris flow"
+    ],
+    "near": [
+     "debris flow",
+     "steep slope"
+    ]
+   },
+   "elev": 12.0,
+   "shelter": {
+    "name": "中沢浜貝塚歴史防災公園",
+    "m": 120
+   },
+   "doubt": false
+  }
+ },
+ "W11": {
+  "why": "A 1973 house of 218 m² that needs money, near a busy road, with no view.",
+  "trade": "A swimming beach 4 minutes away, an airport 28 minutes away and every shop close, but an old house to rebuild inside.",
+  "notfor": "you want a sea view, surf or clear diving water.",
+  "traffic": "Busy coastal national road nearby; city traffic toward Kagoshima at rush hours.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 286 m2 by registry (listing)"
+   ],
+   "rebuild": [
+    "C",
+    "Fronts a 4.0 m public road for 22 m (listing)"
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "A",
+    "Built 1973, before the 1981 rules; extension of 1976"
+   ],
+   "util": [
+    "P",
+    "Mains water, septic tank, propane; internet not stated"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    0.6,
+    0.9
+   ],
+   "fix": [
+    3.2,
+    6.0
+   ],
+   "total": [
+    9.8,
+    12.9
+   ],
+   "year": [
+    370,
+    1105
+   ],
+   "rows": [
+    [
+     "Property tax",
+     35,
+     85
+    ],
+    [
+     "Fire and storm insurance",
+     30,
+     90
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service",
+     40,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "high",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    6.0
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 27,
+   "median": 89,
+   "n": 24
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": "3 to 5 m"
+   },
+   "surge": {
+    "pin": null,
+    "near": null,
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [
+     "debris flow"
+    ],
+    "near": [
+     "debris flow",
+     "steep slope"
+    ]
+   },
+   "elev": 6.9,
+   "shelter": {
+    "name": "小浜小学校（体育館）",
+    "m": 200
+   },
+   "doubt": false
+  }
+ },
+ "W12": {
+  "why": "Already reduced; on a national road, and the shore nearby is not a known beach.",
+  "trade": "A nearly new single-storey house 5 minutes from Amami's best dive town, at a high price, with the beach itself unconfirmed.",
+  "notfor": "you need a confirmed sand beach on foot, or the price to stay under $150k.",
+  "traffic": "Route 58 passes the door; light by city standards.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 389 m2 in two lots (listing)"
+   ],
+   "rebuild": [
+    "C",
+    "Fronts Route 58, 8 m wide, for 18 m (listing)"
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "C",
+    "Built 2019, current rules (listing)"
+   ],
+   "util": [
+    "A",
+    "Septic tank and propane; water supply not listed"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    1.5,
+    2.1
+   ],
+   "fix": [
+    0.2,
+    0.8
+   ],
+   "total": [
+    27.5,
+    28.7
+   ],
+   "year": [
+    500,
+    1440
+   ],
+   "rows": [
+    [
+     "Property tax",
+     155,
+     360
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service",
+     40,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "high",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    25.8
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 263,
+   "median": 89,
+   "n": 24
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": "under 0.3 m",
+    "near": "3 to 5 m"
+   },
+   "surge": {
+    "pin": null,
+    "near": null,
+    "covered": false
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [],
+    "near": [
+     "debris flow",
+     "steep slope"
+    ]
+   },
+   "elev": 4.2,
+   "shelter": null,
+   "doubt": false
+  }
+ },
+ "S51": {
+  "why": "Small 1975 building on a 53 m² plot with no parking; the price is for the 2025 renovation.",
+  "trade": "A finished designer house 30 minutes from Kobe with a roof-terrace sea view, but no view from the rooms and no beach on foot.",
+  "notfor": "you want the sea from the living room or the beach at the door.",
+  "traffic": "Bridge traffic to Kobe backs up on holiday weekends.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 53 m2 by registry (listing)"
+   ],
+   "rebuild": [
+    "C",
+    "Fronts an 8 m public road (listing)"
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "A",
+    "Built 1975, before the 1981 rules"
+   ],
+   "util": [
+    "C",
+    "Mains water and sewer (listing)"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    1.4,
+    2.0
+   ],
+   "fix": [
+    0.2,
+    0.8
+   ],
+   "total": [
+    26.4,
+    27.6
+   ],
+   "year": [
+    445,
+    1365
+   ],
+   "rows": [
+    [
+     "Property tax",
+     150,
+     345
+    ],
+    [
+     "Fire and storm insurance",
+     30,
+     90
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service, if it has one",
+     0,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "high",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    24.8
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 327,
+   "median": 118,
+   "n": 68
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": null
+   },
+   "surge": {
+    "pin": null,
+    "near": "3 to 5 m",
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [],
+    "near": [
+     "steep slope"
+    ]
+   },
+   "elev": 13.6,
+   "shelter": {
+    "name": "淡路市立岩屋中学校",
+    "m": 350
    },
    "doubt": false
   }
