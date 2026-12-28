@@ -2931,5 +2931,38 @@
    "name": "大矢野農村婦人の家",
    "m": 2350
   }
+ },
+ "K14": {
+  "at": [
+   31.420205,
+   130.179561
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 19.7,
+  "shelter": {
+   "name": "片浦児童公園",
+   "m": 80
+  }
  }
 }

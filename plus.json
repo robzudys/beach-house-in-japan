@@ -1407,8 +1407,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -1554,8 +1554,8 @@
   "market": "",
   "ppm": {
    "own": 80,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -1695,8 +1695,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -1842,8 +1842,8 @@
   "market": "",
   "ppm": {
    "own": 87,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -1985,8 +1985,8 @@
   "market": "",
   "ppm": {
    "own": 103,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -2130,8 +2130,8 @@
   "market": "",
   "ppm": {
    "own": 134,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -2273,8 +2273,8 @@
   "market": "",
   "ppm": {
    "own": 145,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -2418,8 +2418,8 @@
   "market": "",
   "ppm": {
    "own": 79,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -2564,8 +2564,8 @@
   "market": "",
   "ppm": {
    "own": 81,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -2707,8 +2707,8 @@
   "market": "",
   "ppm": {
    "own": 41,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -2852,8 +2852,8 @@
   "market": "",
   "ppm": {
    "own": 151,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -3001,8 +3001,8 @@
   "market": "",
   "ppm": {
    "own": 65,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -3141,8 +3141,8 @@
   "market": "",
   "ppm": {
    "own": 90,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -3288,8 +3288,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -4305,8 +4305,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -4450,8 +4450,8 @@
   "market": "",
   "ppm": {
    "own": 192,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -5327,8 +5327,8 @@
   "market": "",
   "ppm": {
    "own": 658,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -12438,8 +12438,8 @@
   "market": "",
   "ppm": {
    "own": 88,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -13599,8 +13599,8 @@
   "market": "",
   "ppm": {
    "own": 97,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -14185,8 +14185,8 @@
   "market": "",
   "ppm": {
    "own": 282,
-   "median": 94,
-   "n": 20
+   "median": 90,
+   "n": 21
   },
   "hazard": {
    "tsunami": {
@@ -14215,6 +14215,154 @@
    "shelter": {
     "name": "大矢野農村婦人の家",
     "m": 2350
+   },
+   "doubt": false
+  }
+ },
+ "K14": {
+  "why": "A 1980 house in a very remote fishing village, reached by steps.",
+  "trade": "A finished interior, a real bay view and dive shops two minutes away for very little money, but the nearest town is half an hour off.",
+  "notfor": "you need shops, a hospital or a beach within easy reach.",
+  "traffic": "No traffic. Kagoshima city is 1 h 20 on winding roads.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold (listing)"
+   ],
+   "rebuild": [
+    "A",
+    "Road frontage not stated and access is by steps: ask whether rebuilding is allowed"
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "A",
+    "Built December 1980, before the 1981 code: ask what the 2025 renovation covered"
+   ],
+   "util": [
+    "A",
+    "Propane gas; water and sewage not stated: ask the agent"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    0.5,
+    0.8
+   ],
+   "fix": [
+    0.6,
+    1.3
+   ],
+   "total": [
+    5.1,
+    6.1
+   ],
+   "year": [
+    330,
+    1135
+   ],
+   "rows": [
+    [
+     "Property tax",
+     25,
+     55
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service, if it has one",
+     0,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "moderate: ask how far the sea is",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    4.0
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 48,
+   "median": 90,
+   "n": 21
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": "3 to 5 m"
+   },
+   "surge": {
+    "pin": null,
+    "near": null,
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [
+     "steep slope"
+    ],
+    "near": [
+     "steep slope",
+     "landslip"
+    ]
+   },
+   "elev": 19.7,
+   "shelter": {
+    "name": "片浦児童公園",
+    "m": 80
    },
    "doubt": false
   }
