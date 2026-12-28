@@ -3054,5 +3054,71 @@
    "name": "大志崎農村集落センター",
    "m": 1220
   }
+ },
+ "S49": {
+  "at": [
+   33.415171,
+   132.193736
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow",
+    "landslip"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 18.5,
+  "shelter": {
+   "name": "瀬戸アグリトピア",
+   "m": 800
+  }
+ },
+ "K15": {
+  "at": [
+   32.817783,
+   131.962865
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "under 0.5 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 2.6,
+  "shelter": {
+   "name": "たかひら展望公園",
+   "m": 940
+  }
  }
 }

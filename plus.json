@@ -1407,8 +1407,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -1554,8 +1554,8 @@
   "market": "",
   "ppm": {
    "own": 80,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -1695,8 +1695,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -1842,8 +1842,8 @@
   "market": "",
   "ppm": {
    "own": 87,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -1985,8 +1985,8 @@
   "market": "",
   "ppm": {
    "own": 103,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -2130,8 +2130,8 @@
   "market": "",
   "ppm": {
    "own": 134,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -2273,8 +2273,8 @@
   "market": "",
   "ppm": {
    "own": 145,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -2418,8 +2418,8 @@
   "market": "",
   "ppm": {
    "own": 79,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -2564,8 +2564,8 @@
   "market": "",
   "ppm": {
    "own": 81,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -2707,8 +2707,8 @@
   "market": "",
   "ppm": {
    "own": 41,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -2852,8 +2852,8 @@
   "market": "",
   "ppm": {
    "own": 151,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -3001,8 +3001,8 @@
   "market": "",
   "ppm": {
    "own": 65,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -3141,8 +3141,8 @@
   "market": "",
   "ppm": {
    "own": 90,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -3288,8 +3288,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -3428,8 +3428,8 @@
   "market": "",
   "ppm": {
    "own": 143,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -3571,8 +3571,8 @@
   "market": "",
   "ppm": {
    "own": 144,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -3717,8 +3717,8 @@
   "market": "",
   "ppm": {
    "own": 227,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -3863,8 +3863,8 @@
   "market": "",
   "ppm": {
    "own": 21,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -4010,8 +4010,8 @@
   "market": "The listing is dated 11 August 2026.",
   "ppm": {
    "own": 256,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -4160,8 +4160,8 @@
   "market": "",
   "ppm": {
    "own": 24,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -4305,8 +4305,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -4450,8 +4450,8 @@
   "market": "",
   "ppm": {
    "own": 192,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -4597,8 +4597,8 @@
   "market": "",
   "ppm": {
    "own": 20,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -4745,8 +4745,8 @@
   "market": "",
   "ppm": {
    "own": 54,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -4894,8 +4894,8 @@
   "market": "",
   "ppm": {
    "own": 136,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -5037,8 +5037,8 @@
   "market": "",
   "ppm": {
    "own": 12,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -5182,8 +5182,8 @@
   "market": "",
   "ppm": {
    "own": 306,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -5327,8 +5327,8 @@
   "market": "",
   "ppm": {
    "own": 658,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -5470,8 +5470,8 @@
   "market": "",
   "ppm": {
    "own": 50,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -5619,8 +5619,8 @@
   "market": "",
   "ppm": {
    "own": 119,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -5764,8 +5764,8 @@
   "market": "",
   "ppm": {
    "own": 138,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -5907,8 +5907,8 @@
   "market": "",
   "ppm": {
    "own": 88,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -6053,8 +6053,8 @@
   "market": "",
   "ppm": {
    "own": 125,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -6487,8 +6487,8 @@
   "market": "",
   "ppm": {
    "own": 153,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -6633,8 +6633,8 @@
   "market": "",
   "ppm": {
    "own": 266,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -6778,8 +6778,8 @@
   "market": "",
   "ppm": {
    "own": 680,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -6923,8 +6923,8 @@
   "market": "",
   "ppm": {
    "own": 20,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -7069,8 +7069,8 @@
   "market": "",
   "ppm": {
    "own": 11,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -7361,8 +7361,8 @@
   "market": "",
   "ppm": {
    "own": 136,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -7507,8 +7507,8 @@
   "market": "",
   "ppm": {
    "own": 96,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -7656,8 +7656,8 @@
   "market": "",
   "ppm": {
    "own": 155,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -7801,8 +7801,8 @@
   "market": "",
   "ppm": {
    "own": 199,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -7950,8 +7950,8 @@
   "market": "",
   "ppm": {
    "own": 94,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8093,8 +8093,8 @@
   "market": "",
   "ppm": {
    "own": 43,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8241,8 +8241,8 @@
   "market": "",
   "ppm": {
    "own": 132,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8391,8 +8391,8 @@
   "market": "",
   "ppm": {
    "own": 169,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8540,8 +8540,8 @@
   "market": "",
   "ppm": {
    "own": 180,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8683,8 +8683,8 @@
   "market": "",
   "ppm": {
    "own": 92,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8826,8 +8826,8 @@
   "market": "",
   "ppm": {
    "own": 99,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -8969,8 +8969,8 @@
   "market": "",
   "ppm": {
    "own": 266,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -9114,8 +9114,8 @@
   "market": "",
   "ppm": {
    "own": 106,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -9259,8 +9259,8 @@
   "market": "",
   "ppm": {
    "own": 31,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -9549,8 +9549,8 @@
   "market": "",
   "ppm": {
    "own": 106,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -9692,8 +9692,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -9840,8 +9840,8 @@
   "market": "",
   "ppm": {
    "own": 106,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -9984,8 +9984,8 @@
   "market": "On sale since 2023.",
   "ppm": {
    "own": 148,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -10127,8 +10127,8 @@
   "market": "",
   "ppm": {
    "own": 156,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -10272,8 +10272,8 @@
   "market": "",
   "ppm": {
    "own": 231,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -10418,8 +10418,8 @@
   "market": "",
   "ppm": {
    "own": 91,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -10564,8 +10564,8 @@
   "market": "",
   "ppm": {
    "own": 39,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -10854,8 +10854,8 @@
   "market": "",
   "ppm": {
    "own": 147,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -11140,8 +11140,8 @@
   "market": "",
   "ppm": {
    "own": 120,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -11285,8 +11285,8 @@
   "market": "",
   "ppm": {
    "own": 159,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -11571,8 +11571,8 @@
   "market": "",
   "ppm": {
    "own": 154,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -11714,8 +11714,8 @@
   "market": "",
   "ppm": {
    "own": 56,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -11859,8 +11859,8 @@
   "market": "On sale since March 2024.",
   "ppm": {
    "own": 240,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -12002,8 +12002,8 @@
   "market": "On sale since July 2025.",
   "ppm": {
    "own": 143,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -12152,8 +12152,8 @@
   "market": "",
   "ppm": {
    "own": 38,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -12295,8 +12295,8 @@
   "market": "",
   "ppm": {
    "own": 116,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -12438,8 +12438,8 @@
   "market": "",
   "ppm": {
    "own": 88,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -12581,8 +12581,8 @@
   "market": "",
   "ppm": {
    "own": 83,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -12724,8 +12724,8 @@
   "market": "",
   "ppm": {
    "own": 125,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -12871,8 +12871,8 @@
   "market": "",
   "ppm": {
    "own": 75,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -13016,8 +13016,8 @@
   "market": "",
   "ppm": {
    "own": 111,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -13162,8 +13162,8 @@
   "market": "",
   "ppm": {
    "own": 140,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -13308,8 +13308,8 @@
   "market": "",
   "ppm": {
    "own": 316,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -13453,8 +13453,8 @@
   "market": "",
   "ppm": {
    "own": 31,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -13599,8 +13599,8 @@
   "market": "",
   "ppm": {
    "own": 97,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -13744,8 +13744,8 @@
   "market": "",
   "ppm": {
    "own": 12,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -13892,8 +13892,8 @@
   "market": "",
   "ppm": {
    "own": 102,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -14037,8 +14037,8 @@
   "market": "",
   "ppm": {
    "own": 12,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -14185,8 +14185,8 @@
   "market": "",
   "ppm": {
    "own": 282,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -14333,8 +14333,8 @@
   "market": "",
   "ppm": {
    "own": 48,
-   "median": 90,
-   "n": 21
+   "median": 89,
+   "n": 22
   },
   "hazard": {
    "tsunami": {
@@ -14481,8 +14481,8 @@
   "market": "",
   "ppm": {
    "own": 104,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -14626,8 +14626,8 @@
   "market": "",
   "ppm": {
    "own": 156,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -14773,8 +14773,8 @@
   "market": "",
   "ppm": {
    "own": 255,
-   "median": 119,
-   "n": 65
+   "median": 118,
+   "n": 66
   },
   "hazard": {
    "tsunami": {
@@ -14798,6 +14798,302 @@
    "shelter": {
     "name": "大志崎農村集落センター",
     "m": 1220
+   },
+   "doubt": false
+  }
+ },
+ "S49": {
+  "why": "Remote peninsula village, a 1 m footpath as the only access, no parking, and a nuclear plant 14 km away.",
+  "trade": "A cheap, clean 2001 house with a real open sea view and a sand beach below, far from everything.",
+  "notfor": "you want shops, a hospital or an airport within half an hour, or a car at the door.",
+  "traffic": "Almost none; one road along the peninsula.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 116.74 m2 by registry (listing)"
+   ],
+   "rebuild": [
+    "A",
+    "Lane only 1.0 m wide, outside city planning: confirm with the town"
+   ],
+   "reg": [
+    "A",
+    "Farmland included: needs agricultural committee permission"
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "C",
+    "Built 2001, current rules (listing)"
+   ],
+   "util": [
+    "P",
+    "Mains water, propane, cable internet; sewage not stated"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    0.6,
+    0.9
+   ],
+   "fix": [
+    0.8,
+    1.5
+   ],
+   "total": [
+    8.2,
+    9.2
+   ],
+   "year": [
+    345,
+    1175
+   ],
+   "rows": [
+    [
+     "Property tax",
+     40,
+     95
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service, if it has one",
+     0,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "high",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    6.8
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 110,
+   "median": 118,
+   "n": 66
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": "5 to 10 m"
+   },
+   "surge": {
+    "pin": null,
+    "near": null,
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [
+     "debris flow",
+     "landslip"
+    ],
+    "near": [
+     "debris flow",
+     "steep slope",
+     "landslip"
+    ]
+   },
+   "elev": 18.5,
+   "shelter": {
+    "name": "瀬戸アグリトピア",
+    "m": 800
+   },
+   "doubt": false
+  }
+ },
+ "K15": {
+  "why": "Hamlet house with no parking and no view, vacant and dated, sold through the vacant-house bank.",
+  "trade": "Very little money for a base on a warm coral coast, but the beach and dive boats are a drive away and the house needs work.",
+  "notfor": "you want the sea on foot, or a house ready to use.",
+  "traffic": "Almost none; free expressway to Saiki.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    "Registered as miscellaneous land; field and woodland included"
+   ],
+   "rebuild": [
+    "A",
+    "Road frontage not stated"
+   ],
+   "reg": [
+    "A",
+    "Vacant-house bank: ask whether a non-resident buyer is accepted"
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "C",
+    "Built 1987, after the 1981 rules (listing)"
+   ],
+   "util": [
+    "P",
+    "Mains water and septic tank; internet not stated"
+   ],
+   "net": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    0.5,
+    0.8
+   ],
+   "fix": [
+    2.4,
+    4.5
+   ],
+   "total": [
+    4.4,
+    6.8
+   ],
+   "year": [
+    365,
+    1120
+   ],
+   "rows": [
+    [
+     "Property tax",
+     20,
+     40
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service",
+     40,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "moderate: ask how far the sea is",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-28",
+    1.5
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 16,
+   "median": 89,
+   "n": 22
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": "3 to 5 m",
+    "near": "5 to 10 m"
+   },
+   "surge": {
+    "pin": "under 0.5 m",
+    "near": "0.5 to 3 m",
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [],
+    "near": [
+     "debris flow",
+     "steep slope"
+    ]
+   },
+   "elev": 2.6,
+   "shelter": {
+    "name": "たかひら展望公園",
+    "m": 940
    },
    "doubt": false
   }
