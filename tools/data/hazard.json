@@ -2711,5 +2711,129 @@
    "name": "白銅跡地",
    "m": 190
   }
+ },
+ "S46": {
+  "at": [
+   35.149995,
+   139.143568
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 1 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 34.0,
+  "shelter": {
+   "name": "ひなづる幼稚園園庭",
+   "m": 230
+  }
+ },
+ "W7": {
+  "at": [
+   35.5163,
+   133.9515
+  ],
+  "tsunami": {
+   "pin": "0.5 to 1 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 5.2,
+  "shelter": {
+   "name": "とまりグランドゴルフのふる里公園多目的広場",
+   "m": 520
+  }
+ },
+ "W8": {
+  "at": [
+   28.111731,
+   129.220339
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 3.2,
+  "shelter": null
+ },
+ "M5": {
+  "at": [
+   34.656894,
+   138.96576
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 26.4,
+  "shelter": {
+   "name": "旭洞院",
+   "m": 40
+  }
  }
 }

@@ -4327,6 +4327,186 @@
     "Risk": "The sea view is unproven and there are no inside photos: do not count on either until seen. 1976 timber frame, built before the 1981 earthquake code: budget for a structural survey and strengthening. If the map point is right the house stands about 5 m above sea level a few hundred metres from the shore, and the official tsunami map shows 5 to 10 m of water there in the worst case, with storm-surge and landslide zones close by (see the hazard block on this card). That is a serious exposure: check it for the real address. Septic tank. The exact address is not published, so the pin, the beach distance and the hazard reading are provisional.",
     "Agent": "(有)アースホーム (Earth Home), Atami Shimotaga, 0557-87-1100, open 9:30 to 18:30. Brokerage. Source: SUUMO, 28 Dec 2026."
    }
+  },
+  {
+   "id": "S46",
+   "title": "Manazuru (真鶴), Kanagawa: 1975 house with an atelier annex on a big plot above the port; sea view from upstairs claimed, a strip of sea shown",
+   "region": "Mainland",
+   "category": "seaview_partial",
+   "area": "Sea view (partial): Manazuru peninsula, Kanagawa (Sagami Bay)",
+   "area_notes": "",
+   "lat": 35.149995,
+   "lng": 139.143568,
+   "price_yen_m": 26.0,
+   "price_usd_k": 160,
+   "allin_yen_m": 31.1,
+   "allin_usd_k": 192,
+   "links": [
+    {
+     "label": "Izu Taiyo Home 110276369",
+     "url": "https://www.izutaiyo.co.jp/bkndetail/2047651634/room110276369/"
+    }
+   ],
+   "photo": "https://cdn.img-asp.jp/bkn/110276369_1_0_0_3.jpg",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥26.0M ($160k) / ≈¥31.1M ($192k)** with ≈¥2.1M buying costs and a ≈¥3.0M allowance for works on a 1975 house (my figures, not a quote). This is close to the $200k limit: a bigger repair bill would take it over.",
+    "Building": "Main house: wood, 2 storeys, November 1975, 2 rooms plus living-dining-kitchen and a storeroom, 82.29 m². Annex: light-steel single storey, 1975, 36.43 m², with an atelier, bath, toilet and storeroom. Land 559.31 m², freehold, which includes a half share of a 17.24 m² shared strip. Vacant. One car space. Mains water, its own septic tank, propane gas. Zoned residential (60% / 200%). Rules that apply: landscape law, embankment regulation law, the prefecture's cliff ordinance and the Manazuru town building ordinance. Listing updated 28 Dec 2026, valid to 11 Jan 2027.",
+    "Sea view": "PARTIAL: the agent writes that the upper floor has an open view over Manazuru port to the Miura peninsula. The listing has 13 photos; two of them, taken from the garden, show a strip of sea between trees and neighbouring houses. There is no photo taken from the upstairs windows, so the \"open view\" is not shown: ask for one.",
+    "Beach": "No sand beach on foot. Yamashitahama, a small pebble shore, is about 480 m away in a straight line (Google 4.2 from 10 reviews). Kotogahama, the rocky snorkelling and diving shore of the Manazuru peninsula, is about 750 m in a straight line and 1.3 km by road, roughly 15 min on foot (4.1 from 196). Iwa beach, the town's only sand swimming beach, is about 3 km by road. The pin is the agent's and may be approximate.",
+    "Living there": "Manazuru is a small fishing and quarry town on a wooded peninsula between Odawara and Atami, known for its strict \"beauty ordinance\" that keeps building low and plain. The house is in the upper part of the peninsula road: Manazuru station (JR Tokaido line) is 1.7 km, 8 min by car (listing). Tokyo is about 1 h 30 to 1 h 40 by ordinary train, or faster by Shinkansen from Odawara or Atami (my estimate, not timed today). A supermarket, the town clinic and the school are 3 min by car. Lanes on the peninsula are narrow and steep. Route 135 along the coast jams on summer weekends and holidays. Confirm fibre internet for working online; it is normally available in Manazuru.",
+    "School": "Manazuru Elementary, about 1.5 km by road, 3 min. No Google rating shown. Catchment not confirmed with the town. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Hospital": "Manazuru town national-insurance clinic, about 2.0 km, 3 min; Google 3.4 from 8 reviews. Atami Tokoro Memorial Hospital, about 12.7 km, 19 min; 2.8 from 94. Odawara Municipal Hospital, the main emergency hospital for the area, about 15.2 km, 26 min; 2.7 from 265. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Odawara Hyakkaten Manazuru supermarket, about 1.8 km, 3 min; Google 3.6 from 165 reviews. 7-Eleven, about 1.9 km; 3.6 from 30. F Mart Yoshi, a small grocer, about 600 m in a straight line; 3.7 from 7. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "None at Manazuru. Yoshihama in Yugawara, about 5 km west, is the local surf beach (general knowledge of this coast; not checked today).",
+    "Dive": "Good and close: Kotogahama on the peninsula is a well-known shore-diving and snorkelling site, and Iwa has a second dive centre. Yugawara's Fukuura, Atami and Hatsushima are 15 to 40 min away. Site details not checked one by one.",
+    "Water": "15.9°C in Feb (coldest month) to 27.2°C in Aug. 24°C or more: Jul–Sep. 20°C or more: Jun–Nov. Source: Japan Meteorological Agency coastal sea-surface temperatures for Sagami Bay, monthly averages 2016–2025. Suit: wetsuit Jun–Oct, drysuit Dec–Apr.",
+    "Visibility": "8–15 m in summer, 15–25 m in late autumn and winter on the east Izu coast; PADI notes winter is best for visibility at Futo. General figure for this coast from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "Oct–Dec: clear and still about 20°C. Jul–Sep is warmest. Jan–Mar is clearest but 16°C (drysuit).",
+    "Dive shops": "Nearest on Google Maps (28 Dec 2026; straight-line distance, rating and number of reviews): Manazuru Kotogahama Diving Center (0.7 km, 4.0/45); Scuba Pro Manazuru (0.8 km, 4.3/3); Iwa Diving Center (1.2 km, 4.4/30).",
+    "Rental": "A house with a separate atelier annex near a dive site could suit weekend lets, but Manazuru's building rules are strict and nothing was checked with the town. No figures checked; rental is a low priority for this search.",
+    "Risk": "The price leaves almost no room under the $200k limit. 1975 timber frame, built before the 1981 earthquake code: budget for a structural survey. The cliff ordinance and embankment law apply, which usually means retaining walls or slopes on or near the plot: ask who owns and maintains them, because repairs are costly. Part of the land is a shared strip. The agent states the plot is outside the landslide and tsunami warning zones; confirm on the town hazard map. The sea view from upstairs is not shown in photos.",
+    "Agent": "伊豆太陽ホーム 熱海店 (Izu Taiyo Home, Atami branch), 0120-86-0679, management no. 27349. Brokerage; handover by agreement. Source: the agent's own site, 28 Dec 2026."
+   }
+  },
+  {
+   "id": "W7",
+   "title": "Yurihama Ishiwaki (石脇), Tottori: big 1964 house that the agent puts 55 m from Ishiwaki surf and swimming beach; location to confirm",
+   "region": "Mainland",
+   "category": "beachwalk",
+   "area": "Beach on foot: Yurihama, Tottori (Sea of Japan)",
+   "area_notes": "",
+   "lat": 35.5163,
+   "lng": 133.9515,
+   "price_yen_m": 4.5,
+   "price_usd_k": 28,
+   "allin_yen_m": 9.1,
+   "allin_usd_k": 56,
+   "links": [
+    {
+     "label": "athome 6992640277",
+     "url": "https://www.athome.co.jp/kodate/6992640277/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/OKsCW4Jmd9nDDYeIj0_YWg==?width=600&height=450",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥4.5M ($28k) / ≈¥9.1M ($56k)** with ≈¥0.6M buying costs and a ≈¥4.0M allowance for works on an empty 1964 house (my figures, not a quote).",
+    "Building": "Wood, 2 storeys, August 1964, 7 rooms plus kitchen, 144.88 m². The listing gives the land as 77.99 m² (registered), which looks too small for a house of this size with the garden and carport seen in the photos: ask which plots are included. Freehold. Carport. Vacant. Outside the city-planning area. 15 photos: the house looks dated but tidy, with tatami rooms and an older kitchen and bath. Listed on athome 5 Dec 2026.",
+    "Sea view": "None shown. The 15 listing photos show the house, rooms and yard only, and the agent does not claim a view. Treat as no sea view.",
+    "Beach": "The agent lists Ishiwaki swimming beach at 55 m. It is a sand beach on the Sea of Japan with summer lifeguards and a surf shop beside it (Google: Ishiwaki Beach 3.7 from 30 reviews). Important: athome's map point for this listing sits at Tomari station, 1.6 km from the beach, and the listing also says \"63 min walk to Tomari station\", so the published details do not agree with each other. I placed the pin at Ishiwaki beach because the agent's own distance list (beach 55 m, school 1.2 km, gym 1.0 km) fits that spot. The exact house is not confirmed: ask the agent for the address before anything else.",
+    "Living there": "Ishiwaki is a small village on the central Tottori coast between Tottori city (about 35 km) and Kurayoshi (about 15 km), on Route 9 and the JR San'in line. Summers are warm with a calm sea; winters are grey and windy with regular snow from December to February, which is what most people who move to this coast find hardest. Togo and Hawai hot-spring towns are a short drive. Tottori airport has flights to Tokyo. A car is essential: the nearest supermarket is 5 min away and the convenience store 3 min. Confirm fibre internet for working online.",
+    "School": "Tomari Elementary, about 1.7 km by road, 3 min (the agent gives 1,167 m). No Google rating shown. Catchment not confirmed with the town. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Hospital": "Yoshida Clinic in Tomari, about 1.7 km, 2 min; Google 3.7 from 3 reviews. Shinsei Hospital, about 12.9 km, 10 min; 3.5 from 4. Fujii Masao Memorial Hospital in Kurayoshi, about 14.0 km, 14 min; 4.0 from 7. The prefectural hospital in Kurayoshi is the main emergency hospital for this area; its distance was not measured today. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Sunmart supermarket in Aoya, about 4.9 km, 5 min; Google 3.6 from 105 reviews. 7-Eleven, about 3.5 km, 3 min; 3.4 from 27. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "Ishiwaki is a local surf beach: Crowd Surf, a surf shop, is about 150 m from the beach (Google 4.6 from 11 reviews). On the Sea of Japan the waves come with autumn, winter and spring wind swell, in cold water; summer is mostly flat. Spot quality not checked with local surfers.",
+    "Dive": "Little nearby. Tottori's known diving is on the Uradome coast near Iwami, roughly 50 km east (general knowledge, not checked today). Site names not checked.",
+    "Water": "Not measured for this coast today. For comparison, the Japan Meteorological Agency series I hold for the central Niigata coast gives 10.8°C in March to 28.0°C in August (2016–2025 averages); the Tottori coast is normally a little warmer in winter. Expect comfortable swimming from July to September only.",
+    "Visibility": "Not confirmed for this coast. Sea of Japan beaches are usually clear in calm summer weather and stirred up from autumn to spring.",
+    "Best dive months": "Jul–Sep without a drysuit. The winter Sea of Japan is too rough to dive.",
+    "Dive shops": "None found close by. The nearest results on Google Maps (28 Dec 2026) were Crowd Surf (surf shop, 0.2 km, 4.6/11) and two shops 9 to 22 km away that I could not confirm as dive operators (Splanade 3.0/4; Develop SURF&SEA 3.7/7).",
+    "Rental": "A big cheap house next to a surf and swimming beach could take summer families and surfers, but the season is short on this coast. No figures checked; rental is a low priority for this search.",
+    "Risk": "The location is not confirmed (see Beach) and the land area looks wrong: settle both before spending time on it. 1964 timber frame, built long before the 1981 earthquake code: budget for a survey. If it is 55 m from the beach it is on low ground on an open coast: check the tsunami and storm-surge map, and expect salt, sand and winter gales to wear the building. Snow load and winter heating costs. Old houses on this coast resell slowly.",
+    "Agent": "(株)すまいる不動産 (Smile Fudosan), Tottori, 0857-30-7788. Exclusive brokerage. Source: athome, 28 Dec 2026."
+   }
+  },
+  {
+   "id": "W8",
+   "title": "Kakeroma island, Nishiamuro (西阿室), Amami: 1981 single-storey village house 2 minutes from a sunset beach",
+   "region": "Kyushu",
+   "category": "beachwalk",
+   "area": "Beach on foot: Kakeroma island, Amami, Kagoshima",
+   "area_notes": "",
+   "lat": 28.111731,
+   "lng": 129.220339,
+   "price_yen_m": 9.8,
+   "price_usd_k": 60,
+   "allin_yen_m": 13.0,
+   "allin_usd_k": 80,
+   "links": [
+    {
+     "label": "Ieichiba P202601131",
+     "url": "https://www.ieichiba.com/project/P202601131"
+    }
+   ],
+   "photo": "https://a.ieichiba.com/storage/cache/properties/P202601131/65121_ctkv7juiqigczldx.jpg",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥9.8M ($60k) / ≈¥13.0M ($80k)** with ≈¥0.7M buying costs and a ≈¥2.5M allowance for works on a lived-in 1981 house (my figures, not a quote). Island building work costs more than on the mainland.",
+    "Building": "Wood, single storey, zinc-coated steel roof, built October 1981 and extended February 1992, 5 rooms plus living-dining-kitchen, 100.97 m² on 273.54 m² of land with a gravel garden. Old-style tatami rooms and a veranda corridor. The owner lives in the house today; furniture and appliances can be discussed. No parking on the plot: the owner uses a nearby empty lot, and whether a buyer may do the same is not confirmed. Sold as land with an old house, as it stands. The seller reports no known leaks or termites, but no survey has been done. Posted on Ieichiba in the last few days; 8 photos.",
+    "Sea view": "None shown. The 8 photos show a village house behind a wall with wooded hills around it, and the seller does not claim a view. Treat as no sea view.",
+    "Beach": "The seller writes that the sea is about 2 minutes on foot. Nishiamuro beach, a quiet west-facing sand and coral beach known for sunsets, is about 90 m from the map point (Google 4.5 from 15 reviews). The map point comes from the Ieichiba page and is approximate, so take the seller's 2 minutes as the working figure.",
+    "Living there": "Kakeroma is a hilly island of about a thousand people across the strait from Koniya, at the south end of Amami Oshima. You reach it by the town ferry from Koniya to Seso (about 25 min, a few sailings a day) or by small sea taxis; Koniya is about 1 h 15 by road from Naze and about 2 h from Amami airport, which has direct flights to Tokyo and Osaka (general knowledge, not timed today). Nishiamuro is a village on the outer, west side, 11 min by car from Seso port. There is one tiny shop in the village; real shopping means the ferry to Koniya. Typhoons from July to October stop the ferry and can cut power. Habu snakes live on the island. Mobile and fibre coverage must be confirmed for this village if you work online. This is real remote-island life: beautiful and very quiet, and every errand takes planning.",
+    "School": "Nishiamuro Elementary, about 170 m in a straight line. No Google rating shown, and whether this very small school is open today is not confirmed. Google Maps, 28 Dec 2026.",
+    "Hospital": "Kakeroma Tokushukai Clinic at Seso, about 4.8 km, 11 min; no Google rating. Setouchi Tokushukai Hospital in Koniya, the nearest hospital, is across the strait by ferry; Google 3.6 from 16 reviews. Serious cases go on to Naze. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Shigeoka mini shop in the village, about 40 m in a straight line; Google 4.8 from 13 reviews. Icchamun Ichiba market at Seso port, about 4.8 km, 11 min; 4.3 from 116. A-Coop supermarket in Koniya, across the strait by ferry; 3.9 from 271. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "No regular surf on Kakeroma. Amami's surf breaks are on the Pacific side of the main island, more than 2 hours away including the ferry.",
+    "Dive": "Very good. The Oshima Strait between Kakeroma and Amami is sheltered, with coral, sandy macro sites and clear water, and is dived all year by the shops in Koniya; humpback whales pass from January to March. Nishiamuro beach itself is snorkelling water. Site names not checked one by one.",
+    "Water": "Not measured for Kakeroma today. The nearest Japan Meteorological Agency series I hold, for the south-west Amami islands (Okinoerabu, about 130 km south-west), gives 21.5°C in February to 29.5°C in August, 2016–2025 averages; Kakeroma is likely about a degree cooler in winter. Suit: 3 mm in summer, 5 mm in winter.",
+    "Visibility": "20 to 30 m is commonly quoted for the Oshima Strait by local operators; not checked for a single site.",
+    "Best dive months": "Apr–Nov for warm water. Jan–Mar for whales. Typhoons Jul–Oct.",
+    "Dive shops": "Nearest on Google Maps (28 Dec 2026; straight-line distance, rating and number of reviews): Little Life nature tours on Kakeroma (3.4 km, 4.8/5). In Koniya, about 9 to 10 km away across the strait: Dandelion Amami (4.9/55), SeaGoblin's (5.0/7), ONE LOOP (5.0/3), Kyura Marin (3.9/8).",
+    "Rental": "Kakeroma has a small, steady flow of visitors who want exactly this kind of quiet village stay, but numbers are low and a licence was not checked. No figures checked; rental is a low priority for this search.",
+    "Risk": "Remote island: builders, materials and emergency care all depend on the ferry. Built October 1981, right at the change of earthquake code; which code applies is not confirmed. No survey, and termites are common in Amami timber houses: inspect before paying. The village is at sea level on an open bay: check the tsunami and storm-surge map. No parking of its own. Sold by the owner through Ieichiba, as it stands, with no warranty. The owner must move out first.",
+    "Seller": "The owner, through Ieichiba (家いちば), a direct-sale board: you message the seller on the site, and Ieichiba handles the contract paperwork for its own fee. Source: Ieichiba P202601131, 28 Dec 2026."
+   }
+  },
+  {
+   "id": "M5",
+   "title": "Shimoda Suzaki (須崎), Izu: ¥1.4M former inn with a sea view, 250 m from a dive centre, reached only by steps",
+   "region": "Mainland",
+   "category": "surfdive",
+   "area": null,
+   "area_notes": "",
+   "lat": 34.656894,
+   "lng": 138.96576,
+   "price_yen_m": 1.4,
+   "price_usd_k": 9,
+   "allin_yen_m": 7.1,
+   "allin_usd_k": 44,
+   "links": [
+    {
+     "label": "athome 6993170860",
+     "url": "https://www.athome.co.jp/kodate/6993170860/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/PIUBb18PVEbSH5oChkbA4w==?width=600&height=450",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥1.4M ($9k) / ≈¥7.1M ($44k)** with ≈¥0.7M buying costs (the agent's fee is a flat ¥330,000, plus registering the building) and a ≈¥5.0M allowance for clearing and repairing a 1970 house that can only be reached by steps (my figures, not a quote).",
+    "Building": "Wood, 2 storeys, January 1970, a former family-run inn (minshuku), 6 rooms plus dining-kitchen, 116.92 m² on 109.09 m² of freehold land. Vacant. The rooms still hold furniture and belongings, which the buyer must clear. The building is not registered. The only access is by steps, so no car reaches the door and there is no parking. Listed on athome 17 Dec 2026; 11 photos.",
+    "Sea view": "Partial. One listing photo shows the open sea beyond trees and roofs from the house, and the agent writes \"a former inn with a view of the sea\". Which rooms have the view is not shown: ask for photos from the upstairs windows.",
+    "Beach": "No beach on foot. Suzaki fishing port is a few minutes' walk (listing). Kujuppama, a small sheltered white-sand cove that is good for snorkelling, is about 1.8 km in a straight line and 3.4 km by road, 7 min by car (Google 4.3 from 628 reviews). Tatado and Shirahama surf beaches are 15 to 20 min by car.",
+    "Living there": "Suzaki is a fishing village at the tip of a small peninsula, 5 km from Izukyu-Shimoda station; a bus stop (Suzaki Kaigan) is about 130 m from the map point. Everything is carried up the steps by hand: shopping, luggage, building materials. A car is still needed for daily life, and a place to park it must be rented nearby; whether one is available was not checked. Shimoda's supermarkets are 8 min by car. Tokyo is about 2 h 40 by Odoriko train from Shimoda, or 3 to 3.5 h by car. Routes 135 and 136 jam in summer and Golden Week; the village itself is quiet all year. Mild winters with strong west wind. Confirm fibre internet for working online.",
+    "School": "Hamazaki Elementary, about 1.6 km by road, 3 min. No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Hospital": "Shimoda Onsen Clinic, about 4.2 km, 8 min; Google 3.2 from 5 reviews. Shimoda Medical Center, general hospital with emergency cover, about 5.5 km, 8 min; 2.7 from 81 (rating read 22 Dec 2026). Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "MaxValu Express Shimoda Ginza, about 5.1 km, 8 min; Google 3.7 from 305 reviews. 7-Eleven Shimoda Kakisaki, about 3.9 km, 6 min; 3.3 from 43. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "Tatado, Iritahama and Shirahama, Izu's main surf beaches, are 15 to 20 min by car. Best Aug–Oct; crowded in summer.",
+    "Dive": "Excellent and at the door: Suzaki Diving Center is about 250 m from the map point, with shore dives known for macro life. **Mikomoto island** (hammerhead schools Jun–Oct, strong current, experienced divers only) is run from Shimoda. Kujuppama is easy snorkelling. Site details not checked one by one.",
+    "Water": "15.9°C in Feb (coldest month) to 27.2°C in Aug. 24°C or more: Jul–Sep. 20°C or more: Jun–Nov. Source: Japan Meteorological Agency coastal sea-surface temperatures for Sagami Bay, monthly averages 2016–2025. Suit: wetsuit Jun–Oct, drysuit Dec–Apr.",
+    "Visibility": "8–15 m in summer, 15–25 m in late autumn and winter on the east Izu coast. General figure for this coast from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "Oct–Dec: clear and still about 20°C. Jul–Sep is warmest. Jan–Mar is clearest but 16°C (drysuit).",
+    "Dive shops": "Nearest on Google Maps (28 Dec 2026; straight-line distance, rating and number of reviews): Suzaki Diving Center (0.2 km, 4.2/26). D.S. Kaiyusha in Shimoda and the Mikomoto boat operators (Mikomoto Hammers, Shimoda Mikomoto Divers) are in town, about 4 km away; not re-measured from this pin.",
+    "Rental": "It was an inn, but a licence does not pass with the building automatically and today's rules (fire equipment, access) are stricter. No figures checked; rental is a low priority for this search.",
+    "Risk": "This is a project, not a ready house. Steps-only access usually means the plot does not touch a legal road, so rebuilding may not be allowed: ask the agent and the city directly. The building is unregistered, which must be fixed before you can prove ownership, insure or resell easily. 1970 timber frame, long before the 1981 earthquake code, empty, with contents to remove by hand down the steps: repair quotes will be high. Check the tsunami map for the lower part of Suzaki. The map point is approximate (the listing's own pin sits at Shimoda station), so distances and the hazard reading are provisional.",
+    "Agent": "バケーションリゾート(株) (Vacation Resort), 0558-36-3646. General brokerage; fee ¥330,000. Source: athome, 28 Dec 2026."
+   }
   }
  ]
 }

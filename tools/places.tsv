@@ -386,3 +386,26 @@ S45	hospital	Minami-Atami Daiichi Hospital	35.04581	139.0811	2.8	12
 S45	hospital	IUHW Atami Hospital	35.103678	139.083559	3.2	214
 S45	shop	FamilyMart	35.04448	139.08537	3.2	42
 S45	shop	MaxValu Express Atami Taga	35.0492117	139.0714908	3.4	533
+S46	school	Manazuru Elementary School	35.15637	139.13965		
+S46	hospital	Manazuru town national-insurance clinic	35.15746	139.13711	3.4	8
+S46	hospital	Atami Tokoro Memorial Hospital	35.09139	139.06841	2.8	94
+S46	hospital	Odawara Municipal Hospital	35.26746	139.15107	2.7	265
+S46	shop	Odawara Hyakkaten Manazuru	35.15775	139.13903	3.6	165
+S46	shop	7-Eleven	35.15632	139.13768	3.6	30
+W7	school	Tomari Elementary School	35.51217	133.94568		
+W7	hospital	Yoshida Clinic	35.51387	133.94006	3.7	3
+W7	hospital	Shinsei Hospital	35.47767	133.84911	3.5	4
+W7	hospital	Fujii Masao Memorial Hospital	35.4508	133.85627	4.0	7
+W7	shop	Sunmart	35.5185	133.99506	3.6	105
+W7	shop	7-Eleven	35.50495	133.92667	3.4	27
+W8	school	Nishiamuro Elementary School	28.11185	129.22206		
+W8	hospital	Kakeroma Tokushukai Clinic	28.12594	129.24505		
+W8	hospital	Setouchi Tokushukai Hospital	28.13749	129.32238	3.6	16
+W8	shop	Shigeoka Mini Shop	28.11175	129.22076	4.8	13
+W8	shop	Icchamun Ichiba	28.12567	129.24515	4.3	116
+W8	shop	A-Coop Setouchi	28.14707	129.30866	3.9	271
+M5	school	Hamazaki Elementary School	34.66821	138.96308		
+M5	hospital	Shimoda Onsen Clinic	34.67228	138.9673	3.2	5
+M5	hospital	Shimoda Medical Center	34.674167	138.938059	2.7	81
+M5	shop	MaxValu Express Shimoda Ginza	34.67285	138.94209	3.7	305
+M5	shop	7-Eleven Shimoda Kakisaki	34.67675	138.95522	3.3	43
