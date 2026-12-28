@@ -4774,8 +4774,53 @@
     "Best dive months": "Oct–Dec: clear and still about 20°C. Jul–Sep is warmest. Jan–Mar is clearest but 16°C (drysuit).",
     "Dive shops": "Nearest on Google Maps (28 Dec 2026; straight-line distance, rating and number of reviews): WITH SEA Manazuru (0.1 km, 4.8/6). Iwa Diving Center (4.4/30) and Manazuru Kotogahama Diving Center (4.0/45) were measured from another Manazuru house earlier today and are within about 2 km.",
     "Rental": "Seven rooms two minutes from a swimming beach and a walk from the station would suit summer groups, but Manazuru's rules are strict and nothing was checked with the town. No figures checked; rental is a low priority for this search.",
-    "Risk": "The listing states the plot is inside a tsunami warning zone and a landslide warning zone: read both on the town hazard map and price the insurance. Sold with no seller warranty and without boundary markers shown: ask for a boundary survey before contract. Road frontage is not stated. 1991 timber house near the sea: check for salt and termite damage. The owner must move out first. The map pin is athome's and may be approximate.",
+    "Risk": "The listing states the plot is inside a tsunami warning zone and a landslide warning zone: the national hazard map shows 10 to 20 m of tsunami flooding at the map pin in the worst case (a Sagami Trough earthquake) and a steep-slope zone on it, with the house about 6 m above sea level. This is the most serious point about the house: know the evacuation route and price the insurance. Sold with no seller warranty and without boundary markers shown: ask for a boundary survey before contract. Road frontage is not stated. 1991 timber house near the sea: check for salt and termite damage. The owner must move out first. The map pin is athome's and may be approximate.",
     "Agent": "(株)エス・シーリビング (SC Living), 0465-62-1616. Exclusive brokerage, management no. 69350000414844. Source: athome, 28 Dec 2026."
+   }
+  },
+  {
+   "id": "M7",
+   "title": "Hokota Kamihataki (上幡木), Ibaraki: 2016 single-storey house 190 m from the Top Sante surf point, with a wave-check deck",
+   "region": "Mainland",
+   "category": "surfdive",
+   "area": null,
+   "area_notes": "",
+   "lat": 36.087327,
+   "lng": 140.607159,
+   "price_yen_m": 16.9,
+   "price_usd_k": 104,
+   "allin_yen_m": 18.8,
+   "allin_usd_k": 116,
+   "links": [
+    {
+     "label": "athome 6993087744",
+     "url": "https://www.athome.co.jp/kodate/6993087744/"
+    }
+   ],
+   "photo": "https://www.athome.co.jp/image_files/path/m3WVdQNgLnVHb_qcOeCHMw==?width=600&height=450",
+   "status": "listed (checked 28 Dec 2026)",
+   "status_code": "live",
+   "found": "2026-12-28",
+   "added": "2026-12-28",
+   "over_budget": false,
+   "fields": {
+    "Price / all-in": "**¥16.9M ($104k) / ≈¥18.8M ($116k)** with ≈¥1.4M buying costs and a ≈¥0.5M allowance for small works on a 2016 house (my figures, not a quote).",
+    "Building": "Wood, single storey, built June 2016, 2 bedrooms plus living-dining-kitchen, 66.24 m², on a flat corner plot of 439.27 m² with roads on two sides. Double glazing, induction hob, air conditioning, mains water, septic tank, propane gas, wood deck. In the garden: a two-level timber lookout deck that the agent calls an \"ocean-view store\", built to check the waves, and a netted golf practice cage. The owner lives in the house. 20 photos show a clean, modern interior; the agent notes that some photos were edited by AI to remove belongings, so the real state may differ. Listed on athome 8 Dec 2026.",
+    "Sea view": "From the lookout deck in the garden, by the agent's description (\"ocean view, you can check the state of the sea\"). No listing photo actually shows the sea, and the house itself is single-storey behind the coast road and dune, so assume no view from the rooms. Ask for a photo from the deck.",
+    "Beach": "The open sand beach of the Kashima-nada coast is 1 minute on foot by the agent's figure; the \"Top Sante\" surf point is about 190 m from the map pin (Google 4.3 from 177 reviews). This is a surf beach on the open Pacific with strong rip currents and no lifeguards at this spot: fine for surfing and walking, not a family swimming beach.",
+    "Living there": "A flat rural plot beside Top Sante Taiyo, a public hot-spring and pool complex 230 m away, with a farm shop next to it. Tokyo is roughly 2 hours by car (my estimate, not timed today). Kashimanada station on the Kashima Rinkai line is 28 minutes on foot with few trains (listing), so a car is essential. A clinic and a Seicomart are 2 min by car, the supermarket 5 min. Winters are sunny and dry with cold nights and strong wind; summers are cooler than Tokyo. Confirm fibre internet for working online.",
+    "School": "Taiyo Elementary, about 3.1 km by road, 5 min (the agent gives 2.8 km). No Google rating shown. Catchment not confirmed with the city. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Hospital": "Taiyo Clinic, about 1.1 km, 2 min; Google 2.9 from 23 reviews. Koyama Memorial Hospital in Kashima, the nearest general hospital with emergency care, about 14.8 km, 16 min; 2.5 from 299 (ratings read 26 Dec 2026). Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Shops": "Seicomart, about 1.4 km, 2 min; Google 4.4 from 123 reviews. Kasumi Taiyo supermarket, about 4.3 km, 5 min; 3.6 from 468. Sante Shunsaikan farm shop, about 760 m in a straight line; 3.8 from 324. Road distances by OSRM from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Surf": "The reason to buy it: Top Sante is one of the named surf points of the Kashima-nada coast, a consistent beach-break coast surfed all year, and it is 190 m from the house. A surf shop, SURF ZONE, is 430 m away. Water is cold in winter (about 14°C in February), so a full winter suit is needed. Crowds on good weekends were not checked.",
+    "Dive": "Not a dive coast: open sand beach with surf and low visibility, no dive sites and no shops. Ibaraki divers travel to Izu (about 3 h) or Boso (about 2 h).",
+    "Water": "14.2°C in Feb (coldest month) to 25.7°C in Aug. 24°C or more: Aug–Sep. 20°C or more: Jun–Nov. Source: Japan Meteorological Agency coastal sea-surface temperatures for south Ibaraki coast, monthly averages 2016–2025. Suit: wetsuit Jun–Oct, drysuit Dec–Apr.",
+    "Visibility": "Poor: usually under 5–8 m on this open sand coast. General figure for this coast from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "Not applicable here; for Izu or Boso trips, Sep–Dec.",
+    "Dive shops": "Nearest on Google Maps (26 Dec 2026, measured from a house 2.5 km north; straight-line distance, rating and number of reviews): JAH Diving Club, Mito (27 km, 3.8/13). That is a city school; there is no dive shop on this coast.",
+    "Rental": "A modern small house on a surf point next to a hot-spring complex would let to surfers, but no licence or figures were checked. Rental is a low priority for this search.",
+    "Risk": "About 200 m from the open Pacific on flat ground: the national hazard map shows 0.5 to 3 m of tsunami flooding at the map pin (5 to 10 m nearby), the ground is about 4 m above sea level and the nearest listed shelter is 1.2 km away. Plan the evacuation route. Photos were edited, so see the real state. Salt wind is hard on a house this close to the surf, even a 2016 one: look at the roof, metalwork and outdoor units. Ask whether the lookout deck and golf cage were built with permission and are safe. No diving on this coast. The owner must move out first. The map pin is athome's and may be approximate.",
+    "Agent": "(株)リビング＆ルーム (Living & Room), 0478-54-0111, open 9:30–18:00, closed Wednesdays. Exclusive brokerage. Source: athome, 28 Dec 2026."
    }
   }
  ]

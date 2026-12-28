@@ -3026,5 +3026,33 @@
    "name": "岩ふれあい館グラウンド",
    "m": 310
   }
+ },
+ "M7": {
+  "at": [
+   36.087327,
+   140.607159
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 4.1,
+  "shelter": {
+   "name": "大志崎農村集落センター",
+   "m": 1220
+  }
  }
 }
