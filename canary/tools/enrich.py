@@ -1,0 +1,148 @@
+"""Builds plus.json: summary, costs, checklist, price check, traffic, year-round notes and hazards for every live house.
+
+  python3 canary/tools/enrich.py     reads listings.json (never changes it) and rewrites plus.json
+
+Inputs: tools/notes.txt (one hand-written line per house) and tools/data/hazard.json (made with tools/hazard.js).
+A live house without a line in notes.txt is reported: write the line, then run this again.
+Money is in euros. All of it is an estimate.
+"""
+import json, os, re, statistics, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+LIST = os.path.join(HERE, '..', 'listings.json')
+OUT = os.path.join(HERE, '..', 'plus.json')
+HAZ = os.path.join(HERE, 'data', 'hazard.json')
+
+KEYS = ['land', 'licence', 'zone', 'struct', 'util', 'net', 'pool', 'debts', 'ref', 'buyer']
+REF = {'6': 573000}                                # official tax reference value, where it is known and above the price
+ESTATE = {'9', '16', '20'}                         # in a resort urbanisation: a community fee is likely, amount unknown
+MARKET = {'2': 'An older advert on another portal for what looks like the same house asks €575,000. The advert photos date from November 2026.', '1': 'The advert photos date from 16 December 2026: a new listing.', '12': 'The advert photos date from September 2026.', '14': 'The advert photos date from November 2026.', '19': 'The advert photos date from October 2026.',
+          '4': 'Two price cuts so far: the seller is moving.', '9': 'On Kyero since early December 2026.', '3': 'Advert last edited 11 December 2026.', '5': 'Advert last edited 23 December 2026.', '6': 'Advert last edited 21 December 2026.', '10': 'Advert last edited 21 December 2026.', '11': 'Advert last edited 15 December 2026.',
+          '13': 'The advert was last edited in November 2026 and the photos look several years old, so it has probably been for sale a long time.', '15': 'The advert photos date from August 2025, so it has probably been for sale since then.',
+          '16': 'Advertised for about six months.', '17': 'The advert photos date from August 2025, so it has probably been for sale since then.',
+          '20': 'The advert photos date from April 2026.', '8': 'The advert photos date from July 2026.'}
+HISTORY = {'4': [['earlier', 499500], ['2026-12-26', 488700], ['2026-12-28', 484500]], '13': [['2026-12-26', 549000], ['2026-12-28', 499000]]}
+# which side of the island the house is on: n = cloudy trade-wind side, s = dry lee side, e = east coast, dry = Lanzarote and Fuerteventura
+SIDE = {'1': 'n', '3': 'n', '4': 'n', '6': 'n', '10': 'n', '14': 'n', '18': 'n', '5': 's', '9': 's', '17': 's', '19': 's', '11': 'e', '13': 'e'}
+COAST = {'9', '16', '20'}                          # within about 1 km of the sea
+
+
+def r(x, step): return int(round(x / step) * step)
+
+
+def dollars(t, fx):
+    """Adds the US dollar amount in brackets after every euro amount in a sentence."""
+    def usd(m):
+        rest = t[m.end():]
+        if re.match(r' ?\(\$| to €|[\d,]\d', rest): return m.group(0)
+        v = int(m.group(0)[1:].replace(',', '')) * fx
+        return m.group(0) + (' ($%dk)' % round(v / 1000) if v >= 10000 else ' ($%s)' % format(int(round(v / 10) * 10), ','))
+    return re.sub(r'€\d[\d,]*\d|€\d', usd, t)
+
+
+def notes():
+    out = {}
+    for line in open(os.path.join(HERE, 'notes.txt'), encoding='utf-8'):
+        if line.startswith('#') or not line.strip(): continue
+        p = line.rstrip('\n').split('|')
+        ck = {}
+        for part in filter(None, re.split(r';(?=[a-z]+=)', p[6])):
+            k, v = part.split('=', 1); s, _, n = v.partition(':'); ck[k] = [s, n]
+        out[p[0]] = dict(why=p[1], trade=p[2], notfor=p[3], traffic=p[4], car=p[5], checks=ck)
+    return out
+
+
+def num(pat, d):
+    m = re.search(pat, d['fields'].get('Building', ''))
+    return int(m.group(1).replace(',', '')) if m else None
+
+
+def build_year(d): return num(r'built (\d{4})', d)
+def floor_area(d): return num(r'([\d,]+) m² built', d)
+def plot(d): return num(r'on a ([\d,]+) m² plot', d)
+
+
+def struct(d):
+    y = build_year(d)
+    if not y: return ['A', 'Build year not given']
+    if y < 1980: return ['A', f'Built {y}: ask for a structural and wiring survey']
+    if y < 2007: return ['A', f'Built {y}: ask for the energy certificate and any survey']
+    return ['C', f'Built {y}, under the 2006 building code']
+
+
+def costs(d, n):
+    p, w = d['price_eur'], d['works_eur']
+    tax = .065 * max(p, REF.get(d['id'], 0))
+    buy = [r(tax + p * .008 + 2300, 100), r(tax + p * .0135 + 5100, 100)]      # tax + lawyer + notary, registry, survey, agent for the paperwork
+    fix = [r(w * .8, 1000), r(max(w * 1.5, w + 10000), 1000)]
+    lo, hi = p + buy[0] + fix[0], p + buy[1] + fix[1]
+    lo, hi = min(lo, d['allin_eur']), max(hi, d['allin_eur'])
+    rows = [['Property tax (IBI) and rubbish tax', max(450, p * .0012), p * .0035 + 200],
+            ['Home insurance', 350, 900],
+            ['Power, water and internet', 2400, 4800],
+            ['Pool upkeep', 800, 2400],
+            ['Repairs and upkeep', p * .005, p * .012]]
+    if (plot(d) or 0) >= 2000: rows.append(['Garden and land upkeep', 600, 2400])
+    z = n['checks'].get('zone', ['A', ''])
+    if 'rustic' in z[1].lower() or (plot(d) or 0) >= 2000: rows.append(['Septic tank emptying, if it has one', 0, 300])
+    rows = [[a, r(b, 50), r(c, 50)] for a, b, c in rows]
+    return dict(buy=buy, fix=fix, total=[r(lo, 1000), r(hi, 1000)], year=[sum(x[1] for x in rows), sum(x[2] for x in rows)],
+                rows=rows, estate=d['id'] in ESTATE)
+
+
+def climate(d, elev):
+    i, isl = d['id'], d['region']
+    side = 'dry' if isl in ('Lanzarote', 'Fuerteventura') else SIDE.get(i, 'n')
+    h = f'About {elev} m above the sea. ' if elev is not None else ''
+    if side == 'dry':
+        w = h + 'Dry and sunny all year with almost no rain, but windy: the trade wind blows hard from May to September. Very little shade or greenery, and gardens need watering.'
+    elif elev is not None and elev >= 600:
+        w = h + ('Clearly cooler than the coast. In winter expect cloud, mist and damp, with nights under 10°C: you will want heating and dehumidifiers.' if side == 'n'
+                 else 'High on the dry side: sunny but clearly cooler than the coast, with cold winter nights. You will want heating.')
+    elif side == 'n':
+        w = h + 'On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.'
+    elif side == 'e':
+        w = h + 'East side: more sun than the north, more wind than the south-west, mild all year.'
+    else:
+        w = h + 'On the dry side: sunny most days of the year and warm in winter. Hot in summer, and gardens need watering.'
+    storm = 'Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.'
+    if side == 'dry': storm = 'Strong trade wind much of the summer. Calima (Saharan dust and heat) several times a year. Rain is rare but can flood roads when it comes.'
+    salt = 'high: close to the sea, so metal, paint and air conditioners wear faster' if i in COAST else \
+           'moderate: the wind carries salt and sand inland' if side == 'dry' else 'low to moderate at this distance from the sea'
+    return dict(weather=w, storm=storm, salt=salt)
+
+
+def main():
+    j = json.load(open(LIST, encoding='utf-8')); N = notes()
+    haz = json.load(open(HAZ, encoding='utf-8')) if os.path.exists(HAZ) else {}
+    live = [d for d in j['listings'] if d.get('status_code') == 'live' and not d.get('deleted')]
+    ppm = {d['id']: d['price_eur'] / floor_area(d) for d in live if floor_area(d)}
+    med = {x: statistics.median([ppm[d['id']] for d in live if d['region'] == x and d['id'] in ppm] or [0]) for x in {d['region'] for d in live}}
+    cnt = {x: sum(1 for d in live if d['region'] == x and d['id'] in ppm) for x in med}
+    missing = [d['id'] for d in live if d['id'] not in N]
+    prev = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
+    out = {}
+    for d in live:
+        i = d['id']
+        if i in missing: continue
+        n = N[i]
+        ck = {k: n['checks'].get(k) or ['A', ''] for k in KEYS}
+        if 'struct' not in n['checks']: ck['struct'] = struct(d)
+        if 'ref' not in n['checks']: ck['ref'] = ['A', 'Ask for the official reference value before any offer: tax is charged on it when it is above the price']
+        if 'buyer' not in n['checks']: ck['buyer'] = ['A', 'In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit']
+        hist = (prev.get(i) or {}).get('history') or [list(h) for h in HISTORY.get(i, [])] or [[d.get('found') or d.get('added'), d['price_eur']]]
+        if hist[-1][1] != d['price_eur']: hist.append([j['updated'], d['price_eur']])
+        h = haz.get(i)
+        D = lambda t: dollars(t, j.get('fx_usd_per_eur', 1.07))
+        ck = {k: [v[0], D(v[1])] for k, v in ck.items()}
+        out[i] = dict(why=D(n['why']), trade=D(n['trade']), notfor=D(n['notfor']), traffic=n['traffic'], car=n['car'], checks=ck,
+                      cost=costs(d, n), climate=climate(d, (h or {}).get('elev')), history=hist, market=D(MARKET.get(i, '')),
+                      ppm=dict(own=round(ppm[i]), median=round(med[d['region']]), n=cnt[d['region']]) if i in ppm and cnt[d['region']] > 1 else None,
+                      hazard={k: v for k, v in h.items() if k != 'at'} if h else None)
+    json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if missing: print('WRITE A LINE IN tools/notes.txt FOR:', ' '.join(missing))
+    nh = [d['id'] for d in live if d['id'] not in haz]
+    if nh: print(f'no hazard data yet for {len(nh)} houses (see tools/hazard.js)')
+    return bool(missing)
+
+
+if __name__ == '__main__': sys.exit(main())
