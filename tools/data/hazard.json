@@ -2835,5 +2835,68 @@
    "name": "旭洞院",
    "m": 40
   }
+ },
+ "S47": {
+  "at": [
+   38.095512,
+   138.431363
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 21.1,
+  "shelter": {
+   "name": "加茂小学校体育館",
+   "m": 230
+  }
+ },
+ "M6": {
+  "at": [
+   33.45629,
+   135.82719
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 7.1,
+  "shelter": {
+   "name": "須江崎の坂",
+   "m": 90
+  }
  }
 }
