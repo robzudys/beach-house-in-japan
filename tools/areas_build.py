@@ -125,6 +125,10 @@ def locator(a):
     return f'<svg viewBox="0 0 385 436" role="img" aria-label="Place on the map of Japan"><path class="jp" d="{OUTLINE}"/><circle class="dot" cx="{x:.1f}" cy="{y:.1f}" r="9"/></svg>'
 
 
+UNCONFIRMED = ('<h3>Not confirmed: check before you buy</h3><p>Unless this page says otherwise, we have not confirmed fibre internet at any house, what the neighbourhood association charges and expects, '
+               'or whether the beaches have lifeguards and on which dates. Ask the agent about the first two for the exact address. Ask the town office or tourist association about the beach.</p>')
+
+
 def guide(i, a):
     p = a.get('photo')
     hero = (f'<figure class="hero"><img src="{E(p["thumb"])}" alt="{E(p["alt"])}"><figcaption>{E(p["alt"])}. Photo: {E(p["author"])}, {E(p["license"])}, '
@@ -137,6 +141,7 @@ def guide(i, a):
         'weather': paras(a['weather']) + f'<div class="charts">{chart_temp(a["climate"])}{chart_rain(a["climate"])}</div>' + climate_table(a['climate']),
         'festivals': items(a['festivals'], True),
         'food': paras(a['food']) + items(a['dishes']),
+        'daily': paras(a['daily']) + UNCONFIRMED,
         'see': items(a['see']),
         'sources': '<ol class="src">' + ''.join(f'<li><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["title"])}</a> <span class="muted">({KINDS.get(s["kind"], E(s["kind"]))})</span></li>' for s in a['sources'])
                    + '</ol><p class="small muted">Written on 28 December 2026 from these pages. Nobody visited the area for this guide. Dates, fares and timetables change, so check them before you travel.</p>',
