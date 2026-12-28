@@ -2994,5 +2994,37 @@
    "name": "江井体育センター",
    "m": 70
   }
+ },
+ "W10": {
+  "at": [
+   35.161128,
+   139.138906
+  ],
+  "tsunami": {
+   "pin": "10 to 20 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "under 0.5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 6.3,
+  "shelter": {
+   "name": "岩ふれあい館グラウンド",
+   "m": 310
+  }
  }
 }
