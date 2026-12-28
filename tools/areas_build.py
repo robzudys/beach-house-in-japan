@@ -174,7 +174,7 @@ def index():
 <div class="tools"><label>Find a place<input id="q" type="search" placeholder="Town, island or prefecture"></label>
 <label>Order<select id="sort"><option value="place">By region</option><option value="winter">Warmest January first</option><option value="rain">Least rain first</option><option value="n">Most houses first</option></select></label></div>
 <p id="unplaced" class="small" hidden></p><p id="none" hidden>No guide matches that word.</p>
-<div id="flat" class="grid"></div>{out}
+<div id="list"><div id="flat" class="grid"></div>{out}</div>
 <p class="small muted">Coastline: Natural Earth. Weather: Japan Meteorological Agency normals, 1991 to 2020. Photo credits are on each guide.</p>''', 'areas')
 
 
