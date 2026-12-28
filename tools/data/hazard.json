@@ -1,0 +1,2684 @@
+{
+ "M4": {
+  "at": [
+   33.166,
+   133.211
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 2.4,
+  "shelter": {
+   "name": "小室地区避難広場①（忠霊塔）",
+   "m": 130
+  }
+ },
+ "B4": {
+  "at": [
+   27.340355,
+   128.540978
+  ],
+  "tsunami": {
+   "pin": "under 0.5 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.3,
+  "shelter": {
+   "name": "屋子母公民館",
+   "m": 1280
+  }
+ },
+ "B8": {
+  "at": [
+   34.196613,
+   132.554586
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow",
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 3.4,
+  "shelter": {
+   "name": "警固屋中学校（体育館，教室）",
+   "m": 1210
+  }
+ },
+ "S20": {
+  "at": [
+   33.8908,
+   135.086
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 13.6,
+  "shelter": {
+   "name": "三尾高台８",
+   "m": 90
+  }
+ },
+ "1": {
+  "at": [
+   26.67996,
+   127.99722
+  ],
+  "tsunami": {
+   "pin": "0.5 to 1 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.9,
+  "shelter": {
+   "name": "地域活動拠点活性化施設（上運天区）",
+   "m": 240
+  }
+ },
+ "2": {
+  "at": [
+   24.8432,
+   125.211
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 8.5,
+  "shelter": {
+   "name": "旧佐良浜小学校（グラウンド）",
+   "m": 690
+  }
+ },
+ "3": {
+  "at": [
+   26.18517,
+   127.80414
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow",
+    "landslip"
+   ],
+   "near": [
+    "debris flow",
+    "landslip"
+   ]
+  },
+  "elev": 10.3,
+  "shelter": {
+   "name": "仲伊保団地集会場",
+   "m": 720
+  }
+ },
+ "4": {
+  "at": [
+   24.4737,
+   124.25573
+  ],
+  "tsunami": {
+   "pin": "over 20 m",
+   "near": "over 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.2,
+  "shelter": {
+   "name": "金比羅",
+   "m": 1200
+  }
+ },
+ "5": {
+  "at": [
+   26.5268,
+   127.9285
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 4.3,
+  "shelter": {
+   "name": "喜瀬カントリークラブ宿舎前",
+   "m": 1140
+  }
+ },
+ "6": {
+  "at": [
+   26.652,
+   127.862
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 18.9,
+  "shelter": {
+   "name": "瀬底小学校",
+   "m": 470
+  }
+ },
+ "7": {
+  "at": [
+   26.52385,
+   128.03086
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 21.4,
+  "shelter": {
+   "name": "辺野古紫雲道場",
+   "m": 50
+  }
+ },
+ "8": {
+  "at": [
+   24.878,
+   125.29
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 1.1,
+  "shelter": {
+   "name": "パーントゥの里会館",
+   "m": 580
+  }
+ },
+ "9": {
+  "at": [
+   26.712,
+   127.8068
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 20.2,
+  "shelter": null
+ },
+ "K1": {
+  "at": [
+   31.803,
+   131.438
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 34.3,
+  "shelter": {
+   "name": "ゴールデンレイク",
+   "m": 1160
+  }
+ },
+ "K2": {
+  "at": [
+   31.76,
+   131.4715
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "under 0.3 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 3.5,
+  "shelter": {
+   "name": "一般国道２２０号宮崎市内海地区緊急避難階段施設",
+   "m": 110
+  }
+ },
+ "K3": {
+  "at": [
+   31.7612,
+   131.4728
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 1 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 5.8,
+  "shelter": {
+   "name": "一般国道２２０号宮崎市内海地区緊急避難階段施設",
+   "m": 190
+  }
+ },
+ "K4": {
+  "at": [
+   32.352,
+   131.612
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 93.7,
+  "shelter": {
+   "name": "旧幸脇小学校グラウンド",
+   "m": 1120
+  }
+ },
+ "K5": {
+  "at": [
+   31.468,
+   131.077
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 2.6,
+  "shelter": {
+   "name": "一丁田公民館",
+   "m": 790
+  }
+ },
+ "K6": {
+  "at": [
+   31.335,
+   130.95
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 39.2,
+  "shelter": {
+   "name": "町コミュニティセンター",
+   "m": 1170
+  }
+ },
+ "K7a": {
+  "at": [
+   31.20398,
+   130.60178
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow"
+   ]
+  },
+  "elev": 64.8,
+  "shelter": {
+   "name": "成川区民センター",
+   "m": 1930
+  }
+ },
+ "K7b": {
+  "at": [
+   31.18,
+   130.556
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 17.8,
+  "shelter": {
+   "name": "川尻ふれあい交流館",
+   "m": 770
+  }
+ },
+ "K8": {
+  "at": [
+   32.6885,
+   128.8487
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 2.5,
+  "shelter": {
+   "name": "上大津住民センター",
+   "m": 270
+  }
+ },
+ "K9": {
+  "at": [
+   33.76564,
+   129.65688
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 9.4,
+  "shelter": {
+   "name": "渡良小学校",
+   "m": 1100
+  }
+ },
+ "K10": {
+  "at": [
+   33.51217,
+   130.14061
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow",
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 9.5,
+  "shelter": {
+   "name": "深江コミュニティセンター",
+   "m": 740
+  }
+ },
+ "K11": {
+  "at": [
+   33.44024,
+   129.85472
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 111.3,
+  "shelter": null
+ },
+ "K12b": {
+  "at": [
+   32.50123,
+   130.33311
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 67.6,
+  "shelter": {
+   "name": "須子桜公園広場",
+   "m": 1260
+  }
+ },
+ "K13": {
+  "at": [
+   32.76846,
+   131.86398
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 115.3,
+  "shelter": null
+ },
+ "M1": {
+  "at": [
+   35.3735,
+   140.343
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 10.0,
+  "shelter": {
+   "name": "ＧＳＳセンター",
+   "m": 1060
+  }
+ },
+ "M2": {
+  "at": [
+   34.712,
+   138.975
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 52.7,
+  "shelter": {
+   "name": "禅福寺",
+   "m": 560
+  }
+ },
+ "M3": {
+  "at": [
+   33.67665,
+   135.38219
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 51.4,
+  "shelter": {
+   "name": "堅田地区１（西越集会所敷地）",
+   "m": 240
+  }
+ },
+ "B1": {
+  "at": [
+   35.176479,
+   139.654188
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 5.7,
+  "shelter": {
+   "name": "南下浦小学校",
+   "m": 350
+  }
+ },
+ "B2": {
+  "at": [
+   33.924136,
+   132.75732
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow"
+   ]
+  },
+  "elev": 4.0,
+  "shelter": {
+   "name": "光洋台緑地Ｂ",
+   "m": 420
+  }
+ },
+ "B3": {
+  "at": [
+   32.578663,
+   129.777676
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 4.6,
+  "shelter": {
+   "name": "脇岬北児童遊園",
+   "m": 220
+  }
+ },
+ "B7": {
+  "at": [
+   34.090023,
+   132.547993
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 3.0,
+  "shelter": {
+   "name": "鹿老渡社会教育施設",
+   "m": 2110
+  }
+ },
+ "S1": {
+  "at": [
+   36.0877405,
+   140.6069896
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 5.1,
+  "shelter": {
+   "name": "大志崎農村集落センター",
+   "m": 1270
+  }
+ },
+ "B9": {
+  "at": [
+   34.270611,
+   136.868111
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 5.6,
+  "shelter": {
+   "name": "船越社会体育館",
+   "m": 530
+  }
+ },
+ "S2": {
+  "at": [
+   34.277167,
+   136.892583
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 24.6,
+  "shelter": {
+   "name": "大王小学校　体育館",
+   "m": 100
+  }
+ },
+ "X1": {
+  "at": [
+   33.55204,
+   130.12097
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": "5 to 10 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 53.6,
+  "shelter": {
+   "name": "引津コミュニティセンター",
+   "m": 2270
+  }
+ },
+ "S3": {
+  "at": [
+   35.13532,
+   140.27971
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow",
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 4.8,
+  "shelter": {
+   "name": "元清海小学校",
+   "m": 910
+  }
+ },
+ "S4": {
+  "at": [
+   34.26057,
+   136.84447
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 16.3,
+  "shelter": {
+   "name": "片田社会体育館",
+   "m": 640
+  }
+ },
+ "S5": {
+  "at": [
+   34.33017,
+   136.70989
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 13.1,
+  "shelter": {
+   "name": "ウシロバ",
+   "m": 710
+  }
+ },
+ "S6": {
+  "at": [
+   34.48975,
+   136.81411
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 30.1,
+  "shelter": {
+   "name": "鳥羽小学校グラウンド",
+   "m": 1290
+  }
+ },
+ "S7": {
+  "at": [
+   34.25313,
+   136.81887
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 10.6,
+  "shelter": {
+   "name": "旧布施田小学校　体育館",
+   "m": 920
+  }
+ },
+ "B11": {
+  "at": [
+   26.5410679,
+   128.092644
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 3.9,
+  "shelter": {
+   "name": "安部区津波避難目標地点１",
+   "m": 190
+  }
+ },
+ "B12": {
+  "at": [
+   26.5491771,
+   128.1057395
+  ],
+  "tsunami": {
+   "pin": "10 to 20 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 4.0,
+  "shelter": {
+   "name": "上城（拝所）",
+   "m": 530
+  }
+ },
+ "S8": {
+  "at": [
+   33.67816,
+   135.34813
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 29.1,
+  "shelter": {
+   "name": "湯崎地区２",
+   "m": 0
+  }
+ },
+ "S9": {
+  "at": [
+   34.71611,
+   136.90703
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "under 0.5 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 3.2,
+  "shelter": {
+   "name": "総合体育館",
+   "m": 2620
+  }
+ },
+ "S10": {
+  "at": [
+   34.7809,
+   137.08911
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 26.4,
+  "shelter": {
+   "name": "白浜小学校",
+   "m": 1220
+  }
+ },
+ "S11": {
+  "at": [
+   37.4563,
+   138.6121
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 4.1,
+  "shelter": {
+   "name": "西光寺",
+   "m": 230
+  }
+ },
+ "S12": {
+  "at": [
+   34.2505,
+   133.5815
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 12.1,
+  "shelter": {
+   "name": "（旧）箱浦小学校",
+   "m": 700
+  }
+ },
+ "S13": {
+  "at": [
+   26.1064482,
+   127.6629434
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 14.4,
+  "shelter": {
+   "name": "名城区コミュニティセンター",
+   "m": 190
+  }
+ },
+ "S14": {
+  "at": [
+   34.686805,
+   138.969228
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "under 0.5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 55.4,
+  "shelter": {
+   "name": "荒川区下田臨海学園",
+   "m": 1250
+  }
+ },
+ "S15": {
+  "at": [
+   34.755126,
+   139.013588
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 14.9,
+  "shelter": {
+   "name": "旧東小学校校舎",
+   "m": 110
+  }
+ },
+ "S17": {
+  "at": [
+   36.056,
+   140.6195
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 18.9,
+  "shelter": {
+   "name": "大同東小学校",
+   "m": 200
+  }
+ },
+ "S18": {
+  "at": [
+   36.056,
+   140.6195
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 18.9,
+  "shelter": {
+   "name": "大同東小学校",
+   "m": 200
+  }
+ },
+ "S19": {
+  "at": [
+   36.0905,
+   140.602
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 27.1,
+  "shelter": {
+   "name": "（旧）白鳥東小学校",
+   "m": 750
+  }
+ },
+ "S21": {
+  "at": [
+   33.6925,
+   135.3495
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 3.8,
+  "shelter": {
+   "name": "瀬戸地区８（江津良初期避難場所）",
+   "m": 100
+  }
+ },
+ "S22": {
+  "at": [
+   34.806827,
+   139.064293
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 1 m"
+  },
+  "slide": {
+   "pin": [
+    "steep slope",
+    "landslip"
+   ],
+   "near": [
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 30.7,
+  "shelter": {
+   "name": "片瀬地区防災センター",
+   "m": 390
+  }
+ },
+ "S23": {
+  "at": [
+   34.363,
+   134.7465
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 15.5,
+  "shelter": {
+   "name": "五色台運動公園アスパ五色体育館",
+   "m": 1440
+  }
+ },
+ "S24": {
+  "at": [
+   34.32833,
+   136.70481
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 24.7,
+  "shelter": {
+   "name": "ウシロバ",
+   "m": 1180
+  }
+ },
+ "S25": {
+  "at": [
+   34.32833,
+   136.70739
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 42.4,
+  "shelter": {
+   "name": "ウシロバ",
+   "m": 940
+  }
+ },
+ "B13": {
+  "at": [
+   33.998,
+   135.1271
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 0.9,
+  "shelter": {
+   "name": "高台（県道上待機所付近①）",
+   "m": 80
+  }
+ },
+ "S26": {
+  "at": [
+   35.2057419,
+   140.3918493
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 11.5,
+  "shelter": null
+ },
+ "S27": {
+  "at": [
+   35.1212105,
+   140.1391694
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 10.7,
+  "shelter": {
+   "name": "浜荻西青年館",
+   "m": 270
+  }
+ },
+ "S28": {
+  "at": [
+   26.4195,
+   127.8242
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 35.6,
+  "shelter": {
+   "name": "あけぼの公園",
+   "m": 280
+  }
+ },
+ "S29": {
+  "at": [
+   34.464603,
+   134.93927
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": "under 0.5 m",
+   "near": "5 to 10 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 6.9,
+  "shelter": {
+   "name": "さの小テラス",
+   "m": 160
+  }
+ },
+ "S30": {
+  "at": [
+   34.75338,
+   139.00732
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 22.4,
+  "shelter": {
+   "name": "旧東小学校校舎",
+   "m": 530
+  }
+ },
+ "S31": {
+  "at": [
+   33.9522417,
+   132.2843704
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 49.6,
+  "shelter": null
+ },
+ "S32": {
+  "at": [
+   34.871506,
+   136.624425
+  ],
+  "tsunami": {
+   "pin": "0.5 to 1 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.5,
+  "shelter": {
+   "name": "清水清三郎商店株式会社　事務棟",
+   "m": 380
+  }
+ },
+ "S33": {
+  "at": [
+   35.009895,
+   139.086381
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 1 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 59.9,
+  "shelter": {
+   "name": "宇佐美中学校（体育館）",
+   "m": 840
+  }
+ },
+ "S34": {
+  "at": [
+   35.042814,
+   139.0817543
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 13.2,
+  "shelter": {
+   "name": "白銅跡地",
+   "m": 60
+  }
+ },
+ "S35": {
+  "at": [
+   35.0423671,
+   139.0698279
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 63.4,
+  "shelter": {
+   "name": "多賀小学校　（グラウンド）",
+   "m": 700
+  }
+ },
+ "S36": {
+  "at": [
+   35.077273,
+   140.100971
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 5.8,
+  "shelter": {
+   "name": "鴨川青少年自然の家",
+   "m": 1150
+  }
+ },
+ "S37": {
+  "at": [
+   26.6022,
+   128.1376
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 26.9,
+  "shelter": {
+   "name": "有津津波避難目標地点１",
+   "m": 1880
+  }
+ },
+ "S38": {
+  "at": [
+   35.009898,
+   139.088369
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "under 0.3 m"
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 30.6,
+  "shelter": {
+   "name": "宇佐美中学校（体育館）",
+   "m": 1000
+  }
+ },
+ "S39": {
+  "at": [
+   26.131342,
+   127.772795
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.4,
+  "shelter": {
+   "name": "中山公民館",
+   "m": 910
+  }
+ },
+ "S40": {
+  "at": [
+   34.947438,
+   139.130757
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 134.0,
+  "shelter": {
+   "name": "旧川奈小学校（体育館）",
+   "m": 700
+  }
+ },
+ "S41": {
+  "at": [
+   34.362754,
+   134.74812
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": "under 0.3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 46.5,
+  "shelter": {
+   "name": "五色台運動公園アスパ五色体育館",
+   "m": 1320
+  }
+ },
+ "10": {
+  "at": [
+   26.5206,
+   127.927
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 46.5,
+  "shelter": {
+   "name": "名嘉真公民館",
+   "m": 880
+  }
+ },
+ "11": {
+  "at": [
+   35.352381,
+   140.38616
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": "under 0.3 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.6,
+  "shelter": {
+   "name": "クレメンティアＡ＆Ｎ",
+   "m": 290
+  }
+ },
+ "12": {
+  "at": [
+   34.962308,
+   139.760529
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 10.9,
+  "shelter": {
+   "name": "吾妻神社",
+   "m": 240
+  }
+ },
+ "S42": {
+  "at": [
+   38.29254,
+   141.51107
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 26.1,
+  "shelter": {
+   "name": "旧牡鹿保健センター前",
+   "m": 590
+  }
+ },
+ "S43": {
+  "at": [
+   34.38939,
+   134.76649
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "landslip"
+   ]
+  },
+  "elev": 30.4,
+  "shelter": {
+   "name": "鳥飼小学校",
+   "m": 1750
+  }
+ },
+ "W1": {
+  "at": [
+   34.65846,
+   134.95084
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.5,
+  "shelter": {
+   "name": "藤江小学校",
+   "m": 260
+  }
+ },
+ "W2": {
+  "at": [
+   35.02602,
+   139.84227
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 5.9,
+  "shelter": {
+   "name": "船形学園",
+   "m": 570
+  }
+ },
+ "W3": {
+  "at": [
+   33.82768,
+   130.47923
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.5,
+  "shelter": {
+   "name": "あんずの里農林漁業体験実習館",
+   "m": 1170
+  }
+ },
+ "W4": {
+  "at": [
+   36.10876,
+   140.59775
+  ],
+  "tsunami": {
+   "pin": "0.5 to 1 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 5.7,
+  "shelter": {
+   "name": "（旧）白鳥東小学校",
+   "m": 1480
+  }
+ },
+ "W5": {
+  "at": [
+   34.3861,
+   133.70877
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow"
+   ]
+  },
+  "elev": 3.6,
+  "shelter": {
+   "name": "広島小中学校",
+   "m": 2390
+  }
+ },
+ "W6": {
+  "at": [
+   34.58703,
+   135.02194
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 7.1,
+  "shelter": {
+   "name": "旧淡路市立岩屋公民館",
+   "m": 310
+  }
+ },
+ "S44": {
+  "at": [
+   34.33369,
+   135.19791
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 40.4,
+  "shelter": {
+   "name": "下荘小学校",
+   "m": 710
+  }
+ }
+}
