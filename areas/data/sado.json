@@ -1,0 +1,394 @@
+{
+ "slug": "sado",
+ "name": "Sado island",
+ "ja": "佐渡島",
+ "prefecture": "Niigata",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S47"
+ ],
+ "climate": {
+  "station": "Ryotsu",
+  "km": 3,
+  "high": [
+   5.8,
+   6.2,
+   9.5,
+   14.7,
+   19.7,
+   23.4,
+   27.4,
+   29.6,
+   26.2,
+   20.6,
+   14.6,
+   8.8
+  ],
+  "low": [
+   0.2,
+   0.0,
+   2.2,
+   6.9,
+   12.2,
+   17.0,
+   21.5,
+   23.0,
+   19.2,
+   13.1,
+   7.3,
+   2.5
+  ],
+  "rain": [
+   164.0,
+   119.0,
+   109.0,
+   105.0,
+   107.0,
+   139.0,
+   233.0,
+   143.0,
+   137.0,
+   139.0,
+   155.0,
+   210.0
+  ],
+  "sun": [
+   53.0,
+   79.0,
+   141.0,
+   191.0,
+   217.0,
+   185.0,
+   178.0,
+   220.0,
+   160.0,
+   151.0,
+   99.0,
+   57.0
+  ]
+ },
+ "tagline": "A large island of rice, drums, masked theatre and clear summer sea, cut off now and then by winter storms.",
+ "intro": [
+  "Sado (佐渡島) is a big island in the Sea of Japan, off the city of Niigata. It has about 280 km of coast and is larger than Singapore, but only about 47,000 people live there. Two mountain ranges run side by side, with a flat plain of rice fields between them. The highest peak is 1,172 m.",
+  "For centuries people were sent here as a punishment: an emperor, a famous monk and a great master of theatre. Then gold was found in 1601 and the island became rich. That mix of court culture and mining money explains why a remote place has so many stages, temples and festivals.",
+  "Ryotsu (両津), on the east coast, is the main ferry port. It has a city hospital and shops, so it is one of the easier places to live."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 47,000 on the whole island (March 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Niigata, on the mainland; Sado airport has no regular flights"
+  ],
+  [
+   "Nearest station",
+   "None on the island; Niigata station is a bus ride from the port"
+  ],
+  [
+   "Nearest city",
+   "Niigata, by ferry"
+  ],
+  [
+   "Car",
+   "Essential outside Ryotsu, and strongly advised everywhere"
+  ],
+  [
+   "Main work",
+   "Rice and fruit, fishing, oysters, tourism, public services"
+  ]
+ ],
+ "good": [
+  "Summer is warm and sunny, and cooler than on the mainland plain.",
+  "Divers come from the big cities for its fish and sea slugs.",
+  "Sado gets the least snow of the four regions of Niigata.",
+  "Local people keep a rich culture alive, and not only for tourists.",
+  "The city has an active support centre for newcomers, trial houses and renovation grants."
+ ],
+ "hard": [
+  "The sea can close the door. Strong wind and high waves stop the boats in winter, sometimes with an hour's notice.",
+  "Winter is long and grey: 53 hours of sun in January and 57 in December.",
+  "Most goods cost more because they come by boat. Petrol is 10 to 20 yen a litre dearer.",
+  "The population has more than halved since 1960, and there are many empty houses, so a house may be slow to sell.",
+  "The main hospital is on the central plain, far from the outer villages.",
+  "Good surf is not something to count on here."
+ ],
+ "weather": [
+  "The figures are from Ryotsu. July to September is the best time. August averages 30°C by day and 23°C at night with 220 hours of sun. May is also lovely: 20°C, dry and the second sunniest month. July is the wettest month, with 233 mm.",
+  "Autumn stays mild, with 21°C in October. Then the north-west wind arrives. January days reach only 6°C and nights are close to zero. The warm Tsushima current keeps the island about one degree warmer than Niigata city in winter. Snow falls but rarely lies deep on the coast. The mountains and the northern shore get more.",
+  "The city's own guide says that some people from places without snow leave because of the cold, dark winter. It advises you to visit in winter before you move."
+ ],
+ "nature": [
+  "The north-west coast has cliffs and rocks for about 50 km, with the mountains falling straight into the sea. The south is softer, with low hills, persimmon orchards and lava rock around Ogi (小木). Warm and cold currents meet here, so plants from both north and south grow on one island.",
+  "The toki (トキ), a pink-white crested ibis, is the symbol of the island. The last wild bird born in Japan died here in 2003. Birds bred from Chinese stock were later released, and now you can see them in the rice fields. Do not walk up to them. Some farmers use less chemical spray to help them. There are no bears on Sado."
+ ],
+ "sea": [
+  "Sawata beach (佐和田), calm and shallow, is about 25 minutes by car from Ryotsu. It opened on 9 July in 2026, with lifeguards until 29 August. Futatsugame (二ツ亀), at the northern tip, has both sand and rock. The sea on the opposite mainland coast is about 28°C in August and 11°C in March; the island itself was not measured.",
+  "Diving is the main attraction. At Kitakoura (北小浦), about 40 minutes north of Ryotsu, boats visit large kobudai (コブダイ), a wrasse with a big lump on its head. In early July the water there was 15 to 18°C and most divers wore dry suits. Ogi has lava rock and colourful sea slugs. For surfing expect little. Waves on this coast come with the cold winds from winter to early spring, summer is mostly flat, and no reliable break near Ryotsu was confirmed. Sobama (素浜), about 4 km of sand in the south-west, is the longest beach."
+ ],
+ "culture": [
+  "Zeami, who shaped the masked theatre called Noh (能), was sent to Sado in 1434. Later, governors of the gold mine brought actors, and farmers took it up. The island once had over 200 Noh stages and still has more than 30, the most per person in Japan. Local people perform by firelight at shrines from April to October.",
+  "The gold mine at Aikawa (相川) became a UNESCO World Heritage site in 2024. The story is not simple. Homeless men were forced to work underground in the old days, and Koreans were brought to work there in the Second World War, about 1,500 by one count. South Korea protested about how this is told.",
+  "The professional drum group Kodo (鼓童) is based here and plays all over the world."
+ ],
+ "customs": [
+  "Onidaiko (鬼太鼓), the demon drum dance, belongs to the villages. About 120 of 260 hamlets have their own style. On festival day the dancers go from house to house to bring luck, and the family gives a gift of money. If they come to your door, open it, watch and give an envelope.",
+  "Villages depend on shared work such as cutting grass. The city advises newcomers to ask for an introduction to the kucho (区長), the head of the district, to visit him or her and to ask about the residents' association and its fees. People are kind but shy, it says, so greet them first. Fees in the Ryotsu hamlets are not confirmed."
+ ],
+ "festivals": [
+  {
+   "when": "12 to 14 April",
+   "name": "Sanno Festival (山王祭), central plain",
+   "what": "Seven portable shrines meet, with demon drums and young archers on horseback."
+  },
+  {
+   "when": "May to October, selected evenings",
+   "name": "Ryotsu Takigi Noh (両津薪能)",
+   "what": "Firelit Noh at a shrine above Lake Kamo. It starts on 5 May in 2027."
+  },
+  {
+   "when": "Second Sunday of June",
+   "name": "Sado Kanzo Matsuri (佐渡カンゾウ祭り), Onogame",
+   "what": "Drums and dances beside a field of wild yellow lilies above the sea."
+  },
+  {
+   "when": "Late August",
+   "name": "Earth Celebration (アース・セレブレーション), Ogi",
+   "what": "Kodo's music festival, held since 1988; 21 to 23 August in 2026."
+  },
+  {
+   "when": "11 and 12 September",
+   "name": "Kuchi Hachiman Shrine festival, Ryotsu area",
+   "what": "Three villages join for demon drums, a flower-hat dance and horseback archery."
+  },
+  {
+   "when": "December",
+   "name": "Kanburi Tairyo Matsuri (寒ぶり大漁まつり), Washizaki",
+   "what": "A port festival for the winter yellowtail catch. Check the date each year."
+  }
+ ],
+ "food": [
+  "Sado eats well from its own land and sea, and there are few fast-food places. Winter yellowtail is caught in big nets in Ryotsu Bay, and oysters grow in Lake Kamo just behind the town. The island has its own rice, butter and five sake breweries. The cooking is closer to western Japan than to the rest of Niigata."
+ ],
+ "dishes": [
+  {
+   "name": "Kanburi (寒ブリ)",
+   "what": "Fat winter yellowtail, eaten raw from December."
+  },
+  {
+   "name": "Buri-katsu don (ブリカツ丼)",
+   "what": "Fried yellowtail cutlet on a bowl of Sado rice."
+  },
+  {
+   "name": "Igoneri (いごねり)",
+   "what": "Firm seaweed jelly cut into strips, eaten cold with ginger and soy sauce."
+  },
+  {
+   "name": "Kaki (牡蠣)",
+   "what": "Oysters farmed in Lake Kamo and harvested in winter."
+  },
+  {
+   "name": "Sazae (サザエ)",
+   "what": "Turban shell, a sea snail that is best in summer."
+  },
+  {
+   "name": "Ago-dashi soba (アゴ出汁のそば)",
+   "what": "Local buckwheat noodles in a light broth of flying fish."
+  },
+  {
+   "name": "Okesa-gaki (おけさ柿)",
+   "what": "Sweet autumn persimmons from the south, fresh or dried."
+  }
+ ],
+ "transport": [
+  "From Tokyo the bullet train to Niigata takes about two hours, and a bus takes you to the port. The car ferry to Ryotsu takes 2 hours 30 minutes and the fast jetfoil 1 hour 7 minutes. In late 2026 the lowest one-way fares were 3,630 and 8,310 yen. A car of 4 to 5 m cost 20,470 yen, driver included. Islanders pay much less, so ask whether a part-time owner can get that fare.",
+  "Both boats run all year, usually five times a day, but the car ferry is cut to three from early January to early March. The smaller jetfoil stops more easily in rough sea. The second route, from Naoetsu to Ogi, closes for winter: it stopped on 24 November 2026 and starts again on 25 March 2027. Never plan a flight home on the same day as the boat.",
+  "There are no trains. Buses link the towns, but they are slow and rare. Aikawa is about 50 minutes from Ryotsu by car, and Ogi about an hour."
+ ],
+ "daily": [
+  "The island has two hospitals and 22 clinics. Sado General Hospital, on the central plain, is the main one and has a helicopter pad. There are eight convenience stores, and national chain shops in the central area. Online orders arrive, sometimes the next day.",
+  "Many homes use kerosene for heating. The city warns that cheap old houses can cost a lot to repair. It suggests renting first; trial homes cost about 22,000 to 55,000 yen a month, with internet.",
+  "Working online for a mainland company is becoming more common here. Fibre at a given address is not confirmed, so ask before you buy."
+ ],
+ "residents": [
+  "In the city's guide, a family that came from Tokyo in 2023 and lives in the far north says that the children play outside much more and that village events are demanding but worth it. They worry about the distance to the hospital. A farmer who came from Kobe in 2014 says it took ten years to reach the life she wanted.",
+  "The adviser at the newcomers' centre, who moved from western Japan in 2014, says that Sado suits people who try things and can ask for help. People from Tokyo and at least one American live around Ogi, and a visiting writer in 2026 was invited to a dinner party on his first day. No long account by a foreign resident of Ryotsu was found."
+ ],
+ "see": [
+  {
+   "name": "Sado Gold Mine (佐渡金山), Aikawa",
+   "what": "Old tunnels at about 10°C and a mountain split in two by miners. Open all year."
+  },
+  {
+   "name": "Shukunegi (宿根木)",
+   "what": "A tight village of wooden houses built in the days of the trading ships."
+  },
+  {
+   "name": "Futatsugame and Onogame (二ツ亀・大野亀)",
+   "what": "Huge rocks at the northern tip, about an hour from Ryotsu."
+  },
+  {
+   "name": "Senkaku Bay (尖閣湾)",
+   "what": "Cliffs and clear water, with boat trips."
+  },
+  {
+   "name": "Tub boats (たらい舟), Ogi",
+   "what": "Round wooden boats first made for collecting shellfish among the rocks."
+  },
+  {
+   "name": "Toki Forest Park (トキの森公園)",
+   "what": "The visitor park for the crested ibis."
+  }
+ ],
+ "photo": {
+  "file": "File:両津湾から出港した佐渡汽船.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%E4%B8%A1%E6%B4%A5%E6%B9%BE%E3%81%8B%E3%82%89%E5%87%BA%E6%B8%AF%E3%81%97%E3%81%9F%E4%BD%90%E6%B8%A1%E6%B1%BD%E8%88%B9.jpg/1280px-%E4%B8%A1%E6%B4%A5%E6%B9%BE%E3%81%8B%E3%82%89%E5%87%BA%E6%B8%AF%E3%81%97%E3%81%9F%E4%BD%90%E6%B8%A1%E6%B1%BD%E8%88%B9.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%A1%E6%B4%A5%E6%B9%BE%E3%81%8B%E3%82%89%E5%87%BA%E6%B8%AF%E3%81%97%E3%81%9F%E4%BD%90%E6%B8%A1%E6%B1%BD%E8%88%B9.jpg",
+  "author": "Koda6029",
+  "license": "CC BY-SA 4.0",
+  "alt": "View from the mountains over Ryotsu, its bay and Lake Kamo, with a ferry leaving the port"
+ },
+ "sources": [
+  {
+   "title": "Sado Island (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/佐渡島",
+   "kind": "reference"
+  },
+  {
+   "title": "Sado city (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/佐渡市",
+   "kind": "reference"
+  },
+  {
+   "title": "Sado Island (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Sado_Island",
+   "kind": "travel"
+  },
+  {
+   "title": "Onidaiko drum dance (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鬼太鼓",
+   "kind": "reference"
+  },
+  {
+   "title": "Sado airport (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/佐渡空港",
+   "kind": "reference"
+  },
+  {
+   "title": "Tub boats (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/たらい舟",
+   "kind": "reference"
+  },
+  {
+   "title": "Guide to living on Sado, 2026 edition (Sado city)",
+   "url": "https://www.city.sado.niigata.jp/uploaded/attachment/59062.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Guide for newcomers with their stories (Sado city)",
+   "url": "https://www.city.sado.niigata.jp/uploaded/attachment/53399.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview with the newcomers' adviser (Niigata prefecture)",
+   "url": "https://www.pref.niigata.lg.jp/site/sado/interview05.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Crested ibis (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/トキ",
+   "kind": "reference"
+  },
+  {
+   "title": "Living with the crested ibis, council papers (Ministry of the Environment)",
+   "url": "https://www.env.go.jp/content/000442022.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Sado Kisen ferry company",
+   "url": "https://www.sadokisen.co.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Sado ferry fares 2026 (Monomoney)",
+   "url": "https://monomoney-living.com/sado-kisen-ferry-2026/",
+   "kind": "travel"
+  },
+  {
+   "title": "Sado in winter 2026-27 (Watabi, in Chinese)",
+   "url": "https://watabi.org/articles/sado-island-winter-2026-27",
+   "kind": "travel"
+  },
+  {
+   "title": "Getting to and around Sado (Japan Guide)",
+   "url": "https://www.japan-guide.com/e/e7676.html",
+   "kind": "travel"
+  },
+  {
+   "title": "First visit guide (Sado tourism)",
+   "url": "https://www.visitsado.com/en/nextseason/detail---id-62.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Questions and answers (Sado tourism)",
+   "url": "https://www.visitsado.com/en/faq/",
+   "kind": "travel"
+  },
+  {
+   "title": "Events 2026 to 2027 (Sado tourism)",
+   "url": "https://www.visitsado.com/en/event/",
+   "kind": "travel"
+  },
+  {
+   "title": "Earth Celebration (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/event/detail_2166.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Diving on Sado (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/feature/diving/",
+   "kind": "travel"
+  },
+  {
+   "title": "Sawata beach (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/spot/detail_8850.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Niigata beaches 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3297?page=6",
+   "kind": "travel"
+  },
+  {
+   "title": "Sobama beach (Surf Life)",
+   "url": "https://www.surf-life.blue/beach/niigata/248/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surfing seasons in Niigata (Surf Life)",
+   "url": "https://www.surf-life.blue/surf/spots/新潟県/",
+   "kind": "travel"
+  },
+  {
+   "title": "Food culture of Sado (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R1-01455.html",
+   "kind": "official"
+  },
+  {
+   "title": "Seafood and seaweed of Sado (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R1-01456.html",
+   "kind": "official"
+  },
+  {
+   "title": "Local specialties of Sado (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R1-01458.html",
+   "kind": "official"
+  },
+  {
+   "title": "Sado's cultural renaissance (South China Morning Post, August 2026)",
+   "url": "https://www.scmp.com/postmag/travel/article/3363876/sado-islands-cultural-renaissance-japanese-journey-exile-artistic-haven",
+   "kind": "news"
+  }
+ ]
+}

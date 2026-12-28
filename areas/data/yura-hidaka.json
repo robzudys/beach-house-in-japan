@@ -1,0 +1,337 @@
+{
+ "slug": "yura-hidaka",
+ "name": "Yura and Mihama, Hidaka coast",
+ "ja": "由良町・美浜町",
+ "prefecture": "Wakayama",
+ "group": "Kansai",
+ "houses": [
+  "B13",
+  "S20"
+ ],
+ "climate": {
+  "station": "Kawabe",
+  "km": 12,
+  "high": [
+   9.9,
+   11.2,
+   14.7,
+   19.8,
+   24.2,
+   26.6,
+   30.2,
+   31.9,
+   28.7,
+   23.4,
+   17.9,
+   12.4
+  ],
+  "low": [
+   2.2,
+   2.4,
+   4.7,
+   9.2,
+   13.9,
+   18.3,
+   22.4,
+   23.1,
+   20.0,
+   14.6,
+   9.2,
+   4.3
+  ],
+  "rain": [
+   68.0,
+   88.0,
+   131.0,
+   142.0,
+   168.0,
+   255.0,
+   262.0,
+   186.0,
+   267.0,
+   199.0,
+   114.0,
+   73.0
+  ],
+  "sun": [
+   149.0,
+   154.0,
+   189.0,
+   197.0,
+   202.0,
+   136.0,
+   173.0,
+   224.0,
+   169.0,
+   174.0,
+   159.0,
+   151.0
+  ]
+ },
+ "tagline": "White cliffs, small fishing villages and a village with family ties to Canada, two hours south of Osaka",
+ "intro": [
+  "This is the middle of the west coast of Wakayama prefecture. Yura (由良町) in the north is a town of small bays with a ship repair yard, orange orchards and white limestone cliffs. Mihama (美浜町), further south, has the farmland, a long pine-covered shore and the fishing village of Mio (三尾). Between them lies the town of Hidaka, and next to Mihama is the small city of Gobo (御坊市), where everybody shops.",
+  "It is quiet, warm and not in most guidebooks. The population is falling, many houses are empty, and the villages are small enough for everyone to know each other."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 5,400 in Yura and 6,800 in Mihama (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Kansai International to the north, Nanki-Shirahama to the south"
+  ],
+  [
+   "Nearest station",
+   "Kii-Yura for Yura; Gobo for Mihama"
+  ],
+  [
+   "Nearest city",
+   "Gobo"
+  ],
+  [
+   "Car",
+   "Essential"
+  ],
+  [
+   "Main work",
+   "Oranges, vegetables and flowers, fishing, ship repair, timber"
+  ]
+ ],
+ "good": [
+  "There is diving close by at Shirasaki, with a beach entry for beginners and a sea cave for experts.",
+  "The sea is above 24 degrees from July to October, and winters are mild.",
+  "The white cliffs of Shirasaki and the 4-kilometre pine wood in Mihama are easy to reach by car.",
+  "Osaka is about two hours away by car."
+ ],
+ "hard": [
+  "The tsunami danger is very serious. Forecasts quoted for these towns are up to 7 metres in Yura and 13 in Mihama. Check the prefecture's new maps of March 2026 for the exact plot.",
+  "In Mihama the first change in the sea could arrive about 21 to 31 minutes after the earthquake, and the prefecture lists one part of the town as hard to escape from in time.",
+  "Typhoon waves reach this coast. Salt and wind wear out wooden houses near the sea.",
+  "You need a car for almost every shop and doctor.",
+  "We could not confirm a regular surf beach near Yura or Mio."
+ ],
+ "weather": [
+  "Winters are mild, with January days near 10 degrees and nights near 2 at the Kawabe weather station, about 12 kilometres away.",
+  "June and July are very wet, with more than 250 millimetres each. August is the sunniest month, with days near 32 degrees. September is just as wet as July and is typhoon season. April, May, October and November are pleasant.",
+  "In Japan Meteorological Agency averages for the Kii Channel, the water is coldest in March, at about 14.6 degrees, and warmest in August, at 27.7."
+ ],
+ "nature": [
+  "The Shirasaki coast (白崎海岸) is a line of white limestone cliffs about 250 million years old, full of small fossils. Black-tailed gulls gather there from about March to July, and more than 100,000 narcissus flowers bloom in winter.",
+  "In Mihama, Enjugahama (煙樹ヶ浜) is a long curved pebble beach with the largest pine wood in the Kansai region, said to have been planted for a feudal lord to stop wind and waves. Cape Hinomisaki (日ノ御埼), beyond Mio, is the westernmost point of the Kii Peninsula. A resident of Mio reports wild boar, deer and badgers."
+ ],
+ "sea": [
+  "For swimming, Ubuyu (産湯) in Hidaka town is a one-kilometre beach between Yura and Mio. In 2026 it was planned to open from 11 July to 23 August, with guards from 9:00 to 17:00. Never swim at Enjugahama: it becomes deep at once, the current is strong, and swimming is forbidden.",
+  "At Shirasaki you dive with a local dive shop. The beach site suits beginners; the cave, reached by boat, is only for advanced divers. Shirahama, with its wreck, is about 50 minutes south of Mio by car. For surfing, breaks around Gobo and Inami are said to work on typhoon and winter swells, but we did not confirm them."
+ ],
+ "culture": [
+  "The story of Mio is unusual. In 1888 a villager arrived in Steveston, near Vancouver, saw the salmon in the river and told his neighbours to come. By the 1940s about 2,000 people from Mio lived there. Some returned and built western-style houses, so Mio is called America-mura (アメリカ村), American Village, although the country was Canada. Only a few of these houses remain.",
+  "Yura has an older story. The priest who opened Kokokuji temple (興国寺) brought a way of making Kinzanji miso back from China in the 1200s. This is said to have led to the first Japanese soy sauce. The temple is also a home of the shakuhachi, the bamboo flute."
+ ],
+ "customs": [
+  "Autumn festivals fill October, and there are not enough people to carry the heavy floats. For the Ena festival in 2026, people in Yura even sold a tour in which ten outside men could help to carry.",
+  "A young man who moved to Mio warns that asking questions is not enough: people accept you when you do something useful. Only a few people there are in their twenties, and everybody will know you. He likes this, but says some would find it tiring.",
+  "Wakayama prefecture tells visitors not to take spiny lobster, octopus and other species under local fishing rights. If you rent a house out by the night under the home-sharing law, the prefecture also asks you to confirm that the nearest neighbours do not object, and a manager must stay within about ten minutes' walk while guests are there."
+ ],
+ "festivals": [
+  {
+   "when": "4 and 5 October every year",
+   "name": "Gobo Festival (御坊祭)",
+   "what": "The big festival of the district, with drum floats carried on shoulders and lion dances. The last groups finish around midnight on the second day."
+  },
+  {
+   "when": "October; 10 and 11 October in 2026",
+   "name": "Ena Festival (衣奈祭)",
+   "what": "In northern Yura, a float shaped like a ship crashes against the portable shrine, and rice cakes are thrown to the crowd."
+  },
+  {
+   "when": "Third Sunday of October",
+   "name": "Yura Festival (由良祭)",
+   "what": "Lion dances at the Usa Hachiman shrine in Yura."
+  }
+ ],
+ "food": [
+  "Mihama is known for shirasu, tiny white fish caught with nets from the beach, and for cucumbers grown with compost from the pine wood. Yura has early mandarin oranges and wakame seaweed grown in the cold winter water."
+ ],
+ "dishes": [
+  {
+   "name": "Shirasu (しらす)",
+   "what": "Tiny white fish, the speciality of Enjugahama."
+  },
+  {
+   "name": "Kinzanji miso (金山寺味噌)",
+   "what": "A chunky miso eaten as a side dish, not made into soup."
+  },
+  {
+   "name": "Okaisan (おかいさん)",
+   "what": "Thin rice porridge cooked in tea, the old everyday food of Wakayama."
+  },
+  {
+   "name": "Nare-zushi (なれずし)",
+   "what": "Mackerel and rice left to ferment, a speciality of central Wakayama."
+  },
+  {
+   "name": "Ena wakame (衣奈わかめ)",
+   "what": "Seaweed grown off northern Yura."
+  }
+ ],
+ "transport": [
+  "From Tokyo, take the Shinkansen to Shin-Osaka and then the Kuroshio express to Gobo, which has about one express an hour. By car, Yura is about 1 hour 45 minutes from Osaka and Mio about 2 hours.",
+  "A bus runs from Gobo station through Mihama to Mio, and another company serves Yura."
+ ],
+ "daily": [
+  "Yura has a cooperative supermarket, a convenience store, a school and a clinic. For Mio, a convenience store is about 5 minutes away by car and Gobo, which has most things, about 15 to 18 minutes. The general hospital is in Gobo, and there is a national hospital in Mihama. Mio itself has no doctor.",
+  "About 1991 there was already a campaign in Mio to rent empty houses to families. We did not find out about fibre internet or sewage, so ask for each house."
+ ],
+ "residents": [
+  "A man in his twenties left Tokyo for Mio in 2023 and told his story on a government website in 2024. He had already spent a year there as a student, when he started football games for children in abandoned, muddy rice fields. He bought a house about 150 years old and is repairing it himself to open an inn.",
+  "He finds life more human than in Tokyo: no traffic jams, his own vegetables and fish from the neighbours. He also says there is nowhere for young visitors to stay. We found no account from a resident of Yura, and none from a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Shirasaki Ocean Park (白崎海洋公園)",
+   "what": "White cliffs with a viewpoint, a campsite, a restaurant and dive sites, in Yura."
+  },
+  {
+   "name": "Canada Museum (カナダミュージアム)",
+   "what": "A bright blue house in Mio that tells the story of the emigrants."
+  },
+  {
+   "name": "Cape Hinomisaki (日ノ御埼)",
+   "what": "A headland with a lighthouse, beyond Mio."
+  },
+  {
+   "name": "Enjugahama (煙樹ヶ浜)",
+   "what": "A long pebble beach and pine wood, for walking and camping but not swimming."
+  },
+  {
+   "name": "Kokokuji (興国寺)",
+   "what": "The old temple in Yura linked with miso, soy sauce and the bamboo flute."
+  },
+  {
+   "name": "Dojoji (道成寺)",
+   "what": "An old temple near Gobo, founded in 701 by tradition. Its love and revenge legend is told with a picture scroll."
+  }
+ ],
+ "photo": {
+  "file": "File:白崎海岸.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%E7%99%BD%E5%B4%8E%E6%B5%B7%E5%B2%B8.jpg/1280px-%E7%99%BD%E5%B4%8E%E6%B5%B7%E5%B2%B8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:白崎海岸.jpg",
+  "author": "Ubuhouse",
+  "license": "CC BY-SA 4.0",
+  "alt": "The Shirasaki coast in Yura, Wakayama"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Yura",
+   "url": "https://ja.wikipedia.org/wiki/由良町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Mihama, Wakayama",
+   "url": "https://ja.wikipedia.org/wiki/美浜町_(和歌山県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Yura, Wakayama",
+   "url": "https://en.wikipedia.org/wiki/Yura,_Wakayama",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Mihama, Wakayama",
+   "url": "https://en.wikipedia.org/wiki/Mihama,_Wakayama",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Gobo",
+   "url": "https://ja.wikipedia.org/wiki/御坊市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Gobo Festival",
+   "url": "https://ja.wikipedia.org/wiki/御坊祭",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Shirasaki coast",
+   "url": "https://ja.wikipedia.org/wiki/白崎海岸",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Kokokuji temple",
+   "url": "https://ja.wikipedia.org/wiki/興国寺_(和歌山県由良町)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Dojoji temple",
+   "url": "https://ja.wikipedia.org/wiki/道成寺",
+   "kind": "reference"
+  },
+  {
+   "title": "Cabinet Office: a man who moved to Mio (2024)",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle67.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Nikkei Voice: Mio and its Canadian ties (2020)",
+   "url": "https://nikkeivoice.ca/mio-the-small-japanese-town-with-deep-canadian-connections/",
+   "kind": "news"
+  },
+  {
+   "title": "Discover Nikkei: American Village in Mihama (2023)",
+   "url": "https://discovernikkei.org/en/journal/2023/9/8/nikkei-wo-megutte-35/",
+   "kind": "news"
+  },
+  {
+   "title": "Travel Voice: Yura seeks festival carriers (2026)",
+   "url": "https://www.travelvoice.jp/20260903-160433",
+   "kind": "news"
+  },
+  {
+   "title": "Japan Tourism Agency: Shirasaki Ocean Park",
+   "url": "https://www.mlit.go.jp/tagengo-db/R5-00639.html",
+   "kind": "official"
+  },
+  {
+   "title": "PADI: diving in the Kii Peninsula",
+   "url": "https://www.padi.com/us/en/blog/diving-in-kii-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Wakayama beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3308?page=2",
+   "kind": "travel"
+  },
+  {
+   "title": "Nippon Tabi Magazine: Enjugahama",
+   "url": "https://tabi-mag.jp/wa0022/",
+   "kind": "travel"
+  },
+  {
+   "title": "Wakayama Prefecture: tsunami flood maps (2026)",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/011400/d00221942.html",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: plan to escape the tsunami (2024)",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/011400/h26nigekiru_d/fil/nigekiru_R6.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: rules for sea fishing",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/071500/yuugyo/sensuiki/ru-ru_d/fil/panhu3.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: food of Wakayama",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/wakayama.html",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: rules for home sharing",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/031600/74_minpaku/index.html",
+   "kind": "official"
+  }
+ ]
+}

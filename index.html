@@ -14,6 +14,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-u
 header{padding:14px 18px;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;border-bottom:1px solid var(--line)}
 h1{font:500 26px/1.1 "Space Grotesk",Inter,sans-serif;margin:0}
 .meta{color:var(--muted);font-size:13px}
+.site{display:flex;gap:16px}
+.site a{color:var(--ink);text-decoration:none;font-size:15px;padding:6px 0;border-bottom:3px solid transparent}
+.site a:hover,.site a[aria-current]{border-color:var(--acc)}
+.site a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.guide{margin:0 0 10px}
 main{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);min-height:0}
 aside{overflow:auto;border-right:1px solid var(--line);display:flex;flex-direction:column}
 #mapwrap{position:relative;min-height:420px}
@@ -111,6 +116,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 <body>
 <header>
   <h1>Japan surf and dive houses</h1>
+  <nav class="site" aria-label="Site"><a href="./" aria-current="page">House map</a><a href="areas/">Area guides</a><a href="areas/basics.html">Japan basics</a></nav>
   <span class="meta" id="meta">Loading listings…</span>
   <div class="legend" id="legend" role="group" aria-label="Colour legend: click a colour to show only those houses"></div>
 </header>
@@ -141,6 +147,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 </main>
 <dialog id="cmp" aria-labelledby="cmptitle"><div class="hd"><h2 id="cmptitle">Side by side</h2><button type="button" id="cmpclose">Close</button></div><div class="wrap" id="cmpbody"></div></dialog>
 <script src="config.js"></script>
+<script src="areas/lookup.js"></script>
 <script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -161,7 +168,7 @@ const colour=d=>(GC[group(d)]||[0,'#666'])[1];
 const glyphColour=d=>group(d)==='seaview_partial'?'#06222e':'#fff';
 let leg='';
 const SHOW=['Building','Beach','Sea view','Living there','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
-let data=[],map,markers={},sel=null;
+let data=[],map,markers={},sel=null,guides=[];
 // Houses the owner deleted in this browser. The daily update reads this list and removes them from listings.json for good.
 const DK='bhj_deleted';
 let del=new Set();try{del=new Set(JSON.parse(localStorage.getItem(DK)||'[]'))}catch(e){}
@@ -348,7 +355,9 @@ function popup(d){
   const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>`:'<p class="price">No photo on the listing.</p>';
   const g=GC[group(d)];
   const cat=`<div class="catline"><i class="dot" style="background:${g?g[1]:'#666'}"></i><b>${esc(g?g[2]:'Sold or removed')}</b></div>`;
-  return `<div class="iw">${cat}${ph}${progBlock(d)}
+  const ar=guides.length?areaOf(guides,d):null;
+  const guide=ar?`<p class="guide"><a href="areas/${esc(ar.slug)}.html">Area guide: ${esc(ar.name)}</a></p>`:'';
+  return `<div class="iw">${cat}${ph}${guide}${progBlock(d)}
   <div class="big"><b>Price ¥${d.price_yen_m}M ($${d.price_usd_k}k)</b> · <b>All-in ≈¥${d.allin_yen_m}M ($${d.allin_usd_k}k)</b></div>
   ${plusTop(d)}
   <div class="price">${md(f['Price / all-in']||'')}</div>
@@ -435,6 +444,11 @@ function choose(id,pan){
     if(w-cw>120)map.panBy(Math.round((cw+10)/2),0);
   }
 }
+// a link from an area guide opens one house: #house=ID
+function openHash(){
+  const m=/^#house=(.+)$/.exec(location.hash);if(m)choose(decodeURIComponent(m[1]),true);
+}
+window.addEventListener('hashchange',openHash);
 function closeCard(){
   if(card.hidden)return;
   card.hidden=true;sel=null;
@@ -457,7 +471,7 @@ async function initMap(){
     m.addListener('click',()=>choose(d.id,false));
     markers[d.id]=m;
   }
-  render();
+  render();openHash();
 }
 function loadMaps(key){
   // Google's documented dynamic loader
@@ -465,9 +479,11 @@ function loadMaps(key){
   initMap().catch(err=>{console.error(err);document.getElementById('nokey').style.display='block'});
 }
 // plus.json (made by tools/enrich.py) holds the summary, costs, checklist and hazards; the map still works without it
+// areas/areas.json (made by tools/areas_build.py) links each house to its area guide; the map still works without it
+const guideFile=fetch('areas/areas.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
 const plusFile=fetch('plus.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(async j=>{
-  const plus=await plusFile;for(const d of j.listings)if(plus[d.id])d.plus=plus[d.id];
+  const plus=await plusFile;guides=await guideFile;for(const d of j.listings)if(plus[d.id])d.plus=plus[d.id];
   // "deleted" is set by the daily update once the owner has deleted a house: it is then hidden on every device
   data=j.listings.filter(d=>!d.deleted);
   metaInfo=j;
@@ -479,7 +495,7 @@ fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(async j=>{
   const by=Object.fromEntries(data.map(d=>[d.id,d]));
   intCh.add=intCh.add.filter(i=>by[i]&&!by[i].interesting);intCh.remove=intCh.remove.filter(i=>by[i]&&by[i].interesting);saveInt();
   document.getElementById('pfilter').insertAdjacentHTML('beforeend',STEPS.map(s=>`<option>${s}</option>`).join(''));
-  render();paintCmp();
+  render();paintCmp();openHash();
   const key=window.SITE_CONFIG&&SITE_CONFIG.mapsKey;
   if(key&&!/^PASTE/.test(key))loadMaps(key);else document.getElementById('nokey').style.display='block';
 }).catch(e=>{document.getElementById('meta').textContent='Could not load listings.json';console.error(e)});

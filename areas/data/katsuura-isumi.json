@@ -1,0 +1,325 @@
+{
+ "slug": "katsuura-isumi",
+ "name": "Katsuura and Isumi",
+ "ja": "勝浦市・いすみ市",
+ "prefecture": "Chiba",
+ "group": "Chiba",
+ "houses": [
+  "S3",
+  "S26"
+ ],
+ "climate": {
+  "station": "Katsuura",
+  "km": 3,
+  "high": [
+   11.1,
+   11.4,
+   13.9,
+   17.7,
+   21.2,
+   23.8,
+   26.7,
+   29.0,
+   26.7,
+   22.3,
+   18.1,
+   13.5
+  ],
+  "low": [
+   2.9,
+   3.1,
+   6.1,
+   10.5,
+   14.9,
+   18.4,
+   21.7,
+   23.5,
+   20.9,
+   15.8,
+   10.6,
+   5.5
+  ],
+  "rain": [
+   104.0,
+   104.0,
+   180.0,
+   158.0,
+   165.0,
+   222.0,
+   166.0,
+   108.0,
+   246.0,
+   295.0,
+   166.0,
+   90.0
+  ],
+  "sun": [
+   175.0,
+   152.0,
+   161.0,
+   177.0,
+   182.0,
+   132.0,
+   159.0,
+   218.0,
+   156.0,
+   137.0,
+   141.0,
+   162.0
+  ]
+ },
+ "tagline": "Two small fishing cities on Chiba's Pacific coast: rocky coves and cool summers, with rice fields and surf to the north.",
+ "intro": [
+  "Katsuura (勝浦市) and Isumi (いすみ市) are neighbours on the Pacific side of the Boso peninsula, 70 to 80 km from central Tokyo in a straight line. The small town of Onjuku lies between them. Katsuura is a harbour town with cliffs, pine-covered capes and small coves such as Ubara. Isumi is wider and softer: low hills, rice fields, a big fishing port at Ohara, and the southern end of the long Kujukuri beach at Taito.",
+  "Katsuura had 14,798 people in October 2026 and is the smallest city in the Kanto region. Isumi had 31,782. Both are shrinking. The surprise in Katsuura is its sports university, whose students are about a tenth of the city. The mood is quiet and practical, and fishing is still real work here."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Katsuura 14,798; Isumi 31,782 (October 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Haneda or Narita (Tokyo); travel times not confirmed"
+  ],
+  [
+   "Nearest station",
+   "Katsuura, Ubara, Ohara and Namihana on the JR Sotobo line"
+  ],
+  [
+   "Nearest city",
+   "Chiba city, 45 to 55 km north"
+  ],
+  [
+   "Car",
+   "Needed; buses are few and shops are spread out"
+  ],
+  [
+   "Main work",
+   "Fishing, rice and vegetables, tourism, the university in Katsuura"
+  ]
+ ],
+ "good": [
+  "Katsuura has the coolest summers near Tokyo. It has never recorded 35°C since measurements began in 1906.",
+  "There is surf, good boat diving and sheltered swimming within a few kilometres.",
+  "The sea at Katsuura is known for some of the clearest water in the Kanto region.",
+  "Limited express trains reach Tokyo in about 70 minutes from Ohara and about 90 from Katsuura.",
+  "Isumi has many earlier migrants, volunteer advisers and cheap trial stays."
+ ],
+ "hard": [
+  "Both cities are losing people, and Katsuura is officially a depopulated area. Resale may be slow.",
+  "Steep ground and cliffs mean landslide risk. The September 2026 typhoon brought about 387 mm of rain to Katsuura in three days.",
+  "Isumi expects a tsunami of up to 6 m in a great Nankai Trough earthquake.",
+  "Kyon, a small wild deer, eat gardens and cry loudly.",
+  "The Isumi Railway has been closed since a derailment in October 2024.",
+  "There is no large shopping mall, and daily errands take time."
+ ],
+ "weather": [
+  "These numbers are from Katsuura, right by the sea. Winter is mild: January averages 11°C by day and 3°C at night, with 175 hours of sun. Spring is slow and breezy. June is grey, with 222 mm of rain.",
+  "August is the best month: 29°C by day, 218 hours of sun and only 108 mm of rain. Cold deep water rises near the shore when the wind blows from the south, and this cools the town. The nights stay near 23 to 24°C and humid, so houses need airing against mould. Inland Isumi will be hotter than this station.",
+  "September and October are the wettest months, with 246 and 295 mm, and typhoons come then. The sea is about 17°C in February and 27°C in August off the south of Chiba, about a degree cooler at Isumi."
+ ],
+ "nature": [
+  "Most of the coast is in a quasi-national park. Katsuura has deep inlets, sea cliffs and the Katsuura Marine Park. Isumi's coast is rocky from Ohara southwards. Off Ohara there is a very large area of underwater reef, about 20 m deep, which feeds one of Japan's biggest spiny lobster catches. Loggerhead turtles lay eggs on nearby sand beaches.",
+  "The strangest animal is the kyon, a muntjac deer from China and Taiwan the size of a dog. The animals are believed to have escaped from a closed park in Katsuura. Chiba had an estimated 71,500 in 2022. An Isumi resident told a TV crew that one sleeps beside the house every day. They are not aggressive, but do not touch them, because of ticks."
+ ],
+ "sea": [
+  "Surf: a travelling musician who often stays in Katsuura says that waves are usually one size smaller than at Ichinomiya and crowds are much smaller too. The main spots are Hebara (部原) and Malibu, which are reefs with sand inside. Many reef spots belong in practice to local surfers, and he keeps their names private. Typhoon swell can be excellent. Come humbly and greet people.",
+  "Diving is the best on this side of Chiba. PADI describes Isomura in Katsuura, a big rock on white sand with yellowtail and amberjack, and Umanose, which is dived only in winter. Maguro-ne at Namegawa has strong current and is for advanced divers; autumn and winter are clearest there. In summer 2026 Katsuura opened three official swimming beaches and Isumi two. Outside the season there are no lifeguards."
+ ],
+ "culture": [
+  "Katsuura's morning market is said to date from 1591, when the lord of the castle set it up so that people could trade fish and farm goods. It is still counted as one of the three great morning markets of Japan. The town's shrine, Tomisaki, honours a legendary ancestor who sailed here from Shikoku, and Katsuura shares its name with places in western Japan.",
+  "Isumi is an older farming country: Japan's early chronicles mention pearls sent from here to the emperor. Its temples Gyogan-ji and Izuna-dera keep wave carvings by the 18th-century master called Ihachi of the Waves (波の伊八). Judo, kendo and other martial arts are a special feature of Katsuura, because of the International Budo University."
+ ],
+ "customs": [
+  "The sea belongs to working fishermen. Chiba bans the public from taking any abalone, and lobster, turban shell and many seaweeds are off limits where fishing rights apply. Do not catch anything with a spear or with diving tanks.",
+  "The local government guide for migrants is honest that the best way in is personal: visit first, use the markets, join parents' and local groups. Katsuura says that it does not want a separate community of migrants, and the city office will introduce residents. In a village such as Iwafune the shrine takes part in the Ohara festival, so expect to be asked to help or give money. Neighbourhood association fees are not confirmed."
+ ],
+ "festivals": [
+  {
+   "when": "Late February to early March",
+   "name": "Katsuura Big Hina Matsuri (かつうらビッグひな祭り)",
+   "what": "About 25,000 festival dolls are shown around the town, 1,800 of them on the stone steps of Tomisaki shrine. It is set to return in 2027."
+  },
+  {
+   "when": "23 and 24 September",
+   "name": "Ohara Hadaka Matsuri (大原はだか祭り)",
+   "what": "Men from 18 shrines in Isumi carry portable shrines into the sea and throw them up in the waves."
+  },
+  {
+   "when": "Every day except Wednesday",
+   "name": "Katsuura morning market (勝浦朝市)",
+   "what": "From about 6:30 to 11:00; the street changes between the first and second half of the month."
+  }
+ ],
+ "food": [
+  "People eat what the boats bring in: Katsuura lands more skipjack tuna than any other port in Kanto, and Isumi is known for lobster. Isumi's school lunches use local organic rice. For daily shopping both cities have large discount supermarkets such as Beisia, and drugstores, mostly along the main roads. Small villages have little."
+ ],
+ "dishes": [
+  {
+   "name": "Katsuura tantanmen (勝浦タンタンメン)",
+   "what": "Soy sauce ramen, red with chilli oil and topped with fried onion and minced pork; divers and fishermen ate it to get warm."
+  },
+  {
+   "name": "Katsuo (カツオ)",
+   "what": "Skipjack tuna, the main catch of Katsuura port."
+  },
+  {
+   "name": "Ise-ebi (イセエビ)",
+   "what": "Spiny lobster from the reefs off Ohara."
+  },
+  {
+   "name": "Futomaki matsuri-zushi (太巻き祭りずし)",
+   "what": "Thick sushi rolls that show a flower or animal when cut, made for village gatherings; Isumi is one of the places where they began."
+  }
+ ],
+ "transport": [
+  "The Wakashio limited express runs from Tokyo Station to Ohara, Onjuku and Katsuura every one to three hours in the daytime, and all seats must be reserved. Ubara and Namihana are small stops where only local trains call. By car, one regular visitor counts about 1 hour 40 minutes from Tokyo to Katsuura on the Tokyo Bay Aqua-Line.",
+  "National Route 128 follows the coast and Route 297 goes inland to Otaki. The Isumi Railway runs replacement buses only; the company hopes to reopen the Ohara to Otaki part by autumn 2027. In the September 2026 typhoon the Sotobo line stopped for about two days."
+ ],
+ "daily": [
+  "Isumi Medical Center is the main public hospital in Isumi, and there are smaller hospitals and clinics in both cities. The largest hospital of the region is Kameda in Kamogawa. Supermarkets, a home centre and drugstores are easy by car and hard without one.",
+  "Fibre coverage and English services in the villages are not confirmed, so ask the provider with the exact address. Both cities run lists of empty houses, which tells you that there are many. Summer weekends bring beach visitors; for the rest of the year the coves are quiet."
+ ],
+ "residents": [
+  "In the 2026 guide made by the prefecture's local office, a person who moved from Tokyo and runs a cafe and campsite in Katsuura says that buses are rare, a car is often necessary and everyday shopping takes time. A migrant from Kawasaki now in Isumi warns that city ideas of work and income often do not fit, and that you must accept another way of living. Others praise the food, stars and friends made at markets.",
+  "In a prefecture video, a young surfer who came alone to Isumi admits that he was lonely at first, but says that strangers treated him like an old friend and gave him vegetables. A magazine visited a Czech and Japanese couple who bought an old hillside house in Isumi for 13 million yen. They have rebuilt it by hand for years. These official and magazine sources lean positive."
+ ],
+ "see": [
+  {
+   "name": "Ubara Risokyo (鵜原理想郷)",
+   "what": "A 2.3 km walk over sea cliffs and small capes, about ten minutes on foot from Ubara station."
+  },
+  {
+   "name": "Katsuura Undersea Observatory (勝浦海中展望塔)",
+   "what": "A tower in the marine park with windows about 8 m under the sea; the view is poor in rough weather."
+  },
+  {
+   "name": "Moriya beach (守谷海水浴場)",
+   "what": "A sandy cove listed among Japan's best swimming beaches."
+  },
+  {
+   "name": "Tomisaki shrine (遠見岬神社)",
+   "what": "The hillside shrine above the old shopping street of Katsuura."
+  },
+  {
+   "name": "Cape Taito (太東岬)",
+   "what": "The headland in Isumi where the 66 km Kujukuri beach ends."
+  }
+ ],
+ "photo": {
+  "file": "File:250906 Ubara Coast Katsuura Chiba pref Japan02s3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/250906_Ubara_Coast_Katsuura_Chiba_pref_Japan02s3.jpg/1280px-250906_Ubara_Coast_Katsuura_Chiba_pref_Japan02s3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:250906_Ubara_Coast_Katsuura_Chiba_pref_Japan02s3.jpg",
+  "author": "663highland",
+  "license": "CC BY-SA 4.0",
+  "alt": "White shrine gate standing on the sand of Ubara beach in Katsuura, with a green rocky cape behind"
+ },
+ "sources": [
+  {
+   "title": "勝浦市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/勝浦市",
+   "kind": "reference"
+  },
+  {
+   "title": "いすみ市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/いすみ市",
+   "kind": "reference"
+  },
+  {
+   "title": "鵜原理想郷 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鵜原理想郷",
+   "kind": "reference"
+  },
+  {
+   "title": "勝浦朝市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/勝浦朝市",
+   "kind": "reference"
+  },
+  {
+   "title": "勝浦タンタンメン (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/勝浦タンタンメン",
+   "kind": "reference"
+  },
+  {
+   "title": "わかしお, limited express (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/わかしお_(列車)",
+   "kind": "reference"
+  },
+  {
+   "title": "Chiba Prefecture, Isumi area office: moving here, population",
+   "url": "https://www.pref.chiba.lg.jp/kc-isumi/ijuteiju/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Isumi area guidebook 2026 with migrants' interviews",
+   "url": "https://www.pref.chiba.lg.jp/kc-isumi/ijuteiju/documents/guidebook2026.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Chiba Prefecture, video interviews with migrants",
+   "url": "https://www.pref.chiba.lg.jp/kouhou/net-tv/seisaku/ijuteiju-chiba/interview.html",
+   "kind": "resident"
+  },
+  {
+   "title": "BE-PAL, the Czech and Japanese couple in Isumi",
+   "url": "https://www.bepal.net/archives/27736",
+   "kind": "resident"
+  },
+  {
+   "title": "BE-PAL, surfing in Katsuura",
+   "url": "https://www.bepal.net/archives/478169",
+   "kind": "travel"
+  },
+  {
+   "title": "PADI, diving in Chiba",
+   "url": "https://www.padi.com/jp/en/blog/diving-in-chiba-boso-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Chiba Prefecture, kyon deer",
+   "url": "https://www.pref.chiba.lg.jp/shizen/choujuu/kyon.html",
+   "kind": "official"
+  },
+  {
+   "title": "Bunshun Online / FNN, kyon in an Isumi garden",
+   "url": "https://bunshun.jp/articles/-/67364",
+   "kind": "news"
+  },
+  {
+   "title": "Norimono News, Isumi Railway reopening plan",
+   "url": "https://trafficnews.jp/post/553284",
+   "kind": "news"
+  },
+  {
+   "title": "Chiba tourism site, Ohara Hadaka Matsuri 2026",
+   "url": "https://maruchiba.jp/event/detail_13144.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba tourism site, Katsuura Big Hina Matsuri 2027",
+   "url": "https://maruchiba.jp/event/detail_15934.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture, official swimming beaches 2026",
+   "url": "https://www.pref.chiba.lg.jp/kankou/toukeidata/kaisuiyoku/r8.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture, rules on catching seafood",
+   "url": "https://www.pref.chiba.lg.jp/suisan/documents/yugyoqa.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "JMA Tokyo report on Typhoon 25 rainfall",
+   "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260921_sokuhou_kanku.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, food of Chiba",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/chiba.html",
+   "kind": "official"
+  }
+ ]
+}

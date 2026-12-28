@@ -1,0 +1,341 @@
+{
+ "slug": "ise-futami",
+ "name": "Ise and Futami",
+ "ja": "伊勢市二見町",
+ "prefecture": "Mie",
+ "group": "Ise and Mikawa bays",
+ "houses": [
+  "S6"
+ ],
+ "climate": {
+  "station": "Toba",
+  "km": 1,
+  "high": [
+   8.9,
+   9.5,
+   13.2,
+   18.6,
+   23.0,
+   25.9,
+   30.0,
+   31.2,
+   27.4,
+   21.9,
+   16.5,
+   11.4
+  ],
+  "low": [
+   1.6,
+   1.7,
+   4.3,
+   9.0,
+   13.7,
+   18.2,
+   22.5,
+   23.5,
+   20.3,
+   14.6,
+   8.7,
+   3.7
+  ],
+  "rain": [
+   82.0,
+   90.0,
+   174.0,
+   212.0,
+   256.0,
+   264.0,
+   205.0,
+   187.0,
+   399.0,
+   330.0,
+   142.0,
+   86.0
+  ],
+  "sun": [
+   181.0,
+   168.0,
+   191.0,
+   195.0,
+   199.0,
+   149.0,
+   183.0,
+   216.0,
+   152.0,
+   158.0,
+   160.0,
+   177.0
+  ]
+ },
+ "tagline": "A calm bay beach and old pilgrims' inns beside Ise, the city of Japan's most important shrine. No surf, but trains and shops.",
+ "intro": [
+  "Futami (二見町) is the seaside part of Ise City (伊勢市) in Mie Prefecture. Ise is known all over Japan for Ise Jingu (伊勢神宮), the highest shrine of the Shinto religion. For centuries pilgrims washed in the sea at Futami before they went to the shrine. The street of old wooden inns behind the beach comes from that time.",
+  "The coast here is Ise Bay, not the open ocean. The water is shallow and flat, with a white beach, pine trees and the famous Meoto Iwa (夫婦岩), two rocks joined by a heavy straw rope. The house in this guide is on a hillside near Ikenoura station, between Futami and the harbour town of Toba.",
+  "This is the easiest choice in Ise-Shima for a person who wants history, a city and trains. It is a poor choice as a base for daily surfing. The diving and the surf are 40 to 60 minutes away by car."
+ ],
+ "facts": [
+  [
+   "Population",
+   "117,307 in the whole of Ise City (October 2024, prefecture estimate)"
+  ],
+  [
+   "Nearest airport",
+   "Chubu Centrair near Nagoya, reached by train or by fast ferry from Tsu"
+  ],
+  [
+   "Nearest station",
+   "Futaminoura (JR) in Futami; Ikenoura, about 2 km from the house"
+  ],
+  [
+   "Nearest city",
+   "Ise itself; Futami is about 14 to 20 minutes by taxi from the main stations"
+  ],
+  [
+   "Car",
+   "Useful every day, needed on the hillside and for surf or dive trips"
+  ],
+  [
+   "Main work",
+   "Tourism to the shrine, shops and services"
+  ]
+ ],
+ "good": [
+  "A sandy, sheltered beach where children and weak swimmers feel comfortable.",
+  "Real city services close by, including the Red Cross emergency hospital about 14 minutes from the house by car.",
+  "Direct trains to Nagoya in about 90 minutes, and to Osaka and Kyoto from Ise.",
+  "Visitors come in all seasons for the shrine, not only for summer beaches.",
+  "Living customs: straw ropes on doors, salt making and huge community processions."
+ ],
+ "hard": [
+  "No surf at all, and the bay is too shallow and cloudy for good diving.",
+  "The prefecture's worst case is a tsunami of 8 metres, with the sea starting to rise after 22 minutes. The low parts of Futami are evacuation zones.",
+  "Autumn is very wet: September and October bring over 700 mm together.",
+  "Traffic around the shrine is heavy at New Year and on holidays, and roads close for the big festivals.",
+  "The local museum house, Hinjitsukan, is closed for about six years from March 2026."
+ ],
+ "weather": [
+  "Winter is mild and mostly sunny. January and February days reach about 9 degrees, and nights fall to about 2. The winter wind across the bay feels colder than this.",
+  "Summer is hot and humid, with highs of 30 to 31 degrees and nights of 23 in July and August. June is rainy, with about 260 mm. September is the wettest month at 399 mm, and October adds 330 mm. This is typhoon season, so check the slope and the drains of any hillside house. April, May and November are the most comfortable months.",
+  "No official sea temperature is published for the bay itself. The open sea outside runs from about 16.5 degrees in February to 28 in August (Japan Meteorological Agency, 2016 to 2025). The shallow bay is colder than this in winter and warmer in summer. Swimming is pleasant from July to September."
+ ],
+ "nature": [
+  "Futami is on the flat delta of the Isuzu river, with low green hills behind it. The river flows past the inner shrine, so forest, river and sea are close together. An iris garden with about 40,000 plants flowers in early to mid June.",
+  "Finless porpoises (sunameri, スナメリ) live in Ise Bay, but you need luck to see one. The bay also has problems: in summer the deep water can lose its oxygen, and catches of clams and small fish have dropped. From the shore on a clear winter morning you may see Mount Fuji."
+ ],
+ "sea": [
+  "Futami beach was opened in 1882 as one of Japan's first official sea-bathing beaches. In 2026 the season was only from 25 July to 16 August, 9:00 to 17:00, with safety staff on the beach. Outside these dates you swim at your own risk.",
+  "The bay suits SUP, kayaking, fishing and easy swimming. There are small dive shops near Futami and in Ise, but they take their guests to Shima and Minami-Ise. For waves, Kokufunohama in Shima is about 45 minutes by car."
+ ],
+ "culture": [
+  "Ise Jingu is rebuilt completely every 20 years, with the same design and new wood. The last time was in 2013 and the next is in 2033. The work of preparing it has already started, and the people of the town take part. In 2026 and 2027 they pull the great logs through the streets and up the river. This is called Okihiki (お木曳), and Futami has its own teams.",
+  "Futami gives the shrine its salt. At the small Mishiodono shrine (御塩殿神社) local people still make it from water taken at the river mouth in the hottest days of July.",
+  "The Meoto Iwa rocks stand for a married couple and frame the sunrise around the summer solstice. The shrine beside them, Futami Okitama (二見興玉神社), is full of small frog statues, because the frog is its messenger."
+ ],
+ "customs": [
+  "In most of Japan the New Year straw rope comes down in January. In Ise many families leave it on the door all year, with a wooden tag that asks for protection from illness, and change it in December. It is not forgotten decoration, so do not take it down from a house you rent or buy without asking the neighbours what is usual.",
+  "Pilgrims traditionally cleaned themselves at Futami before going to Ise Jingu. Many visitors at the shrine beside the rocks still come to pray, so be quiet there, above all at sunrise.",
+  "Neighbourhood groups are strong because of the log and white-stone processions. A new house owner may be invited to join. It is a rare chance to meet people, and it takes whole days."
+ ],
+ "festivals": [
+  {
+   "when": "May to August 2027",
+   "name": "Okihiki (お木曳行事)",
+   "what": "Neighbourhood teams pull shrine logs by land and river. Planned for 8 May to 12 June and 24 July to 1 August 2027; then not again for about 20 years."
+  },
+  {
+   "when": "Around 21 June",
+   "name": "Geshi-sai (夏至祭)",
+   "what": "People purify themselves in the sea as the sun rises between the rocks. The latest date we found was 2023, so check with the shrine."
+  },
+  {
+   "when": "14 July",
+   "name": "Shimenawa-hiki (二見大祭しめなわ曳)",
+   "what": "The new straw ropes for the rocks are pulled through the inn street with songs and drums. It was planned for the evening of 14 July 2026."
+  },
+  {
+   "when": "October to January, at full moon",
+   "name": "Moonrise at Meoto Iwa",
+   "what": "For a few days around each full moon the moon rises between the rocks."
+  }
+ ],
+ "food": [
+  "Ise food was made for tired pilgrims: soft, sweet and fast. Fish from the bay and Shima is sold everywhere, and the old street before the inner shrine is full of small food shops. Supermarkets are a few minutes away by car, so cooking at home is easy."
+ ],
+ "dishes": [
+  {
+   "name": "Ise udon (伊勢うどん)",
+   "what": "Very thick, very soft noodles with a little dark, sweet soy sauce. They are boiled for a long time and are meant to be soft."
+  },
+  {
+   "name": "Akafuku and Ofuku mochi (赤福・御福餅)",
+   "what": "Soft rice cake under smooth sweet bean paste. Ofuku is Futami's own shop."
+  },
+  {
+   "name": "Shio yokan (塩羊羹)",
+   "what": "Firm bean jelly with a little sea salt, a sweet from Futami."
+  },
+  {
+   "name": "Tekone-zushi (手こね寿司)",
+   "what": "Marinated bonito or tuna on vinegar rice, originally a fishermen's meal."
+  },
+  {
+   "name": "Hiryozu (ひりょうず)",
+   "what": "Fried fish cake from an old fish-cake shop, sold hot near Iseshi station."
+  }
+ ],
+ "transport": [
+  "From Chubu Centrair airport, take the train to Nagoya, or the fast ferry to Tsu (45 minutes) and then a train. From Nagoya, Kintetsu express trains reach Ise in about 85 minutes and hourly JR rapid trains in about 90. From Osaka-Namba it is a little under two hours, and from Kyoto about two hours.",
+  "JR 'Mie' rapid trains from Nagoya all stop at Futaminoura station, which has no staff. From there it is 10 to 15 minutes on foot to the beach. Buses run from Iseshi and Ujiyamada stations to Futami in about 20 minutes.",
+  "By car, the Ise-Futami-Toba road joins the motorway. Roads near the shrine close or fill at New Year and on festival days."
+ ],
+ "daily": [
+  "Daily shopping is in Futami and on the main roads of Ise. The Red Cross hospital is the emergency centre for the whole region. The city has a night and holiday clinic, free advice sessions in several languages and cheap Japanese lessons twice a week.",
+  "We did not confirm fibre internet at the house. Ask about the exact address, because it stands on a hillside.",
+  "Some 2.65 million people visited the Futami shrine in 2013, the last rebuilding year. Most stay a few hours. Expect similar crowds before and after 2033."
+ ],
+ "residents": [
+  "An American teacher who lived in Ise wrote in 2019 that the city is 'not too big and not too small'. The first months were lonely, because the teacher could not speak or read Japanese well. A warm group of other foreigners, more Japanese study and daily errands helped. A teacher from Trinidad and Tobago, writing in 2023 after six months, also praised the kind people and an active group of foreign teachers.",
+  "A storyteller who performs in Japanese lived in the old Kawasaki quarter of Ise for three years. He pulled white stones to the shrine with his neighbours and used a public bath filled with sea water from Futami. These writers were happy guests with jobs or public work here, so none describes owning a house. We found no foreign resident's account of Futami itself."
+ ],
+ "see": [
+  {
+   "name": "Meoto Iwa and Futami Okitama shrine (夫婦岩・二見興玉神社)",
+   "what": "The rope-tied rocks; best at sunrise."
+  },
+  {
+   "name": "Ise Jingu (伊勢神宮)",
+   "what": "Outer and inner shrines in old forest."
+  },
+  {
+   "name": "Okage Yokocho and Oharai-machi (おかげ横丁・おはらい町)",
+   "what": "Old-style shopping streets before the inner shrine, with an end-of-year market (12 to 28 December in 2026)."
+  },
+  {
+   "name": "Kawasaki (河崎)",
+   "what": "Merchants' street with old warehouses along a river in Ise."
+  },
+  {
+   "name": "Mishiodono shrine (御塩殿神社)",
+   "what": "A quiet wood by the sea where the shrine's salt is made."
+  },
+  {
+   "name": "Otonashi hill (音無山)",
+   "what": "Short walk above Futami with a view over the bay."
+  }
+ ],
+ "photo": {
+  "file": "File:First light at Meoto Iwa (Married Couple Rocks) (51334378445).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/First_light_at_Meoto_Iwa_%28Married_Couple_Rocks%29_%2851334378445%29.jpg/1280px-First_light_at_Meoto_Iwa_%28Married_Couple_Rocks%29_%2851334378445%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:First_light_at_Meoto_Iwa_(Married_Couple_Rocks)_(51334378445).jpg",
+  "author": "Big Ben in Japan",
+  "license": "CC BY-SA 2.0",
+  "alt": "Sunrise at the Meoto Iwa rocks in Futami, Ise"
+ },
+ "sources": [
+  {
+   "title": "Mie Prefecture: total population by municipality",
+   "url": "https://www.pref.mie.lg.jp/common/content/001248097.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Prefecture: Nankai Trough damage estimate for Ise",
+   "url": "https://www.pref.mie.lg.jp/common/content/001259050.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ise City: tsunami evacuation areas",
+   "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/001/576/08nankaitorafu.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ise City: Ise City Life, guide for foreign residents",
+   "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/001/383/english.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ise tourist association: Futami pamphlet",
+   "url": "https://ise-kanko.jp/cms/wp-content/themes/isekanko/pdf/pamphlet/futami_e.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: beaches 2026",
+   "url": "https://www.kankomie.or.jp/season/article/72",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Okihiki river procession and 2027 dates",
+   "url": "https://www.kankomie.or.jp/topic/1261",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Shimenawa-hiki 2026",
+   "url": "https://www.kankomie.or.jp/event/16713",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: summer solstice rite",
+   "url": "https://www.kankomie.or.jp/event/10237",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: moonrise at Meoto Iwa",
+   "url": "https://www.kankomie.or.jp/event/7865",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Hinjitsukan, closure notice",
+   "url": "https://www.kankomie.or.jp/spot/13554",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: why Ise keeps its straw ropes all year",
+   "url": "https://www.kankomie.or.jp/report/2266",
+   "kind": "news"
+  },
+  {
+   "title": "All About Japan: a storyteller who lived in Ise",
+   "url": "https://allabout-japan.com/en/article/3121/",
+   "kind": "resident"
+  },
+  {
+   "title": "Interac Network: a teacher living in Ise",
+   "url": "https://interacnetwork.com/alt-feature-taylor-mie/",
+   "kind": "resident"
+  },
+  {
+   "title": "Embassy of Japan in Trinidad and Tobago: a teacher in Ise",
+   "url": "https://www.tt.emb-japan.go.jp/itpr_ja/11_000001_03140.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikivoyage: Ise",
+   "url": "https://en.wikivoyage.org/wiki/Ise",
+   "kind": "travel"
+  },
+  {
+   "title": "Japanese Wikipedia: Futamiura",
+   "url": "https://ja.wikipedia.org/wiki/二見浦",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Mishiodono shrine",
+   "url": "https://ja.wikipedia.org/wiki/御塩殿神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Ise udon",
+   "url": "https://ja.wikipedia.org/wiki/伊勢うどん",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Ise Bay",
+   "url": "https://ja.wikipedia.org/wiki/伊勢湾",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Futaminoura station",
+   "url": "https://ja.wikipedia.org/wiki/二見浦駅",
+   "kind": "reference"
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "slug": "kamogawa",
+ "name": "Kamogawa",
+ "ja": "鴨川市",
+ "prefecture": "Chiba",
+ "group": "Chiba",
+ "houses": [
+  "S27",
+  "S36"
+ ],
+ "climate": {
+  "station": "Kamogawa",
+  "km": 2,
+  "high": [
+   11.1,
+   11.8,
+   14.5,
+   18.8,
+   22.5,
+   25.0,
+   28.7,
+   30.7,
+   27.9,
+   22.9,
+   18.3,
+   13.7
+  ],
+  "low": [
+   1.7,
+   2.2,
+   5.2,
+   9.9,
+   14.6,
+   18.2,
+   22.0,
+   23.2,
+   20.2,
+   14.9,
+   9.4,
+   4.3
+  ],
+  "rain": [
+   90.0,
+   85.0,
+   171.0,
+   156.0,
+   164.0,
+   217.0,
+   172.0,
+   91.0,
+   214.0,
+   240.0,
+   147.0,
+   90.0
+  ],
+  "sun": [
+   188.0,
+   158.0,
+   166.0,
+   186.0,
+   191.0,
+   140.0,
+   179.0,
+   224.0,
+   155.0,
+   139.0,
+   151.0,
+   174.0
+  ]
+ },
+ "tagline": "A small Pacific resort, fishing and rice-farming city at the south-east of the Boso peninsula, with a very large hospital.",
+ "intro": [
+  "Kamogawa (鴨川市) is on the outer, Pacific side of the Boso peninsula in Chiba, 70 to 80 km from central Tokyo in a straight line. The centre is a small resort with a long beach, big hotels, hot spring baths and the Kamogawa Sea World aquarium. Amatsu, Hamaogi, Kominato, Futomi and Emi are quieter fishing places. Behind them are low forested hills and the rice valley of Nagasa (長狭).",
+  "The city had 28,422 people in December 2026, down from 33,932 in 2015. Surfers have come since the 1960s and people have moved in from Tokyo for years, so a newcomer is not unusual."
+ ],
+ "facts": [
+  [
+   "Population",
+   "28,422 (December 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Haneda (Tokyo). By bus, change at Kisarazu-Kaneda bus terminal"
+  ],
+  [
+   "Nearest station",
+   "Awa-Kamogawa (安房鴨川), end of the Sotobo and Uchibo lines; local stops at Futomi, Emi, Awa-Amatsu and Awa-Kominato"
+  ],
+  [
+   "Nearest city",
+   "Chiba city, about 50 km north; Kamogawa itself has the main shops"
+  ],
+  [
+   "Car",
+   "Needed outside the town centre; residents say almost every trip is by car"
+  ],
+  [
+   "Main work",
+   "Hospital and care, tourism, fishing, rice, flowers and dairy"
+  ]
+ ],
+ "good": [
+  "A major hospital with a full emergency centre is inside the city, which is rare for a surf town.",
+  "Surf, swimming beaches, forest and rice terraces are close together.",
+  "About 20 direct highway buses a day go each way to Tokyo Station.",
+  "Winters are mild and sunny.",
+  "The city has a support office for newcomers, and foreigners already live in the hills."
+ ],
+ "hard": [
+  "The September 2026 typhoon killed four people in the city. Landslides cut roads, water, power and internet, and one victim was outside the official warning zone.",
+  "A tsunami of up to 6 m is expected in a great Nankai Trough earthquake.",
+  "The population is falling.",
+  "Lifeguards are on the beaches for only about five weeks a year.",
+  "The Route 128 bypass in the centre is known for traffic jams.",
+  "Boar and monkeys raid gardens in the hills."
+ ],
+ "weather": [
+  "January days reach about 11°C and nights fall to about 2°C, but the sun shines a lot. There are about 18 frost nights a year. By May the days are about 22°C. June is grey and wet (217 mm). July and August are hot and humid, with highs of 29 to 31°C, so plan for mould. August is the sunniest month and the best for the beach.",
+  "September is still warm, but September and October are the wettest months (214 and 240 mm) and typhoons matter then. In the 2026 typhoon Kamogawa had 279 mm in 24 hours, more than a normal October.",
+  "The sea averages about 17°C in February and 27°C in August, and is 24°C or more from July to October (Japan Meteorological Agency, 2016 to 2025)."
+ ],
+ "nature": [
+  "The coast is part of a quasi-national park. Sandy beaches are in the centre, and rocky shore begins at Futomi, where Niemon island (仁右衛門島) sits 200 m offshore. Off Kominato, wild red sea bream gather in shallow water at Tai-no-ura (鯛の浦), a protected natural monument where sport fishing is banned.",
+  "The hills are low but steep. Boar, monkeys and deer damage crops, with boar the worst. A resident hiking near Oyama in 2026 also met leeches."
+ ],
+ "sea": [
+  "Kamogawa is one of the birthplaces of Japanese surfing: American servicemen showed local boys in 1964. The main breaks are Maebara, Tojo and Emi. Surf-Forecast calls the main beach an exposed beach break, best with a south swell and north-west wind, cleanest in winter, only fairly consistent and sometimes crowded.",
+  "In 2026 the Maebara and Shirosaki beaches had lifeguards from 19 July to 23 August, and Uchiura, Emi and Futomi from 25 July. Outside those dates the prefecture asks people not to swim. Futomi and Shirosaki are the calmer ones. The quality of diving inside the city was not confirmed; Katsuura is better known for it."
+ ],
+ "culture": [
+  "The Buddhist teacher Nichiren was born at Kominato in 1222. Tanjo-ji (誕生寺) marks his birthplace, and Seicho-ji (清澄寺), a hill temple, is where he became a priest and first preached his own teaching in 1253.",
+  "The local artist to know is Ihachi of the Waves (波の伊八), a wood carver born here around 1751. Some people think that his waves influenced Hokusai's famous print. That is a theory, not a proven fact.",
+  "This was the old province of Awa, also called Boshu (房州). An American teacher who worked here from 2012 to 2014 says that people taught her dialect such as \"soudappei\" (that's right)."
+ ],
+ "customs": [
+  "At Tai-no-ura the bream are seen as the spirit of Nichiren, so local people do not eat them. Do not collect seafood: Chiba bans the public from taking any abalone, and lobster and turban shells are off limits along most of the coast. Spears are banned, and so is using air tanks to catch anything.",
+  "In Futomi, a man who moved to a house on the sea lane describes a village where everyone knows each other. He joins shrine cleaning, the festival and lobster-net work. Newcomers in the hills learned to call the fire station before burning garden waste. Ask your own district about fees and clean-up days because these are not confirmed."
+ ],
+ "festivals": [
+  {
+   "when": "January",
+   "name": "Tai Kuyo (鯛供養)",
+   "what": "A Buddhist service held from boats for sea bream that died in nets. The current date was not confirmed."
+  },
+  {
+   "when": "July",
+   "name": "Kozuka Art Festival (金束)",
+   "what": "About a week of art, workshops and food in the woods of the inland Kozuka district."
+  },
+  {
+   "when": "Second weekend of September",
+   "name": "Kamogawa Godo-sai (鴨川合同祭)",
+   "what": "The biggest town festival: shrines around the harbour bring portable shrines, floats and drums. It was scheduled for 12 and 13 September in 2026."
+  },
+  {
+   "when": "Late October to early January",
+   "name": "Tanada no Akari (棚田のあかり)",
+   "what": "Small lights mark the edges of the Oyama rice terraces every evening for about three hours after sunset."
+  }
+ ],
+ "food": [
+  "Food means fish from the local harbours, rice from the Nagasa valley, and milk. Each restaurant makes its own version of the city dish, orara-don. The main supermarkets are in and near the centre. Some fish restaurants close when the day's catch is sold out."
+ ],
+ "dishes": [
+  {
+   "name": "Orara-don (おらが丼)",
+   "what": "A rice bowl topped with local seafood; the name means \"our house's bowl\" in dialect."
+  },
+  {
+   "name": "Namero (なめろう)",
+   "what": "Raw horse mackerel or sardine chopped with miso, spring onion, ginger and shiso leaf until sticky."
+  },
+  {
+   "name": "Sanga-yaki (さんが焼き)",
+   "what": "Namero grilled as a flat cake."
+  },
+  {
+   "name": "Sazae orara-don (さざえのおらが丼)",
+   "what": "Turban shell cooked with egg and sauce on rice."
+  },
+  {
+   "name": "Chikko-dofu (チッコ豆腐)",
+   "what": "Soft fresh cheese that dairy farmers here made from a cow's first milk; \"chikko\" is the local word for milk."
+  }
+ ],
+ "transport": [
+  "The Wakashio limited express runs from Tokyo to Awa-Kamogawa, with about five return trips a day in the 2024 timetable. The Axy highway bus from Tokyo Station crosses Tokyo Bay on the Aqua-Line. The fastest takes a little over two hours, and seats are not reserved. For Haneda and Narita airports, change bus at Kisarazu-Kaneda. By car, the centre is 45 to 50 minutes from the Kimitsu expressway exit.",
+  "In strong wind the Aqua-Line closes and the bus goes round the bay, more than an hour late. In September 2026 both railway lines stopped. The Sotobo line came back after two days, but part of the Uchibo line farther north was expected to need at least three months, so check first."
+ ],
+ "daily": [
+  "Kameda Medical Center has more than 30 departments, a top-level emergency centre and a cancer centre. It was the first hospital in Japan with JCI, an international quality approval. There is also a small city hospital.",
+  "Fibre internet reaches even some hill districts, but it can fail. In September 2026 one foreign resident lost power at home for about 30 hours, and then fibre for more than two weeks. About 450 homes in the city lost water. For a lane or hillside house, ask which provider really reaches the building.",
+  "A migrant from Urayasu says that jobs exist but the choice is small, especially office work with weekends free."
+ ],
+ "residents": [
+  "A foreign couple who moved from Tokyo to the hills in 2015 still live there and blog about it. They describe friends, art and rice terraces. They also describe the 2026 typhoon: water carried from the fire station, no internet, and people who died because they did not leave in time. The writer checked a neighbour's complaint about high taxes and found the property tax to be the normal 1.4%.",
+  "The city's own site has interviews with migrants, so expect them to be positive. A couple who came in 2010 rented in Futomi first and looked at dozens of houses. A cook who first came to surf says that you cannot live from farming alone, and that you should move while you are still strong. Several say the same thing: visit in every season and stay overnight before you buy."
+ ],
+ "see": [
+  {
+   "name": "Oyama Senmaida (大山千枚田)",
+   "what": "375 small rice terraces that use only rainwater."
+  },
+  {
+   "name": "Niemon island (仁右衛門島)",
+   "what": "A private island off Futomi, reached by a hand-rowed boat in about five minutes."
+  },
+  {
+   "name": "Tai-no-ura boat trip (鯛の浦)",
+   "what": "A short boat ride at Kominato to see wild sea bream rise to the surface."
+  },
+  {
+   "name": "Seicho-ji (清澄寺)",
+   "what": "A hill temple with a giant old cedar."
+  },
+  {
+   "name": "Maebara beach (前原海岸)",
+   "what": "The long town beach, five minutes on foot from the station."
+  }
+ ],
+ "photo": {
+  "file": "File:Kamogawa beach 鴨川の海岸 (2683112372).jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Kamogawa_beach_%E9%B4%A8%E5%B7%9D%E3%81%AE%E6%B5%B7%E5%B2%B8_%282683112372%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kamogawa_beach_%E9%B4%A8%E5%B7%9D%E3%81%AE%E6%B5%B7%E5%B2%B8_(2683112372).jpg",
+  "author": "Yamaguchi Yoshiaki",
+  "license": "CC BY-SA 2.0",
+  "alt": "Wide sandy beach at Kamogawa with a red promenade, low hills in the distance and small waves"
+ },
+ "sources": [
+  {
+   "title": "鴨川市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鴨川市",
+   "kind": "reference"
+  },
+  {
+   "title": "Kamogawa, Chiba (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kamogawa,_Chiba",
+   "kind": "reference"
+  },
+  {
+   "title": "アクシー号, highway bus (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/アクシー号",
+   "kind": "reference"
+  },
+  {
+   "title": "亀田総合病院 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/亀田総合病院",
+   "kind": "reference"
+  },
+  {
+   "title": "鯛の浦 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鯛の浦",
+   "kind": "reference"
+  },
+  {
+   "title": "Kamogawa City home page, population",
+   "url": "https://www.city.kamogawa.lg.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Kamogawa City, interviews with people who moved here",
+   "url": "https://www.city.kamogawa.lg.jp/site/iju/list37-116.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Mediatinker, blog of a foreign resident: Typhoon 25",
+   "url": "https://mediatinker.com/2026/09/23/typhoon-25-rain-edition/",
+   "kind": "resident"
+  },
+  {
+   "title": "Mediatinker: Without the Internet",
+   "url": "https://mediatinker.com/2026/10/08/without-the-internet/",
+   "kind": "resident"
+  },
+  {
+   "title": "Mediatinker: Kamogawa's High Taxes?",
+   "url": "https://mediatinker.com/2026/08/29/kamogawas-high-taxes/",
+   "kind": "resident"
+  },
+  {
+   "title": "Japan Society of Boston, interview with a former JET teacher in Kamogawa",
+   "url": "https://www.japansocietyboston.org/post/ella-mccann-kamogawa-city-chiba-2012-2014",
+   "kind": "resident"
+  },
+  {
+   "title": "Cabinet Office report on Typhoon 25, 5 October 2026",
+   "url": "https://www.bousai.go.jp/updates/r8typhoon25/pdf/261005_0900.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "JMA Tokyo report on Typhoon 25 rainfall",
+   "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260921_sokuhou_kanku.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kyodo News in Kumamoto Nichinichi, landslide death outside the warning zone",
+   "url": "https://kumanichi.com/articles/2040200",
+   "kind": "news"
+  },
+  {
+   "title": "Chiba tourism site, Kamogawa Godo-sai 2026",
+   "url": "https://maruchiba.jp/event/detail_13153.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba tourism site, Tanada no Akari",
+   "url": "https://maruchiba.jp/event/detail_10895.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba tourism site, Maebara beach",
+   "url": "https://maruchiba.jp/spot/detail_10661.html",
+   "kind": "official"
+  },
+  {
+   "title": "Rakuten STAY, Kamogawa beach opening dates 2026",
+   "url": "https://stay.rakuten.co.jp/discover/area/kamogawa-beach/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf-Forecast, Kamogawa",
+   "url": "https://www.surf-forecast.com/breaks/Kamogawa",
+   "kind": "travel"
+  },
+  {
+   "title": "Chiba Prefecture, rules on catching seafood",
+   "url": "https://www.pref.chiba.lg.jp/suisan/documents/yugyoqa.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture, wild animal damage in the Awa area",
+   "url": "https://www.pref.chiba.lg.jp/ap-awa/kikakusinkou/yuugai.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, food of Chiba",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/chiba.html",
+   "kind": "official"
+  }
+ ]
+}

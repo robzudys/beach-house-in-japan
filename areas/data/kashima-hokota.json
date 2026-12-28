@@ -1,0 +1,369 @@
+{
+ "slug": "kashima-hokota",
+ "name": "Kashima and Hokota",
+ "ja": "鹿嶋市・鉾田市",
+ "prefecture": "Ibaraki",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S1",
+  "S17",
+  "S18",
+  "S19",
+  "W4",
+  "M7"
+ ],
+ "climate": {
+  "station": "Hokota",
+  "km": 12,
+  "high": [
+   9.2,
+   9.6,
+   12.7,
+   17.6,
+   21.8,
+   24.3,
+   28.5,
+   30.0,
+   26.3,
+   21.2,
+   16.4,
+   11.5
+  ],
+  "low": [
+   -3.0,
+   -2.2,
+   1.1,
+   6.2,
+   11.7,
+   16.2,
+   20.3,
+   21.8,
+   18.3,
+   11.9,
+   5.1,
+   -0.5
+  ],
+  "rain": [
+   67.0,
+   63.0,
+   115.0,
+   123.0,
+   137.0,
+   142.0,
+   139.0,
+   102.0,
+   195.0,
+   231.0,
+   98.0,
+   58.0
+  ],
+  "sun": [
+   181.0,
+   170.0,
+   181.0,
+   186.0,
+   185.0,
+   137.0,
+   154.0,
+   193.0,
+   145.0,
+   139.0,
+   147.0,
+   162.0
+  ]
+ },
+ "tagline": "A long, plain surf coast north-east of Tokyo: cheap houses, melon fields, a great shrine and a steel town.",
+ "intro": [
+  "Kashima (鹿嶋市) and Hokota (鉾田市) are neighbours on the Pacific coast of Ibaraki, about 90 to 110 km north-east of Tokyo. The sea in front of them is called Kashima-nada (鹿島灘). It is one nearly straight sandy shore, more than 40 km long, with a low plateau behind it.",
+  "The two are very different. Kashima has a famous shrine, a top football club, big shops and a huge steel works beside its port. Hokota is farm country with hardly any town. Its southern part, the former village of Taiyo (大洋村), was sold off in small plots as cheap second homes from the late 1970s to the early 1990s. Many simple houses still stand among the vegetable fields, and some look abandoned. That is why houses here are cheap.",
+  "Come here for waves, space and low prices, not for scenery or diving."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Kashima about 67,000 (2020); Hokota 45,456 (November 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Ibaraki Airport, in the next city; Narita by direct bus"
+  ],
+  [
+   "Nearest station",
+   "Kashima-Jingu (鹿島神宮) in Kashima; Shin-Hokota (新鉾田) and Taiyo (大洋) in Hokota"
+  ],
+  [
+   "Nearest city",
+   "Mito (水戸), about 30 km from Hokota"
+  ],
+  [
+   "Car",
+   "Essential, above all in Hokota"
+  ],
+  [
+   "Main work",
+   "Steel and chemicals in Kashima; vegetables, melons and sweet potatoes in Hokota"
+  ]
+ ],
+ "good": [
+  "Beach breaks run for tens of kilometres, so you can often walk away from the crowd.",
+  "Direct buses link Kashima and Tokyo Station more than 60 times a day each way.",
+  "Kashima has big shops, wide roads and services that many beach towns lack.",
+  "Much of the land is a plateau up to about 40 m high, so you can live near the sea and above tsunami level.",
+  "Winters are dry and sunny, with little snow."
+ ],
+ "hard": [
+  "The beach is being washed away. Hokota's only official swimming beach did not open in 2024 or 2026 for this reason.",
+  "Hokota lost almost all its ordinary bus routes in spring 2026.",
+  "Steel works, chimneys and wind turbines are part of the view in southern Kashima.",
+  "The Tokai No. 2 nuclear plant (東海第二) is to the north. It is not running, and a restart is not expected before the second half of the 2028 financial year.",
+  "The old holiday plots can have empty houses and may be hard to sell again. Check roads, water and ownership.",
+  "There is no dive scene on this sandy coast."
+ ],
+ "weather": [
+  "The figures come from Hokota, a little inland. Winter days are bright and winter nights are cold: January averages 9°C by day and minus 3°C at night, with 181 hours of sun. The coast itself should be milder at night. Spring is slow, with 17.6°C on an average April day.",
+  "August averages 30°C by day and 22°C at night. The rain comes in autumn: 195 mm in September and 231 mm in October, against about 60 mm in a winter month. The typhoon of September 2026 brought 100 mm in three hours to Kashima and flooded a care home in Hokota.",
+  "The sea is about 14°C in February and 26°C in August. It is over 24°C only in August and September, so most of the surfing year needs a wetsuit."
+ ],
+ "nature": [
+  "The shore is flat sand with pines and low cliffs behind it. Rivers used to feed it with sand, but dams and ports cut the supply, and from about 1980 the beach shrank fast. The prefecture has built artificial headlands and spreads coarse gravel to hold the sand. In some places the beach has come back, and in others only concrete is left.",
+  "Loggerhead turtles lay eggs on this coast, and finless porpoises live close to the shore. Behind the plateau is Kitaura (北浦), a long shallow lake, so the land is a strip less than 10 km wide between fresh and salt water."
+ ],
+ "sea": [
+  "This is a real surf coast. Because the sea floor is shallow for a long way out, big swells lose power, and straight swells over about 2 m tend to close out. The best waves form on sand banks beside piers, ports and headlands. Topsante (トップサンテ), Hirai (平井) and the beach called Hakashita are the known names. A foreign surfer who learned in Kashima warned in 2011 about the narrow current that runs out beside the concrete blocks at Hakashita.",
+  "Swimming is limited. In summer 2026 only Hirai opened in Kashima, for about a month from mid-July. Oritsu (下津) in Kashima and Otake (大竹) in Hokota did not open. Outside patrolled beaches, treat the sea as dangerous for swimmers. For diving, plan trips elsewhere."
+ ],
+ "culture": [
+  "Kashima Shrine (鹿島神宮) is one of the oldest in eastern Japan and the head of about 900 Kashima shrines. Its god is a god of war and swordsmanship, and a sword master born here in 1489 founded one of the old schools of fencing. Martial arts groups all over the world hang the god's name on their walls. Deer are kept there as messengers of the god.",
+  "Until the 1960s this was a poor, sandy area known as an island on land because it was so hard to reach. Then the state dug a port into the dunes and built steel and oil plants. Workers came from all over Japan, so people are used to outsiders. The company football team became Kashima Antlers (鹿島アントラーズ), and match days are the real local holiday."
+ ],
+ "customs": [
+  "In Kashima the neighbourhood association is losing its hold. The city counts 98 of them, and the share of homes that join fell from 64% in 2005 to 40.5% in 2025. They clean streets, prepare for disasters and hold events. The city asks them to visit new households soon and explain the rubbish rules. The fee is not stated, so ask. Rules in Hokota's old holiday plots are not confirmed.",
+  "Clams are a serious matter. The public may dig in only four places on this coast, including Oritsu and Otake. The limit is 1 kg a person a day, nothing of 3 cm or less, and no rakes with nets. Digging anywhere else breaks fishing rights, and the coast guard does charge people. At surf spots, take your rubbish home and do not block the small lanes used by residents."
+ ],
+ "festivals": [
+  {
+   "when": "7 January",
+   "name": "Ome-sai (白馬祭)",
+   "what": "A white horse runs through the grounds of Kashima Shrine to drive away bad luck."
+  },
+  {
+   "when": "9 March",
+   "name": "Saito-sai (祭頭祭)",
+   "what": "Groups in bright costumes from two chosen districts sing and march to the shrine, led by a child of about five."
+  },
+  {
+   "when": "Early September, every 12 years",
+   "name": "Mifune Matsuri (御船祭)",
+   "what": "More than 80 boats carry the god across the water. It was held on 1 to 3 September 2026, so the next is due in 2038."
+  }
+ ],
+ "food": [
+  "The land feeds you better than the sea here. Hokota is among the top farm towns of Japan and number one for melons, and it also grows sweet potatoes, strawberries, burdock and mizuna greens. From the sea come large clams, octopus, flounder and sardines."
+ ],
+ "dishes": [
+  {
+   "name": "Kashima-nada hamaguri (鹿島灘はまぐり)",
+   "what": "Very large local clams, grilled or steamed; best around June and July."
+  },
+  {
+   "name": "Hamaguri gohan (はまぐりごはん)",
+   "what": "Rice cooked with clams, mushrooms and carrot."
+  },
+  {
+   "name": "Gosai-zuke (ごさい漬け)",
+   "what": "Winter pickle of white radish and salted saury or sardine, a speciality of Kashima and Hokota."
+  },
+  {
+   "name": "Kaiso-yose (海藻よせ)",
+   "what": "Seaweed boiled down and set into a firm jelly, eaten with soy sauce at New Year."
+  },
+  {
+   "name": "Kashima-dako (鹿島だこ)",
+   "what": "Local octopus boiled whole, a New Year food."
+  },
+  {
+   "name": "Hoshi-imo (干しいも)",
+   "what": "Sweet potato steamed, sliced and dried in the winter wind; a snack from all over Ibaraki."
+  }
+ ],
+ "transport": [
+  "From Kashima the express bus is the main way to Tokyo. The city gives a fare of 2,100 yen, and there were 63 return trips on weekdays in 2025. A resident says the ride home takes about 90 minutes when the road is clear. Hokota has its own, less frequent bus to Tokyo Station, and another bus goes to Narita Airport.",
+  "The Kashima Rinkai railway (鹿島臨海鉄道) runs between Mito and Kashima through Hokota. South of Oarai there is about one train an hour, and only one every two hours in the late morning. It does not take IC cards, so carry cash. Kashima to Mito takes about 1 hour 20 minutes.",
+  "Most of Hokota's local bus lines closed at the end of March 2026 because of a lack of drivers and passengers. A house there without a car does not work, and holiday guests will also need one."
+ ],
+ "daily": [
+  "Kashima has supermarkets, an Aeon shopping centre, home centres and electrical shops along National Route 124. There is a general hospital, Koyama Memorial, in the city; its emergency hours are not confirmed. From the Hokota coast you drive to Kashima, Mito or the small centre of Hokota for almost everything.",
+  "The 2011 earthquake was very strong here: upper 6 on the Japanese scale of 7 in Hokota, twice within half an hour. The tsunami ran up to about 7 to 8 m on the northern Kashima coast. Compare each house with the city hazard map. Fibre internet at the old holiday plots is not confirmed."
+ ],
+ "residents": [
+  "Kashima's website has two families. One moved from Tokyo in 2017 with small children. The father still works in Tokyo and takes the bus, and says it is less tiring than a packed train. Neighbours greet them and bring vegetables and clams. He admits that city people may find it inconvenient at first. The other family came in 2005 for the football. They chose land 38 m above the sea after studying the disaster risk, and say that summers are cooler and winters milder than in Osaka.",
+  "An English-speaking surfer who lived in Kashima wrote a blog in 2011. He had surfed there for three years, called Hakashita the best all-round beach, often crowded but big enough, and asked visitors to respect the graveyard and the neighbours beside it. These are accounts from Kashima. No first-hand account from the holiday plots in Hokota was found."
+ ],
+ "see": [
+  {
+   "name": "Kashima Shrine (鹿島神宮)",
+   "what": "A deer park, a clear spring pond and a treasure sword more than 2 m long."
+  },
+  {
+   "name": "Kashima Soccer Stadium (Mercari Stadium)",
+   "what": "Home of the Antlers, and used for the 2002 World Cup and the Tokyo Olympics."
+  },
+  {
+   "name": "Kashima-nada Seaside Park (鹿島灘海浜公園), Hokota",
+   "what": "Boardwalk, pine woods, a view deck and a shop with local vegetables and clams."
+  },
+  {
+   "name": "Hirai beach (平井海岸), Kashima",
+   "what": "Wide sand, summer swimming and all-year surfing."
+  },
+  {
+   "name": "Oarai (大洗)",
+   "what": "Fishing and beach town to the north, with a large aquarium."
+  }
+ ],
+ "photo": {
+  "file": "File:Oritsu Beach 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Oritsu_Beach_03.jpg/1280px-Oritsu_Beach_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oritsu_Beach_03.jpg",
+  "author": "Σ64",
+  "license": "CC BY 4.0",
+  "alt": "People in the shallow waves at Oritsu beach in Kashima, with wind turbines and the industrial port behind"
+ },
+ "sources": [
+  {
+   "title": "鹿嶋市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鹿嶋市",
+   "kind": "reference"
+  },
+  {
+   "title": "鉾田市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鉾田市",
+   "kind": "reference"
+  },
+  {
+   "title": "Kashima, Ibaraki (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kashima,_Ibaraki",
+   "kind": "reference"
+  },
+  {
+   "title": "鹿島灘 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鹿島灘",
+   "kind": "reference"
+  },
+  {
+   "title": "鹿島神宮 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鹿島神宮",
+   "kind": "reference"
+  },
+  {
+   "title": "大洗鹿島線 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鹿島臨海鉄道大洗鹿島線",
+   "kind": "reference"
+  },
+  {
+   "title": "かしま号 express bus (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/かしま号",
+   "kind": "reference"
+  },
+  {
+   "title": "大竹海岸鉾田海水浴場 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/大竹海岸鉾田海水浴場",
+   "kind": "reference"
+  },
+  {
+   "title": "Hokota City home page, population",
+   "url": "https://www.city.hokota.lg.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Kashima City, families who moved here",
+   "url": "https://city.kashima.ibaraki.jp/site/iju-navi/9260.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Kashima City, access",
+   "url": "https://city.kashima.ibaraki.jp/site/iju-navi/9254.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kashima City, guide for neighbourhood associations",
+   "url": "https://www.city.kashima.ibaraki.jp/uploaded/attachment/63986.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kashima City, tsunami hazard map",
+   "url": "https://www.city.kashima.ibaraki.jp/uploaded/attachment/4235.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ibarakisurf, blog of a Kashima resident (2011)",
+   "url": "https://ibarakisurf.blogspot.com/",
+   "kind": "resident"
+  },
+  {
+   "title": "Surfing in Japan, Ibaraki South",
+   "url": "https://sites.google.com/a/surfinginjapan.com/www/ibaraki-south",
+   "kind": "travel"
+  },
+  {
+   "title": "Ibaraki Prefecture, swimming beaches in 2026",
+   "url": "https://www.pref.ibaraki.jp/shokorodo/kanbutsu/kikaku/documents/r8kaisuiyoku.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Surf life, Hirai beach",
+   "url": "https://www.surf-life.blue/beach/ibaraki/124/",
+   "kind": "travel"
+  },
+  {
+   "title": "Ibaraki Prefecture, erosion works on Kashima-nada",
+   "url": "https://www.pref.ibaraki.jp/doboku/itado/kasen/30kasimakaigansoryuuzai.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ibaraki Prefecture, clam digging rules",
+   "url": "https://www.pref.ibaraki.jp/nourinsuisan/gyosei/chosei/leasure/shiohigari201804.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ibaraki Prefecture, Kashima-nada Seaside Park",
+   "url": "https://www.pref.ibaraki.jp/doboku/kogai/kikaku/kashimanadanew.html",
+   "kind": "official"
+  },
+  {
+   "title": "Norimono News, bus routes around Hokota to close",
+   "url": "https://trafficnews.jp/post/592047",
+   "kind": "news"
+  },
+  {
+   "title": "NHK News, Tokai No. 2 plant delayed again (August 2026)",
+   "url": "https://news.web.nhk/newsweb/na/nd-20260828de46859",
+   "kind": "news"
+  },
+  {
+   "title": "JR East, Mifune Matsuri 2026",
+   "url": "https://media.jreast.co.jp/articles/6610",
+   "kind": "travel"
+  },
+  {
+   "title": "Ministry of Agriculture, food of Ibaraki",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/ibaraki.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, gosai-zuke",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/gosaizuke_ibaraki.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, hamaguri gohan",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/hamagurigohan_ibaraki.html",
+   "kind": "official"
+  },
+  {
+   "title": "Cabinet Office report on Typhoon 25 (2026)",
+   "url": "https://www.bousai.go.jp/updates/r8typhoon25/pdf/261005_0900.pdf",
+   "kind": "official"
+  }
+ ]
+}

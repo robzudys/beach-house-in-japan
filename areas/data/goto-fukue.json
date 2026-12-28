@@ -1,0 +1,374 @@
+{
+ "slug": "goto-fukue",
+ "name": "Fukue island, Goto",
+ "ja": "五島列島・福江島",
+ "prefecture": "Nagasaki",
+ "group": "Kyushu",
+ "houses": [
+  "K8"
+ ],
+ "climate": {
+  "station": "Fukue",
+  "km": 2,
+  "high": [
+   10.8,
+   11.9,
+   14.9,
+   19.1,
+   23.0,
+   25.6,
+   29.4,
+   30.9,
+   27.8,
+   23.4,
+   18.5,
+   13.3
+  ],
+  "low": [
+   4.2,
+   4.3,
+   6.6,
+   10.4,
+   14.6,
+   19.0,
+   23.6,
+   24.2,
+   20.8,
+   15.7,
+   10.4,
+   6.0
+  ],
+  "rain": [
+   93.0,
+   110.0,
+   172.0,
+   216.0,
+   210.0,
+   324.0,
+   309.0,
+   240.0,
+   289.0,
+   133.0,
+   134.0,
+   109.0
+  ],
+  "sun": [
+   82.0,
+   107.0,
+   151.0,
+   176.0,
+   191.0,
+   122.0,
+   157.0,
+   198.0,
+   165.0,
+   178.0,
+   128.0,
+   96.0
+  ]
+ },
+ "tagline": "A volcanic island about 100 km west of Nagasaki port, with white beaches, old churches and a small port town.",
+ "intro": [
+  "Fukue (福江島) is the largest and most southern main island of the Goto Islands (五島列島), a chain in the East China Sea west of Kyushu. It has about 326 square kilometres, which makes it the 11th largest island of Japan. It belongs to Goto City (五島市), which also has nine smaller inhabited islands.",
+  "Almost everything practical is in the port town of Fukue on the east side: ferries, shops, the main hospital and the airport nearby. Outside the town there are small farming and fishing villages, round fields with stone walls, low grassy volcanoes and long empty coast. Work is mainly farming, fishing, care and public services, and visitors.",
+  "The island is losing people but it also attracts them. The city had about 92,000 people at its peak in 1955 and about 37,000 in 2019. The city counted about 1,177 people who moved in during the five years to March 2024. So a newcomer is not unusual here, but the population as a whole is old."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 33,000 on Fukue island (December 2021)"
+  ],
+  [
+   "Nearest airport",
+   "Goto Tsubaki Airport (Fukue), with flights to Nagasaki and Fukuoka"
+  ],
+  [
+   "Nearest station",
+   "None on the island; the nearest railway is in Nagasaki, across the sea"
+  ],
+  [
+   "Nearest city",
+   "Nagasaki, about 85 minutes by jetfoil"
+  ],
+  [
+   "Car",
+   "Needed outside Fukue town; buses are the only public transport on land"
+  ],
+  [
+   "Main work",
+   "Farming, fishing, care and public services, tourism"
+  ]
+ ],
+ "good": [
+  "The beaches are among the best in this group of areas: Takahama has white sand and blue water, and Tontomari is wide and shallow.",
+  "Fukue town is compact. Port, shops and hospital are close together, and people who moved here name this mix of nature and a small town as a reason for coming.",
+  "There is a real community of newcomers, including foreign residents who run small businesses.",
+  "The sea is warm for this latitude. The normal surface temperature west of Goto is about 28 degrees in August and still about 24 in October.",
+  "The city offers money for repairing vacant houses, reported as 500,000 to 1,000,000 yen. Conditions apply, and whether a second home qualifies is not confirmed."
+ ],
+ "hard": [
+  "Everything depends on boats and small planes. When the sea or the wind is bad, you can be stuck on either side.",
+  "Surf is rare. One Japanese outdoor magazine calls the waves of Goto phantom waves.",
+  "Winters are grey. January has only about 82 hours of sunshine, against about 111 in Karatsu on the Kyushu mainland.",
+  "Rain is heavy, about 2,240 mm in a normal year, and typhoons can bring extreme amounts. On 10 September 2005 more than 430 mm fell in one day.",
+  "Medical care is limited. In one university study, a resident who had moved in was thinking of leaving partly because of weak medical care.",
+  "The cheap boat and air fares that islanders talk about are for registered residents. The owner of a holiday house would normally pay the full price."
+ ],
+ "weather": [
+  "The climate is mild and wet. In January the average high is about 11 degrees and the average low about 4. Snow is very rare. But the winter feels gloomy, with few hours of sun.",
+  "Spring warms slowly, with highs of about 19 in April and 23 in May. June and July are very wet, with more than 300 mm of rain each. July and August highs are about 29 to 31 degrees, and nights stay near 24. This heat and humidity cause mould in a closed house, so an empty house needs regular airing. August has the most sunshine, about 198 hours. September is still warm but has about 290 mm of rain and typhoon risk. October and November are pleasant and drier.",
+  "The normal sea surface temperature west of Goto is about 15.5 degrees in February and March, 19 in May, 22 in June, 26 in July, 28 in August, 26 in September, 24 in October and 22 in November. For swimming without a wetsuit, July to early October is the natural season."
+ ],
+ "nature": [
+  "Mount Onidake (鬼岳, 315 m) is a round grassy volcano beside Fukue town. The volcano group of the island is officially listed as active, but the last eruptions were about 2,000 to 3,000 years ago and none is recorded in writing. On the Abunze coast (鐙瀬) black lava runs into the sea. The highest mountain is Mount Tetegatake (父ヶ岳, 461 m). The Goto area became a Japanese Geopark in January 2022.",
+  "On the west side, the Osezaki cliffs (大瀬崎) drop to a white lighthouse. In autumn, honey buzzards (large hawks) pass over the island on their way south. Wild camellia trees grow in many places, and farmers planted them as wind walls.",
+  "Some animals are a problem. Wild boar have been seen since 2009 and are hunted, deer are spreading, and an introduced squirrel from Taiwan damages trees. Ask about animal damage before you plan a garden."
+ ],
+ "sea": [
+  "Swimming is the strong point. In 2026 the official season at Takahama (高浜) was 18 July to 23 August, with a watch post from 9:00 to 17:00. Only bodyboards are allowed there and other marine sports are not. There are no public showers except at the beach house. Tontomari (頓泊) next door is wide and shallow, and Ohama (大浜) is used for marine sports.",
+  "Diving is possible with a local shop. One family shop on Fukue sells a trial dive for about 18,700 yen, at 4 to 10 metres, with corals, soft corals, caves and many fish. The place changes with the weather. Surfing is a bonus and not a plan: swell comes from the southwest in the rainy season or with typhoons, and most known spots are on the northern islands (Kami-Goto), a separate boat trip. Chances are far fewer than on the Pacific coast."
+ ],
+ "culture": [
+  "Goto was the last stop in Japan for official ships to Tang China, and the Buddhist monk Kukai sailed through in 804. Ishida Castle (石田城) in Fukue town was finished as late as 1863. A big fire hit Fukue in 1962.",
+  "The islands are known for Christianity. It arrived in 1566 and was later forbidden until the 1870s. Dozaki was the first church built in the Goto Islands after the ban ended. Today there are 14 Catholic churches on Fukue. In 2016 about 8 percent of the city's people were Catholic, which is very high for Japan. The present Dozaki building (堂崎教会) dates from 1908 and holds a museum on this history. Other churches are used for worship, so be quiet and respectful there."
+ ],
+ "customs": [
+  "Village life has duties. A newcomer who works in care said that the social duties of a small place felt bothersome at first and less so later. The same people describe neighbours who leave vegetables and fish at the door.",
+  "Rules on taking food from the sea are strict. In Nagasaki Prefecture the public may use only simple tools such as a rod, hand line, small hand nets, or a spear without a launcher. Spear guns are not allowed, and some species have closed seasons. Taking abalone or sea cucumber is a crime all over Japan. Ask locally before you collect anything on the shore."
+ ],
+ "festivals": [
+  {
+   "when": "Third Sunday of January (17 January 2027 planned)",
+   "name": "Hetomato (ヘトマト)",
+   "what": "In Shimosakiyama, men covered in soot fight over a straw ball, then carry a straw sandal 3 metres long. Women in the crowd may be pulled in and thrown up on the sandal."
+  },
+  {
+   "when": "Late February to early March",
+   "name": "Goto Camellia Festival (五島椿まつり)",
+   "what": "Events around the flower of the island; the 32nd festival ran from 28 February to 8 March 2026."
+  },
+  {
+   "when": "August, during Bon",
+   "name": "Chankoko (チャンココ) and other Bon dances",
+   "what": "Dancers in tall hats chant and beat drums hung from their necks to honour the dead. Tamanoura and Tomie have their own versions with other names."
+  },
+  {
+   "when": "Late September (26 to 27 September in 2026)",
+   "name": "Fukue Minato Festival (福江みなとまつり)",
+   "what": "The biggest town festival, with large lit floats, dances and fireworks, and about 30,000 visitors."
+  },
+  {
+   "when": "December",
+   "name": "Christmas at the churches",
+   "what": "Catholic churches on the islands are decorated with lights."
+  }
+ ],
+ "food": [
+  "Local food is fish, noodles, sweet potato and island meat. The fields give sweet potatoes, barley and rice. Fukue town is the place for ordinary shopping. In the villages there is little choice, so people combine a town trip with other errands."
+ ],
+ "dishes": [
+  {
+   "name": "Goto udon (五島うどん)",
+   "what": "Thin round wheat noodles, about 1.7 mm thick, pulled with camellia oil and eaten in a broth of flying fish."
+  },
+  {
+   "name": "Jigokudaki (地獄炊き)",
+   "what": "Goto udon taken straight from the boiling pot at the table."
+  },
+  {
+   "name": "Kankoro mochi (かんころ餅)",
+   "what": "A sweet cake of rice and dried sweet potato slices."
+  },
+  {
+   "name": "Hakofugu (ハコフグ)",
+   "what": "Boxfish grilled in its own hard shell with barley miso."
+  },
+  {
+   "name": "Age-kanboko (揚げかんぼこ)",
+   "what": "Fish paste fried in oil, eaten as a snack or with a drink."
+  },
+  {
+   "name": "Goto beef and Goto pork (五島牛, 五島豚)",
+   "what": "Meat from animals raised on the islands."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Fukuoka or Nagasaki and continue by small plane or boat. The flight takes about 40 minutes from Fukuoka and about 30 minutes from Nagasaki. From Tokyo or Osaka you normally change in one of these two cities.",
+  "The jetfoil (a fast passenger boat) from Nagasaki port takes about 85 minutes. The car ferry takes about three to three and a half hours. A ferry called Taiko also links Hakata port in Fukuoka with Fukue in about eight and a half to nine hours.",
+  "On the island, Goto Bus runs local routes, but the beaches and churches are far apart and a car is the practical choice. Bad weather is the weak point. Pilots describe the air at the airport as very rough in some wind directions, and boats stop in high waves. Keep one free day before any international flight."
+ ],
+ "daily": [
+  "Fukue town has the central hospital, shops and offices. A second hospital is in Tomie in the south.",
+  "The population is old. In 2019 almost 37 percent were over 65, and one forecast sees only about 12,000 people by 2060. Empty houses are common, and the city wants them used. The same change also means fewer workers: at six care providers, 222 of 502 staff were people who had moved in.",
+  "One couple needed eight months to build a rental house together with island carpenters, so plan time for repairs. How much English is spoken in shops and clinics, and the internet speed at a given address, are not confirmed."
+ ],
+ "residents": [
+  "A Nagasaki University study interviewed eight people who had moved to Goto (September 2023). They came for nature together with a compact town, and islanders helped them find homes and jobs. Two were thinking of leaving, because of medical care, a child's future or work. A migrant from Aichi told Business Insider Japan in 2019 that people help each other without keeping count, but that jobs are lacking.",
+  "In a Tokyo Weekender article made with a partner (2024), an American resident tells how the family bought a run-down house and removed about 300 bags of rubbish before it became a guesthouse. Another couple swam every day and got fish from people at the port. Such partner articles show the good side more than the bad."
+ ],
+ "see": [
+  {
+   "name": "Takahama Beach (高浜)",
+   "what": "White sand and clear blue water between green hills on the west side."
+  },
+  {
+   "name": "Osezaki Lighthouse (大瀬崎灯台)",
+   "what": "A white lighthouse under high cliffs, best seen from the viewpoint above."
+  },
+  {
+   "name": "Mount Onidake (鬼岳)",
+   "what": "A grassy volcano near town; the top is covered in grass."
+  },
+  {
+   "name": "Dozaki Church (堂崎教会)",
+   "what": "A brick church of 1908 by the water, now a museum on Christian history."
+  },
+  {
+   "name": "Imochiura Church (井持浦教会)",
+   "what": "A church with the oldest copy of the Lourdes cave in Japan."
+  },
+  {
+   "name": "Abunze Coast (鐙瀬)",
+   "what": "Black lava shore made by Mount Onidake, with a visitor centre."
+  },
+  {
+   "name": "Ishida Castle site (石田城跡)",
+   "what": "The site of a castle finished in 1863, in Fukue town."
+  }
+ ],
+ "photo": {
+  "file": "File:Takahama.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Takahama.jpg/1280px-Takahama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Takahama.jpg",
+  "author": "Ubuhouse",
+  "license": "CC BY-SA 4.0",
+  "alt": "White sand and blue water of Takahama Beach on Fukue island, with a green headland behind"
+ },
+ "sources": [
+  {
+   "title": "Fukue island (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/福江島",
+   "kind": "reference"
+  },
+  {
+   "title": "Goto City (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/五島市",
+   "kind": "reference"
+  },
+  {
+   "title": "Goto Tsubaki Airport (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/五島つばき空港",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukue Island (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fukue_Island",
+   "kind": "reference"
+  },
+  {
+   "title": "Moving to Goto City, LIMO (October 2026)",
+   "url": "https://limo.media/articles/-/143269",
+   "kind": "news"
+  },
+  {
+   "title": "Goto migration numbers, ITmedia blog (March 2025)",
+   "url": "https://blogs.itmedia.co.jp/akinori/2025/03/272.html",
+   "kind": "news"
+  },
+  {
+   "title": "Care work in Goto, brochure with newcomers' accounts (Nagasaki Prefecture)",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2025/06/1748936575.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview study of people who moved to Goto (Nagasaki University, 2024)",
+   "url": "https://nagasaki-u.repo.nii.ac.jp/record/2000560/files/54_102_49.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "The people of Goto Island (Tokyo Weekender, 2024)",
+   "url": "https://www.tokyoweekender.com/tw-collabs/exploring-nagasaki-the-people-of-goto-island/",
+   "kind": "resident"
+  },
+  {
+   "title": "Moving to Goto (Business Insider Japan, 2019)",
+   "url": "https://www.businessinsider.jp/article/191989/",
+   "kind": "resident"
+  },
+  {
+   "title": "Festivals of the Goto Islands (Japan Tourism Agency texts)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R5-00512.html",
+   "kind": "official"
+  },
+  {
+   "title": "Food of the Goto Islands (Japan Tourism Agency texts)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R5-00511.html",
+   "kind": "official"
+  },
+  {
+   "title": "Farming on the Goto Islands (Japan Tourism Agency texts)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R5-00510.html",
+   "kind": "official"
+  },
+  {
+   "title": "Local dishes of Nagasaki (Ministry of Agriculture)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/nagasaki.html",
+   "kind": "official"
+  },
+  {
+   "title": "Hetomato (Rurubu)",
+   "url": "https://rurubu.jp/andmore/spot/20000916",
+   "kind": "travel"
+  },
+  {
+   "title": "Fukue Minato Festival (Rurubu)",
+   "url": "https://rurubu.jp/andmore/spot/20000213",
+   "kind": "travel"
+  },
+  {
+   "title": "Goto Camellia Festival (Tabi-mag)",
+   "url": "https://tabi-mag.jp/gotou-tsubakifes/",
+   "kind": "travel"
+  },
+  {
+   "title": "Nagasaki beaches 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3320?page=3",
+   "kind": "travel"
+  },
+  {
+   "title": "Trial dive on Fukue (Veltra)",
+   "url": "https://www.veltra.com/jp/japan/gotoretto_iki_tsushima/gotoretto/a/183901",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf trip to the Goto Islands (BE-PAL, 2024)",
+   "url": "https://www.bepal.net/archives/453327",
+   "kind": "travel"
+  },
+  {
+   "title": "Rules for fishing by the public (Nagasaki Prefecture)",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2025/05/1747874936.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "National ban on taking abalone and sea cucumber (Kumamoto Prefecture)",
+   "url": "https://www.pref.kumamoto.jp/soshiki/94/122478.html",
+   "kind": "official"
+  },
+  {
+   "title": "Dozaki church (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/堂崎教会",
+   "kind": "reference"
+  },
+  {
+   "title": "Domestic ferries from Hakata port (Fukuoka City, 2025)",
+   "url": "https://www.city.fukuoka.lg.jp/kowan/koei/hakata-port/ferry.html",
+   "kind": "official"
+  },
+  {
+   "title": "Sea temperature normals, west of Goto (Japan Meteorological Agency)",
+   "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area606-stat.txt",
+   "kind": "official"
+  }
+ ]
+}

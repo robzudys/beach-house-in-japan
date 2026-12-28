@@ -1,0 +1,341 @@
+{
+ "slug": "shirahama",
+ "name": "Shirahama and Tanabe",
+ "ja": "白浜町・田辺市",
+ "prefecture": "Wakayama",
+ "group": "Kansai",
+ "houses": [
+  "M3",
+  "S8",
+  "S21"
+ ],
+ "climate": {
+  "station": "Nanki-Shirahama",
+  "km": 2,
+  "high": [
+   10.7,
+   11.9,
+   15.1,
+   19.1,
+   23.4,
+   25.9,
+   29.3,
+   31.3,
+   28.5,
+   24.0,
+   18.6,
+   13.3
+  ],
+  "low": [
+   3.6,
+   4.0,
+   6.6,
+   10.8,
+   15.4,
+   19.5,
+   23.5,
+   24.7,
+   21.5,
+   16.5,
+   10.8,
+   5.8
+  ],
+  "rain": [
+   61.0,
+   100.0,
+   138.0,
+   137.0,
+   167.0,
+   265.0,
+   280.0,
+   188.0,
+   260.0,
+   231.0,
+   115.0,
+   81.0
+  ],
+  "sun": null
+ },
+ "tagline": "White beach, hot springs and an airport to Tokyo, with the working town of Tanabe next door",
+ "intro": [
+  "Shirahama (白浜町) is an old hot-spring town and seaside resort in the south of Wakayama prefecture. About 3.4 million people visit each year, but only about 20,000 live there.",
+  "The resort is one part of a wide town. Shirarahama beach, the hotels and the dive shops stand on a small peninsula. The Katata area, near the railway station, is where people do ordinary shopping. Just north is Tanabe (田辺市), a larger city with offices, bigger hospitals and the start of old pilgrim roads into the mountains.",
+  "For this coast, daily life is unusually easy: a hospital, a supermarket, an airport and trains are all close. In return you share the town with crowds in summer and live with a high tsunami risk."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 20,700 in Shirahama (2021); 71,000 in Tanabe (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Nanki-Shirahama, in the town"
+  ],
+  [
+   "Nearest station",
+   "Shirahama, on the JR Kisei line"
+  ],
+  [
+   "Nearest city",
+   "Tanabe"
+  ],
+  [
+   "Car",
+   "Very useful; possible without one near the beach"
+  ],
+  [
+   "Main work",
+   "Tourism, fishing, plums, flowers and remote offices"
+  ]
+ ],
+ "good": [
+  "Three flights a day connect the town with Tokyo Haneda in a little over an hour.",
+  "Diving is a real local business, with a wreck, caves and arches close to the harbour.",
+  "The sea stays at 20 degrees or more from May to December.",
+  "Shirarahama beach has guards for a long season, from May to September in 2026.",
+  "There is a general hospital in Shirahama and an emergency centre in Tanabe."
+ ],
+ "hard": [
+  "The tsunami forecast is up to 10 metres in Shirahama and 11 in Tanabe. The prefecture lists 11 areas of Shirahama where people may not escape in time. Check the height of the exact plot.",
+  "In August 2024, after an official warning about a possible giant earthquake, the beaches closed for a week at the busiest time of year.",
+  "July and August bring traffic, noise and full car parks.",
+  "There is no regular surf. Waves come mainly with typhoons.",
+  "The giant pandas, a main attraction for decades, went back to China in June 2025. Hotels had about 10,000 fewer guest nights that July than a year before."
+ ],
+ "weather": [
+  "Winters are mild for Honshu, the main island. January days reach about 11 degrees and nights fall to about 4. By April days are near 19, and November is still close to 19.",
+  "Summer is hot and humid, with August days around 31 degrees and nights near 25. June, July and September each bring 260 to 280 millimetres of rain, and typhoons are possible in late summer and autumn. December to February is the driest time.",
+  "The sea is coldest in February, at about 17.4 degrees, and warmest in August, at 28.6. It is 24 degrees or more from July to October."
+ ],
+ "nature": [
+  "The coast is a row of strange rocks. Senjojiki (千畳敷) is a wide shelf of soft pale sandstone cut by the waves. Sandanbeki (三段壁) is a line of high cliffs with a sea cave. Engetsu Island (円月島) has a round hole through its middle. The rock is soft, so scratched names do real damage, and Senjojiki is closed in high waves.",
+  "In Tanabe, Tenjinzaki (天神崎) is a flat rocky shore full of sea life. Citizens bought land there to stop building, one of the first such campaigns in Japan. Behind the coast the mountains of Kumano begin."
+ ],
+ "sea": [
+  "Shirarahama (白良浜) is 620 metres long. In 2026 it was planned to open from 3 May to 13 September, with guards from 9:00 to 17:00. It has a net against sharks. Dates can change when there are not enough lifeguards. Ogigahama (扇ケ浜) in Tanabe was planned for 1 July to 31 August 2026.",
+  "Divers find a 28-metre wreck at about 18 metres, caves and arches, mostly within 15 minutes by boat, and there are shore dives too. Visibility tends to be best in winter. Surfers must drive: Isonoura, the main surf beach of the Osaka region, is more than an hour north."
+ ],
+ "culture": [
+  "Shirahama lives from guests. The white sand is partly from Australia: about 74,500 cubic metres were brought from near Perth between 1989 and 2005. The town is a partner of Waikiki, and many workers wear Hawaiian shirts from June to September. It also invites companies to send staff to work by the sea.",
+  "Tanabe feels older. It claims Benkei, the warrior monk of many legends. At Tokei Shrine (鬪雞神社) the story says that a local chief let red and white cocks fight to decide which side to join in the great war of the 1180s. The shrine is part of the Kumano pilgrim roads, a World Heritage site."
+ ],
+ "customs": [
+  "The hot springs are treated as a gift. Every June a procession thanks the gods of the springs.",
+  "On Shirarahama, smoking and leaving rubbish are banned. In the sea, do not take spiny lobster, octopus or other species under local fishing rights; abalone and lobster also have closed seasons and size limits.",
+  "Wakayama has its own rules for renting out a home by the night. You must explain your plan to the neighbours and confirm that those nearest do not object, and you must ask the neighbourhood association (jichikai, 自治会) for its opinion. For a detached house, a manager must stay within about ten minutes' walk while guests are there."
+ ],
+ "festivals": [
+  {
+   "when": "Around 1 June; 1 June in 2026",
+   "name": "Kentosai (献湯祭)",
+   "what": "About 100 people in costume carry hot-spring water to a shrine to give thanks."
+  },
+  {
+   "when": "24 and 25 July every year",
+   "name": "Tanabe Festival (田辺祭)",
+   "what": "More than 460 years old. Tall decorated floats are pulled through the old town of Tanabe for Tokei Shrine."
+  },
+  {
+   "when": "August; 10 August in 2026",
+   "name": "Shirahama fireworks (白浜花火大会)",
+   "what": "About 2,500 fireworks over the beach in half an hour."
+  }
+ ],
+ "food": [
+  "The sea and the plum tree shape the food. Kinki University (近畿大学) farms bluefin tuna here. The fishing cooperative of Katata runs Tore-Tore Market (とれとれ市場), a large fish market for visitors and residents. The hills around Tanabe and Minabe grow Nanko plums, which become sour pickled umeboshi."
+ ],
+ "dishes": [
+  {
+   "name": "Mehari-zushi (めはりずし)",
+   "what": "Rice balls wrapped in pickled mustard leaves, from the south of the prefecture."
+  },
+  {
+   "name": "Umeboshi (梅干し)",
+   "what": "Salted, dried plums, here made from the large, soft Nanko plum."
+  },
+  {
+   "name": "Igami (イガミ)",
+   "what": "Parrotfish, eaten at New Year around Tanabe."
+  },
+  {
+   "name": "Okaisan (おかいさん)",
+   "what": "Thin rice porridge cooked in tea, the old everyday food of Wakayama."
+  },
+  {
+   "name": "Tuna (まぐろ) and bonito (かつお)",
+   "what": "The big fish of the southern coast, both named among its regional foods."
+  }
+ ],
+ "transport": [
+  "From Tokyo, fly from Haneda; there were three flights a day each way. From Osaka, the Kuroshio express takes about two and a half hours, and highway buses also run.",
+  "The station is about 5 kilometres from the beach and the hotels, and local Meiko buses connect them. Tanabe is 11 minutes from Shirahama by express train. For shopping and the coast you will want a car."
+ ],
+ "daily": [
+  "Katata has a large Okuwa supermarket. Shirahama Hamayu Hospital is the general hospital, and Minami Wakayama Medical Center in Tanabe is the emergency centre. The town has no high school, so older children travel.",
+  "The town is lively in summer and much calmer in winter. Holiday homes and company guesthouses have long been part of it. A property website noted in 2021 that old resort flats were sold very cheaply here; ask about their monthly charges."
+ ],
+ "residents": [
+  "A woman in her twenties told her story on a government website in 2026. She first visited in summer 2023, kept homes in both places from that autumn, and moved from Yokohama in July 2025. She works online, helps in a chocolate shop and runs a coffee stand facing Engetsu Island. Her room, in a guesthouse in the inland part of the town with a shared bath and toilet, costs 60,000 yen a month; she paid 150,000 in Yokohama.",
+  "Her advice is to try a small version of the life first and to walk towards the community yourself. This is one positive story, published to encourage people to move. We found no account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Shirarahama (白良浜)",
+   "what": "The white main beach."
+  },
+  {
+   "name": "Senjojiki (千畳敷)",
+   "what": "A wide rock shelf on the open sea."
+  },
+  {
+   "name": "Sandanbeki (三段壁)",
+   "what": "High cliffs with a cave below."
+  },
+  {
+   "name": "Engetsu Island (円月島)",
+   "what": "The rock with a round hole."
+  },
+  {
+   "name": "Sakinoyu (崎の湯)",
+   "what": "An old open-air hot-spring bath beside the waves."
+  },
+  {
+   "name": "Tokei Shrine (鬪雞神社)",
+   "what": "The cock-fight shrine in Tanabe."
+  },
+  {
+   "name": "Tenjinzaki (天神崎)",
+   "what": "A protected rocky shore in Tanabe, good at low tide."
+  }
+ ],
+ "photo": {
+  "file": "File:131221 Shirarahama Beach Shirahama Wakayama pref Japan02s5.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan02s5.jpg/1280px-131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan02s5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:131221_Shirarahama_Beach_Shirahama_Wakayama_pref_Japan02s5.jpg",
+  "author": "663highland",
+  "license": "CC BY 2.5",
+  "alt": "Shirarahama beach in Shirahama, Wakayama"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Shirahama",
+   "url": "https://ja.wikipedia.org/wiki/白浜町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Shirahama",
+   "url": "https://en.wikipedia.org/wiki/Shirahama,_Wakayama",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Shirarahama beach",
+   "url": "https://ja.wikipedia.org/wiki/白良浜",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Senjojiki",
+   "url": "https://ja.wikipedia.org/wiki/千畳敷_(和歌山県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Nanki-Shirahama Airport",
+   "url": "https://ja.wikipedia.org/wiki/南紀白浜空港",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tanabe",
+   "url": "https://ja.wikipedia.org/wiki/田辺市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Tanabe",
+   "url": "https://en.wikipedia.org/wiki/Tanabe,_Wakayama",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tenjinzaki",
+   "url": "https://ja.wikipedia.org/wiki/天神崎",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tanabe Festival",
+   "url": "https://ja.wikipedia.org/wiki/田辺祭",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tokei Shrine",
+   "url": "https://ja.wikipedia.org/wiki/鬪雞神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Kii-Tanabe Station",
+   "url": "https://ja.wikipedia.org/wiki/紀伊田辺駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Shirahama",
+   "url": "https://en.wikivoyage.org/wiki/Shirahama",
+   "kind": "travel"
+  },
+  {
+   "title": "Cabinet Office: a woman who moved to Shirahama (2026)",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle75.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Nippon Tabi Magazine: the panda effect (2025)",
+   "url": "https://tabi-mag.jp/shirahama/",
+   "kind": "news"
+  },
+  {
+   "title": "Rurubu: Wakayama beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3308?page=2",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Kentosai",
+   "url": "https://rurubu.jp/andmore/spot/20002310",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Shirahama fireworks 2026",
+   "url": "https://rurubu.jp/andmore/spot/20002771",
+   "kind": "travel"
+  },
+  {
+   "title": "PADI: diving in the Kii Peninsula",
+   "url": "https://www.padi.com/us/en/blog/diving-in-kii-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Dive Forecast: Shirahama",
+   "url": "https://dive-forecast.vercel.app/en/blog/shirahama",
+   "kind": "travel"
+  },
+  {
+   "title": "Kenbiya: property market in Shirahama (2021)",
+   "url": "https://www.kenbiya.com/ar/ns/jiji/etc/4865.html",
+   "kind": "news"
+  },
+  {
+   "title": "Wakayama Prefecture: plan to escape the tsunami (2024)",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/011400/h26nigekiru_d/fil/nigekiru_R6.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: rules for sea fishing",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/071500/yuugyo/sensuiki/ru-ru_d/fil/panhu3.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: rules for home sharing",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/031600/74_minpaku/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: food of Wakayama",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/wakayama.html",
+   "kind": "official"
+  }
+ ]
+}

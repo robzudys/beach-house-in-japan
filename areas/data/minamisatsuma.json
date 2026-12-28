@@ -1,0 +1,399 @@
+{
+ "slug": "minamisatsuma",
+ "name": "Minamisatsuma and Kasasa",
+ "ja": "南さつま市・笠沙",
+ "prefecture": "Kagoshima",
+ "group": "Kyushu",
+ "houses": [
+  "K14"
+ ],
+ "climate": {
+  "station": "Kaseda",
+  "km": 14,
+  "high": [
+   12.7,
+   13.9,
+   16.9,
+   21.0,
+   24.8,
+   27.4,
+   31.3,
+   32.3,
+   29.8,
+   25.5,
+   20.4,
+   15.1
+  ],
+  "low": [
+   3.8,
+   4.4,
+   7.3,
+   11.4,
+   15.6,
+   20.2,
+   24.0,
+   24.3,
+   21.3,
+   15.6,
+   10.1,
+   5.3
+  ],
+  "rain": [
+   93.0,
+   119.0,
+   167.0,
+   195.0,
+   190.0,
+   514.0,
+   337.0,
+   220.0,
+   276.0,
+   105.0,
+   127.0,
+   111.0
+  ],
+  "sun": [
+   97.0,
+   111.0,
+   149.0,
+   166.0,
+   167.0,
+   99.0,
+   173.0,
+   199.0,
+   163.0,
+   174.0,
+   136.0,
+   110.0
+  ]
+ },
+ "tagline": "A wild, steep coast with coral, fishing ports and stone-walled villages in the far southwest of Kagoshima's mainland.",
+ "intro": [
+  "Minamisatsuma (南さつま市) is a city of about 29,500 people, but it is mostly villages, hills and sea. It lies at the southwest corner of the Satsuma peninsula and looks at the East China Sea. The centre is Kaseda (加世田), a small inland town.",
+  "The house is in Kataura (片浦), a fishing village in the Kasasa area (笠沙町) on the Noma peninsula (野間半島). From here to Kaseda it is about 18 km on a winding road. Steep green hills stand close to the water.",
+  "The draw is diving. Come if you want quiet and sea life. Do not come for shops, trains or easy surfing."
+ ],
+ "facts": [
+  [
+   "Population",
+   "about 29,500 (December 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Kagoshima Airport, 93 km, about 2 hours by car"
+  ],
+  [
+   "Nearest station",
+   "Makurazaki, but it is not practical to use"
+  ],
+  [
+   "Nearest city",
+   "Kaseda, about 30 min; Kagoshima, about 1 h 20 min"
+  ],
+  [
+   "Car",
+   "Essential"
+  ],
+  [
+   "Main work",
+   "Fishing, farming, shochu making and services"
+  ]
+ ],
+ "good": [
+  "Coral, big schools of fish and boat diving points are minutes from the harbour.",
+  "Two dive shops are just over 1 km from the house.",
+  "The coast road, Route 226, is known for its sea views and sunsets.",
+  "Newcomers tell of kind neighbours and real village life."
+ ],
+ "hard": [
+  "In winter strong northwest wind hits this coast, and diving almost stops.",
+  "The nearest supermarket is about 15 minutes away, and the main shops and hospital about 30.",
+  "There is no railway in the city, and very few buses.",
+  "The population is falling: schools were merged, and some old festivals have stopped.",
+  "The city has over 1,600 marked landslide zones, so check the exact plot.",
+  "A great Nankai Trough earthquake could send a tsunami of up to 5 m here."
+ ],
+ "weather": [
+  "Numbers are from Kaseda. January days reach 12.7°C and nights 3.8°C, with only 97 hours of sun, less than on the Pacific side of Kyushu. The coast is open to a strong northwest wind in winter. April is pleasant, with 21°C by day.",
+  "June has 514 mm of rain and July 337 mm. August is hot, with 32.3°C by day and 24.3°C at night, and has the most sun of the year (199 hours). September brings 276 mm and a risk of typhoons. The local record is 87.5 mm of rain in one hour.",
+  "October is the best month: 25.5°C, 105 mm of rain and 174 hours of sun. The sea off this west coast is about 17°C in February and warm from July to October. Salt, wind and damp are hard on an empty house here."
+ ],
+ "nature": [
+  "Mount Noma (野間岳), 591 m, is a steep green cone near the village. You can drive to a shrine on its side and walk 40 minutes to the top. Many migrating birds pass here, so it is a good place for birdwatching. Wild boar and monkeys also live on the peninsula, so protect a vegetable garden.",
+  "To the north begins Fukiagehama (吹上浜), a sand coast 47 km long with dunes. Sea turtles lay eggs there at night from about May to July, and cars are not allowed on the sand. The mouth of the Manose river has a large mud flat full of small crabs."
+ ],
+ "sea": [
+  "At Oto (大当), three minutes by boat, is one of the largest coral areas on the Kagoshima mainland, calm and up to 20 m deep. Farther out there are soft corals, big schools of fish and sharks, but also strong current. Autumn has the clearest water. In winter diving is almost impossible, so plan for spring to autumn.",
+  "For swimming, Maruki beach (丸木浜) in the Bonotsu area has white sand and clear water, and its campsite and showers usually open in July and August. For surfing you must drive about 30 minutes to Fukiagehama or further north to Eguchihama (江口浜) in Hioki. A surf shop is about 13 km from the house."
+ ],
+ "culture": [
+  "In the oldest Japanese stories the god Ninigi (ニニギ) came down from heaven and reached a cape called Kasasa. By local tradition it was this cape, and in the 1920s the village took the name. Sailors from China used Mount Noma as a landmark on the way to Nagasaki and offered drink when they saw it.",
+  "Bonotsu (坊津), to the south, was one of the three great ports of old Japan. The Chinese monk Ganjin (鑑真), who shaped Japanese Buddhism, landed at Akime (秋目) in 753 after many failed journeys. Later the port lived from secret trade. The James Bond film \"You Only Live Twice\" (1967) was partly shot in Akime.",
+  "Men of Kurose, a village in Kasasa, became famous masters of making shochu (焼酎), a strong drink from sweet potato. They are called Kurose toji (黒瀬杜氏), and the city still has seven makers. In the last months of the war nearly 200 young pilots left on suicide flights from an airfield at Bansei (万世), and a museum there keeps their letters."
+ ],
+ "customs": [
+  "In Bonotsu a newcomer describes village cleaning, children's events and festivals that everybody shares. He sits on three committees and says that his weekends are busier than his weekdays. If you use a house only for holidays, we suggest that you tell the neighbourhood leader and offer to help or to pay your share.",
+  "An artist in Oura found people shy but very kind. Explain your plans early: a craftsman in Kinpo who dyes cloth had to tell his neighbours what goes into the water for their rice, and after that they accepted him."
+ ],
+ "festivals": [
+  {
+   "when": "20 February",
+   "name": "Noma Shrine Festival (野間神社例祭)",
+   "what": "People climb Mount Noma to pray at the shrine on its side. We did not find the plan for 2027."
+  },
+  {
+   "when": "3 to 5 May",
+   "name": "Fukiagehama Sand Festival (吹上浜砂の祭典)",
+   "what": "Large sand sculptures with lights and fireworks, now held in the centre of Kaseda; these were the 2026 dates."
+  },
+  {
+   "when": "September or October, at the full moon",
+   "name": "Bonotsu Jugoya (坊津十五夜行事)",
+   "what": "Old harvest moon events in the villages of Bonotsu. Some still took place in 2026, but others are cancelled."
+  },
+  {
+   "when": "Third Sunday of October",
+   "name": "Bo Hozedon (坊ほぜどん)",
+   "what": "A parade in Bonotsu with a long-nosed spirit, a lion and girls in fine kimono; the 2026 date was 18 October."
+  }
+ ],
+ "food": [
+  "The sea gives the best food here. The local star is takaebi (タカエビ), a sweet pink shrimp from deep water; boats start to catch it in spring. Whitebait comes from the Fukiagehama coast. Farms grow early rice, pumpkins, citrus fruit and tea. Kasasa has lost its large hotel and at least one fish restaurant in recent years, so check that a place is open before you drive."
+ ],
+ "dishes": [
+  {
+   "name": "Takaebi (タカエビ)",
+   "what": "Sweet deep-water shrimp, eaten raw, fried or on rice."
+  },
+  {
+   "name": "Shirasu (しらす)",
+   "what": "Tiny young fish; the catch from Fukiagehama is well known."
+  },
+  {
+   "name": "Tsukeage (つけあげ)",
+   "what": "Fried cake of minced fish; in much of Japan it is called satsuma-age."
+  },
+  {
+   "name": "Fukure-gashi (ふくれ菓子)",
+   "what": "A soft brown steamed cake made with black sugar."
+  },
+  {
+   "name": "Kinkan (きんかん)",
+   "what": "Small citrus fruit; the city grows a brand called Haruhime."
+  }
+ ],
+ "transport": [
+  "From Kagoshima Airport to Kataura it is 93 km, about 2 hours by car. Kagoshima city is 52 km away, about 1 h 20 min. There are car hire offices at the airport and three small ones in the city.",
+  "By bus, Kagoshima Chuo station to Kaseda takes about 90 minutes and cost 1,380 yen in October 2025. From Kaseda a local bus goes on to Nomaike (野間池), near Kataura. It takes about 80 minutes, and on the day we checked the timetable showed only three buses to Kaseda, all in the morning.",
+  "Route 226 follows the coast with many curves. Animals live in these hills, so drive slowly at night, and fill the tank before you leave Kaseda."
+ ],
+ "daily": [
+  "A clinic is about 2 km from the house. A small supermarket in Oura is 8.6 km away, about 15 minutes. The hospital, large shops and city hall are in Kaseda, 25 to 32 minutes.",
+  "Houses here suffer from sea wind, damp and fast-growing plants. Arrange for somebody to open the windows and cut the grass. We could not confirm fast internet, English help or how many people live in Kataura all year."
+ ],
+ "residents": [
+  "A family from Tokyo moved to Kushi in Bonotsu. They like the small school of about 100 pupils, the village events and the sunset behind an island. They also found that village work fills the weekends. An artist from Osaka bought a house in Oura through the city's vacant house bank. It had stood empty for three years, the garden was a jungle and the building was damaged. The artist calls local people shy but very kind and says: do not force yourself.",
+  "Money is the hard part. A man who came to make fish sauce in Bonotsu almost ran out of savings and worked in a hospital kitchen for a time. These interviews (2012 to 2024) are on the prefecture's migration site. None of these people lives in Kataura itself, and we did not find an account from there."
+ ],
+ "see": [
+  {
+   "name": "Oto Stone Wall Village (大当石垣群の里)",
+   "what": "A village of Kataura with lanes between walls of round stones, about 1,250 m in total."
+  },
+  {
+   "name": "Kamegaoka (亀ヶ丘)",
+   "what": "A 387 m hill in Oura that you can drive up, with a wide view of the coast."
+  },
+  {
+   "name": "Kasasa Art Museum (笠沙美術館)",
+   "what": "A small free museum with a terrace that looks at an empty island."
+  },
+  {
+   "name": "Whale Hill (くじらの眠る丘)",
+   "what": "The full skeleton of a sperm whale, one of 14 that came ashore in Oura in 2002."
+  },
+  {
+   "name": "Bansei Peace Museum (万世特攻平和祈念館)",
+   "what": "Letters of young pilots and a sea plane lifted from the bay."
+  },
+  {
+   "name": "Bonotsu and Sokenseki (坊津・双剣石)",
+   "what": "An old port with two sharp rocks in the sea and a good history museum."
+  }
+ ],
+ "photo": {
+  "file": "File:野間半島 20150922 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E9%87%8E%E9%96%93%E5%8D%8A%E5%B3%B6_20150922_-_panoramio.jpg/1280px-%E9%87%8E%E9%96%93%E5%8D%8A%E5%B3%B6_20150922_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%87%8E%E9%96%93%E5%8D%8A%E5%B3%B6_20150922_-_panoramio.jpg",
+  "author": "690 Noda",
+  "license": "CC BY 3.0",
+  "alt": "Green hills and rocky coast of the Noma peninsula with wind turbines"
+ },
+ "sources": [
+  {
+   "title": "Minamisatsuma tourism: about the city",
+   "url": "https://kanko-minamisatsuma.jp/minamisatsuma/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: events in the year",
+   "url": "https://kanko-minamisatsuma.jp/event/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Sand Festival 2026",
+   "url": "https://kanko-minamisatsuma.jp/event/17862/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Bo Hozedon 2026",
+   "url": "https://kanko-minamisatsuma.jp/event/18287/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: access",
+   "url": "https://kanko-minamisatsuma.jp/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: activities",
+   "url": "https://kanko-minamisatsuma.jp/activity/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Oto village",
+   "url": "https://kanko-minamisatsuma.jp/spot/17146/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Mount Noma",
+   "url": "https://kanko-minamisatsuma.jp/spot/7557/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Kamegaoka",
+   "url": "https://kanko-minamisatsuma.jp/spot/7554/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: eight coast views",
+   "url": "https://kanko-minamisatsuma.jp/spot/8332/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: whale museum",
+   "url": "https://kanko-minamisatsuma.jp/spot/7566/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Kasasa Art Museum",
+   "url": "https://kanko-minamisatsuma.jp/spot/7568/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Bansei museum",
+   "url": "https://kanko-minamisatsuma.jp/spot/7570/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: shochu museum",
+   "url": "https://kanko-minamisatsuma.jp/spot/7572/",
+   "kind": "official"
+  },
+  {
+   "title": "Minamisatsuma tourism: Oura farm shop",
+   "url": "https://kanko-minamisatsuma.jp/spot/7584/",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Maruki beach",
+   "url": "https://www.kagoshima-kankou.com/guide/10876",
+   "kind": "official"
+  },
+  {
+   "title": "Scuba Monsters: diving in Kasasa",
+   "url": "https://scuba-monsters.com/spot_about_kasasa/",
+   "kind": "travel"
+  },
+  {
+   "title": "Navitime: bus from Nomaike to Kaseda",
+   "url": "https://www.navitime.co.jp/bus/diagram/timelist?departure=00533479&arrival=00648414&line=00082826",
+   "kind": "travel"
+  },
+  {
+   "title": "Bosai-x: disaster data for Minamisatsuma",
+   "url": "https://bosai-x.com/area/46/46220/",
+   "kind": "reference"
+  },
+  {
+   "title": "Interview: a family from Tokyo in Bonotsu",
+   "url": "https://www.kagoshima-iju.jp/interview/10783",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: an artist in Oura",
+   "url": "https://www.kagoshima-iju.jp/interview/499",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: an indigo dyer in Kinpo",
+   "url": "https://www.kagoshima-iju.jp/interview/594",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a fish sauce maker in Bonotsu",
+   "url": "https://www.kagoshima-iju.jp/interview/719",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia: Minamisatsuma (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/南さつま市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kasasa (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/笠沙町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Noma Peninsula (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/野間半島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Mount Noma (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/野間岳",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Bonotsu (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/坊津",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Akime (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/坊津町秋目",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Fukiagehama (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/吹上浜",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: takaebi shrimp (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/ヒゲナガエビ",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Fukure-gashi (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/ふくれ菓子",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Satsuma-age (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/薩摩揚げ",
+   "kind": "reference"
+  }
+ ]
+}

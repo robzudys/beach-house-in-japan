@@ -1,0 +1,355 @@
+{
+ "slug": "amakusa",
+ "name": "Amakusa islands",
+ "ja": "天草",
+ "prefecture": "Kumamoto",
+ "group": "Kyushu",
+ "houses": [
+  "K12a",
+  "K12b",
+  "S48"
+ ],
+ "climate": {
+  "station": "Matsushima",
+  "km": 12,
+  "high": [
+   10.5,
+   11.9,
+   15.4,
+   20.4,
+   24.7,
+   27.1,
+   31.0,
+   32.4,
+   29.1,
+   24.1,
+   18.3,
+   12.8
+  ],
+  "low": [
+   2.3,
+   2.9,
+   5.8,
+   10.1,
+   14.6,
+   19.2,
+   23.2,
+   23.8,
+   20.7,
+   15.1,
+   9.5,
+   4.4
+  ],
+  "rain": [
+   71.0,
+   91.0,
+   123.0,
+   145.0,
+   159.0,
+   417.0,
+   353.0,
+   199.0,
+   178.0,
+   106.0,
+   96.0,
+   74.0
+  ],
+  "sun": [
+   129.0,
+   139.0,
+   169.0,
+   185.0,
+   193.0,
+   127.0,
+   192.0,
+   223.0,
+   183.0,
+   189.0,
+   151.0,
+   137.0
+  ]
+ },
+ "tagline": "Hilly islands joined to Kyushu by bridges, with fishing ports, an old secret Christian past and one real town, Hondo.",
+ "intro": [
+  "Amakusa (天草) is a group of islands on the west side of Kumamoto Prefecture in Kyushu, joined to the mainland by five bridges since 1966. Oyano (大矢野), the first island, is in Kami-Amakusa City. Ariake (有明), Hondo (本渡), Sakitsu (崎津) and Ushibuka (牛深) are in Amakusa City. Ushibuka, in the far south, is 100 km and 2.5 hours by car from the mainland motorway.",
+  "The land is steep, so villages sit in small bays. Hondo has the chain shops, offices and hospitals; outside it life is quiet. People live from fishing, sea farming, citrus fruit and tourism, and visitors come mostly by car in summer.",
+  "On 28 July 2026 a magnitude 7.1 earthquake hit Kumamoto Prefecture. On the Japanese shaking scale, which ends at 7, Oyano, Matsushima and Himedo (Kami-Amakusa) had 6 lower, and Ariake, Kuratake and Itsuwa (Amakusa City) had 5 upper. Any house here should be checked for damage from that day."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Amakusa City about 72,200 and Kami-Amakusa City about 23,800 (both 2024)"
+  ],
+  [
+   "Nearest airport",
+   "Amakusa Airfield on Shimoshima (small planes to Fukuoka and Kumamoto); Kumamoto Airport for more flights"
+  ],
+  [
+   "Nearest station",
+   "Misumi (三角), JR Misumi Line, on the mainland side; there is no railway on the islands"
+  ],
+  [
+   "Nearest city",
+   "Kumamoto; a surfer from there gives about 2.5 hours to the west coast"
+  ],
+  [
+   "Car",
+   "Needed in most places; one newcomer in Hondo manages by bicycle"
+  ],
+  [
+   "Main work",
+   "Fishing, fish and pearl farming, citrus and vegetables, tourism"
+  ]
+ ],
+ "good": [
+  "You can drive there; the main islands need no ferry.",
+  "Hondo works as a real town. A newcomer from Tokyo has a 24-hour supermarket and a big clothing chain near his home.",
+  "Three different seas surround the islands, so a diving guide can usually find a sheltered side.",
+  "The city says over 98 percent of its area has good internet, and one newcomer works from home for Tokyo clients."
+ ],
+ "hard": [
+  "The July 2026 earthquake was strong here, above all in Kami-Amakusa, where water was cut at night in some parts until 27 August. Ask for a building survey made after it.",
+  "There are few roads. Heavy rain in August 2025 flooded parts of Kami-Amakusa and closed the bridges for a time.",
+  "Route 266 is slow with commuters on weekdays and visitors on holidays.",
+  "Amakusa City lost about 3,500 people between the 2020 census and 2024. Shops, buses and schools can close, and a house can be hard to sell.",
+  "Surf is irregular, and the Ariake and Oyano sides have calm inner sea."
+ ],
+ "weather": [
+  "Winters are mild but not warm: at Matsushima an average January day reaches 10.5°C and the night 2.3°C. April has 20°C days and May 25°C, with much sun. June (417 mm of rain) and July (353 mm) are very wet, and this is the time of mould and landslides. August is hottest, 32.4°C by day and almost 24°C at night. October (24°C) and November (18°C) are drier and sunny.",
+  "For the beach, July to September is the real season, and official swimming ends in August. A local diving guide gives a lowest sea temperature of about 12°C and a highest of about 30°C, and says only a direct typhoon stops his trips."
+ ],
+ "nature": [
+  "Large parts of the islands are in Unzen-Amakusa National Park (雲仙天草国立公園). Only four hills pass 460 m, but the slopes are steep and green. The east side is a calm inland sea with many small islands near Matsushima. The west side faces the East China Sea, with clear water and sunsets.",
+  "About 200 wild bottlenose dolphins live off Tsuji Island (通詞島) in Itsuwa, in the north of Shimoshima, the largest island. Red tide, a growth of harmful plankton, hurt sea farms in 2026. Facts on boar and snakes were not confirmed, so ask neighbours."
+ ],
+ "sea": [
+  "This is not a surf resort. A surfer from Kumamoto writes that waves come with south-west wind in the rainy season and from typhoons in the East China Sea, in the south-west of Amakusa City and near Reihoku (苓北). Quality can be very high, but the places hold few people, the sea can go from small to overhead in an hour, and visitors must respect local surfers. Diving runs all year with a guide who picks the site by wind and can work in English.",
+  "In 2026 most beaches were officially open from late June or early July to the end of August. Do not expect lifeguards: Hiai (樋合) in Kami-Amakusa and Tomioka in Reihoku had watch posts, but Shirotsuruhama (白鶴浜), Mogushi (茂串) and Shirogahama in Ariake had none."
+ ],
+ "culture": [
+  "Catholic missionaries arrived in 1566 and the faith spread widely. After it was banned, hard taxes and hunger led to the Shimabara and Amakusa revolt of 1637. Later, believers in villages such as Sakitsu prayed in secret for over 200 years while living outwardly as Buddhists. Sakitsu became part of a UNESCO World Heritage site in 2018. Today less than 1 percent of people are Catholic.",
+  "Amakusa stone makes up about 80 percent of Japan's pottery stone and is used by famous kilns elsewhere as well as local ones. In Ushibuka people are proud of the Haiya song (牛深ハイヤ節). Sailors waiting there for good wind sang it at drinking parties and carried it to ports all over Japan."
+ ],
+ "customs": [
+  "Join the neighbourhood association (自治会, jichikai) if you live here. A man who came from Tokyo in 2025 greeted his neighbours, joined, and says the balance is not to be selfish and not to lose yourself. Shrines depend on shared work: in Futaura, members meet in autumn to twist straw ropes for the shrine gate.",
+  "The sea has strict rules. Almost all of the Kumamoto coast is under shared fishing rights, so taking turban shells, clams, sea urchin, octopus, spiny lobster or seaweed without permission can break the law. Abalone and sea cucumber are banned for hobby fishers, with fines up to 30 million yen. Ask the fishing cooperative (漁協, gyokyo) first.",
+  "Sakitsu and Oe churches are places of prayer. Check the closed days and the booking rules before a visit."
+ ],
+ "festivals": [
+  {
+   "when": "April",
+   "name": "Ushibuka Haiya Festival (牛深ハイヤ祭り)",
+   "what": "About 2,000 dancers fill the port streets and fishing boats parade; in 2026 the dates were 17 to 19 April."
+  },
+  {
+   "when": "Late July to early August",
+   "name": "Amakusa Hondo Haiya Festival (天草ほんどハイヤ祭り)",
+   "what": "Fireworks and street dances in Hondo. The mass dance of 1 August 2026 was cancelled, so check the plan for 2027."
+  },
+  {
+   "when": "Late August to December",
+   "name": "Spiny Lobster Festival (天草伊勢えび祭り)",
+   "what": "Inns in several towns serve special lobster meals."
+  },
+  {
+   "when": "Early December",
+   "name": "Ushibuka Akane Market (牛深あかね市)",
+   "what": "A two-day harbour market, held for the 37th time in 2026."
+  }
+ ],
+ "food": [
+  "Raw fish is normal daily food, but fish caught in the hot months is dried. Steep land and little water made rice hard to grow, so sweet potato fed the islands. Hondo has large supermarkets, and Kami-Amakusa has chain supermarkets, drugstores and home centres. Roadside shops (道の駅, michi no eki) in Ariake, Sakitsu and Ushibuka sell local products."
+ ],
+ "dishes": [
+  {
+   "name": "Butaae (ぶたあえ)",
+   "what": "The name says pork, but octopus is used, because pork was once too dear."
+  },
+  {
+   "name": "Takomeshi (たこ飯)",
+   "what": "Rice with octopus, linked with Ariake, where octopus is hung out to dry."
+  },
+  {
+   "name": "Gane-age (がね揚げ)",
+   "what": "Sweet potato sticks fried in ginger batter, shaped like a crab (gane)."
+  },
+  {
+   "name": "Koppa-mochi (こっぱもち)",
+   "what": "Rice cake pounded together with sweet potato."
+  },
+  {
+   "name": "Sendago-jiru (せんだご汁)",
+   "what": "Soup with potato dumplings and wakame seaweed, said to come from a French priest's orphanage."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Fukuoka or Kumamoto. Amakusa Airlines owns one 48-seat plane, which links Amakusa with Fukuoka in about 30 minutes, and with Kumamoto and on to Osaka Itami. Flights can stop for days when it breaks. From Tokyo, fly to Kumamoto or Fukuoka and change. A bus called Amapo (あまぽ) runs from Kumamoto Airport to Hondo.",
+  "The rapid bus Amakusa-go links Kumamoto city, Oyano, Matsushima, Akasaki and Hondo. Trains stop at Misumi, before the first bridge. Car ferries leave Oniike for Kuchinotsu in Nagasaki Prefecture and Ushibuka for Nagashima in Kagoshima Prefecture.",
+  "Traffic jams form in Oyano and at the crossing between the two big islands in Hondo. New bridges in 2018 and 2023 helped, but there is no full expressway yet. When rain closes the bridge road, there is almost no other way out by land."
+ ],
+ "daily": [
+  "Hondo has the widest choice of shops and medical care, and Kami-Amakusa has its own city hospital. Internet is good in most of Amakusa City by its own figure; check the exact house, and check Kami-Amakusa separately. In offices and clinics, expect Japanese only.",
+  "After the earthquake, hotels and restaurants lost many guests. In August 2026 restaurants in Kami-Amakusa reported sales at about 20 percent of normal, and Amakusa City voted over 200 million yen for tourism support. If you plan to rent a house out, do not trust older visitor numbers. The city's vacant house bank (空き家バンク, akiya bank) offered up to 1 million yen towards repairs in 2025, for people who move there; ask if you would qualify."
+ ],
+ "residents": [
+  "A computer artist who moved from Tokyo in 2025 told the magazine CGWORLD that he rents a whole house for about 50,000 yen a month and hears no neighbours. But few shops open at night, there is one cinema, and he advises the place for people who like quiet. A former Osaka office worker who began farming citrus here at 51 said in 2020 that he chose it for the views and because a hospital and shopping centre are a short drive away. His first job here ended when the workplace closed after 15 months.",
+  "Both stories appeared in articles about the city's support schemes, so they lean to the good side. No foreign resident's account could be read."
+ ],
+ "see": [
+  {
+   "name": "Sakitsu village (﨑津集落)",
+   "what": "A fishing village on a deep bay, with a church just behind the boats."
+  },
+  {
+   "name": "Dolphins off Tsuji Island (通詞島)",
+   "what": "Boats from Itsuwa go out to the wild dolphins."
+  },
+  {
+   "name": "Mount Senganzan (千巌山)",
+   "what": "A view over the islands and bridges near Matsushima."
+  },
+  {
+   "name": "Shirotsuruhama (白鶴浜)",
+   "what": "A 1.3 km white beach on the west coast, known for sunsets."
+  },
+  {
+   "name": "Mogushi beach (茂串海水浴場)",
+   "what": "A small, very clear beach near Ushibuka with about 20,000 bathers a season."
+  }
+ ],
+ "photo": {
+  "file": "File:Sakitsu.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sakitsu.jpg/1280px-Sakitsu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sakitsu.jpg",
+  "author": "Ubuhouse",
+  "license": "CC BY-SA 4.0",
+  "alt": "Sakitsu church behind fishing boats, under a steep green hill, Amakusa City"
+ },
+ "sources": [
+  {
+   "title": "Amakusa, Kumamoto (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Amakusa,_Kumamoto",
+   "kind": "reference"
+  },
+  {
+   "title": "Kami-Amakusa (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kami-Amakusa,_Kumamoto",
+   "kind": "reference"
+  },
+  {
+   "title": "天草諸島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/天草諸島",
+   "kind": "reference"
+  },
+  {
+   "title": "崎津集落 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/崎津集落",
+   "kind": "reference"
+  },
+  {
+   "title": "天草エアライン (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/天草エアライン",
+   "kind": "reference"
+  },
+  {
+   "title": "牛深ハイヤ節 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/牛深ハイヤ節",
+   "kind": "reference"
+  },
+  {
+   "title": "July 2026 Kumamoto earthquake, monthly report (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/eqev/data/gaikyo/monthly/202607/202607tokushuu_1_3.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Rules for hobby fishing in the sea (Kumamoto Prefecture)",
+   "url": "https://www.pref.kumamoto.jp/soshiki/94/122478.html",
+   "kind": "official"
+  },
+  {
+   "title": "Amakusa tourism guide: events and news",
+   "url": "https://www.t-island.jp/event",
+   "kind": "official"
+  },
+  {
+   "title": "Food of Kumamoto (Ministry of Agriculture)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/kumamoto.html",
+   "kind": "official"
+  },
+  {
+   "title": "Diving programme in Amakusa (Ministry of the Environment)",
+   "url": "https://www.env.go.jp/nature/nationalparks/try/all/act1444.html",
+   "kind": "official"
+  },
+  {
+   "title": "Beaches of Kumamoto 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3321",
+   "kind": "travel"
+  },
+  {
+   "title": "A surfer on the waves of Amakusa (BE-PAL)",
+   "url": "https://www.bepal.net/archives/467326",
+   "kind": "resident"
+  },
+  {
+   "title": "A CG artist who moved to Amakusa (CGWORLD)",
+   "url": "https://cgworld.jp/regular/2509-03amakusa.html",
+   "kind": "resident"
+  },
+  {
+   "title": "New farmers in Amakusa (Mynavi Agriculture)",
+   "url": "https://agri.mynavi.jp/2020_12_18_142272",
+   "kind": "resident"
+  },
+  {
+   "title": "Moving to Amakusa City (Mynavi News, 2025)",
+   "url": "https://news.mynavi.jp/article/20250426-3168709/",
+   "kind": "news"
+  },
+  {
+   "title": "Night water cuts end in Kami-Amakusa (Kumamoto Nichinichi)",
+   "url": "https://kumanichi.com/articles/2029517",
+   "kind": "news"
+  },
+  {
+   "title": "Restaurants after the earthquake (Kumamoto Nichinichi)",
+   "url": "https://kumanichi.com/articles/2025555",
+   "kind": "news"
+  },
+  {
+   "title": "Amakusa City aid after the earthquake (Kumamoto Nichinichi)",
+   "url": "https://kumanichi.com/articles/2030034",
+   "kind": "news"
+  },
+  {
+   "title": "Heavy rain and tourism, 2025 (Kumamoto Nichinichi)",
+   "url": "https://kumanichi.com/articles/1872655",
+   "kind": "news"
+  },
+  {
+   "title": "Traffic on Route 266 (Kumamoto Nichinichi)",
+   "url": "https://www.kumanichi.com/articles/1057329",
+   "kind": "news"
+  },
+  {
+   "title": "Hondo Road opens (Kuruma News)",
+   "url": "https://kuruma-news.jp/post/596556",
+   "kind": "news"
+  },
+  {
+   "title": "Straw rope making in Futaura (Kumamoto Nichinichi)",
+   "url": "https://kumanichi.com/articles/843068",
+   "kind": "news"
+  },
+  {
+   "title": "Ushibuka Haiya Festival 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/spot/20001585",
+   "kind": "travel"
+  },
+  {
+   "title": "Hondo Haiya Festival 2026 (Iko-yo)",
+   "url": "https://iko-yo.net/events/582215",
+   "kind": "travel"
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "slug": "matsuyama",
+ "name": "Matsuyama coast",
+ "ja": "松山市",
+ "prefecture": "Ehime",
+ "group": "Shikoku",
+ "houses": [
+  "B2"
+ ],
+ "climate": {
+  "station": "Matsuyama",
+  "km": 9,
+  "high": [
+   10.2,
+   11.0,
+   14.4,
+   19.6,
+   24.2,
+   27.0,
+   31.2,
+   32.6,
+   29.1,
+   23.8,
+   18.1,
+   12.6
+  ],
+  "low": [
+   2.6,
+   2.8,
+   5.6,
+   10.3,
+   15.0,
+   19.4,
+   23.8,
+   24.6,
+   21.0,
+   15.1,
+   9.6,
+   4.8
+  ],
+  "rain": [
+   51.0,
+   66.0,
+   105.0,
+   107.0,
+   130.0,
+   229.0,
+   224.0,
+   99.0,
+   149.0,
+   113.0,
+   71.0,
+   62.0
+  ],
+  "sun": [
+   129.0,
+   142.0,
+   175.0,
+   191.0,
+   206.0,
+   151.0,
+   189.0,
+   218.0,
+   164.0,
+   174.0,
+   145.0,
+   130.0
+  ]
+ },
+ "tagline": "The quiet Inland Sea shore north of Matsuyama, the largest city on Shikoku, with trains, shops and calm water.",
+ "intro": [
+  "This guide is about the coast on the north side of Matsuyama (松山市), the capital of Ehime prefecture, on Shikoku island. It covers Horie, Ogawa and the old town of Hojo (北条), which joined Matsuyama in 2005. Small railway stations, houses, fields and harbours sit between the calm Seto Inland Sea and low mountains.",
+  "Matsuyama has about 490,000 people. Hojo has its own supermarkets, schools and fishing port, but its population has dropped to roughly 70 percent of its peak.",
+  "The setting is suburban."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 490,000 in all Matsuyama (2026)"
+  ],
+  [
+   "Nearest airport",
+   "Matsuyama, about 30 minutes by car from Hojo"
+  ],
+  [
+   "Nearest station",
+   "JR Koyodai, about 16 minutes from Matsuyama; also Horie and Iyo-Hojo"
+  ],
+  [
+   "Nearest city",
+   "Matsuyama (you are inside it)"
+  ],
+  [
+   "Car",
+   "Useful; daily life by train is possible near a station, but evening services end early"
+  ],
+  [
+   "Main work",
+   "Services, chemical and machinery factories, citrus farming, tourism"
+  ]
+ ],
+ "good": [
+  "You can live by the sea and still reach a city with large hospitals, shops and an airport in about half an hour.",
+  "The climate is mild, with a normal snowfall of about 1 cm a year.",
+  "The water is calm and shallow, which is good for easy swimming, kayaks and paddle boards.",
+  "Several newcomers say that outsiders are accepted well.",
+  "Ferries go directly to Hiroshima, so the big cities of the main island are close."
+ ],
+ "hard": [
+  "There is no surf, and the sea is not a clear-water diving coast.",
+  "Dry years are a real problem. In 1994 the city had 19-hour water cuts on 61 days in a row, and water pressure was cut again in 2025 and 2026.",
+  "July and August are very hot, with an average high of 31 to 33°C.",
+  "Trains and buses are fewer than in big cities, and the last ones leave early.",
+  "In a city survey of 171 newcomers, neighbourhood relations were the most often named problem (about 25 percent), before work."
+ ],
+ "weather": [
+  "The Inland Sea climate is dry by Japanese standards, with about 1,400 mm of rain a year. January and February have highs of 10 to 11°C, lows near 3°C and only about 50 to 65 mm of rain each.",
+  "June and July bring the rainy season, about 225 mm each month. August is hot, sunny and much drier, with an average high of 32.6°C and nights near 25°C. Typhoons rarely hit directly. September has more rain, and October and November are clear and comfortable. The sea wind can still be strong, and new residents notice it.",
+  "The beach season is July to early September. Japan Meteorological Agency averages for this part of the Inland Sea run from about 12°C in February to 26 to 27°C in August. Water of 20°C or more lasts from June to November."
+ ],
+ "nature": [
+  "The view is of many low islands, not open ocean. Matsuyama includes the Kutsuna Islands (忽那諸島) and several smaller ones. The small island of Kashima (鹿島), three minutes by boat from Hojo, is part of the Seto Inland Sea National Park. Deer live there, and cars cannot enter.",
+  "Behind the coast, Mount Takanawa (高縄山) rises to 986 m. Rice fields and orchards are close to the houses. We found no local warning about bears or poisonous sea animals in the pages I read, but this is not proof that there are none."
+ ],
+ "sea": [
+  "Waves here are small, so think of swimming, paddling and fishing. The Kashima beach is about 300 m long. In 2026 its planned season was mid-July to early September, with showers and a beach hut but no lifeguards.",
+  "This is not a known diving coast. Expect a day trip for good diving, and a longer trip to the Pacific side for surf."
+ ],
+ "culture": [
+  "Matsuyama grew around its castle, and Dogo Onsen (道後温泉) appears in one of Japan's oldest history books. The poet Masaoka Shiki, who renewed haiku, was born here, and the famous comic novel Botchan is set here.",
+  "The north coast has another memory. The Kono family, who led a sea force in the Middle Ages, ruled Hojo. Their boat dances are still performed at festivals. Eight of the 88 temples of the Shikoku pilgrimage are in Matsuyama.",
+  "The local speech is Iyo dialect (伊予弁), with a melody closer to Osaka than to Tokyo."
+ ],
+ "customs": [
+  "Rubbish sorting is strict even for Japan. Newcomers say there are more categories than they knew. In dry periods, the city asks everybody to save about one bucket of water a day.",
+  "In October, each district of Hojo carries its own festival float, and neighbours do this together. At Kashima shrine the portable shrines leave from five in the morning. On the shore, taking shellfish or seaweed can break local fishing rights, so ask the harbour first. We could not confirm fees or duties for the neighbourhood associations here."
+ ],
+ "festivals": [
+  {
+   "when": "Early May",
+   "name": "Hojo Kashima Festival (北条鹿島まつり)",
+   "what": "Men dance on boats with oars, as the old sea warriors did, and the great rope between two rocks is changed. It was held on 3 and 4 May in 2026."
+  },
+  {
+   "when": "Summer",
+   "name": "Hojo fireworks (花火大会)",
+   "what": "A resident wrote in 2023 that about 4,000 fireworks rise from Kashima each year; check the date locally."
+  },
+  {
+   "when": "October",
+   "name": "Hojo Autumn Festival (北条秋祭り)",
+   "what": "From Friday to Monday around the second Monday. At Kunitsuhiko shrine, portable shrines are thrown down 39 stone steps until they break; at Kashima shrine they are thrown into a river."
+  }
+ ],
+ "food": [
+  "Fresh Inland Sea fish, vegetables and citrus are easy to find and cheap in season. Hojo has several supermarkets within a short distance, and a roadside station, Kazahaya no Sato Fuwari (風和里), stands on the coast road."
+ ],
+ "dishes": [
+  {
+   "name": "Hojo taimeshi (北条鯛めし)",
+   "what": "A whole sea bream cooked in a pot with rice and kelp; the Hojo style has no other ingredients."
+  },
+  {
+   "name": "Mitsuhama-yaki (三津浜焼き)",
+   "what": "A folded pancake with cabbage, noodles, beef fat and fish cake, from the old port district."
+  },
+  {
+   "name": "Nabeyaki udon (鍋焼きうどん)",
+   "what": "Noodles served in a hot pot, an everyday favourite in Matsuyama."
+  },
+  {
+   "name": "Jakoten (じゃこ天)",
+   "what": "A fried fish cake, common in Ehime set meals."
+  },
+  {
+   "name": "Botchan dango (坊っちゃん団子)",
+   "what": "Three-colour sweet dumplings named after the novel."
+  }
+ ],
+ "transport": [
+  "Matsuyama Airport has flights to Tokyo, Osaka, Nagoya, Fukuoka and Okinawa, and to Seoul and Shanghai. By train, the Shiokaze limited express from Okayama takes about three hours. Some limited express trains also stop at Iyo-Hojo. Car ferries link Matsuyama with Kure and Hiroshima; the full trip takes about 2 hours 40 minutes.",
+  "Along the coast, local JR trains stop at Horie, Koyodai and Iyo-Hojo. National Route 196 and its bypass lead into the city; allow about 30 to 35 minutes by car from Hojo. In a storm, boats stop first."
+ ],
+ "daily": [
+  "Supermarkets, chemists and convenience stores are near the stations. The biggest hospitals, including the prefectural emergency centre, are in the central city.",
+  "English is easier here than in the villages of Shikoku: the city has an international centre and foreign visitors at Dogo Onsen. In Hojo and Horie, daily life is in Japanese. We did not confirm fibre internet for any address.",
+  "Tourism is concentrated at the castle and the hot spring, so the north coast stays calm except for festivals and summer weekends."
+ ],
+ "residents": [
+  "A woman who moved from Tokyo bought a house by the sea in Hojo and wrote in 2023, after 14 years in Ehime, that it still feels like a dream: a swim before work, neighbours who hold parties on the shore, and four or five supermarkets nearby. Another blogger lived in Hojo for six years until 2020. She says the station, shops and beach were all within ten minutes on foot.",
+  "The city's survey of 171 newcomers is less rosy. About 62 percent were glad they moved and about 8 percent were not. Complaints were early last trains, the need for a car, many rubbish categories and relations with neighbours. We did not find a detailed account by a foreign resident of this coast."
+ ],
+ "see": [
+  {
+   "name": "Kashima island (鹿島)",
+   "what": "A small deer island with a beach and paths, three minutes by boat from Hojo."
+  },
+  {
+   "name": "Kunitsuhiko shrine (國津比古命神社)",
+   "what": "An old shrine built on an ancient tomb, known for its violent October festival."
+  },
+  {
+   "name": "Dogo Onsen Honkan (道後温泉本館)",
+   "what": "The famous wooden public bath of 1894."
+  },
+  {
+   "name": "Matsuyama Castle (松山城)",
+   "what": "The hilltop castle in the centre of the city."
+  },
+  {
+   "name": "Mitsuhama (三津浜)",
+   "what": "The old port district, with about 20 shops for the local pancake."
+  },
+  {
+   "name": "Kutsuna Islands (忽那諸島)",
+   "what": "A group of islands in the city's waters, including Nakajima."
+  }
+ ],
+ "photo": {
+  "file": "File:Hojo Kashima Island 2021-08 ac.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hojo_Kashima_Island_2021-08_ac.jpg/1280px-Hojo_Kashima_Island_2021-08_ac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hojo_Kashima_Island_2021-08_ac.jpg",
+  "author": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "alt": "Kashima island off Hojo, on the north coast of Matsuyama"
+ },
+ "sources": [
+  {
+   "title": "Matsuyama (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Matsuyama",
+   "kind": "reference"
+  },
+  {
+   "title": "Matsuyama (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/松山市",
+   "kind": "reference"
+  },
+  {
+   "title": "Hojo city (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/北条市",
+   "kind": "reference"
+  },
+  {
+   "title": "Koyodai station (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/光洋台駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Iyo dialect (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/伊予弁",
+   "kind": "reference"
+  },
+  {
+   "title": "Mitsuhama-yaki (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/三津浜焼き",
+   "kind": "reference"
+  },
+  {
+   "title": "Kunitsuhiko shrine (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/国津比古命神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Matsuyama (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Matsuyama",
+   "kind": "travel"
+  },
+  {
+   "title": "Matsuyama city: water-saving measures 2026",
+   "url": "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/keikaku/kassuikiroku/kassui_20260410.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ehime prefecture: drought response",
+   "url": "https://www.pref.ehime.jp/page/5053.html",
+   "kind": "official"
+  },
+  {
+   "title": "Matsuyama tourism: Hojo autumn festival",
+   "url": "https://matsuyama-sightseeing.com/event/3-2/",
+   "kind": "official"
+  },
+  {
+   "title": "Matsuyama tourism: Taimeshi",
+   "url": "https://matsuyama-sightseeing.com/spot/33-2/",
+   "kind": "official"
+  },
+  {
+   "title": "Ehime tourism: Hojo Kashima Festival 2026",
+   "url": "https://www.iyokannet.jp/event/766",
+   "kind": "official"
+  },
+  {
+   "title": "Kazahaya community network: Hojo festivals",
+   "url": "https://hojo-kazahaya.jp/festival",
+   "kind": "official"
+  },
+  {
+   "title": "Setonaikai Kisen: car ferry timetable",
+   "url": "https://setonaikaikisen.co.jp/kouro/cruise/",
+   "kind": "official"
+  },
+  {
+   "title": "Rurubu: Ehime beaches 2026",
+   "url": "https://rurubu.jp/andmore/article/3316",
+   "kind": "travel"
+  },
+  {
+   "title": "Shikoku Rail Note: Matsuyama food (2026)",
+   "url": "https://shikoku-railway-note.com/matsuyama-station-lunch-specialty/",
+   "kind": "travel"
+  },
+  {
+   "title": "City survey of newcomers: problems",
+   "url": "https://matsuyama-kurashi.com/voice/real/05.php",
+   "kind": "resident"
+  },
+  {
+   "title": "City survey of newcomers: was it good?",
+   "url": "https://matsuyama-kurashi.com/voice/real/06.php",
+   "kind": "resident"
+  },
+  {
+   "title": "City survey of newcomers: surprises",
+   "url": "https://matsuyama-kurashi.com/voice/real/08.php",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: cafe owners in Hojo",
+   "url": "https://matsuyama-kurashi.com/voice/interview/1687.html/",
+   "kind": "resident"
+  },
+  {
+   "title": "Resident's note: life by the sea in Hojo (2023)",
+   "url": "https://note.com/btwwaterandtree/n/n331c8918f924",
+   "kind": "resident"
+  },
+  {
+   "title": "Resident's blog: goodbye Hojo (2020)",
+   "url": "https://ameblo.jp/marybeary83/entry-12569372004.html",
+   "kind": "resident"
+  }
+ ]
+}

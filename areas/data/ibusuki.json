@@ -1,0 +1,393 @@
+{
+ "slug": "ibusuki",
+ "name": "Ibusuki and Kaimon",
+ "ja": "指宿・開聞",
+ "prefecture": "Kagoshima",
+ "group": "Kyushu",
+ "houses": [
+  "K7a",
+  "K7b"
+ ],
+ "climate": {
+  "station": "Ibusuki",
+  "km": 8,
+  "high": [
+   13.2,
+   14.5,
+   17.5,
+   21.9,
+   25.6,
+   27.6,
+   31.7,
+   32.6,
+   30.1,
+   25.6,
+   20.4,
+   15.3
+  ],
+  "low": [
+   4.5,
+   5.2,
+   7.8,
+   11.5,
+   15.7,
+   20.3,
+   24.2,
+   24.7,
+   21.8,
+   16.7,
+   11.4,
+   6.6
+  ],
+  "rain": [
+   93.0,
+   133.0,
+   192.0,
+   232.0,
+   238.0,
+   592.0,
+   353.0,
+   204.0,
+   239.0,
+   107.0,
+   120.0,
+   98.0
+  ],
+  "sun": [
+   123.0,
+   134.0,
+   159.0,
+   176.0,
+   176.0,
+   106.0,
+   197.0,
+   221.0,
+   177.0,
+   182.0,
+   153.0,
+   136.0
+  ]
+ },
+ "tagline": "A warm hot-spring city under a cone-shaped volcano, with hot sand baths, a fishing port and calm country villages.",
+ "intro": [
+  "Ibusuki (指宿市) is a city of about 37,600 people at the southern tip of the Satsuma peninsula, about 50 km south of Kagoshima city. It is famous in Japan for hot springs and for a bath in naturally hot sand. In the 1960s many couples came here on their honeymoon, and it was called \"the Hawaii of the East\".",
+  "The two houses are not in the hotel area. One is in Yamagawa (山川), an old fishing port in a round bay that was made by a volcano. The other is in Kaimon (開聞), farm country below Mount Kaimon (開聞岳). Both are quiet, and the number of people is falling."
+ ],
+ "facts": [
+  [
+   "Population",
+   "about 37,600 (January 2024)"
+  ],
+  [
+   "Nearest airport",
+   "Kagoshima Airport, about 1 h 45 min by car"
+  ],
+  [
+   "Nearest station",
+   "Yamagawa or Kaimon area stations on the JR Ibusuki Makurazaki Line"
+  ],
+  [
+   "Nearest city",
+   "Kagoshima, about 1 h 15 min by car"
+  ],
+  [
+   "Car",
+   "Needed in Yamagawa and Kaimon"
+  ],
+  [
+   "Main work",
+   "Tourism, vegetables, dried bonito, fishing and fish farming"
+  ]
+ ],
+ "good": [
+  "Hot springs are part of daily life, with about 500 springs and many simple public baths.",
+  "Winter is mild: about 13°C by day and 4.5°C at night in January.",
+  "Visitors already come here, so there are hotels, sights and a tourist train."
+ ],
+ "hard": [
+  "June brings about 590 mm of rain and only 106 hours of sun.",
+  "This is not a surf area, and good diving is 45 to 60 minutes away by car.",
+  "The railway beyond Ibusuki has very few passengers, and its future is under discussion.",
+  "A great Nankai Trough earthquake could send a tsunami of up to 5 m here. The model gives about 67 minutes before the sea rises by 1 m.",
+  "Mount Kaimon is a volcano. Its last large eruption was in the year 885, and white smoke was seen near the top in 2000.",
+  "Shops are 4 to 7 km from the houses, and the airport is far."
+ ],
+ "weather": [
+  "Winter here is mild. From December to February days are 13 to 15°C and nights 4 to 7°C. The station has only about three days a year below zero. Rape flowers colour the fields yellow in January.",
+  "The rainy season is very wet. June has 592 mm of rain and only 106 hours of sun, and July has 353 mm. August is hot and sunny: 32.6°C by day and 24.7°C at night. On 2 August 2026 the city measured 37.6°C, its record. Typhoons can come in summer and early autumn. Boats still use Yamagawa's closed bay as a shelter from them.",
+  "October (25.6°C) and November (20.4°C) are pleasant and much drier. The sea is about 18°C in February and 28°C in August. A house left closed in June and July will need a dehumidifier."
+ ],
+ "nature": [
+  "Mount Kaimon is 924 m high and stands alone beside the sea like a small Mount Fuji. The path goes around it in a spiral and takes about three hours to the top. Lake Ikeda (池田湖), 233 m deep and the largest lake in Kyushu, fills an old volcanic crater. Giant eels live there, and people tell stories of a monster called Issie (イッシー).",
+  "At Cape Nagasakibana (長崎鼻) sea turtles lay eggs in summer. From about March to October, at low tide, a sand path about 800 m long appears between the coast and Chiringashima island (知林ヶ島), and you can walk across. Always check the tide table first."
+ ],
+ "sea": [
+  "The sea is mostly for looking, walking and bathing beside. Kawashiri beach (川尻海岸) in Kaimon has black sand with tiny green crystals and a close view of the mountain, but no shower or tap. In summer 2026 the city opened an official swimming beach near Ibusuki station, from 18 July to 31 August, for the first time in 20 years. It was a test, so ask if it will continue.",
+  "A surf guide lists Oniguchi (鬼口) and Irino (入野) on the south coast of the peninsula, which need swell from the south or west. They have parking but little else. For diving, plan on Bonotsu or Kasasa in Minamisatsuma, 45 to 60 minutes by car. Two dive shops are nearer, about 7 and 15 km from the houses; ask them which places they use."
+ ],
+ "culture": [
+  "Yamagawa was once an international port. Portuguese traders came in the 16th century, and later it was the base for trade with Ryukyu (now Okinawa) and for carrying sugar. Around 1860 the samurai leader Saigo Takamori was sent into exile on the southern islands from this harbour.",
+  "Hot water shapes the culture. People have bathed in the hot sand of the beach for about 300 years. You lie down in a cotton robe, and staff cover you with warm sand for 10 to 15 minutes. The heat is also used to grow plants, raise fish and make electricity.",
+  "Hirakiki Shrine (枚聞神社) in Kaimon treats the mountain itself as its god, and sailors prayed there. At Nagasakibana people tell the story of Urashima Taro (浦島太郎), who went from this cape to a palace under the sea."
+ ],
+ "customs": [
+  "From late April to the end of October city and bank workers wear Hawaiian-style shirts to work. It is an official local habit, to save cooling costs and to please visitors.",
+  "Spring water is protected with care. At Tosenkyo (唐船峡) the villages made rules against pollution more than 100 years ago, because homes in Kaimon drink this water. Newcomers say that people here greet everyone, so greet them too."
+ ],
+ "festivals": [
+  {
+   "when": "Second Sunday of January",
+   "name": "Ibusuki Nanohana Marathon (いぶすき菜の花マラソン)",
+   "what": "A friendly marathon past yellow flowers, the lake and the volcano. Local people give runners food. The next one is planned for 10 January 2027."
+  },
+  {
+   "when": "Early February",
+   "name": "Nanohana March (いぶすき菜の花マーチ)",
+   "what": "A weekend of organised walks from the flower park; planned for 6 and 7 February 2027."
+  },
+  {
+   "when": "First weekend of June",
+   "name": "Yamagawa Port Festival (山川みなと祭り)",
+   "what": "A boat parade, fireworks, dancing and a contest in shaving dried bonito. The 2026 festival was cancelled because of bad weather."
+  },
+  {
+   "when": "Last weekend of September",
+   "name": "Ibusuki Onsen Festival (指宿温泉祭)",
+   "what": "A festival to thank the hot springs, with dancing, a portable shrine and fireworks; the 2026 dates were 26 and 27 September."
+  }
+ ],
+ "food": [
+  "Yamagawa makes katsuobushi (鰹節), blocks of dried and smoked bonito that give Japanese soup its taste. About 70% of Japan's highest grade comes from here. The fields give broad beans and okra, and the sea farms give amberjack. The city also has six makers of shochu (焼酎), a strong drink made from sweet potato."
+ ],
+ "dishes": [
+  {
+   "name": "Somen nagashi (そうめん流し)",
+   "what": "Thin cold noodles that turn in a ring of spring water on your table. The round machine was invented in Kaimon."
+  },
+  {
+   "name": "Chabushi (茶節)",
+   "what": "Bonito flakes and barley miso in a cup with hot green tea; local people drink it when they are tired or have a cold."
+  },
+  {
+   "name": "Katsuobushi ramen (勝武士ラーメン)",
+   "what": "Noodle soup with the best grade of dried bonito on top."
+  },
+  {
+   "name": "Ontamaran-don (温たまらん丼)",
+   "what": "A rice bowl with an egg cooked in hot spring water."
+  },
+  {
+   "name": "Ibukara (いぶから)",
+   "what": "Fried chicken flavoured with Ibusuki's dried bonito."
+  }
+ ],
+ "transport": [
+  "From Kagoshima Airport a direct bus takes about 1 h 35 min to 2 hours to Ibusuki. From Kagoshima city the train takes about an hour, and a special tourist train called Ibusuki no Tamatebako (指宿のたまて箱) also runs. The drive from the airport to the houses is about 1 h 45 min.",
+  "Beyond Yamagawa trains are very few. In December 2026 the railway company JR Kyushu asked the local governments to start formal talks on the line between Ibusuki and Makurazaki, and a change to buses is one idea. Nothing is decided. Do not depend on this train.",
+  "A car ferry from Yamagawa to Nejime on the Osumi peninsula takes about 50 minutes, four times a day. The fast boats to the southern islands stopped calling at Ibusuki in April 2026. A sightseeing bus goes round Yamagawa, Nagasakibana and Kaimon only two or three times a day."
+ ],
+ "daily": [
+  "From the house in Yamagawa the supermarket is about 7 km away and the Ibusuki Medical Center 5.7 km, about 9 minutes by car. From Kaimon a small supermarket is about 4 km away and the medical center 12 km, about 20 minutes. For a big choice of shops people go to Kagoshima city.",
+  "Sea wind and hot spring steam are hard on metal, so have the roof, air conditioners and pipes checked. We could not confirm English help at the city hall or fast internet in Kaimon."
+ ],
+ "residents": [
+  "A couple from Saga moved here in 2024. They had worried about transport and about curious neighbours, but found that everyone greets them and one neighbour brings cucumbers. The city staff also told them about the bad sides, which they liked. It was easier because the husband has roots here. They love the open-air bath that looks at Mount Kaimon.",
+  "A couple from Tokyo run an organic farm and guest house in Kaimon. Their income fell to far less than half, and the lanes are narrow, but neighbours helped and online shopping covers the rest. Another man with children, who came earlier, liked the kind people and missed shops, amusements and transport. These interviews (2014 to 2026) are on the prefecture's migration site."
+ ],
+ "see": [
+  {
+   "name": "Tamatebako Onsen (たまて箱温泉)",
+   "what": "An open-air hot spring in Yamagawa above the sea, rebuilt in November 2025. Men and women change sides each day."
+  },
+  {
+   "name": "Sayuri Sand Bath (砂湯里)",
+   "what": "A sand bath on the beach at Yamagawa, with the sound of the waves."
+  },
+  {
+   "name": "Cape Nagasakibana (長崎鼻)",
+   "what": "A white lighthouse, a shrine for the sea princess and rocks, with the volcano behind."
+  },
+  {
+   "name": "Tosenkyo (唐船峡)",
+   "what": "A cool green valley where you eat turning noodles all year."
+  },
+  {
+   "name": "Nishi-Oyama Station (西大山駅)",
+   "what": "The southernmost JR station in Japan, with a yellow post box."
+  },
+  {
+   "name": "Lake Ikeda (池田湖)",
+   "what": "A deep round lake with flowers on the shore in January."
+  }
+ ],
+ "photo": {
+  "file": "File:View to Kaimondake - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/View_to_Kaimondake_-_panoramio.jpg/1280px-View_to_Kaimondake_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_to_Kaimondake_-_panoramio.jpg",
+  "author": "BirdsEyeLV",
+  "license": "CC BY-SA 3.0",
+  "alt": "Mount Kaimon rising from the sea, seen across the water from a rocky shore"
+ },
+ "sources": [
+  {
+   "title": "Ibusuki tourism: access",
+   "url": "https://www.ibusuki.or.jp/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Ibusuki tourism: transport in the city",
+   "url": "https://www.ibusuki.or.jp/access/city/",
+   "kind": "official"
+  },
+  {
+   "title": "Ibusuki tourism: local dishes",
+   "url": "https://www.ibusuki.or.jp/eat/gourmet",
+   "kind": "official"
+  },
+  {
+   "title": "Ibusuki tourism: local products",
+   "url": "https://www.ibusuki.or.jp/buy/goods/",
+   "kind": "official"
+  },
+  {
+   "title": "Ibusuki tourism: Yamagawa Port Festival",
+   "url": "https://www.ibusuki.or.jp/event/season/867/",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Yamagawa Port Festival 2026",
+   "url": "https://www.kagoshima-kankou.com/event/20218",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Ibusuki Onsen Festival 2026",
+   "url": "https://www.kagoshima-kankou.com/event/20322",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Nanohana Marathon 2027",
+   "url": "https://www.kagoshima-kankou.com/event/20029",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Nanohana March 2027",
+   "url": "https://www.kagoshima-kankou.com/event/53618",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Tamatebako Onsen",
+   "url": "https://www.kagoshima-kankou.com/guide/10674",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Sayuri sand bath",
+   "url": "https://www.kagoshima-kankou.com/guide/10682",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Cape Nagasakibana",
+   "url": "https://www.kagoshima-kankou.com/guide/10689",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Kawashiri beach",
+   "url": "https://www.kagoshima-kankou.com/guide/70083",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Tosenkyo noodles",
+   "url": "https://www.kagoshima-kankou.com/guide/10692",
+   "kind": "official"
+  },
+  {
+   "title": "Ibusuki City: official swimming beach, 2026",
+   "url": "https://www.city.ibusuki.lg.jp/main/info/citizen/page030209.html",
+   "kind": "official"
+  },
+  {
+   "title": "Bosai-x: earthquake and tsunami data for Ibusuki",
+   "url": "https://bosai-x.com/area/46/46210/",
+   "kind": "reference"
+  },
+  {
+   "title": "Tabiris: future of the Ibusuki Makurazaki Line, December 2026",
+   "url": "https://tabiris.com/archives/ibusukimakurazaki202612/",
+   "kind": "news"
+  },
+  {
+   "title": "Citywave: surf points in Kagoshima, 2026",
+   "url": "https://citywave-tokyo.jp/surf/spot/kagoshima-surfing-spot-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Osumi tourism: ferry from Yamagawa",
+   "url": "https://oosumi-kankou.com/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Interview: a couple from Saga, 2026",
+   "url": "https://www.kagoshima-iju.jp/interview/14913",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a farm and guest house in Kaimon",
+   "url": "https://www.kagoshima-iju.jp/interview/529",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a father from Kitakyushu",
+   "url": "https://www.kagoshima-iju.jp/interview/723",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia: Ibusuki",
+   "url": "https://en.wikipedia.org/wiki/Ibusuki",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Ibusuki city (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/指宿市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Ibusuki Onsen (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/指宿温泉",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Mount Kaimon (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/開聞岳",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Yamagawa port (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/山川漁港",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Lake Ikeda (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/池田湖",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Hirakiki Shrine (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/枚聞神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Tosenkyo (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/唐船峡",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Chiringashima (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/知林ヶ島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Chabushi (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/茶節",
+   "kind": "reference"
+  }
+ ]
+}

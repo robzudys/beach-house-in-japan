@@ -1,0 +1,380 @@
+{
+ "slug": "nishio-kira",
+ "name": "Kira, Nishio",
+ "ja": "西尾市吉良町",
+ "prefecture": "Aichi",
+ "group": "Ise and Mikawa bays",
+ "houses": [
+  "S10"
+ ],
+ "climate": {
+  "station": "Gamagori",
+  "km": 14,
+  "high": [
+   9.9,
+   10.9,
+   14.4,
+   19.5,
+   23.9,
+   26.6,
+   30.5,
+   32.3,
+   28.8,
+   23.4,
+   17.9,
+   12.4
+  ],
+  "low": [
+   1.9,
+   2.1,
+   5.0,
+   10.1,
+   14.9,
+   18.8,
+   22.9,
+   24.0,
+   20.8,
+   15.3,
+   9.6,
+   4.4
+  ],
+  "rain": [
+   59.0,
+   67.0,
+   128.0,
+   139.0,
+   161.0,
+   193.0,
+   194.0,
+   125.0,
+   231.0,
+   188.0,
+   90.0,
+   57.0
+  ],
+  "sun": [
+   181.0,
+   176.0,
+   201.0,
+   205.0,
+   213.0,
+   152.0,
+   182.0,
+   223.0,
+   168.0,
+   169.0,
+   168.0,
+   180.0
+  ]
+ },
+ "tagline": "A warm-looking bay with palm trees, clams, eel and green tea. Calm water for swimming, but completely flat and not for divers.",
+ "intro": [
+  "Kira (吉良町) is the south coast of Nishio City (西尾市) in Aichi Prefecture. It was a separate town until 2011. The land meets Mikawa Bay (三河湾) here, a shallow sea almost closed by two peninsulas. The house in this guide is in Miyazaki (宮崎), a small headland with a fishing harbour, a few hot spring hotels and two beaches with planted palm trees.",
+  "The local tourist office calls the beaches Kira Waikiki. The sand is pleasant and the water is quiet, but expect a small, modest Japanese resort and not Hawaii.",
+  "Nishio is best known for powdered green tea and for eel. Many people work for car-part makers. So the area is practical and lived in all year, and also a little ordinary."
+ ],
+ "facts": [
+  [
+   "Population",
+   "169,284 in the whole of Nishio City (April 2025)"
+  ],
+  [
+   "Nearest airport",
+   "Chubu Centrair, about 1 hour by car"
+  ],
+  [
+   "Nearest station",
+   "Mikawa-Toba (Meitetsu Gamagori line), about 7 minutes by taxi from Kira Onsen"
+  ],
+  [
+   "Nearest city",
+   "Central Nishio, about 15 minutes by car; Nagoya about 1 hour 15 minutes"
+  ],
+  [
+   "Car",
+   "Needed; shops and schools are a few km inland"
+  ],
+  [
+   "Main work",
+   "Car parts, tea, flowers, eel farming, clams and nori seaweed"
+  ]
+ ],
+ "good": [
+  "Calm, shallow water and guarded beaches, a few minutes from the house.",
+  "Dry, sunny winters, with about 180 hours of sun in January.",
+  "Good and unusual food: eel, clams, fresh green tea.",
+  "A real city with a general hospital about 15 minutes away.",
+  "The art island of Sakushima (佐久島) is a short boat trip away."
+ ],
+ "hard": [
+  "No surf and no useful diving. The nearest ocean waves are on the Atsumi peninsula, on the other side of the bay.",
+  "In the prefecture's model for past earthquakes, the highest tsunami in the city is 5.1 metres at Sakushima, with the first rise there after 41 minutes. Ask about storm surge too.",
+  "An earthquake in January 1945 killed 765 people in the area of today's city, so the age and strength of a building matter.",
+  "The enclosed bays here have red tides and low oxygen in summer, and clams are fewer than before.",
+  "The local railway line needs public money to survive."
+ ],
+ "weather": [
+  "Winter is cool, dry and very sunny. January days reach about 10 degrees and nights about 2, with only 59 mm of rain. The numbers are from Gamagori, 14 km away.",
+  "Summer is hot. August averages 32.3 degrees by day and 24 at night. Rain is moderate: about 190 mm each in June and July, and 231 mm in September. Autumn is typhoon season. April, May and November are the easiest months.",
+  "No official sea temperature is published for the bay itself. Outside, in the open sea, it runs from about 16.5 degrees in February to 28 in August (Japan Meteorological Agency, 2016 to 2025). Mikawa Bay is on average only about 9 metres deep, so it is colder in winter and much warmer in summer."
+ ],
+ "nature": [
+  "Mikawa Bay is a quasi-national park. It is on the environment ministry's list of important wetlands, because of its tidal flats. Finless porpoises (sunameri, スナメリ) live in Ise and Mikawa Bays. In summer, some deep water loses its oxygen, and red tides happen.",
+  "Behind Miyazaki the wooded Hazu hills end in a rocky shore. Mount Sangane (三ヶ根山), a forested ridge, looks over the bay. The small island of Kajima (梶島) lies in front of the beach, and nobody lives there."
+ ],
+ "sea": [
+  "Miyazaki beach (about 570 metres) and Ebisu beach (about 310 metres) were open from 17 July to 31 August 2026, with a watch post from 9:00 to 17:00. In 2026 Ebisu had the best water grade, AA, and Miyazaki had grade B. Barbecues are not allowed. SUP boards are forbidden inside the swimming areas in July and August, so paddle from another place.",
+  "Clam digging is a spring habit all around Mikawa Bay. For a diver or a surfer this is only a place to rest between trips. Dive schools in the region teach in pools and take their guests to Mie or Izu."
+ ],
+ "culture": [
+  "Most Japanese people know the name Kira. In the story of the 47 samurai, Kira Yoshihisa (吉良義央) is the bad lord who is killed in revenge. In this town he is remembered as a good ruler who built a river bank for the farmers. Historians now say that much of the kind story was added later, but do not make jokes about him here.",
+  "Salt was made on this coast for centuries, and it went into the famous red miso of Okazaki. The last salt fields closed around 1970. A small museum near the beach still makes salt with sun and wind, and visitors can try it.",
+  "Nishio produces about 20 percent of Japan's tencha, the leaf that is ground into matcha. The tourist office calls the old castle town in the centre a Little Kyoto."
+ ],
+ "customs": [
+  "People are proud of their tea and eel. Tea tours in English go from the production of the leaf to the tasting.",
+  "Do not collect clams or seaweed without asking first, because fishing cooperatives set the rules. On Sakushima even residents collect clams under the cooperative's rules.",
+  "At the Toba fire festival you may not reserve places in advance. The shrine removes mats that were put down before 7 in the morning."
+ ],
+ "festivals": [
+  {
+   "when": "3 January",
+   "name": "Tenteko Matsuri (てんてこ祭)",
+   "what": "A harvest prayer at Hachiman shrine in the Niike district. A man in red swings a large radish at his waist to the sound of drums. Planned for 3 January 2027."
+  },
+  {
+   "when": "Second Sunday of February",
+   "name": "Toba fire festival (鳥羽の火祭り)",
+   "what": "Men from two teams run into a burning 5-metre tower of bamboo and grass to pull out sacred wood. Planned for 14 February 2027."
+  },
+  {
+   "when": "Late August",
+   "name": "Isshiki giant lantern festival (三河一色大提灯まつり)",
+   "what": "Twelve painted paper lanterns, 6 to 10 metres tall, are lit at a shrine. It was on 22 and 23 August 2026."
+  },
+  {
+   "when": "October",
+   "name": "Kira fireworks (吉良花火大会)",
+   "what": "About 3,000 fireworks at Miyazaki fishing port, near the beach. It was on 31 October 2026."
+  }
+ ],
+ "food": [
+  "Isshiki (一色), the next district, is one of the main eel farming places in Japan, so eel is the special meal. The bay gives clams, shrimps, crabs and small fish, and the usual seasoning is dark red soybean miso. The fish market at Isshiki harbour is good for shopping."
+ ],
+ "dishes": [
+  {
+   "name": "Isshiki unagi (一色産うなぎ)",
+   "what": "Farmed eel, grilled with sweet sauce over rice."
+  },
+  {
+   "name": "Nishio matcha (西尾の抹茶)",
+   "what": "Stone-ground green tea, drunk or used in sweets."
+  },
+  {
+   "name": "Asari (あさり)",
+   "what": "Small clams, the best-known catch of the bay."
+  },
+  {
+   "name": "Ni-miso (煮味噌)",
+   "what": "Winter pot of root vegetables cooked in red miso."
+  },
+  {
+   "name": "Iga manju (いがまんじゅう)",
+   "what": "Soft rice cake with sweet beans and coloured rice grains, eaten around the children's festival in spring."
+  },
+  {
+   "name": "Aiba salt (饗庭塩)",
+   "what": "Local sea salt that you can make yourself at the salt museum."
+  }
+ ],
+ "transport": [
+  "From Chubu Centrair airport or Nagoya it is easiest to drive, about 1 hour and 1 hour 15 minutes. By train, Meitetsu express trains run from Nagoya to Kira-Yoshida, two an hour in the daytime. There you change to the small Gamagori line for Mikawa-Toba, and then take a taxi for about 7 minutes.",
+  "The Gamagori line was in danger for 20 years. In November 2026 the two cities and Meitetsu signed an agreement that pays for it for 15 years from April 2027. The line will stay, but Miyazaki is still a taxi ride from any station.",
+  "Boats to Sakushima leave from Isshiki harbour seven times a day and take 20 to 25 minutes. An adult ticket costs 1,000 yen one way since October 2026. Wind and fog can stop them."
+ ],
+ "daily": [
+  "A supermarket in Kira is about 7 minutes away by car, and Nishio Municipal Hospital, with emergency cover, is about 15 minutes away. The city's guide for foreigners warns that this hospital has no interpreters, but it lists a telephone interpreter service.",
+  "About 12,400 foreign residents lived in Nishio in 2025, 7.3 percent of the people. An international association offers low-cost Japanese lessons. You will not be the only foreigner in the supermarket, but English is not common.",
+  "Internet at the house must be confirmed, because the advert gives few details. The beaches are busiest in the swimming season, July and August."
+ ],
+ "residents": [
+  "We found no personal account from Kira itself. The best voices are from Sakushima, the island in the same city. A British man, first a volunteer in Nishio and later a teacher in Okazaki, moved there with his son in 2023. He makes wooden tea tools. Neighbours give them fish and vegetables, and other things he buys on the mainland. He would like a later evening boat, because his wife works there and they live apart on weekdays.",
+  "A couple from Nagoya who opened a restaurant on the island needed time to find an internet connection good enough for design work. Another couple who opened a café in 2026 say that life is less inconvenient than they expected, but that the insects are bigger. These stories are on the island's official site, so expect a positive tone, and island life is different from life in Kira."
+ ],
+ "see": [
+  {
+   "name": "Kira Waikiki beach (吉良ワイキキビーチ)",
+   "what": "Miyazaki and Ebisu beaches with palm trees."
+  },
+  {
+   "name": "Sakushima (佐久島)",
+   "what": "Island with outdoor art and black-painted wooden houses."
+  },
+  {
+   "name": "Salt field museum (吉良饗庭塩の里)",
+   "what": "Make salt the old way; closed on Mondays."
+  },
+  {
+   "name": "Isshiki fish market",
+   "what": "Public market at the fishing port of Isshiki."
+  },
+  {
+   "name": "Nishio castle park (西尾城)",
+   "what": "Partly rebuilt castle in a history park, with the city museum."
+  },
+  {
+   "name": "Mount Sangane (三ヶ根山)",
+   "what": "Forested ridge above the bay, good for walking and bird-watching."
+  }
+ ],
+ "photo": {
+  "file": "File:Kirawaikikibeach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kirawaikikibeach.jpg/1280px-Kirawaikikibeach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kirawaikikibeach.jpg",
+  "author": "Bariston",
+  "license": "CC BY-SA 4.0",
+  "alt": "Kira Waikiki beach in Nishio"
+ },
+ "sources": [
+  {
+   "title": "Nishio City: population estimate 2026",
+   "url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/003/264/20260401jinkousuikei.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Nishio City: living guide for foreign residents",
+   "url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/009/309/e.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Prefecture: tsunami heights and arrival times",
+   "url": "https://www.pref.aichi.jp/uploaded/attachment/50461.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Impress Watch: agreement on the Meitetsu Gamagori line, November 2026",
+   "url": "https://www.watch.impress.co.jp/docs/news/2159200.html",
+   "kind": "news"
+  },
+  {
+   "title": "Aichi Now: beaches 2026",
+   "url": "https://aichinow.pref.aichi.jp/features/detail/229/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Miyazaki beach",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/1373/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Kira Onsen",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/183/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: salt field museum",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/2127/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Toba fire festival 2027",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/144/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Isshiki lantern festival 2026",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/145/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Kira fireworks 2026",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/1354/",
+   "kind": "official"
+  },
+  {
+   "title": "Surf life: Miyazaki beach",
+   "url": "https://www.surf-life.blue/beach/aichi/362/",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf life: Ebisu beach",
+   "url": "https://www.surf-life.blue/beach/aichi/361/",
+   "kind": "reference"
+  },
+  {
+   "title": "Sakushima official site: boats and fares",
+   "url": "https://sakushima.com/",
+   "kind": "official"
+  },
+  {
+   "title": "Sakushima official site: guide for settlers",
+   "url": "https://sakushima.com/guide-top/sakushima-life/",
+   "kind": "official"
+  },
+  {
+   "title": "Sakushima official site: a British craftsman on the island",
+   "url": "https://sakushima.com/all-event-repo/23928/",
+   "kind": "resident"
+  },
+  {
+   "title": "Sakushima official site: a couple with a restaurant",
+   "url": "https://sakushima.com/all-event-repo/news/24468/",
+   "kind": "resident"
+  },
+  {
+   "title": "Sakushima official site: a couple with a cafe",
+   "url": "https://sakushima.com/all-event-repo/news/27442/",
+   "kind": "resident"
+  },
+  {
+   "title": "Nishio tourism guide",
+   "url": "https://nishiokanko.com/first-en/",
+   "kind": "official"
+  },
+  {
+   "title": "Agriculture ministry: food of Aichi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/aichi.html",
+   "kind": "official"
+  },
+  {
+   "title": "English Wikipedia: Nishio",
+   "url": "https://en.wikipedia.org/wiki/Nishio",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Nishio",
+   "url": "https://ja.wikipedia.org/wiki/西尾市",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Kira",
+   "url": "https://ja.wikipedia.org/wiki/吉良町",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Kira Yoshihisa",
+   "url": "https://ja.wikipedia.org/wiki/吉良義央",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Aiba salt",
+   "url": "https://ja.wikipedia.org/wiki/饗庭塩",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Mikawa Bay",
+   "url": "https://ja.wikipedia.org/wiki/三河湾",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Ise Bay",
+   "url": "https://ja.wikipedia.org/wiki/伊勢湾",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Sakushima",
+   "url": "https://ja.wikipedia.org/wiki/佐久島",
+   "kind": "reference"
+  }
+ ]
+}

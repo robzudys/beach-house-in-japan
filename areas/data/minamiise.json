@@ -1,0 +1,339 @@
+{
+ "slug": "minamiise",
+ "name": "Minami-Ise and Gokasho Bay",
+ "ja": "南伊勢町・五ヶ所湾",
+ "prefecture": "Mie",
+ "group": "Ise and Mikawa bays",
+ "houses": [
+  "S5",
+  "S24",
+  "S25"
+ ],
+ "climate": {
+  "station": "Minami-Ise",
+  "km": 3,
+  "high": [
+   10.2,
+   11.1,
+   14.3,
+   19.1,
+   23.0,
+   25.7,
+   29.4,
+   30.8,
+   27.9,
+   23.0,
+   17.8,
+   12.8
+  ],
+  "low": [
+   1.6,
+   1.8,
+   4.5,
+   8.9,
+   13.5,
+   18.0,
+   22.3,
+   23.3,
+   20.3,
+   14.8,
+   8.7,
+   3.5
+  ],
+  "rain": [
+   77.0,
+   87.0,
+   161.0,
+   193.0,
+   223.0,
+   257.0,
+   229.0,
+   186.0,
+   379.0,
+   286.0,
+   122.0,
+   75.0
+  ],
+  "sun": [
+   182.0,
+   173.0,
+   190.0,
+   194.0,
+   193.0,
+   138.0,
+   169.0,
+   203.0,
+   147.0,
+   157.0,
+   163.0,
+   186.0
+  ]
+ },
+ "tagline": "Deep, calm bays and forest hills with 38 small villages, no railway, and more than half of the people aged 65 or over.",
+ "intro": [
+  "Minami-Ise (南伊勢町) is the coast directly south of Ise, in Mie Prefecture. The shoreline is a chain of drowned valleys, 245 km long if you follow every bend. Gokasho Bay (五ヶ所湾) at the eastern end is shaped like a maple leaf. The houses in this guide are at its edge, in Kiya (木谷) and on a wooded headland of holiday homes called Pearl Land.",
+  "The town was made in 2005 from two older towns and has 38 villages. Some are fishing villages, some live from fields and forest. The main village is Gokasho-ura (五ヶ所浦), with the town office, a supermarket and the hospital nearby. They farm sea bream, yellowtail, tuna, pearls and green seaweed in the bays, and grow mandarins on the hills.",
+  "It is one of the emptiest and oldest places in this guide. In late 2023, 52.9 percent of the people were 65 or over, and seven districts had no child under 15. Holiday visitors come mostly for fishing, kayaking and quiet."
+ ],
+ "facts": [
+  [
+   "Population",
+   "9,482 (October 2024, prefecture estimate)"
+  ],
+  [
+   "Nearest airport",
+   "Chubu Centrair near Nagoya; no airport in the area"
+  ],
+  [
+   "Nearest station",
+   "None in the town. Shima-Isobe (Kintetsu), about 15 km from Kiya, or Iseshi in Ise"
+  ],
+  [
+   "Nearest city",
+   "Ise, about 40 minutes by car from Gokasho"
+  ],
+  [
+   "Car",
+   "Needed. For the holiday-home headland you cannot manage without one"
+  ],
+  [
+   "Main work",
+   "Fishing, fish and seaweed farming, mandarins, public services"
+  ]
+ ],
+ "good": [
+  "Flat, protected water almost every day, which is ideal for kayaks, small boats, SUP and learning to dive.",
+  "Real quiet and dark nights, inside or next to Ise-Shima National Park.",
+  "Cheap houses with bay views, and a town that wants newcomers.",
+  "The bay often stays usable when the open Pacific is too rough.",
+  "Ise, with big shops, hospitals and express trains, is under an hour away."
+ ],
+ "hard": [
+  "The prefecture's worst-case model has a tsunami reaching this coast in 6 minutes, up to 21 metres high. A house on a hill can be safe while the only road out is under water.",
+  "Services are leaving. A 2023 town report says about 20 districts have lost their shops.",
+  "There is no surf in the bay. Shima's surf beach is about 40 minutes to an hour away.",
+  "There is one main road, National Route 260, with many bends and tunnels. If it closes, a village can be cut off.",
+  "The town hospital is closed on Sundays and most Saturdays, and large emergency hospitals are in Ise or Shima.",
+  "In the national park, building work and even outside changes can need permission."
+ ],
+ "weather": [
+  "Winter is sunny and cool. Days reach 10 or 11 degrees in January and February, but nights average under 2, so frost is possible. Rain is low, about 80 mm a month. Snow is light or absent. Hills shelter much of the bay.",
+  "Spring is mild but wet, and June brings about 260 mm. July and August are hot, with highs of 29 to 31 degrees, and nights around 23. September is the wettest month, with about 380 mm, and October adds nearly 290 mm. A closed wooden house among trees will go mouldy without regular airing.",
+  "The nearest official sea temperature series, for the open sea outside, runs from about 17 degrees in February to 28 in August and is above 24 from July to October (Japan Meteorological Agency, 2016 to 2025). July to September are best for swimming, and October is good in the water if no typhoon is near."
+ ],
+ "nature": [
+  "Steep forest comes straight down to the water, and a resident says that deer and wild boar visit his garden every night. Fence anything you want to grow. The local hiking guide also warns about bears, hornets and ticks, so carry a bell and cover your skin on the hills.",
+  "In the bay there are small uninhabited islands, pearl rafts and rows of poles for aosa seaweed. Outside, the coast has cliffs and lagoons. Sea turtles have laid eggs on the undeveloped beach at Ashihama, where people stopped a planned nuclear power station."
+ ],
+ "sea": [
+  "Diving here is calm bay diving. HDA Hozaura, in the western part of the town, has six sites from beginner to advanced level. Small services also work around Gokasho Bay, but we did not confirm their opening days, so book ahead. Expect small creatures more than big views. For kayaking, a shop on Gokasho Bay runs guided trips for beginners past the pearl and seaweed farms.",
+  "The best sandy beach is Taso Shirahama (田曽白浜), white and calm, at the mouth of the bay. It is used for swimming in summer and has a small resort. We found no lifeguard information for it. For waves you must drive to Kokufunohama in Shima."
+ ],
+ "culture": [
+  "The bay has a warrior story. The Aisu family is said to have held Gokasho castle, and Aisu Ikosai (愛洲移香斎) is honoured as a founder of Japanese sword fighting. Some historians doubt parts of this. A small museum stands beside the castle ruins.",
+  "Another old story is the kamagata (竈方), villages whose names end in 'gama', meaning salt oven. They made salt from sea water long ago. In Tanahashigama residents have started again after about 400 years and sell the salt.",
+  "In modern times people are proud of having said no. A nuclear power station was planned at Ashihama, residents fought it, and it was cancelled. Stones in the villages remember this. The bay also appears in the first Godzilla film of 1954."
+ ],
+ "customs": [
+  "These are working bays. Rafts, nets and seaweed poles belong to somebody, so keep kayaks and boats away from them. Shellfish and spiny lobster are protected by fishing rights in Mie, and a fine for breaking them can reach one million yen. The town asks visiting anglers to read its fishing rules first.",
+  "With so few young people, every pair of hands counts. Expect to be asked about path clearing, festivals and tsunami drills by the neighbourhood association (自治会). A holiday estate such as Pearl Land has its own rules and fees instead, sometimes also for water and private roads, so ask for them in writing.",
+  "People share food easily. Visitors on a trial work stay in the town were given oysters, shellfish and charcoal by neighbours."
+ ],
+ "festivals": [
+  {
+   "when": "August",
+   "name": "Kenso-sai (剣祖祭)",
+   "what": "Sword schools from around Japan perform at the Gokasho castle ruins. The tourist site says it is held every August; the exact date was not confirmed."
+  },
+  {
+   "when": "December",
+   "name": "Minami-Ise Matsuri (みなみいせまつり)",
+   "what": "The town's biggest fair, with fish, mandarins, stage shows, free sashimi and rice-cake throwing. It was planned for 19 December 2026."
+  },
+  {
+   "when": "Some Sundays from autumn to spring",
+   "name": "Gokasho Bay SUN! 3! Sunday market (ふれあい市)",
+   "what": "A harbour market for fish, fruit and local products. Dates are listed for January, February and March 2027."
+  }
+ ],
+ "food": [
+  "Dinner is usually fish from the bay. The one large supermarket near Gokasho Bay is Gyutora in Gokasho, about 13 minutes by car from Kiya, so people shop once or twice a week. Local diners serve fish set meals and farmed tuna. In autumn you can pick mandarins at farms near Naize (内瀬), usually from October to December."
+ ],
+ "dishes": [
+  {
+   "name": "Aosa miso soup (あおさの味噌汁)",
+   "what": "Miso soup with the thin green seaweed grown on poles in the bay."
+  },
+  {
+   "name": "Farmed bluefin tuna (伊勢まぐろ)",
+   "what": "Raw tuna on rice or as a set meal; three farm brands come from this town."
+  },
+  {
+   "name": "Sea bream (真鯛)",
+   "what": "Farmed bream, eaten raw, grilled or in hot pot."
+  },
+  {
+   "name": "Himono (干物)",
+   "what": "Salted and dried fish, sold by small village shops."
+  },
+  {
+   "name": "Gokasho mikan (五ヶ所みかん)",
+   "what": "Local mandarins, sold from autumn."
+  },
+  {
+   "name": "Kamagata salt (竈方の塩)",
+   "what": "Mild sea salt boiled in small ovens."
+  }
+ ],
+ "transport": [
+  "From abroad or from Tokyo, go to Nagoya and take a Kintetsu or JR express to Ise, or a Kintetsu train to Shima-Isobe. From Osaka, Kintetsu express trains reach Ise in just under two hours. The last part is by bus or car. Nagoya is about two and a half hours away.",
+  "Mie Kotsu buses connect Gokasho with Ise and Isobe, and weekday runs were increased in October 2025. Town buses go on from there to the smaller villages, a few times a day. The old bay ferries stopped in 2000.",
+  "Traffic jams are not a problem here. Storms are. Heavy rain can close the coast road, and buses stop in a typhoon."
+ ],
+ "daily": [
+  "Gokasho has the basics: supermarket, town hospital, post office and schools. The hospital sees outpatients on weekdays. The Red Cross hospital in Ise is about 40 minutes from Kiya. Many elderly people struggle to shop, visit family graves or take out rubbish, according to the town's transport report. This tells you what life here is like without a car.",
+  "The town has a co-working house above the bay, with Wi-Fi and printers, which opened for remote workers. That was in 2021; check that it is still open. Internet at the exact house must be confirmed, especially on a private headland. English is rarely spoken.",
+  "Empty houses are everywhere, and groups are turning some into shared kitchens and workshops. Expect a house here to be slow to resell. Tourism pressure is very low."
+ ],
+ "residents": [
+  "A man who moved to Funakoshi (船越) village in 2012 told Mie's migration site that life here is 'the best'. He had visited for three days a month for 18 years before moving, and he thinks this slow start is why he had no trouble. He says shops and a hospital are near enough. His advice is to see the town as a place to graduate from city life, not to escape from it.",
+  "The kayak guide on the bay moved from Saitama around 2012 to work on this water. Both accounts come from official tourism or migration pages and are quite old, so they are likely to be positive. The town's own report gives the other side: students standing on full school buses, long walks to stops, and shops that closed. We found no account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Ukura Enchi viewpoints (鵜倉園地)",
+   "what": "Hill lookouts, one of them over a heart-shaped inlet."
+  },
+  {
+   "name": "Gokasho Sengen-yama and Ma-yama (五ヶ所浅間山・馬山)",
+   "what": "Two easy hills of under 200 metres with views over the bay, about three hours together."
+  },
+  {
+   "name": "Taso Shirahama (田曽白浜)",
+   "what": "White, calm beach at the mouth of the bay."
+  },
+  {
+   "name": "Nankai viewpoint (南海展望台)",
+   "what": "Roadside view over Gokasho Bay and its rafts."
+  },
+  {
+   "name": "Aisu museum and castle ruins (愛洲の館・五ヶ所城跡)",
+   "what": "Small museum about the local sword master."
+  }
+ ],
+ "photo": {
+  "file": "File:Gokasho-Ura.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Gokasho-Ura.jpg/1280px-Gokasho-Ura.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gokasho-Ura.jpg",
+  "author": "James Fichera",
+  "license": "CC0",
+  "alt": "Gokasho-ura village and Gokasho Bay in Minami-Ise"
+ },
+ "sources": [
+  {
+   "title": "Mie Prefecture: total population by municipality",
+   "url": "https://www.pref.mie.lg.jp/common/content/001248097.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Transport ministry: Minami-Ise town transport report",
+   "url": "https://www.mlit.go.jp/sogoseisaku/transport/content/001717597.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Prefecture: Nankai Trough damage estimate for Minami-Ise",
+   "url": "https://www.pref.mie.lg.jp/common/content/001259055.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Minami-Ise Town: town buses",
+   "url": "https://www.town.minamiise.lg.jp/admin/shoshiki/kankyou/seikatsu/bus/512.html",
+   "kind": "official"
+  },
+  {
+   "title": "Minami-Ise Town home page",
+   "url": "https://www.town.minamiise.lg.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Minami-Ise Town Hospital",
+   "url": "https://minamiise-hospital.com/",
+   "kind": "official"
+  },
+  {
+   "title": "Land ministry: project on outside supporters of Minami-Ise",
+   "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/content/002028935.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie migration site: a man who moved to Funakoshi, Minami-Ise",
+   "url": "https://www.ijyu.pref.mie.lg.jp/news/stories/1916/",
+   "kind": "resident"
+  },
+  {
+   "title": "Mie Tourism: sea kayaking on Gokasho Bay",
+   "url": "https://www.kankomie.or.jp/report/697",
+   "kind": "resident"
+  },
+  {
+   "title": "Mie Tourism: work stay in Minami-Ise",
+   "url": "https://www.kankomie.or.jp/report/762",
+   "kind": "travel"
+  },
+  {
+   "title": "Mie Tourism: hiking above Gokasho Bay",
+   "url": "https://www.kankomie.or.jp/report/1564",
+   "kind": "travel"
+  },
+  {
+   "title": "Mie Tourism: Minami-Ise Matsuri 2026",
+   "url": "https://www.kankomie.or.jp/topic/1392",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Kenso-sai",
+   "url": "https://www.kankomie.or.jp/event/20439",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Taso Shirahama",
+   "url": "https://www.kankomie.or.jp/spot/19267",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: HDA Hozaura Diving Assist",
+   "url": "https://www.kankomie.or.jp/spot/24359",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Kamagata salt",
+   "url": "https://www.kankomie.or.jp/spot/24962",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Prefecture: rules on spiny lobster",
+   "url": "https://www.pref.mie.lg.jp/SUISAN/HP/87342000001.htm",
+   "kind": "official"
+  },
+  {
+   "title": "Time Out Osaka: where to surf near Osaka",
+   "url": "https://www.timeout.com/osaka/things-to-do/where-to-surf-near-osaka",
+   "kind": "travel"
+  },
+  {
+   "title": "Japanese Wikipedia: Minami-Ise",
+   "url": "https://ja.wikipedia.org/wiki/南伊勢町",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Gokasho Bay",
+   "url": "https://ja.wikipedia.org/wiki/五ヶ所湾",
+   "kind": "reference"
+  },
+  {
+   "title": "English Wikipedia: Minamiise",
+   "url": "https://en.wikipedia.org/wiki/Minamiise,_Mie",
+   "kind": "reference"
+  }
+ ]
+}

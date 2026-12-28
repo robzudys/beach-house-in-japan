@@ -1,0 +1,325 @@
+{
+ "slug": "ichinomiya",
+ "name": "Ichinomiya",
+ "ja": "一宮町",
+ "prefecture": "Chiba",
+ "group": "Chiba",
+ "houses": [
+  "M1",
+  "11"
+ ],
+ "climate": {
+  "station": "Mobara",
+  "km": 10,
+  "high": [
+   10.7,
+   11.2,
+   14.3,
+   19.1,
+   23.2,
+   25.7,
+   29.9,
+   31.5,
+   27.8,
+   22.6,
+   17.9,
+   13.1
+  ],
+  "low": [
+   0.3,
+   1.1,
+   4.3,
+   9.2,
+   14.0,
+   18.0,
+   22.0,
+   23.3,
+   20.0,
+   14.3,
+   8.3,
+   2.8
+  ],
+  "rain": [
+   85.0,
+   75.0,
+   141.0,
+   132.0,
+   143.0,
+   181.0,
+   145.0,
+   108.0,
+   230.0,
+   265.0,
+   108.0,
+   74.0
+  ],
+  "sun": [
+   182.0,
+   161.0,
+   163.0,
+   176.0,
+   180.0,
+   130.0,
+   165.0,
+   200.0,
+   138.0,
+   126.0,
+   144.0,
+   164.0
+  ]
+ },
+ "tagline": "Chiba's best-known surf town: a flat, sandy, commuter-friendly place that keeps its people, with real flood risk.",
+ "intro": [
+  "Ichinomiya (一宮町) is a small town at the southern end of Kujukuri beach (九十九里浜), a 66 km line of sand on the Pacific side of Chiba. It is 60 to 70 km from central Tokyo. The old town, station and shrine are inland. Between them and the sea lie flat rice fields, and then a coast road full of surf shops, cafes and new houses. Torami (東浪見) is the southern part.",
+  "The town had 12,223 people in December 2026. It grew from about 10,000 in 1980 and has kept its numbers while most of rural Chiba shrinks. Young families, surfers and commuters moved in. Around 600,000 surf visits a year were counted at Tsurigasaki beach. The coast is lively, but the area near the station can look half closed. A visitor in 2016 called it a ghost town."
+ ],
+ "facts": [
+  [
+   "Population",
+   "12,223 (December 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Narita or Haneda (Tokyo); travel times not confirmed"
+  ],
+  [
+   "Nearest station",
+   "Kazusa-Ichinomiya (上総一ノ宮); Torami for the south, both on the JR Sotobo line"
+  ],
+  [
+   "Nearest city",
+   "Mobara, the next town inland; Chiba city is about 35 km away"
+  ],
+  [
+   "Car",
+   "Useful to needed; the station side is walkable, the coast is not"
+  ],
+  [
+   "Main work",
+   "Farming (tomatoes, melons, pears), surf shops and cafes, commuting to Mobara, Chiba and Tokyo"
+  ]
+ ],
+ "good": [
+  "There is a surf beach along the whole town, with surf shops, schools and a surf community all year.",
+  "Limited express trains reach Tokyo Station in about 60 minutes, and rapid trains start here, so you can sit down.",
+  "The population is stable and young by rural standards, so shops, schools and services are more secure.",
+  "The town is used to newcomers. The town hall surveys people who move in and runs trial tours."
+ ],
+ "hard": [
+  "Most of the living area is a flat, low plain. A tsunami of up to 6 m is expected in a great Nankai Trough earthquake, and there are few tall buildings on the coast to climb.",
+  "The Ichinomiya river has flooded homes several times.",
+  "Land prices rose after the Olympics. In 2022 the town said that there was almost no empty land left near the sea.",
+  "The beach has lost a lot of sand, and concrete headlands now cut it into short bays.",
+  "The waves are crowded, above all on weekends with good swell.",
+  "There is no diving here."
+ ],
+ "weather": [
+  "The figures come from Mobara, 10 km inland, so the beach will be a little milder in winter and cooler in summer. January averages 11°C by day and close to 0°C at night, with 182 hours of sun: dry, bright and cold. A house without insulation is uncomfortable. By April the days are around 19°C, and by May 23°C.",
+  "June is grey and wet. July and August are hot and sticky, with highs of 30 to 31.5°C and nights of 22 to 23°C, and damp air near the sea brings mould and rust. September (230 mm) and October (265 mm) are the wettest months.",
+  "In 2026 this part of Chiba had two extreme rains: a record storm on 13 and 14 August, and the typhoon of 21 September, when Mobara measured 369.5 mm in 24 hours. The sea is about 15°C in February and 26°C in August, and over 24°C only from July to September."
+ ],
+ "nature": [
+  "The coast is one straight beach of dark sand inside a prefectural natural park. Until about 1970 the sand was around 100 m wide. River works and sea defences cut the supply, and the waterline moved back by 20 to 70 m. Since 1988 the prefecture has built ten artificial headlands and brings in sand. They help to hold the beach, but the line of rocks and groynes also shapes the currents, so ask a surf shop before you swim near them.",
+  "Inland there are low wooded hills, rice valleys and ponds. The highest point is only 95 m. Small muntjac deer called kyon (キョン) are spreading north through Chiba, and Ichinomiya is one of the towns in the control programme."
+ ],
+ "sea": [
+  "This is the main reason to come. The southern beach, Tsurigasaki, is known to surfers as Shidashita (志田下) and held the surfing events of the Tokyo Olympics in July 2021. Surf Atlas says that the best season is late August to October, that winter also brings waves, and that a few hundred people can be in the water on a good day.",
+  "For swimming, the town opened one official beach in summer 2026. Tsurigasaki is not a swimming beach. Outside the short season there are no lifeguards, and the sea here is open and rough. Divers go to Katsuura, farther south."
+ ],
+ "culture": [
+  "The town's name means \"first shrine\". Tamasaki shrine (玉前神社) was the top shrine of the old province of Kazusa and is at least 1,200 years old. Its black lacquer hall dates from 1687, and its sacred dance has been passed down for about 300 years. Every September its portable shrine goes down to the beach.",
+  "From the 1890s to the 1930s Ichinomiya was a fashionable resort with more than 100 villas of well-known people. The writer Akutagawa Ryunosuke stayed here twice. The war left a stranger memory: from 1944 this beach was one of three places in Japan from which balloon bombs were sent towards America. Surfing is the newest layer."
+ ],
+ "customs": [
+  "Neighbourhood groups are active. A family who moved to the Shinhama district near the sea says that the notice board passed from house to house and the New Year party gave them an easy way to meet neighbours. Recyclable rubbish was collected only once a month at that time. Ask about the fee and the rubbish point before you buy.",
+  "The surf is crowded, so manners in the water matter: wait your turn and park only in the car parks. The gate standing on Tsurigasaki beach belongs to a festival ground, so treat it as a shrine. Chiba rules ban the public from taking abalone, and clams are off limits where fishing rights apply."
+ ],
+ "festivals": [
+  {
+   "when": "First Saturday of August",
+   "name": "Ichinomiya fireworks (一宮町納涼花火大会)",
+   "what": "Fireworks from the beach; held on 1 August in 2026."
+  },
+  {
+   "when": "13 September",
+   "name": "Kazusa Junisha Matsuri (上総十二社祭り)",
+   "what": "About 2,500 men carry nine portable shrines and run along the water's edge to Tsurigasaki. The tradition is said to go back to 807."
+  }
+ ],
+ "food": [
+  "This is farm country beside a sardine coast. Greenhouses grow tomatoes and melons, and there are pears and rice. The coast road has cafes and small restaurants. A visitor in 2016 met almost no English and found few places open."
+ ],
+ "dishes": [
+  {
+   "name": "Iwashi no dango-jiru (いわしのだんご汁)",
+   "what": "Clear soup with soft balls of minced sardine, from the Kujukuri coast."
+  },
+  {
+   "name": "Seguro iwashi no goma-zuke (せぐろいわしのごま漬け)",
+   "what": "Small anchovies salted and then pickled in vinegar with sesame, ginger, yuzu and chilli."
+  },
+  {
+   "name": "Namero (なめろう)",
+   "what": "Raw fish chopped with miso and herbs, found all around the Boso coast."
+  },
+  {
+   "name": "Futomaki matsuri-zushi (太巻き祭りずし)",
+   "what": "Thick sushi rolls with a picture inside, made for festivals."
+  }
+ ],
+ "transport": [
+  "The Wakashio limited express takes about 60 minutes from Tokyo Station by the town's own figure. Rapid trains take about 80 to 90 minutes and need no extra ticket. South of Kazusa-Ichinomiya the line is single track and trains are fewer, so Torami station is less handy.",
+  "By car, the town counts about 90 minutes from Tokyo by the Chiba-Togane road and the Kujukuri toll road. Prefectural Route 30 along the beach is the surf road and fills on summer weekends. Heavy rain stops the railway; the September 2026 typhoon closed the Sotobo line for about two days."
+ ],
+ "daily": [
+  "Daily life is easy compared with most coasts in this guide. There are supermarkets and schools close by. The larger public hospital is in Mobara, a drive away. The town office page gives a rent of about 50,000 to 80,000 yen a month for a flat with two bedrooms, which is a useful guide if you plan to rent a house out.",
+  "Flood history deserves attention. The town's own list shows 78 homes flooded above floor level in September 1996, damage to about 190 roofs and houses in the 2019 typhoon, and 800 power failures a month later. How the 2026 storms affected each street is not confirmed, so ask the seller directly."
+ ],
+ "residents": [
+  "On the town's website, a family of surfers who came around 2006 explains the choice: a large plot for the price of a small one near Tokyo, a train to the office, and space for noisy children. Their complaints were the lack of a late train home, little information for parents, a bank that did not understand their plan, and few plots for sale in the area they wanted.",
+  "In November 2025 the town took five people on a trial tour. They liked the air, flat fields and lively beach. They found the station area faded, and one asked how people would escape a tsunami with so few tall buildings. One wanted the town to be sold less as a surf place. No independent account by a long-term foreign resident was found."
+ ],
+ "see": [
+  {
+   "name": "Tsurigasaki beach (釣ヶ崎海岸)",
+   "what": "The Olympic surf beach, with a shrine gate on the sand, showers and parking."
+  },
+  {
+   "name": "Tamasaki shrine (玉前神社)",
+   "what": "The old provincial shrine, near the station."
+  },
+  {
+   "name": "Doteiko pond (洞庭湖)",
+   "what": "A pond in the low hills on the inland side."
+  },
+  {
+   "name": "Namikiri Jizo (浪切地蔵) in Torami",
+   "what": "A stone figure that marks how far the 1703 tsunami came, about 1.3 km inland."
+  }
+ ],
+ "photo": {
+  "file": "File:Tsurigasaki Surfing Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tsurigasaki_Surfing_Beach.jpg/1280px-Tsurigasaki_Surfing_Beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsurigasaki_Surfing_Beach.jpg",
+  "author": "Xser21",
+  "license": "CC BY-SA 4.0",
+  "alt": "A wooden shrine gate on the sand at Tsurigasaki surf beach in Ichinomiya, with the Pacific behind it"
+ },
+ "sources": [
+  {
+   "title": "一宮町 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/一宮町",
+   "kind": "reference"
+  },
+  {
+   "title": "釣ヶ崎海岸 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/釣ヶ崎海岸",
+   "kind": "reference"
+  },
+  {
+   "title": "玉前神社 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/玉前神社",
+   "kind": "reference"
+  },
+  {
+   "title": "九十九里浜 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/九十九里浜",
+   "kind": "reference"
+  },
+  {
+   "title": "上総一ノ宮駅 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/上総一ノ宮駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Ichinomiya Town home page, population",
+   "url": "https://www.town.ichinomiya.chiba.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Ichinomiya Town, comments from a family who moved here",
+   "url": "https://www.town.ichinomiya.chiba.jp/kankou/ijyuteijyu/2.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Ichinomiya Town, report on the November 2025 trial tour",
+   "url": "https://www.town.ichinomiya.chiba.jp/assets/files/machizukuri/ijyuteijyu/20251129summary.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Ichinomiya Town, safety and disaster history",
+   "url": "https://www.town.ichinomiya.chiba.jp/kankou/ijyuteijyu/7.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ichinomiya Town, getting here",
+   "url": "https://www.town.ichinomiya.chiba.jp/kankou/ijyuteijyu/17.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ichinomiya Town, property and rent",
+   "url": "https://www.town.ichinomiya.chiba.jp/kankou/ijyuteijyu/653.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Nippo, a popular place to move to (2022)",
+   "url": "https://www.chibanippo.co.jp/articles/945884",
+   "kind": "news"
+  },
+  {
+   "title": "Chiba Prefecture, beach erosion works at Ichinomiya",
+   "url": "https://www.pref.chiba.lg.jp/cs-chousei/kaigan/shigoto.html",
+   "kind": "official"
+  },
+  {
+   "title": "Surf Atlas, surfing in Chiba",
+   "url": "https://thesurfatlas.com/surfing-in-japan/surfing-in-chiba/",
+   "kind": "travel"
+  },
+  {
+   "title": "Overtime Overseas, a visitor's blog (2016)",
+   "url": "https://dodecahedron-hyperboloid-nces.squarespace.com/blog/2016/05/26/japans-countryside",
+   "kind": "travel"
+  },
+  {
+   "title": "Chiba tourism site, Kazusa Junisha Matsuri 2026",
+   "url": "https://maruchiba.jp/event/detail_10861.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba tourism site, Ichinomiya fireworks 2026",
+   "url": "https://maruchiba.jp/event/detail_11992.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture, official swimming beaches 2026",
+   "url": "https://www.pref.chiba.lg.jp/kankou/toukeidata/kaisuiyoku/r8.html",
+   "kind": "official"
+  },
+  {
+   "title": "JMA Tokyo report on Typhoon 25 rainfall",
+   "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260921_sokuhou_kanku.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Weathernews, the August 2026 Chiba rainstorm",
+   "url": "https://weathernews.jp/news/202608/140171/",
+   "kind": "news"
+  },
+  {
+   "title": "Chiba Prefecture, kyon deer",
+   "url": "https://www.pref.chiba.lg.jp/shizen/choujuu/kyon.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture, rules on catching seafood",
+   "url": "https://www.pref.chiba.lg.jp/suisan/documents/yugyoqa.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, food of Chiba",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/chiba.html",
+   "kind": "official"
+  }
+ ]
+}

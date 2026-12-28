@@ -1,0 +1,354 @@
+{
+ "slug": "ishinomaki-oshika",
+ "name": "Oshika peninsula, Ishinomaki",
+ "ja": "石巻市・牡鹿半島",
+ "prefecture": "Miyagi",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S42"
+ ],
+ "climate": {
+  "station": "Enoshima (Miyagi)",
+  "km": 14,
+  "high": [
+   5.9,
+   6.4,
+   9.2,
+   13.6,
+   17.4,
+   20.5,
+   23.9,
+   26.0,
+   23.7,
+   19.2,
+   14.0,
+   8.7
+  ],
+  "low": [
+   0.4,
+   0.2,
+   2.3,
+   6.1,
+   10.3,
+   14.1,
+   18.1,
+   20.3,
+   18.4,
+   13.7,
+   8.1,
+   3.0
+  ],
+  "rain": [
+   47.0,
+   39.0,
+   88.0,
+   99.0,
+   111.0,
+   122.0,
+   153.0,
+   125.0,
+   164.0,
+   145.0,
+   73.0,
+   54.0
+  ],
+  "sun": [
+   180.0,
+   179.0,
+   194.0,
+   198.0,
+   196.0,
+   161.0,
+   146.0,
+   172.0,
+   148.0,
+   160.0,
+   163.0,
+   162.0
+  ]
+ },
+ "tagline": "A remote whaling port rebuilt after the 2011 tsunami: islands, oysters and deer, but cold sea and few people.",
+ "intro": [
+  "The Oshika Peninsula (牡鹿半島) pushes south-east into the Pacific from the city of Ishinomaki (石巻市) in Miyagi, northern Japan. It is almost all steep forest, with small fishing hamlets in deep bays. A hamlet here is called a hama (浜), which means beach. Ayukawahama (鮎川浜), near the tip, is the main one and was Japan's best-known whaling town.",
+  "On 11 March 2011 this was one of the closest places on land to the great earthquake. The tsunami at Ayukawa was up to 8.6 m high. It destroyed 312 homes there and left 13 people dead or missing. The port, shops and visitor centre you see today are new, and parts of the old town may no longer be used for housing.",
+  "This is a place for someone who wants quiet, boats and strong local stories, and accepts distance and risk."
+ ],
+ "facts": [
+  [
+   "Population",
+   "598 in Ayukawahama, in 401 households (April 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Sendai; travel time from Ayukawa not confirmed"
+  ],
+  [
+   "Nearest station",
+   "Onagawa (女川), about 20 km away; buses go to Ishinomaki station"
+  ],
+  [
+   "Nearest city",
+   "Ishinomaki, then Sendai"
+  ],
+  [
+   "Car",
+   "Essential"
+  ],
+  [
+   "Main work",
+   "Fishing, oyster, seaweed and sea squirt farming, some whaling, public services"
+  ]
+ ],
+ "good": [
+  "Winter is mild for northern Japan. The sea keeps the frost light, and snow rarely stays long.",
+  "There is sun all year: about 160 to 200 hours in most months.",
+  "The coast is a national park, with boats to three unusual islands.",
+  "Ayukawa keeps a primary school, a middle school, a post office, a police post and a city medical centre.",
+  "Outsiders are not new here. Whaling crews and, after 2011, volunteers came from all over Japan."
+ ],
+ "hard": [
+  "Tsunami is the main risk. The weather agency repeated in December 2026 that another very large earthquake and tsunami is considered close in this region.",
+  "The Onagawa nuclear plant (女川原発) is on the same peninsula, and reactor 2 is running.",
+  "The sea is cold: about 9°C in March, and over 24°C only in August.",
+  "Everything is far away on one winding road. In 2011 landslides cut it.",
+  "The population is small, old and falling, so shops and services may shrink further.",
+  "There is no known surf break near Ayukawa."
+ ],
+ "weather": [
+  "The figures come from the island of Enoshima, just off the peninsula. January averages 6°C by day and 0.4°C at night. Spring is late: 14°C by day in April and 17°C in May. Because the wind comes off cold water, early summer stays cool.",
+  "August is the warmest month, at 26°C by day and 20°C at night, and it is much easier than summer in Tokyo. September and October are also pleasant, but they bring the most rain with typhoons, 164 and 145 mm. A year has about 1,220 mm of rain, less than most of the Pacific coast.",
+  "The swimming season is short. The official beaches opened for only four weeks or so in 2026, from the second half of July."
+ ],
+ "nature": [
+  "This is where the Sanriku (三陸) coast begins, a shoreline of drowned valleys, cliffs and quiet inlets. The forest road called the Cobalt Line runs along the ridge. In 2011 the whole peninsula moved about 5 m to the east-south-east and sank by more than 1 m.",
+  "Deer are everywhere. About 500 live on the holy island of Kinkasan (金華山), and they eat so much that young trees cannot grow there. Drive slowly at dusk and expect them in gardens. Offshore, a warm and a cold current meet and make one of the richest fishing grounds in the world."
+ ],
+ "sea": [
+  "For swimming there are two gentle places. Kugunari beach (十八成浜) is next to Ayukawa and has new showers and changing rooms. Shirahama beach on the island of Ajishima (網地島) has some of the clearest water in northern Japan and a shallow sandy floor. Both have a season of about four weeks from late July.",
+  "Diving is run from Onagawa, where a PADI shop takes people into the sea around Onagawa and Ishinomaki. The attraction is life in green, food-rich cold water rather than coral. Surfing means a long drive: the known beaches of Miyagi are at Sendai port and Shichigahama (七ヶ浜), where a surf school works all year. In winter you need a thick wetsuit."
+ ],
+ "culture": [
+  "Whaling companies from western Japan set up in Ayukawa from 1906, and the village grew from about 50 homes to over 800. Commercial whaling stopped in the late 1980s and began again in 2019, on a small scale and in Japanese waters. Whale meat is still caught, sold and served. If this troubles you, think about it before you buy, because it is part of the town's identity.",
+  "The other pillar is Kinkasan, an island that is one shrine. It counts as one of the three holy places of northern Japan. People say that if you visit three years in a row you will never lack money. Only five people, all shrine staff, are registered there.",
+  "The tsunami is living memory. The memorial at Oharahama carries the names of the peninsula's dead. Many neighbours lost family and homes, so let them raise the subject."
+ ],
+ "customs": [
+  "Ayukawa once had its own way to accept newcomers. An older family acted as a kind of parent or guarantor for a new one, so that nobody arrived alone. The formal custom is gone, but the idea is useful: find a respected neighbour and let that person introduce you. Local fees and work days are not confirmed.",
+  "Harbours are workplaces. Do not block slipways, and never pick up shellfish, sea squirts or seaweed without asking the fishing cooperative. When a strong shake comes, walk uphill at once and do not wait for a message."
+ ],
+ "festivals": [
+  {
+   "when": "May (6 and 10 May in 2026)",
+   "name": "Hatsumi Taisai (初巳大祭), Kinkasan",
+   "what": "The portable shrine goes down to the sea with children in costume."
+  },
+  {
+   "when": "Last Sunday of July",
+   "name": "Dragon dance (龍神祭), Kinkasan",
+   "what": "About 40 dancers in Chinese-style dress perform; 26 July in 2026."
+  },
+  {
+   "when": "Around 1 August",
+   "name": "Kawabiraki Matsuri (石巻川開き祭り), Ishinomaki",
+   "what": "The city's largest festival, with boat races, parades and prayers for those who died in water."
+  },
+  {
+   "when": "Early August",
+   "name": "Oshika Whale Festival (牡鹿鯨まつり), Ayukawa",
+   "what": "Held since 1953 to remember people lost at sea and the whales. There is free grilled whale and fireworks; 8 August in 2026."
+  },
+  {
+   "when": "Early October",
+   "name": "Deer antler cutting (神鹿角切り), Kinkasan",
+   "what": "Helpers catch about ten stags and cut their antlers; 4 October in 2026."
+  }
+ ],
+ "food": [
+  "The food is the best argument for the area. Modern oyster farming in Japan started in the bay at the foot of this peninsula. Seaweed, scallops and sea squirts are farmed too, and fat mackerel is sold under the name of Kinkasan. Hot sea water killed many young oysters in 2025, and a fisherman expected almost none in 2026. Ayukawa has a sushi shop, a seafood restaurant and a whale shop in the new port centre, mostly open only for lunch."
+ ],
+ "dishes": [
+  {
+   "name": "Kaki (牡蠣)",
+   "what": "Oysters, raw or steamed, some grown in open sea with strong currents."
+  },
+  {
+   "name": "Hoya no sunomono (ホヤの酢の物)",
+   "what": "Sea squirt in vinegar, strange and salty, best from May to August."
+  },
+  {
+   "name": "Kujira (鯨)",
+   "what": "Whale meat, sold as bacon and salted cuts, or grilled at the festival. Many local people do not eat it often."
+  },
+  {
+   "name": "Sanma no surimi-jiru (サンマのすり身汁)",
+   "what": "Soup with balls of minced saury, an autumn fish of these waters."
+  },
+  {
+   "name": "Donko-jiru (どんこ汁)",
+   "what": "Winter soup made with a soft local cod."
+  },
+  {
+   "name": "Sasa kamaboko (笹かまぼこ)",
+   "what": "Grilled fish cake in the shape of a leaf, a Miyagi speciality."
+  }
+ ],
+ "transport": [
+  "Reaching Ayukawa takes patience. In a 2021 guide the bus from Ishinomaki station ran seven times a day, took 75 to 90 minutes and cost about 1,400 yen. Trains from Sendai to Ishinomaki take about an hour. By car, a writer needed over an hour and a half from Sendai to a village only half way down the peninsula.",
+  "Small city buses link the hamlets on weekdays. Fares are 200 to 400 yen.",
+  "Boats of the Ajishima Line (網地島ライン) join Ishinomaki, Tashirojima, Ajishima and Ayukawa. Ajishima is about 20 minutes from Ayukawa. The boat to Kinkasan takes about 25 minutes. Times change with the season, so check first."
+ ],
+ "daily": [
+  "Do your main shopping in Ishinomaki, which has large shops and the main hospitals. In Ayukawa the medical centre is a branch of the city hospital. An older listing shows internal medicine, surgery and dentistry on weekdays only. Ask about current hours and night cover.",
+  "Before you buy, check three things: the height of the plot, whether it is in the city's disaster danger zone, and the escape route. In a nuclear emergency the way out by road passes towards the plant or the city. Fibre internet, English-speaking services and demand for holiday rental are not confirmed."
+ ],
+ "residents": [
+  "A prefecture newsletter from 2020 tells of a man from Aichi who moved to the peninsula after the disaster and now lives there with his wife and two children. He turned an old house near Oginohama (荻浜) into a meeting place. He says there are few young people and that he wants to open things up little by little. Neighbours often drop in, and one gave the reporter seaweed.",
+  "In June 2026 a local oyster farmer told an outdoor magazine that his village had refused the 8 m sea wall because people did not want to live without seeing the sea. A British writer who came to help in 2011 returned for years and says that visitors are welcome and encouraging for local people. No account by a foreigner living in Ayukawa was found."
+ ],
+ "see": [
+  {
+   "name": "Kinkasan (金華山)",
+   "what": "Shrine, tame deer, monkeys and a summit walk of 445 m."
+  },
+  {
+   "name": "Oshika Whale Land (おしかホエールランド)",
+   "what": "Whale museum in Ayukawa with a sperm whale skeleton of 16.9 m and a whaling ship."
+  },
+  {
+   "name": "Gobansho Park (御番所公園)",
+   "what": "Hilltop view of Kinkasan, Ajishima and the open ocean."
+  },
+  {
+   "name": "Tashirojima (田代島)",
+   "what": "Small island with far more cats than its 50 or so people, and a cat shrine."
+  },
+  {
+   "name": "Ajishima (網地島)",
+   "what": "Quiet island with the area's best swimming beach."
+  },
+  {
+   "name": "Ishinomori Manga Museum (石ノ森萬画館)",
+   "what": "Comic art museum on the river in Ishinomaki city."
+  }
+ ],
+ "photo": {
+  "file": "File:Ayukawahama.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ayukawahama.jpg/1280px-Ayukawahama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ayukawahama.jpg",
+  "author": "石巻敎祖",
+  "license": "CC BY 4.0",
+  "alt": "The rebuilt town and harbour of Ayukawahama on the Oshika Peninsula, seen from a hill"
+ },
+ "sources": [
+  {
+   "title": "鮎川浜 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鮎川浜",
+   "kind": "reference"
+  },
+  {
+   "title": "牡鹿半島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/牡鹿半島",
+   "kind": "reference"
+  },
+  {
+   "title": "石巻市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/石巻市",
+   "kind": "reference"
+  },
+  {
+   "title": "金華山 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/金華山_(宮城県)",
+   "kind": "reference"
+  },
+  {
+   "title": "網地島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/網地島",
+   "kind": "reference"
+  },
+  {
+   "title": "田代島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/田代島",
+   "kind": "reference"
+  },
+  {
+   "title": "ホエールタウンおしか (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/ホエールタウンおしか",
+   "kind": "reference"
+  },
+  {
+   "title": "Ishinomaki (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Ishinomaki",
+   "kind": "travel"
+  },
+  {
+   "title": "JNTO, The Oshika Peninsula (2021)",
+   "url": "https://www.japan.travel/en/uk/inspiration/oshika/",
+   "kind": "travel"
+  },
+  {
+   "title": "BE-PAL, oyster village on the peninsula (June 2026)",
+   "url": "https://www.bepal.net/archives/677176",
+   "kind": "resident"
+  },
+  {
+   "title": "Miyagi Prefecture newsletter no. 47 (2020)",
+   "url": "https://www.pref.miyagi.jp/documents/887/nowis47.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Miyagi Prefecture, Ishinomaki area events, May 2026",
+   "url": "https://www.pref.miyagi.jp/site/kouiki-ishinomaki/202605.html",
+   "kind": "official"
+  },
+  {
+   "title": "Miyagi Prefecture, Ishinomaki area events, July 2026",
+   "url": "https://www.pref.miyagi.jp/site/kouiki-ishinomaki/202607.html",
+   "kind": "official"
+  },
+  {
+   "title": "Miyagi Prefecture, Ishinomaki area events and beaches, August 2026",
+   "url": "https://www.pref.miyagi.jp/site/kouiki-ishinomaki/202608.html",
+   "kind": "official"
+  },
+  {
+   "title": "Miyagi Prefecture, Ishinomaki area events, October 2026",
+   "url": "https://www.pref.miyagi.jp/site/kouiki-ishinomaki/202610.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency, end of follow-up earthquake notice (25 December 2026)",
+   "url": "https://www.jma.go.jp/jma/press/2612/25e/202612251700.html",
+   "kind": "official"
+  },
+  {
+   "title": "Akita Sakigake, Onagawa reactor 2 back in operation (June 2026)",
+   "url": "https://www.sakigake.jp/news/article/20260609CO0096/",
+   "kind": "news"
+  },
+  {
+   "title": "Ishinomaki City, Oshika community bus papers (January 2026)",
+   "url": "https://www.city.ishinomaki.lg.jp/cont/10053500/issks/0001/17/001/02_20260120_shiryou6.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Asoview, diving shop in Onagawa",
+   "url": "https://www.asoview.com/item/activity/pln3000005707/",
+   "kind": "travel"
+  },
+  {
+   "title": "Visit Miyagi, surfing on the central coast",
+   "url": "https://visitmiyagi.com/contents/surfing-sup-on-the-central-coast/",
+   "kind": "travel"
+  },
+  {
+   "title": "Byoin Navi, Oshika hospital listing",
+   "url": "https://byoinnavi.jp/clinic/114927",
+   "kind": "reference"
+  },
+  {
+   "title": "Ministry of Agriculture, food of Miyagi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/miyagi.html",
+   "kind": "official"
+  }
+ ]
+}

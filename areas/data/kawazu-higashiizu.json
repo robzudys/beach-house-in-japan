@@ -1,0 +1,355 @@
+{
+ "slug": "kawazu-higashiizu",
+ "name": "Kawazu and Higashi-Izu",
+ "ja": "河津町・東伊豆町",
+ "prefecture": "Shizuoka",
+ "group": "Izu and Sagami",
+ "houses": [
+  "S15",
+  "S30",
+  "S22"
+ ],
+ "climate": {
+  "station": "Inatori",
+  "km": 2,
+  "high": [
+   10.6,
+   11.2,
+   13.9,
+   18.2,
+   22.0,
+   24.4,
+   28.3,
+   29.7,
+   26.5,
+   21.8,
+   17.4,
+   13.0
+  ],
+  "low": [
+   3.9,
+   4.0,
+   6.5,
+   10.7,
+   14.9,
+   18.4,
+   22.2,
+   23.4,
+   20.8,
+   16.2,
+   11.4,
+   6.5
+  ],
+  "rain": [
+   87.0,
+   124.0,
+   208.0,
+   237.0,
+   223.0,
+   298.0,
+   282.0,
+   184.0,
+   250.0,
+   227.0,
+   154.0,
+   85.0
+  ],
+  "sun": [
+   189.0,
+   181.0,
+   183.0,
+   194.0,
+   192.0,
+   130.0,
+   166.0,
+   219.0,
+   168.0,
+   161.0,
+   167.0,
+   190.0
+  ]
+ },
+ "tagline": "Two small hot-spring towns on a steep part of the east Izu coast, linked to Tokyo by one railway and one main road.",
+ "intro": [
+  "Kawazu (河津) and Higashi-Izu (東伊豆) are neighbouring towns on the east side of the Izu Peninsula, just north of Shimoda. The mountains fall almost straight into the sea, so houses are squeezed into river mouths and onto steep slopes. Kawazu has one good beach, Imaihama. Higashi-Izu is a chain of hot-spring villages: Okawa, Hokkawa, Atagawa, Katase, Shirata and the port of Inatori, which is the largest.",
+  "About 10,800 people lived in Higashi-Izu and 6,200 in Kawazu in October 2024. Nearly half are 65 or older. In Higashi-Izu, 78 percent of workers are in services, mostly hotels and tourism. The towns are quiet except in February, when over half a million people come to see Kawazu's early cherry trees."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Higashi-Izu about 10,800; Kawazu about 6,200 (October 2024)"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda is the practical choice, then train by way of Tokyo or Atami"
+  ],
+  [
+   "Nearest station",
+   "Kawazu, Imaihama-Kaigan, Izu-Inatori, Katase-Shirata, Izu-Atagawa (Izu Kyuko line)"
+  ],
+  [
+   "Nearest city",
+   "Shimoda to the south; Ito to the north"
+  ],
+  [
+   "Car",
+   "Useful; needed if you live up the hill or away from a station"
+  ],
+  [
+   "Main work",
+   "Hotels and hot springs, services, citrus farming, some fishing"
+  ]
+ ],
+ "good": [
+  "Hot springs, sea and mountains are very close together.",
+  "Direct trains from Tokyo in about 2 hours 40 minutes, and many homes are within reach of a station.",
+  "Imaihama is a long, shallow beach with lifeguards every day in season.",
+  "Winters are mild and very sunny.",
+  "A hospital with several departments stands beside Imaihama."
+ ],
+ "hard": [
+  "Route 135 is the main coast road. On peak cherry weekends the drive from Atami can take 3 to 4 hours instead of 1.5.",
+  "The land is steep: landslides and tsunami are both real risks, often within the same village.",
+  "The population is old and falling, and shops and services are few.",
+  "Boar, deer and monkeys eat gardens and fruit.",
+  "Surf is limited; the better waves are in Shimoda."
+ ],
+ "weather": [
+  "The numbers come from the climate station at Inatori, in the middle of this area. Winters are mild: the average January day reaches 10.6°C and the night 3.9°C, with almost 190 hours of sun. Spring is wet, with more than 200 mm of rain in each month from March. June is the wettest month, with 298 mm.",
+  "August is the best beach month: 29.7°C by day, 23.4°C at night and the most sun. Air an empty house against mould. September and October stay warm, but they bring over 220 mm of rain each and the main typhoon risk. In Sagami Bay the sea averages about 16°C in February, 22°C in June, 27°C in August and 24°C in October (2016 to 2025)."
+ ],
+ "nature": [
+  "Most of both towns is forest that climbs to the Amagi mountains, and part is in the Fuji-Hakone-Izu National Park. Above Inatori, Hosono Highland (稲取細野高原) is 125 hectares of open grassland with rare wetlands. Inland from Kawazu, a river drops over the Seven Waterfalls (河津七滝), six of them on old lava with column-shaped rock.",
+  "Wildlife is a daily matter. Kawazu plans to catch about 250 wild boar and 400 deer a year, and also fights monkeys, squirrels and crows."
+ ],
+ "sea": [
+  "Imaihama (今井浜) is about 900 m of sand and is counted among Izu's three main swimming beaches. In 2026 it was open from 25 July to 23 August, with lifeguards from 9:00 to 16:00. Surfing is banned during swimming hours in that season. A surf site lists Imaihama and Kawazu as spots that need east or south-east swell and west or north-west wind.",
+  "Diving is better. Inatori has beach dives over clean white sand, with turtles, eagle rays and bullhead sharks. It stays usable when the usual north-east wind spoils other east Izu sites. From January to April it is cold enough for a dry suit."
+ ],
+ "culture": [
+  "Inatori keeps an old custom for girls. For a first daughter's first Doll Festival in March, families hang small sewn cloth figures on red strings. These hanging decorations (雛のつるし飾り) wish a baby girl health and a good marriage.",
+  "Kawazu is the birthplace of the Kawazu cherry (河津桜), a deep pink tree that flowers in February, well before the usual kind. Its Kinomiya shrine (杉桙別命神社) has a camphor tree 14 m around and said to be over 1,000 years old."
+ ],
+ "customs": [
+  "Kawazu has an unusual local rule. From 18 to 23 December, people in the shrine's parish traditionally eat no chicken or eggs and drink no alcohol, because small birds are said to have saved the drunken god from a fire.",
+  "In Higashi-Izu, loudspeakers play a tune across the town at 7:30, 11:00 and 16:00 and give emergency warnings. Both towns are divided into districts with a district head. Ask the seller which association the house belongs to, what it costs and which jobs you must share. We could not confirm the amounts.",
+  "Almost the whole coast has fishing rights. Abalone may not be taken by the public at all, spiny lobster has a closed season, and nobody may collect sea life with scuba tanks."
+ ],
+ "festivals": [
+  {
+   "when": "February to early March (6 February to 7 March in 2027)",
+   "name": "Kawazu Cherry Festival (河津桜まつり)",
+   "what": "About 850 early cherry trees along 4 km of river, with night lights and food stalls."
+  },
+  {
+   "when": "20 January to 31 March (2027)",
+   "name": "Hanging Doll Festival (雛のつるし飾りまつり)",
+   "what": "Thousands of sewn decorations in Inatori, and dolls on the 118 stone steps of the Susanoo shrine."
+  },
+  {
+   "when": "July and August",
+   "name": "Inatori fireworks (稲取温泉 花火演舞)",
+   "what": "Ten minutes of fireworks on ten evenings (20 to 24 July and 24 to 28 August in 2026)."
+  },
+  {
+   "when": "Early October",
+   "name": "Dontsuku Festival (どんつく祭)",
+   "what": "A fertility festival in which people carry a very large wooden phallus. It stopped after 2018, came back in 2023, and was planned for 3 October in 2026."
+  }
+ ],
+ "food": [
+  "The star is kinmedai (金目鯛), a red deep-sea fish. Inatori boats catch it by line, and the local name 'Inatori Kinme' is a registered brand. Inatori port has a daily shop for fish and farm goods and a market on Saturday and Sunday mornings, 8:00 to 12:00. For other food there are small supermarkets in Kawazu and near Atagawa."
+ ],
+ "dishes": [
+  {
+   "name": "Kinmedai no nitsuke (金目鯛の煮付け)",
+   "what": "The red fish simmered in sweet soy sauce."
+  },
+  {
+   "name": "Kinmedai sushi (金目鯛寿司)",
+   "what": "Large slices, lightly burned on top, over rice."
+  },
+  {
+   "name": "Kinmedai chazuke (金目鯛茶漬け)",
+   "what": "Raw slices on hot rice with tea or stock poured over."
+  },
+  {
+   "name": "Niku chahan (肉チャーハン)",
+   "what": "Inatori's everyday dish: egg fried rice under a thick sauce of pork and vegetables."
+  }
+ ],
+ "transport": [
+  "From abroad you land in Tokyo and continue by train. The direct Odoriko express takes about 2 hours 40 minutes from Tokyo to Kawazu. In the cherry season express seats sell out.",
+  "By car the only practical coast road is Route 135, about 1.5 hours from Atami when it is empty. Local buses are run by Tokai Bus, and Higashi-Izu has a shared-ride service that you book.",
+  "Typhoons stop the trains. In September 2026 the railway was stopped for a time and one warehouse in Higashi-Izu fell, though a report the next morning showed no power or water cuts."
+ ],
+ "daily": [
+  "Izu Imaihama Hospital in Kawazu has internal medicine, surgery, children's medicine, bones, eyes and more, on weekdays from 9:00. Kawazu has no high school; Inatori has one.",
+  "We could not confirm fibre internet for each hamlet, so ask for the exact address."
+ ],
+ "residents": [
+  "A community worker who moved to Inatori spoke on a prefecture website around 2020. He first came as a student in Tokyo with a group that repaired empty houses. Their first ideas did not fit what local people needed, and he calls that a hard lesson. He then worked three years for the town and stayed because he had fallen for the port's worn, rusty look. He says people helped him a lot. The page promotes his projects, so it shows little of the bad side.",
+  "We found no detailed account by a private newcomer in Kawazu or Katase."
+ ],
+ "see": [
+  {
+   "name": "Kawazu Seven Waterfalls (河津七滝)",
+   "what": "A 1.5 km walk past seven falls, the tallest 30 m high."
+  },
+  {
+   "name": "Imaihama beach (今井浜)",
+   "what": "Long shallow sand with pine trees, two minutes from its station."
+  },
+  {
+   "name": "Hosono Highland (稲取細野高原)",
+   "what": "Grassland below Mount Misuji, silver with pampas grass in autumn."
+  },
+  {
+   "name": "Atagawa Tropical and Alligator Garden (熱川バナナワニ園)",
+   "what": "An old-fashioned greenhouse and crocodile park in a hot-spring village."
+  },
+  {
+   "name": "Inatori port (稲取港)",
+   "what": "A working harbour with fish restaurants and a weekend morning market."
+  },
+  {
+   "name": "Kinomiya Shrine camphor tree (川津来宮神社)",
+   "what": "A giant tree, protected as a national natural monument."
+  }
+ ],
+ "photo": {
+  "file": "File:Port of Inatori ac (6).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Port_of_Inatori_ac_%286%29.jpg/1280px-Port_of_Inatori_ac_%286%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Inatori_ac_(6).jpg",
+  "author": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "alt": "Fishing boats in Inatori port with the town and green hills behind"
+ },
+ "sources": [
+  {
+   "title": "Shizuoka Prefecture: population of the Kamo area (2024)",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/073/861/jinko4.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kawazu Town: wildlife damage plan (2026)",
+   "url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2026/06/982113695bb80cf4f9305894da08af20.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kawazu Town: evacuation planning guide for Mitakahama",
+   "url": "https://www.town.kawazu.shizuoka.jp/wp/wp-content/uploads/2025/03/10sakuseigaido_midakahama.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: rules for recreational fishing at sea",
+   "url": "https://www.pref.shizuoka.jp/sangyoshigoto/suisan/suisanshigen/1047550/1028113.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: report on Typhoon No. 25, September 2026",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/085/493/0922saitai.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (Japanese): Higashi-Izu",
+   "url": "https://ja.wikipedia.org/wiki/東伊豆町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Kawazu",
+   "url": "https://ja.wikipedia.org/wiki/河津町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): hanging doll decorations",
+   "url": "https://ja.wikipedia.org/wiki/雛のつるし飾り",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Sugihokowake-no-mikoto Shrine, Kawazu",
+   "url": "https://ja.wikipedia.org/wiki/杉桙別命神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Inatori Hosono Highland",
+   "url": "https://ja.wikipedia.org/wiki/稲取細野高原",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Imaihama beach",
+   "url": "https://ja.wikipedia.org/wiki/今井浜海水浴場",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Kawazu Seven Waterfalls",
+   "url": "https://ja.wikipedia.org/wiki/河津七滝",
+   "kind": "reference"
+  },
+  {
+   "title": "Rurubu: Shizuoka beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3301?page=2",
+   "kind": "travel"
+  },
+  {
+   "title": "PADI: Where to dive in East Izu (2025)",
+   "url": "https://www.padi.com/jp/en/blog/diving-in-east-izu-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Matcha: Kawazu Cherry Festival 2027",
+   "url": "https://matcha-jp.com/jp/23542",
+   "kind": "travel"
+  },
+  {
+   "title": "Banzoku travel blog: crowds at the Kawazu Cherry Festival (2026)",
+   "url": "https://banzokubiology.com/kawazu-sakura-festival-congestion-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Mynavi News: Inatori Hanging Doll Festival 2027",
+   "url": "https://news.mynavi.jp/article/20261222-5569167/",
+   "kind": "news"
+  },
+  {
+   "title": "Jorudan: Dontsuku Festival",
+   "url": "https://sp.jorudan.co.jp/hanabi/news/jrd_250929_1.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Shizuoka Shimbun: Inatori fireworks 2026",
+   "url": "https://www.at-s.com/event/article/786166",
+   "kind": "news"
+  },
+  {
+   "title": "Shizuoka Shimbun: Inatori's meat fried rice (2024)",
+   "url": "https://www.at-s.com/life/article/ats/1412001.html",
+   "kind": "news"
+  },
+  {
+   "title": "Mapple: kinmedai in Inatori (2025)",
+   "url": "https://www.mapple.net/article/24544/",
+   "kind": "travel"
+  },
+  {
+   "title": "Doctors File: Izu Imaihama Hospital",
+   "url": "https://doctorsfile.jp/h/47436/",
+   "kind": "reference"
+  },
+  {
+   "title": "Shizuoka Prefecture: interview with a community worker in Inatori (about 2020)",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/028/606/so-an.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Surf life: Izu surf spots, wind and swell directions",
+   "url": "https://www.surf-life.blue/surf/spots/静岡県/伊豆/",
+   "kind": "reference"
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "slug": "ie-island",
+ "name": "Ie island",
+ "ja": "伊江島",
+ "prefecture": "Okinawa",
+ "group": "Okinawa",
+ "houses": [
+  "9"
+ ],
+ "climate": {
+  "station": "Nago",
+  "km": 21,
+  "high": [
+   19.4,
+   19.8,
+   21.5,
+   24.0,
+   26.7,
+   29.5,
+   31.9,
+   31.9,
+   30.8,
+   28.0,
+   24.8,
+   21.1
+  ],
+  "low": [
+   13.7,
+   13.9,
+   15.6,
+   18.2,
+   21.2,
+   24.9,
+   26.7,
+   26.4,
+   25.1,
+   22.5,
+   19.3,
+   15.6
+  ],
+  "rain": [
+   97.0,
+   110.0,
+   141.0,
+   161.0,
+   220.0,
+   292.0,
+   183.0,
+   266.0,
+   238.0,
+   185.0,
+   119.0,
+   110.0
+  ],
+  "sun": [
+   95.0,
+   91.0,
+   113.0,
+   121.0,
+   137.0,
+   152.0,
+   236.0,
+   212.0,
+   183.0,
+   166.0,
+   125.0,
+   108.0
+  ]
+ },
+ "tagline": "A flat farming island of about 4,100 people, 30 minutes by ferry from Motobu, with a US training field.",
+ "intro": [
+  "Ie island (伊江島, Iejima) lies about 5 km off the Motobu peninsula in northern Okinawa. It is about 22 km around and mostly flat, with one sharp rock hill. The whole island is one municipality, Ie village (伊江村). The house here is in the Kawahira (川平) district.",
+  "This is a working island, not a resort. Farmers grow sugar cane, tobacco, small onions, peanuts and flowers, and raise beef cattle. Families also host school groups from the mainland in their own homes.",
+  "The population is falling faster than in most of Okinawa. About 35 percent of the land is held by the US military as a training airfield, on the west side."
+ ],
+ "facts": [
+  [
+   "Population",
+   "4,118 (2020), falling"
+  ],
+  [
+   "Nearest airport",
+   "Naha; about 1.5 to 2 h by road to Motobu Port, then the ferry"
+  ],
+  [
+   "Nearest station",
+   "None"
+  ],
+  [
+   "Nearest city",
+   "Nago, on the main island"
+  ],
+  [
+   "Car",
+   "Needed for daily life; rental cars and bicycles exist, and there is one bus route"
+  ],
+  [
+   "Main work",
+   "Farming, cattle, fishing, tourism"
+  ]
+ ],
+ "good": [
+  "A real island community. Former school visitors come back years later to see their hosts.",
+  "Quiet white beaches in the south and high cliffs in the north, all within a short drive.",
+  "The ferry is short and cheap: 730 yen one way for an adult in June 2025.",
+  "Strong local food: beef, squid, peanuts, island onions and a rum made from island cane.",
+  "The village runs a migration office and a trial stay of 3 to 13 nights for people who think of moving there."
+ ],
+ "hard": [
+  "The ferry is the lifeline. In a 2022 typhoon it stopped for six days, and shops ran out of some goods.",
+  "There is one village clinic. Serious cases go to the main island by helicopter or boat.",
+  "Military noise. Fighter jets and parachute training use the airfield, and noise above 90 decibels was measured 40 times in Nishizaki district in December 2018.",
+  "Everything for a repair has to cross by ferry, so ask builders for a price before you buy.",
+  "Shops are few. One old village store closed in May 2026 after 80 years."
+ ],
+ "weather": [
+  "The nearest full weather record is from Nago, 21 km away. Winter days reach about 19 to 20°C and nights fall to about 14°C, with little sun (about 95 hours in January). June is the wettest month, with about 290 mm.",
+  "July and August are hot, about 32°C by day and 26°C at night. Typhoons are the big risk. In June 2026 one ruined much of the tobacco crop, and another in August stopped the village's summer dance. October and November are mild, with highs of 28°C and 25°C.",
+  "The sea north of Okinawa's main island averages 21.5°C in February and 29°C in August. Ie Beach is open for swimming from May to the end of November."
+ ],
+ "nature": [
+  "The hill, Gusukuyama (城山), is 172 m high and local people call it Tacchu (タッチュー). The north coast has cliffs of about 60 m. At their foot is Waji (湧出), a freshwater spring. The south coast has long stretches of sand, and turtles are often seen there at high tide.",
+  "The coral near the shore was badly bleached in 2024, so healthy reef is now mostly further out. Watch for the habu jellyfish (ハブクラゲ) from June to September, when the prefecture has a warning in force. We could not confirm how common the poisonous habu snake is on Ie."
+ ],
+ "sea": [
+  "Diving is the main sport. The island is known for its big underwater rock shapes, and boats reach the sites in 5 to 30 minutes. We found no known surf spot on Ie, so do not buy here for waves.",
+  "Ie Beach (伊江ビーチ) is the managed beach, with showers, toilets and a camp site. We could not confirm lifeguards. The other beaches are natural, and most swimming accidents in Okinawa happen on such beaches."
+ ],
+ "culture": [
+  "People have lived here for a very long time: human bones about 20,000 years old were found in a cave near the airfield. Under the Ryukyu Kingdom, the old state that ruled Okinawa, the island had its own lord. Its village dances mix local and mainland styles and are a national folk treasure.",
+  "The war shaped the island. In April 1945 about 1,500 residents, half of those on the island, died in six days of fighting. The American war reporter Ernie Pyle was killed here as well. Survivors were moved away and could only return from 1946.",
+  "After that, farmers protested without violence against the loss of their land to the US military. A small peace museum tells this story."
+ ],
+ "customs": [
+  "The island is divided into districts, each with a community hall where people meet, train for dances and celebrate local successes. The village asks people on its trial stay to be ready to join community activities. We found no published figure for district fees.",
+  "Holy places include the shrine on the hill and Nyatiya Cave (ニャティヤ洞), where people pray for children. Do not take shellfish, sea urchins, octopus, lobster or seaweed from the reef, because the fishing cooperative holds the rights. Unexploded bombs are still found; one was dealt with in May 2026."
+ ],
+ "festivals": [
+  {
+   "when": "April",
+   "name": "Round-the-island marathon (伊江島一周マラソン)",
+   "what": "Runners circle the island on farm roads. Listed by the prefecture as a yearly event; check the date."
+  },
+  {
+   "when": "Late April to early May",
+   "name": "Lily festival (伊江島ゆり祭り)",
+   "what": "About a million white trumpet lilies flower in a park by the sea, and extra ferries may run."
+  },
+  {
+   "when": "Mid August (old calendar)",
+   "name": "Eisa for the dead (エイサー)",
+   "what": "Young people drum and dance through the village when the spirits of ancestors come home. In 2026 a typhoon moved it to September."
+  },
+  {
+   "when": "November",
+   "name": "Folk performance evening (民俗芸能発表会)",
+   "what": "Districts show old dances and plays. It was held on 14 November 2026 with 22 pieces."
+  },
+  {
+   "when": "Early December",
+   "name": "Ijimachu Panja festival (イージマチューパンジャまつり)",
+   "what": "The village's own festival, held on 6 December in 2026."
+  }
+ ],
+ "food": [
+  "The farm cooperative and small stores cover daily needs, and the fishing cooperative holds fish markets. Large shopping means a ferry trip to Motobu or Nago."
+ ],
+ "dishes": [
+  {
+   "name": "Island onions (島らっきょう)",
+   "what": "Small, sharp onions; Ie is the largest producer in the prefecture."
+  },
+  {
+   "name": "Peanut tofu (ジーマーミ豆腐)",
+   "what": "A soft tofu made from peanuts, which are an island crop."
+  },
+  {
+   "name": "Ie beef (伊江島牛)",
+   "what": "Local beef, including a lean red meat sold under the name Hizakura (緋桜肉)."
+  },
+  {
+   "name": "Diamond squid (ソデイカ)",
+   "what": "A very large, thick and mild squid landed by local boats."
+  },
+  {
+   "name": "Ie Rum Santa Maria (イエラム サンタマリア)",
+   "what": "A rum made from the juice of island sugar cane."
+  }
+ ],
+ "transport": [
+  "Fly to Naha, then drive or take a bus to Motobu Port, which takes about 1.5 to 2 hours. The village ferry takes about 30 minutes and makes four round trips a day, with more on busy days. Cars need a reservation, and the boat holds about 33. Check the current times.",
+  "There is an airstrip but no regular flights. On the island there is one bus route, a taxi firm, and cars and bicycles to rent."
+ ],
+ "daily": [
+  "Plan for being cut off. Keep a week of food, water, medicine and fuel in typhoon season. The village has a clinic with a doctor, primary schools and a junior high school. Teenagers leave the island for high school.",
+  "Internet speed was not confirmed; ask which line reaches the house."
+ ],
+ "residents": [
+  "The most direct voices are about the ferry. When it stopped in November 2021, a resident told the newspaper Ryukyu Shimpo that he could not get home and had to stay in Nago, and a guest house owner had to cancel a hospital visit. A boy from Osaka who came on a school trip and later moved in to learn diving said that the island changed his life.",
+  "A former islander wrote in 2019 of missing the place, and of wanting it free from the fear of war. We found no detailed and critical account by an adult migrant, so use the trial stay before you decide."
+ ],
+ "see": [
+  {
+   "name": "Gusukuyama or Tacchu (城山)",
+   "what": "A steep climb of up to 30 minutes to a view over the whole island."
+  },
+  {
+   "name": "Waji viewpoint (湧出展望台)",
+   "what": "Cliffs about 60 m high above the spring on the north coast."
+  },
+  {
+   "name": "Nyatiya Cave (ニャティヤ洞)",
+   "what": "A holy sea cave that sheltered many people in the war."
+  },
+  {
+   "name": "Lily Field Park (リリーフィールド公園)",
+   "what": "A seaside park full of white lilies in late April and May."
+  },
+  {
+   "name": "Old public pawnshop (公益質屋跡)",
+   "what": "A 1929 concrete building left with its shell holes from 1945."
+  },
+  {
+   "name": "Nuchi du Takara house (ヌチドゥタカラの家)",
+   "what": "A small peace museum about the war and the land protests."
+  }
+ ],
+ "photo": {
+  "file": "File:Ie Island seen from the top of Mount Gusuku 201910 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ie_Island_seen_from_the_top_of_Mount_Gusuku_201910_03.jpg/1280px-Ie_Island_seen_from_the_top_of_Mount_Gusuku_201910_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ie_Island_seen_from_the_top_of_Mount_Gusuku_201910_03.jpg",
+  "author": "Kugel~commonswiki",
+  "license": "CC BY-SA 4.0",
+  "alt": "View south from the top of the hill Gusukuyama over the village, fields and sea of Ie island"
+ },
+ "sources": [
+  {
+   "title": "Ie, Okinawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ie,_Okinawa",
+   "kind": "reference"
+  },
+  {
+   "title": "伊江村 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/伊江村",
+   "kind": "reference"
+  },
+  {
+   "title": "伊江島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/伊江島",
+   "kind": "reference"
+  },
+  {
+   "title": "Trial stay on Ie island (Ministry of Land, Infrastructure, Transport and Tourism)",
+   "url": "https://www.mlit.go.jp/kokudoseisaku/chisei/content/001752936.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Yanbaru events by month (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/machizukuri/doboku/1013979/1022560/1014020.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing rights (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1010995/1011045.html",
+   "kind": "official"
+  },
+  {
+   "title": "Habu jellyfish warning (Okinawa Prefecture, 2026)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005068/1005048.html",
+   "kind": "official"
+  },
+  {
+   "title": "Coastal sea temperatures, Okinawa (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan_OK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ferry from Motobu to Ie (Okinawa Island Guide)",
+   "url": "https://www.oki-islandguide.com/getting-here-and-around/from-motobu-port-motobu-town-to-ie-port",
+   "kind": "travel"
+  },
+  {
+   "title": "Ie Island (Okinawa Island Guide)",
+   "url": "https://www.oki-islandguide.com/areaguide/ie-island-the-flower-island",
+   "kind": "travel"
+  },
+  {
+   "title": "Guide to Iejima (Activity Japan, 2025)",
+   "url": "https://en.activityjapan.com/feature/iejima/",
+   "kind": "travel"
+  },
+  {
+   "title": "Travel tips for Ie Island (Ippei and Janine)",
+   "url": "https://ippei-janine.com/travel-japan-islands/destinations/ie-island-iejima-okinawa/",
+   "kind": "travel"
+  },
+  {
+   "title": "Ie Beach (Surf life)",
+   "url": "https://www.surf-life.blue/beach/okinawa/743/",
+   "kind": "travel"
+  },
+  {
+   "title": "Diving at Ie island (Asoview)",
+   "url": "https://www.asoview.com/item/activity/pln3000032116/",
+   "kind": "travel"
+  },
+  {
+   "title": "Residents stuck when all ferries stopped (Ryukyu Shimpo, 2021)",
+   "url": "https://ryukyushimpo.jp/news/entry-1421723.html",
+   "kind": "resident"
+  },
+  {
+   "title": "From a home stay to a life on Ie (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/news/prentry-232767.html",
+   "kind": "resident"
+  },
+  {
+   "title": "A former islander's column (Ryukyu Shimpo, 2019)",
+   "url": "https://ryukyushimpo.jp/hae/entry-864022.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Goods run short after six days without a ferry (Ryukyu Shimpo, 2022)",
+   "url": "https://ryukyushimpo.jp/news/entry-1578635.html",
+   "kind": "news"
+  },
+  {
+   "title": "Noise rises on Ie island (Ryukyu Shimpo, 2019)",
+   "url": "https://ryukyushimpo.jp/news/entry-861831.html",
+   "kind": "news"
+  },
+  {
+   "title": "News from Ie island (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/ie-island",
+   "kind": "news"
+  },
+  {
+   "title": "Foods of Ie island (Ryukyu Shimpo, 2025)",
+   "url": "https://ryukyushimpo.jp/news/entry-4233923.html",
+   "kind": "news"
+  }
+ ]
+}

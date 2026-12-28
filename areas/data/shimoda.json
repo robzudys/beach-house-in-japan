@@ -1,0 +1,329 @@
+{
+ "slug": "shimoda",
+ "name": "Shimoda",
+ "ja": "下田市",
+ "prefecture": "Shizuoka",
+ "group": "Izu and Sagami",
+ "houses": [
+  "M2",
+  "S14",
+  "M5"
+ ],
+ "climate": {
+  "station": "Inatori",
+  "km": 13,
+  "high": [
+   10.6,
+   11.2,
+   13.9,
+   18.2,
+   22.0,
+   24.4,
+   28.3,
+   29.7,
+   26.5,
+   21.8,
+   17.4,
+   13.0
+  ],
+  "low": [
+   3.9,
+   4.0,
+   6.5,
+   10.7,
+   14.9,
+   18.4,
+   22.2,
+   23.4,
+   20.8,
+   16.2,
+   11.4,
+   6.5
+  ],
+  "rain": [
+   87.0,
+   124.0,
+   208.0,
+   237.0,
+   223.0,
+   298.0,
+   282.0,
+   184.0,
+   250.0,
+   227.0,
+   154.0,
+   85.0
+  ],
+  "sun": [
+   189.0,
+   181.0,
+   183.0,
+   194.0,
+   192.0,
+   130.0,
+   166.0,
+   219.0,
+   168.0,
+   161.0,
+   167.0,
+   190.0
+  ]
+ },
+ "tagline": "A small port and beach city at the end of the railway in south Izu, busy in summer and quiet for most of the year.",
+ "intro": [
+  "Shimoda (下田) is a port city in the south of the Izu Peninsula, a mountainous arm of land south-west of Tokyo. Old streets lie around a harbour, and steep green hills start right behind them. The coast is about 47 km long, cut into many bays.",
+  "About 18,560 people lived here in April 2026, and the city says the population is ageing and shrinking. Most work is in tourism, food, shops, medical care and welfare. The city gets about 2 million visitors a year, far fewer than its peak of over 6 million in 1987. July and August are full; the rest of the year is quiet."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 18,560 (April 2026), falling"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda is the practical choice, then a train of about 3 hours"
+  ],
+  [
+   "Nearest station",
+   "Izukyu-Shimoda (伊豆急下田), end of the Izu Kyuko line"
+  ],
+  [
+   "Nearest city",
+   "Shimoda is the main town of south Izu; Atami is the change for the bullet train"
+  ],
+  [
+   "Car",
+   "Needed; most buses run once an hour or less"
+  ],
+  [
+   "Main work",
+   "Tourism, food and shops, medical care and welfare, fishing"
+  ]
+ ],
+ "good": [
+  "Nine official swimming beaches, from long Shirahama to small calm coves.",
+  "Surfing, swimming and hammerhead shark diving from one town.",
+  "Mild, sunny winters.",
+  "A real town centre with four supermarkets, two hospitals and a direct train to Tokyo.",
+  "The city has a help desk and a guidebook for newcomers, and local groups run a yearly event for foreign remote workers."
+ ],
+ "hard": [
+  "The worst-case tsunami forecast is up to 15 m, the joint highest in Shizuoka Prefecture. A tsunami wrecked the town in 1854.",
+  "Specialist medical care is limited, and serious cases go to hospitals further away.",
+  "Summer traffic can add hours to the drive from Tokyo.",
+  "Sea wind carries sand and salt, which damage houses and cars.",
+  "Some houses have no city water or public sewer.",
+  "Typhoon swell can close beaches for many days, as in summer 2026."
+ ],
+ "weather": [
+  "Winter is mild. At Inatori, 13 km up the coast, an average January day reaches 10.6°C and the night falls to 3.9°C. Hill roads can freeze. December and January are the driest months and very sunny, but strong wind is common on the coast. Every month from March to July has over 200 mm of rain, and June is the wettest (298 mm).",
+  "August is the best beach month: highs near 30°C, 219 hours of sun and less rain. Nights stay above 23°C and the air is humid, so a closed house needs airing against mould. September and October are still warm but bring heavy rain and typhoon swell.",
+  "In Sagami Bay, the nearest zone in the Japan Meteorological Agency data, the sea averaged about 16°C in February, 22°C in June, 27°C in August, 24°C in October and 19°C in December (2016 to 2025)."
+ ],
+ "nature": [
+  "Shirahama (白浜, 'white beach') is about 800 m of pale sand. Cape Tsumekizaki (爪木崎) has columns of rock made by cooling magma and is part of the Izu Peninsula Geopark, a UNESCO-listed area.",
+  "Wild boar, deer and monkeys damage gardens, sometimes near town."
+ ],
+ "sea": [
+  "In 2026 the nine beaches opened on 18 July; six closed on 23 August and the last on 31 August. Watch stations work from about 8:00 to 16:00 in that season only. In summer, surfing is allowed at Shirahama Ohama (白浜大浜) and in a marked area at Iritahama (入田浜). Tatadohama (多々戸浜) is another surf spot. Shirahama works with east swell and west or north-west wind, Tatadohama and Iritahama with south or south-east swell and north wind.",
+  "Mikomoto (神子元島), a small empty island about 9 to 11 km offshore, is famous for schools of hammerhead sharks, seen mostly from June to October. These are boat dives in strong current, for experienced divers only."
+ ],
+ "culture": [
+  "Shimoda was a stopping port for ships between Osaka and Edo (old Tokyo). In 1854 it was one of the first two ports opened to American ships, after Commodore Perry came with his 'black ships'. Detailed rules were signed at the temple Ryosen-ji (了仙寺). The first American consulate in Japan was in the temple Gyokusen-ji (玉泉寺), where sailors from Perry's fleet are buried.",
+  "Shirahama Shrine (白濱神社) stands on a hill where people have prayed to the gods of the Izu islands since ancient times."
+ ],
+ "customs": [
+  "Shimoda has 41 neighbourhood associations, called ku (区) or jichikai (自治会). Members clean the area, help at festivals, join disaster drills and pass round a folder of notices. There may be several fees, for the district, the fire service or shared television. Amounts differ, so ask before you buy.",
+  "The sea is not free for all. Almost the whole Shizuoka coast has fishing rights held by local cooperatives. Ordinary people may not take abalone at all, and nobody may take sea life while using scuba tanks. Check the local list before you take shellfish or seaweed."
+ ],
+ "festivals": [
+  {
+   "when": "20 December to 31 January (2026 to 2027)",
+   "name": "Narcissus Festival (水仙まつり)",
+   "what": "Wild white narcissus cover the cape at Tsumekizaki."
+  },
+  {
+   "when": "May, third weekend (Friday to Sunday)",
+   "name": "Black Ship Festival (黒船祭)",
+   "what": "Parade, fireworks, a comic play of the treaty signing and a ceremony at the American sailors' graves."
+  },
+  {
+   "when": "14 and 15 August",
+   "name": "Shimoda Drum Festival (下田太鼓祭り)",
+   "what": "The festival of the Hachiman shrine, begun in the 1600s. Young men lift eleven linked festival pieces into a high arch called the drum bridge."
+  }
+ ],
+ "food": [
+  "Local eating means fish, above all kinmedai (金目鯛), a fatty red deep-sea fish that is landed here. For daily shopping there are four supermarkets, dried-fish shops and unstaffed farm stalls by the road."
+ ],
+ "dishes": [
+  {
+   "name": "Kinmedai no nitsuke (金目鯛の煮付け)",
+   "what": "Splendid alfonsino, a red deep-sea fish, simmered in sweet soy sauce."
+  },
+  {
+   "name": "Himono (干物)",
+   "what": "Fish salted, dried and then grilled; local shops make it from kinmedai and horse mackerel."
+  },
+  {
+   "name": "Ise-ebi (伊勢海老)",
+   "what": "Japanese spiny lobster, served raw or in miso soup; an expensive treat."
+  },
+  {
+   "name": "Kinmedai tempura bowl (金目鯛の天丼)",
+   "what": "Pieces of the red fish in light batter over rice."
+  },
+  {
+   "name": "Shimoda burger (下田バーガー)",
+   "what": "A bun with fried kinmedai and cheese, sold at the roadside station by the harbour."
+  }
+ ],
+ "transport": [
+  "From abroad you land in Tokyo and go on by train. The Odoriko (踊り子) limited express runs direct from Tokyo to Izukyu-Shimoda in about 2 hours 40 minutes, mainly leaving between 8:00 and 13:00. At other times change at Atami.",
+  "By car the city says 3.5 to 4 hours from Tokyo. The coast road, Route 135, is slow on summer weekends and holidays. Many buses run once an hour or a few times a day; Shirahama has about two an hour. Ferries go to the small islands of Niijima, Shikinejima, Kozushima and Toshima."
+ ],
+ "daily": [
+  "Daily needs can be met in town, but there is no branch of the big national banks. Two hospitals and 16 clinics give general care. Fibre internet reaches many areas, not all, so check the exact address.",
+  "There are primary schools, one junior high and one high school. The city keeps a list of empty houses, called an akiya bank (空き家バンク), and advises people to rent first and visit in several seasons."
+ ],
+ "residents": [
+  "We did not find an independent account by a person who moved to Shimoda itself. The nearest is from Minami-Izu, the next town: a designer who came from Kanagawa in 2020 told a government website in 2024 that she talks with people more than she did in the city, while surfing or selling her vegetables. Her house is in the hills, 15 minutes by car from the sea, and deer come close.",
+  "A foreign remote worker who stayed in Shimoda wrote that the welcome felt real, but that buses are too rare to rely on and many places shut out of season. The city's own guide for newcomers speaks openly of fees, shared duties and long distances."
+ ],
+ "see": [
+  {
+   "name": "Perry Road (ペリーロード)",
+   "what": "An old lane beside a small canal with stone and plaster houses, cafes and little shops."
+  },
+  {
+   "name": "Ryosen-ji (了仙寺)",
+   "what": "The temple where the 1854 agreement with the United States was signed, with a museum next door."
+  },
+  {
+   "name": "Cape Tsumekizaki (爪木崎)",
+   "what": "A lighthouse, columns of volcanic rock and winter narcissus."
+  },
+  {
+   "name": "Shirahama Shrine (白濱神社)",
+   "what": "An ancient shrine at the end of Shirahama beach, with a red gate on the rocks facing the sea."
+  },
+  {
+   "name": "Shimoda Ropeway, Mount Nesugata (寝姿山)",
+   "what": "A cable car to a hilltop of about 200 m with a view over the harbour."
+  },
+  {
+   "name": "Ryugu Sea Cave (龍宮窟)",
+   "what": "A sea cave like a natural dome, with light coming in from above."
+  }
+ ],
+ "photo": {
+  "file": "File:Shirahama-kaigan (Izu).JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Shirahama-kaigan_%28Izu%29.JPG/1280px-Shirahama-kaigan_%28Izu%29.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Shirahama-kaigan_(Izu).JPG",
+  "author": "Saigen Jiro",
+  "license": "CC0",
+  "alt": "The wide sandy beach of Shirahama with waves, houses and green hills behind"
+ },
+ "sources": [
+  {
+   "title": "Shimoda City: guide to living in Shimoda (下田で暮らすための指南書, 2026)",
+   "url": "https://city.shimoda.shizuoka.jp/file/下田で暮らすための指南書(2605号)【全体】.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shimoda City newsletter, August 2026: swimming beaches",
+   "url": "https://city.shimoda.shizuoka.jp/file/広報しもだ令和8年8月号2-3頁.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: rules for recreational fishing at sea",
+   "url": "https://www.pref.shizuoka.jp/sangyoshigoto/suisan/suisanshigen/1047550/1028113.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (Japanese): Shimoda",
+   "url": "https://ja.wikipedia.org/wiki/下田市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Shimoda, Shizuoka",
+   "url": "https://en.wikipedia.org/wiki/Shimoda,_Shizuoka",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Hachiman Shrine, Shimoda",
+   "url": "https://ja.wikipedia.org/wiki/八幡神社_(下田市)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Black Ship Festival",
+   "url": "https://ja.wikipedia.org/wiki/黒船祭",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Shirahama Ohama beach",
+   "url": "https://ja.wikipedia.org/wiki/白浜大浜海水浴場",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Shimoda",
+   "url": "https://en.wikivoyage.org/wiki/Shimoda",
+   "kind": "travel"
+  },
+  {
+   "title": "Shizuoka Shimbun: 2026 beach visitor numbers",
+   "url": "https://www.at-s.com/snews/article/ats/2048825.html",
+   "kind": "news"
+  },
+  {
+   "title": "Shizuoka Shimbun: Shimoda Drum Festival 2026",
+   "url": "https://www.at-s.com/event/article/121902",
+   "kind": "news"
+  },
+  {
+   "title": "Rurubu: Shizuoka beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3301?page=3",
+   "kind": "travel"
+  },
+  {
+   "title": "PADI: Diving in South Izu (2025)",
+   "url": "https://www.padi.com/jp/en/blog/diving-in-south-izu-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Marine Diving Web: Mikomoto Island",
+   "url": "https://en.marinediving.com/area/mikomoto/",
+   "kind": "travel"
+  },
+  {
+   "title": "Nap Camp: food in Shimoda",
+   "url": "https://www.nap-camp.com/mag/23954",
+   "kind": "travel"
+  },
+  {
+   "title": "Nippon Travel Agency: Narcissus Festival 2026 to 2027",
+   "url": "https://www.nta.co.jp/media/tripa/articles/VqObO",
+   "kind": "travel"
+  },
+  {
+   "title": "The Digital Nomad Asia: Shimoda for remote workers (2026)",
+   "url": "https://www.thedigitalnomad.asia/travel-tips/shimoda-for-digital-nomads/",
+   "kind": "travel"
+  },
+  {
+   "title": "Cabinet Office site for people moving to the regions: a designer in Minami-Izu (2024)",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle66.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Surf life: Izu surf spots, wind and swell directions",
+   "url": "https://www.surf-life.blue/surf/spots/静岡県/伊豆/",
+   "kind": "reference"
+  }
+ ]
+}

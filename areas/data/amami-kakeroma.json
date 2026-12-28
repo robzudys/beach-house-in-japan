@@ -1,0 +1,371 @@
+{
+ "slug": "amami-kakeroma",
+ "name": "Kakeroma and southern Amami",
+ "ja": "加計呂麻島・奄美大島南部",
+ "prefecture": "Kagoshima",
+ "group": "Amami islands",
+ "houses": [
+  "W8",
+  "W12"
+ ],
+ "climate": {
+  "station": "Koniya",
+  "km": 10,
+  "high": [
+   18.1,
+   18.5,
+   20.3,
+   22.7,
+   25.6,
+   28.3,
+   31.0,
+   31.3,
+   30.2,
+   27.4,
+   23.8,
+   20.0
+  ],
+  "low": [
+   12.5,
+   12.7,
+   14.5,
+   17.0,
+   20.2,
+   23.8,
+   26.3,
+   26.3,
+   24.9,
+   21.8,
+   18.3,
+   14.4
+  ],
+  "rain": [
+   123.0,
+   116.0,
+   170.0,
+   193.0,
+   238.0,
+   396.0,
+   180.0,
+   248.0,
+   273.0,
+   195.0,
+   133.0,
+   102.0
+  ],
+  "sun": [
+   83.0,
+   80.0,
+   104.0,
+   119.0,
+   124.0,
+   98.0,
+   186.0,
+   186.0,
+   152.0,
+   148.0,
+   122.0,
+   94.0
+  ]
+ },
+ "tagline": "A hilly island of about 950 people in 30 small villages, reached by ferry from the south of Amami Oshima.",
+ "intro": [
+  "Kakeroma (加計呂麻島) lies just south of Amami Oshima (奄美大島), across a narrow channel called the Oshima Strait. It is about 77 square kilometres of steep green hills with a coastline of 147 km. The town office, supermarkets and port are in Koniya (古仁屋) on the main island. Both sides belong to Setouchi town (瀬戸内町).",
+  "About 950 people lived on Kakeroma in February 2026, in some 30 villages. In 2019 it was still about 1,200. The house here is in Nishiamuro (西阿室), on the outer coast, known for its sunsets. There is no main town and no large shop. People grow sugar cane and fruit, fish, make sugar and vinegar, or run small guesthouses. Life follows the ferry timetable and the weather."
+ ],
+ "facts": [
+  [
+   "Population",
+   "about 950 on Kakeroma, 7,879 in Setouchi town (February 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Amami Airport, about 70 km by road from Koniya"
+  ],
+  [
+   "Nearest station",
+   "None; there are no trains on these islands"
+  ],
+  [
+   "Nearest city",
+   "Amami city (Naze), about 1 hour by car from Koniya"
+  ],
+  [
+   "Car",
+   "Needed; buses only meet the ferries, and there are no taxis on Kakeroma"
+  ],
+  [
+   "Main work",
+   "Sugar cane, fruit, fishing, small tourism; fish farming in the strait"
+  ]
+ ],
+ "good": [
+  "A sheltered strait with clear water for diving and kayaking.",
+  "Fibre internet can be ordered on the whole island.",
+  "Newcomers say people are kind and slowly invite them in."
+ ],
+ "hard": [
+  "Most errands need a boat. In bad weather the ferry stops, and your car may be stuck on the wrong side.",
+  "The habu, a dangerous snake, lives here, and bites happen most often in gardens.",
+  "Building and repair cost much more, because materials and workers come by sea and houses must resist salt and typhoons.",
+  "There is only a small clinic. The nearest hospital is across the strait.",
+  "The population is shrinking, and there are very few jobs.",
+  "No regular surf spot was found on Kakeroma. Surfing means crossing to the main island."
+ ],
+ "weather": [
+  "Koniya, the nearest weather station, has mild winters: about 18°C by day and 12 to 13°C at night in January and February. But winter is cloudy, with only about 80 hours of sun a month, and washing hardly dries.",
+  "This is a wet area. June alone brings about 396 mm, and the rainy season runs from around early May to late June or early July. Then highs reach 31°C and nights stay above 26°C. Rain rises again in August and September with the typhoons, which can come week after week in a bad year.",
+  "July is the best beach month, and October is still warm (27°C). May is warm but wet. Damp is a top complaint of people who move here: insects and mould are part of life. An empty house needs airing all year."
+ ],
+ "nature": [
+  "Amami Oshima's forests became part of a World Natural Heritage site in 2021, because they hold animals found nowhere else. Kakeroma has the blue Lidth's jay (ルリカケス), wild boar and sea turtles. The famous Amami black rabbit lives on Amami Oshima and Tokunoshima, not here. Dark pink cherry trees flower in January and February.",
+  "Take the habu (ハブ) seriously. In the year to March 2026, 23 people were bitten on Amami Oshima and its small islands, six of them in Setouchi. A death in October 2025 was the first in 11 years. June and September are the worst months. Garden and house together make up over a third of cases. The snakes are most active from sunset to 22:00 and before dawn, so carry a light. Hospitals keep the antidote."
+ ],
+ "sea": [
+  "Small beaches lie all round the coast, such as Saneku (実久), Surihama (スリ浜) and Tokuhama (徳浜). Nishiamuro has its own beach. The town holds its sea-opening ceremony around April. We could not confirm lifeguards on any Kakeroma beach, so do not count on them.",
+  "Dive shops in Koniya use the strait. We found no sea temperatures measured at Kakeroma. At Okinoerabu, further south-west, the sea averages 21.5°C in February and 29.5°C in August, and Kakeroma is probably a little cooler in winter. For waves, Katoku (嘉徳) on the main-island side of Setouchi town is named as a surf beach."
+ ],
+ "culture": [
+  "The Satsuma clan of Kagoshima took the islands in 1609. In the Second World War the deep bays sheltered navy ships, and small suicide boats waited in tunnels at Nominoura (呑之浦). The writer Shimao Toshio commanded the unit there. The United States governed Amami until December 1953.",
+  "Each village, called shima (シマ), has its own songs and dances. The August dance, hachigatsu odori (八月踊り), is danced in a circle, with men and women answering each other in song. Legend says that a defeated Heike lord fled to Shodon (諸鈍) in the 12th century. Nishiamuro also has a small Catholic church. The last \"Tora-san\" film, a long comedy series loved in Japan, was partly made on the island in 1995."
+ ],
+ "customs": [
+  "Village life has rules. In Setouchi most villages collect from a few hundred to about 2,000 yen a month per household, plus 3,000 to 10,000 yen for the harvest festival, even if you do not go. There are regular cleaning days. Ask about fees before you buy.",
+  "Many events follow the old moon calendar, and families visit their graves on the 1st and 15th of each old month. In Amami villages the old paths of the gods, called kamimichi (神道), run through the village and are treated with respect."
+ ],
+ "festivals": [
+  {
+   "when": "July",
+   "name": "Kakeroma Sea Kayak Marathon (加計呂麻シーカヤックマラソン)",
+   "what": "A large kayak race from Koniya across the strait and back, with villagers playing drums and giving out food."
+  },
+  {
+   "when": "Mid-August",
+   "name": "Port Festival (みなと祭り)",
+   "what": "Boat races, sumo, island songs, dancing and fireworks in Koniya."
+  },
+  {
+   "when": "Date not confirmed",
+   "name": "Tenten Dance of Nishiamuro (西阿室のテンテン踊り)",
+   "what": "The village's own harvest festival, danced with bright flower decorations. We could not confirm when it was last held."
+  },
+  {
+   "when": "October (9th day of the 9th old month)",
+   "name": "Shodon Shibaya (諸鈍シバヤ)",
+   "what": "Men in paper masks perform dances and short plays at a shrine. It was held on 19 October 2026."
+  },
+  {
+   "when": "November",
+   "name": "Kakeroma Half Marathon (加計呂麻島ハーフマラソン)",
+   "what": "It came back on 22 November 2026 after four years, with about 650 entrants."
+  }
+ ],
+ "food": [
+  "Food is Amami home cooking and fish from the strait. There are few restaurants, and people telephone first. Most residents use small village shops, or cross to the supermarkets and drugstore in Koniya. Many shops take only cash."
+ ],
+ "dishes": [
+  {
+   "name": "Keihan (鶏飯)",
+   "what": "Rice with shredded chicken and toppings, covered with hot chicken soup."
+  },
+  {
+   "name": "Abura somen (油そうめん)",
+   "what": "Thin wheat noodles fried in oil."
+  },
+  {
+   "name": "Wanhone (ワンホネ)",
+   "what": "A stew of pork on the bone."
+  },
+  {
+   "name": "Tobinnya (トビンニャ)",
+   "what": "A small sea snail eaten as a snack."
+  },
+  {
+   "name": "Tankan (たんかん)",
+   "what": "A sweet orange, in season around February."
+  },
+  {
+   "name": "Kibizu (きび酢)",
+   "what": "Vinegar made from sugar cane on Kakeroma."
+  }
+ ],
+ "transport": [
+  "Direct flights to Amami Airport take about 2 h 20 min from Tokyo Haneda and 1 h 50 min from Osaka Itami. Low-cost flights run from Narita and Kansai. From the airport it is about 50 minutes by car to Naze, and about one more hour to Koniya. The bus takes about two hours.",
+  "The town ferry sails about four times a day to Seso (瀬相), the port for Nishiamuro, and about three times to Ikenma (生間). An adult ticket was 360 yen one way in January 2025. Book cars up to one week ahead. Sea taxis are by charter only; a boat straight to Nishiamuro cost 14,000 yen.",
+  "The bus between Seso and Nishiamuro takes about 15 minutes and meets the ferry. When the cargo ships stop in a storm, fresh food runs out in the shops, so keep some food and water."
+ ],
+ "daily": [
+  "Seso has a clinic, and Koniya has two hospitals. The prefectural hospital is in Naze. A doctor helicopter flies only until sunset.",
+  "Fibre works on Kakeroma, but a new line takes about one month and about 30,000 yen. Mobile signal is weak in parts. Parcels come about one day late. Finding a house is one of the main problems named by migrants. We found no information on English help, so expect to need Japanese."
+ ],
+ "residents": [
+  "A father who moved from Osaka with his family in 2026 writes openly on his blog. Moving cost about 2.4 million yen in three months, and building a house was far dearer than he expected. Taking a child to kindergarten by ferry used about six hours a day. He also says that he sleeps better, and that neighbours slowly began to invite him to eat fish.",
+  "A woman who has lived on Kakeroma for 19 years wrote in 2026 that there were no jobs when she came, so she began to make jam from unused fruit. She still enjoys the view every day. Another woman, who moved from Osaka to Shodon in 2003, praises people's kindness but says that the first three years were lonely."
+ ],
+ "see": [
+  {
+   "name": "Shodon Deigo Trees (諸鈍デイゴ並木)",
+   "what": "A row of old coral trees by the beach."
+  },
+  {
+   "name": "Osai Banyan (於斉のガジュマル)",
+   "what": "A huge old banyan tree by the shore."
+  },
+  {
+   "name": "Sanekuhama Beach (実久ビーチ)",
+   "what": "A beach at the north-west end, known for clear water."
+  },
+  {
+   "name": "Ankyaba War Ruins Park (安脚場戦跡公園)",
+   "what": "Old military buildings on a headland above the strait."
+  },
+  {
+   "name": "Nominoura Boat Tunnels (呑之浦)",
+   "what": "Tunnels where the suicide boats were kept, and a monument to the writer."
+  },
+  {
+   "name": "Kochiyama Lookout (高知山展望台)",
+   "what": "A tower near Koniya with a view over the strait to Kakeroma."
+  }
+ ],
+ "photo": {
+  "file": "File:Kakeroma Island ISS035.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kakeroma_Island_ISS035.jpg/1280px-Kakeroma_Island_ISS035.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kakeroma_Island_ISS035.jpg",
+  "author": "Image Science and Analysis Laboratory, NASA-Johnson Space Center",
+  "license": "Public domain",
+  "alt": "Kakeroma island and the Oshima Strait seen from space, with green hills and many bays"
+ },
+ "sources": [
+  {
+   "title": "Amami Setouchi Tourism Association: ferry times and fares",
+   "url": "https://www.setouchi-welcome.com/shiptime",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Setouchi Tourism Association: getting to Kakeroma",
+   "url": "https://www.setouchi-welcome.com/gotokakeroma",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Setouchi Tourism Association: airport to Setouchi",
+   "url": "https://www.setouchi-welcome.com/access-setouchi",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Setouchi Tourism Association: history and culture",
+   "url": "https://www.setouchi-welcome.com/culture",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Setouchi Tourism Association: events",
+   "url": "https://www.setouchi-welcome.com/event",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Setouchi Tourism Association: food",
+   "url": "https://www.setouchi-welcome.com/food",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Setouchi Tourism Association: nature",
+   "url": "https://www.setouchi-welcome.com/nature",
+   "kind": "official"
+  },
+  {
+   "title": "Kakeroma Half Marathon report, November 2026",
+   "url": "https://www.setouchi-welcome.com/post/20261123",
+   "kind": "official"
+  },
+  {
+   "title": "Amami Oshima tourism site: access",
+   "url": "https://www.amami-tourism.org/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Kakeroma Bus timetable",
+   "url": "https://kakeroma-bus.com/jikokuhyou.html",
+   "kind": "official"
+  },
+  {
+   "title": "Neriyakanaya: Amami Oshima basics (population, climate)",
+   "url": "https://www.neriyakanaya.jp/contents/oshima_basic",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: village life and fees",
+   "url": "https://www.neriyakanaya.jp/contents/oshima_shima",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: internet",
+   "url": "https://www.neriyakanaya.jp/contents/oshima_internet",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: medical care",
+   "url": "https://www.neriyakanaya.jp/contents/oshima_medical",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: shopping",
+   "url": "https://www.neriyakanaya.jp/contents/oshima_shop",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: buses and cars",
+   "url": "https://www.neriyakanaya.jp/contents/oshima_tr",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: survey of 68 migrants, 2026",
+   "url": "https://www.neriyakanaya.jp/contents/message",
+   "kind": "resident"
+  },
+  {
+   "title": "Amamiru: habu snakes, numbers and precautions",
+   "url": "https://amamiru.jp/life/amami-habu/",
+   "kind": "resident"
+  },
+  {
+   "title": "Island Life: a family's move to Kakeroma",
+   "url": "https://island-life.jp/",
+   "kind": "resident"
+  },
+  {
+   "title": "Note: 19 years on Kakeroma, by a jam maker",
+   "url": "https://note.com/marsa_emiko/n/na4caa8cf3ea2",
+   "kind": "resident"
+  },
+  {
+   "title": "Kagoshima migration site: interview, Setouchi town",
+   "url": "https://www.kagoshima-iju.jp/interview/540/",
+   "kind": "resident"
+  },
+  {
+   "title": "Amami Shimbun: Shodon Shibaya, 19 October 2026",
+   "url": "https://amamishimbun.co.jp/2026/10/19/64506/",
+   "kind": "news"
+  },
+  {
+   "title": "MLIT: Village Life in Amami Oshima",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R1-02987.html",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kakeroma (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/加計呂麻島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Setouchi town (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/瀬戸内町_(鹿児島県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kakeromajima (English)",
+   "url": "https://en.wikipedia.org/wiki/Kakeromajima",
+   "kind": "reference"
+  }
+ ]
+}

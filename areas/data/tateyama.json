@@ -1,0 +1,367 @@
+{
+ "slug": "tateyama",
+ "name": "Tateyama",
+ "ja": "館山市",
+ "prefecture": "Chiba",
+ "group": "Chiba",
+ "houses": [
+  "12",
+  "W2"
+ ],
+ "climate": {
+  "station": "Tateyama",
+  "km": 6,
+  "high": [
+   11.3,
+   11.9,
+   14.6,
+   19.0,
+   22.8,
+   25.2,
+   28.9,
+   30.8,
+   27.8,
+   23.0,
+   18.4,
+   13.9
+  ],
+  "low": [
+   1.2,
+   1.8,
+   5.1,
+   9.7,
+   14.5,
+   18.4,
+   22.4,
+   23.7,
+   20.3,
+   14.6,
+   8.9,
+   3.8
+  ],
+  "rain": [
+   86.0,
+   82.0,
+   161.0,
+   156.0,
+   153.0,
+   212.0,
+   179.0,
+   103.0,
+   222.0,
+   258.0,
+   144.0,
+   91.0
+  ],
+  "sun": [
+   177.0,
+   155.0,
+   165.0,
+   179.0,
+   185.0,
+   135.0,
+   179.0,
+   216.0,
+   153.0,
+   137.0,
+   147.0,
+   164.0
+  ]
+ },
+ "tagline": "A flower-growing and fishing city at the southern tip of Chiba, with a calm bay on one side and open Pacific on the other.",
+ "intro": [
+  "Tateyama (館山) is a city near the end of the Boso Peninsula, the large piece of land across the bay from Tokyo. It has two kinds of coast. Tateyama Bay, on the west, is calm and looks toward Mount Fuji. The southern coast faces the open Pacific and has waves and strong wind.",
+  "This page covers two places. Funakata (船形) is a fishing village at the north end of the bay, near a station. Nishikawana (西川名) is a small village near Cape Sunosaki, the south-west corner, far from the railway.",
+  "About 44,900 people lived in the city in 2020, and the number is falling. Visitors come in summer; winter is quiet."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 44,900 (2020), falling"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda; there is a highway bus"
+  ],
+  [
+   "Nearest station",
+   "Nako-Funakata for Funakata; Tateyama, then a bus, for Nishikawana"
+  ],
+  [
+   "Nearest city",
+   "Tateyama is itself the main town of the area"
+  ],
+  [
+   "Car",
+   "Useful in Funakata, needed in Nishikawana"
+  ],
+  [
+   "Main work",
+   "Fishing, flowers and farming, summer tourism"
+  ]
+ ],
+ "good": [
+  "Calm bay beaches and an open-sea surf coast in one city.",
+  "Some of the best-known diving near Tokyo, for beginners and for experts.",
+  "Mild winters, with flowers and strawberries from January.",
+  "A real town with an emergency hospital and shopping centres.",
+  "Trains and highway buses to Tokyo."
+ ],
+ "hard": [
+  "Typhoons can hit very hard. In September 2019 about 24,700 homes in the city lost power, and it took until 21 September to restore it.",
+  "Tsunami is a real risk. One prefecture study gives 4.4 m at Funakata if the great earthquake of 1703 happened again. We found no figure for Nishikawana, so check the city's hazard map.",
+  "The city is shrinking, and outer districts such as Tomisaki are emptying fastest.",
+  "Heisaura, the big surf beach, is closed to swimmers because of its currents.",
+  "The bridge road back to Tokyo jams on weekend evenings."
+ ],
+ "weather": [
+  "Winter days are mild: 11.3°C in January. Nights average 1.2°C, and about 27 nights a year go below freezing. January and February are fairly dry. Spring warms quickly, to 19°C in April and 22.8°C in May.",
+  "June is grey, with only 135 hours of sun. August is the best beach month: 30.8°C, 216 hours of sun and just over 100 mm of rain. September and October are the wettest months, with 222 and 258 mm, and the main time for typhoons.",
+  "The sea off southern Chiba averages about 17°C in February, 22°C in June, 27°C in August, 25°C in October and 19.5°C in December (2016 to 2025)."
+ ],
+ "nature": [
+  "The coast belongs to the Minami-Boso Quasi-National Park. Large earthquakes have lifted the land here again and again. The 1923 earthquake raised the sea floor so much that Okinoshima (沖ノ島), once an island, is now joined to the shore by a strip of sand. About 30 kinds of coral live around it, near the northern limit for coral.",
+  "Heisaura (平砂浦) is about 6 km of sand and dunes. A pine forest planted from 1949 stops the sand from covering the fields. Boar and deer live in the hills."
+ ],
+ "sea": [
+  "For surfing, go to Heisaura, which faces the ocean. A surf list gives it south to west swell and a north or east wind as best. More surf spots lie in the next city, Minamiboso, around Chikura (千倉). For swimming, use the bay: Hojo, Arai, Okinoshima and Hasama beaches were open from 18 July to 23 August in 2026.",
+  "Diving is the strong point. Nishikawana has big schools of fish and, from about May or June, groups of eagle rays, but the current is strong and you need experience. At Ito (伊戸), hundreds of banded houndsharks gather at about 20 to 24 m. Beginners can use the calm, shallow sites at Kenbutsu and Banda. Hasama has a small shrine under the water."
+ ],
+ "culture": [
+  "In the age of warring lords the Satomi family ruled here. A castle was rebuilt on their hill in 1982. Their name is known all over Japan through an old novel, 'Nanso Satomi Hakkenden' (南総里見八犬伝), which uses this castle as a setting.",
+  "Awa Shrine (安房神社) was the first shrine of the old province of Awa. In Funakata, the red hall called Gake Kannon (崖観音, 'cliff Kannon') hangs on a cliff above the village. Kannon is the Buddhist figure of mercy."
+ ],
+ "customs": [
+  "In a village, people notice who joins in. A couple who moved to neighbouring Minamiboso were invited into the local festival from the start, and a neighbour left boar meat at their door. They were also told that many newcomers soon leave. We could not confirm fees or duties in Funakata or Nishikawana, so ask the seller.",
+  "Chiba is strict about shellfish. In areas with fishing rights the public may not take abalone, turban shells, lobster, clams or many seaweeds. Abalone and sea cucumber can bring up to three years in prison or a fine of 30 million yen. You may snorkel, but not use a spear, and you may not collect anything with scuba tanks."
+ ],
+ "festivals": [
+  {
+   "when": "January",
+   "name": "Wakashio Marathon (若潮マラソン)",
+   "what": "A road race."
+  },
+  {
+   "when": "17 and 18 July",
+   "name": "Nago Kannon Festival",
+   "what": "The festival of Nago-ji temple, close to Funakata."
+  },
+  {
+   "when": "Early August (8 August in 2026)",
+   "name": "Tateyama Bay fireworks (館山湾花火大会)",
+   "what": "About 5,000 fireworks were fired the year before. Roads near Hojo beach jam."
+  },
+  {
+   "when": "Mid September (19 and 20 September in 2026)",
+   "name": "Awa Yawatanmachi (安房やわたんまち)",
+   "what": "About ten portable shrines and several floats meet at Tsurugaya Hachiman shrine. It draws around 100,000 people."
+  }
+ ],
+ "food": [
+  "Local sushi, called Boshu-zushi (房州鮨) or inaka-zushi (country sushi), uses very large pieces of rice (about 40 g each at one shop). There are known shops in Funakata and near Tateyama station. The fields give strawberries, lettuce, rice and flowers."
+ ],
+ "dishes": [
+  {
+   "name": "Boshu-zushi (房州鮨)",
+   "what": "Country-style sushi in big pieces."
+  },
+  {
+   "name": "Namero (なめろう)",
+   "what": "Raw fish, often horse mackerel, chopped fine and seasoned."
+  },
+  {
+   "name": "Sanga-yaki (さんが焼き)",
+   "what": "The same chopped fish, shaped and grilled."
+  },
+  {
+   "name": "Aji no sugata-zushi (鯵の姿寿司)",
+   "what": "A whole small horse mackerel, pressed on rice."
+  },
+  {
+   "name": "Kujira (鯨)",
+   "what": "Whale. It is a local food in Wada, in the next city, which has a whaling station."
+  },
+  {
+   "name": "Boar and deer",
+   "what": "Local game meat, served in some restaurants."
+  }
+ ],
+ "transport": [
+  "The Uchibo line has three stations in the city: Nako-Funakata, Tateyama and Kokonoe. The Sazanami express has taken about 1 hour 45 minutes from Tokyo to Tateyama (2025), but check which days it runs. Highway buses go to Tokyo station, Shinjuku, Yokohama, Haneda airport and Chiba.",
+  "By car, allow about 2.5 hours from Tokyo to Nishikawana. The quick way is the Aqua-Line, a bridge and tunnel of about 15 km across Tokyo Bay. It jams toward Tokyo on weekend evenings.",
+  "A local bus takes about 20 minutes from Tateyama station to Nishikawana. We did not confirm how often it runs."
+ ],
+ "daily": [
+  "Daily shopping is in the middle of the city, along the bypass road and in shopping centres. Nishikawana is a village, so plan to drive for food. Awa Regional Medical Center (安房地域医療センター) takes emergencies and works with the large Kameda hospital group.",
+  "Prepare for storms. In 2019 phones failed, water stopped because the pumps had no power, and petrol ran short. Ask about past storm repairs. In August 2026 very heavy rain hit other parts of Chiba. We could not confirm damage in Tateyama, so ask."
+ ],
+ "residents": [
+  "We found no detailed account by a person who moved to Tateyama itself. The nearest is a couple with a child who left Tokyo for neighbouring Minamiboso around 2017 and spoke to a family magazine in 2021. They felt welcome with a small child.",
+  "A foreign resident of Japan who visited in January 2025 found the city almost empty, with clear views of Mount Fuji."
+ ],
+ "see": [
+  {
+   "name": "Gake Kannon (崖観音), Funakata",
+   "what": "A red temple hall on a cliff, 15 minutes on foot from Nako-Funakata station, with a view over the bay."
+  },
+  {
+   "name": "Okinoshima (沖ノ島)",
+   "what": "A small wooded island, about 1 km around, that you reach on foot over sand."
+  },
+  {
+   "name": "Tateyama Castle hill (城山)",
+   "what": "A park with a rebuilt castle and a view of the town."
+  },
+  {
+   "name": "Awa Shrine (安房神社)",
+   "what": "The old main shrine of the region."
+  },
+  {
+   "name": "Heisaura and the Flower Line (房総フラワーライン)",
+   "what": "A coast road beside dunes and pines, with yellow flowers of rape plants from January to April."
+  },
+  {
+   "name": "Nagisa no Eki (渚の駅)",
+   "what": "A harbour stop with a small aquarium and a fishing museum."
+  },
+  {
+   "name": "Sunosaki lighthouse (洲埼灯台)",
+   "what": "The lighthouse on the south-west cape, near Nishikawana."
+  }
+ ],
+ "photo": {
+  "file": "File:Tateyama City viewed from Tateyama Castle-3.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tateyama_City_viewed_from_Tateyama_Castle-3.jpg/1280px-Tateyama_City_viewed_from_Tateyama_Castle-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tateyama_City_viewed_from_Tateyama_Castle-3.jpg",
+  "author": "Saigen Jiro",
+  "license": "CC0",
+  "alt": "The town and Tateyama Bay seen from the castle hill"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Tateyama City",
+   "url": "https://ja.wikipedia.org/wiki/館山市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Tateyama, Chiba",
+   "url": "https://en.wikipedia.org/wiki/Tateyama,_Chiba",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Okinoshima",
+   "url": "https://ja.wikipedia.org/wiki/沖ノ島_(千葉県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Daifuku-ji (Gake Kannon)",
+   "url": "https://ja.wikipedia.org/wiki/大福寺_(館山市)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Awa Shrine",
+   "url": "https://ja.wikipedia.org/wiki/安房神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Awa Regional Medical Center",
+   "url": "https://ja.wikipedia.org/wiki/安房地域医療センター",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): 2019 Boso Peninsula typhoon",
+   "url": "https://ja.wikipedia.org/wiki/令和元年房総半島台風",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tokyo Bay Aqua-Line",
+   "url": "https://ja.wikipedia.org/wiki/東京湾アクアライン",
+   "kind": "reference"
+  },
+  {
+   "title": "Kyodo News in Kumanichi: Chiba heavy rain, August 2026",
+   "url": "https://kumanichi.com/articles/2026197",
+   "kind": "news"
+  },
+  {
+   "title": "Chiba Prefecture: tsunami heights by place",
+   "url": "https://www.pref.chiba.lg.jp/bousai/documents/siryouyonnnoiti.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture: Awa swimming beaches in 2026",
+   "url": "https://www.pref.chiba.lg.jp/kc-awa/event-kaisuiyoku.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture: rules for recreational fishing",
+   "url": "https://www.pref.chiba.lg.jp/suisan/makiesa.html",
+   "kind": "official"
+  },
+  {
+   "title": "Chiba Prefecture: questions and answers on fishing rules",
+   "url": "https://www.pref.chiba.lg.jp/suisan/documents/yugyoqa.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "PADI: diving on the Boso Peninsula (2025)",
+   "url": "https://www.padi.com/jp/ja/blog/diving-in-chiba-boso-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf life: Chiba surf spots",
+   "url": "https://www.surf-life.blue/surf/spots/千葉県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Aumo: surf spots in Chiba",
+   "url": "https://aumo.jp/articles/25167",
+   "kind": "travel"
+  },
+  {
+   "title": "Nippon Tabi Magazine: Heisaura",
+   "url": "https://tabi-mag.jp/ch0068/",
+   "kind": "travel"
+  },
+  {
+   "title": "Nippon Tabi Magazine: Awa Yawatanmachi 2026",
+   "url": "https://tabi-mag.jp/tateyamayawatanmachi/",
+   "kind": "travel"
+  },
+  {
+   "title": "Maruchiba: Tateyama Bay fireworks 2026",
+   "url": "https://maruchiba.jp/event/detail_13922.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Maruchiba: food in Tateyama",
+   "url": "https://maruchiba.jp/gourmet/feature/detail_408.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Mapple: sushi in Tateyama (2026)",
+   "url": "https://www.mapple.net/article/2703/",
+   "kind": "travel"
+  },
+  {
+   "title": "Jorudan: Boso Nanohana highway bus",
+   "url": "https://mb.jorudan.co.jp/os/bexp/line/0530/",
+   "kind": "travel"
+  },
+  {
+   "title": "City-Cost: a winter visit to Tateyama (2025)",
+   "url": "https://www.city-cost.com/blogs/TonetoEdo/MdqrE-living_food_chiba_tateyama_shi_chiba",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu Kids: a couple who moved to Minamiboso (2021)",
+   "url": "https://kids.rurubu.jp/article/59205/",
+   "kind": "resident"
+  }
+ ]
+}

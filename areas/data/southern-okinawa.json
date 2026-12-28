@@ -1,0 +1,400 @@
+{
+ "slug": "southern-okinawa",
+ "name": "Southern Okinawa (Nanjo and Itoman)",
+ "ja": "南城市・糸満市",
+ "prefecture": "Okinawa",
+ "group": "Okinawa",
+ "houses": [
+  "3",
+  "S39",
+  "S13"
+ ],
+ "climate": {
+  "station": "Itokazu (Nanjo)",
+  "km": 2,
+  "high": [
+   18.5,
+   19.0,
+   20.6,
+   22.9,
+   25.6,
+   28.2,
+   30.5,
+   30.6,
+   29.5,
+   26.9,
+   23.7,
+   20.2
+  ],
+  "low": [
+   13.3,
+   13.4,
+   14.9,
+   17.3,
+   20.2,
+   23.5,
+   25.2,
+   25.0,
+   23.9,
+   21.5,
+   18.6,
+   15.1
+  ],
+  "rain": [
+   102.0,
+   120.0,
+   142.0,
+   164.0,
+   244.0,
+   289.0,
+   154.0,
+   182.0,
+   219.0,
+   169.0,
+   118.0,
+   126.0
+  ],
+  "sun": [
+   95.0,
+   94.0,
+   116.0,
+   116.0,
+   128.0,
+   141.0,
+   238.0,
+   212.0,
+   180.0,
+   170.0,
+   124.0,
+   107.0
+  ]
+ },
+ "tagline": "Fishing towns, holy places and war memorials on the coast south of Naha, close to the airport.",
+ "intro": [
+  "This is the southern end of Okinawa's main island. Nanjo (南城市) lies on the east coast, about 12 km from Naha. It was made in 2006 from four towns and villages, and it has the smallest population of Okinawa's eleven cities. One house is in Kubara (久原), in the old village of Chinen. Another is on Ojima (奥武島), a fishing island 1.7 km around with fewer than 900 people. A bridge joins it to the main island.",
+  "Itoman (糸満市) is a bigger fishing town on the west side, near the southern tip. The third house is there, in Nashiro (名城)."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Itoman about 61,000 (2020); Nanjo 46,690 when it was founded in 2006"
+  ],
+  [
+   "Nearest airport",
+   "Naha: about 25 min from Itoman, about 40 to 45 min from Ojima"
+  ],
+  [
+   "Nearest station",
+   "None; the Naha monorail is the only railway"
+  ],
+  [
+   "Nearest city",
+   "Naha"
+  ],
+  [
+   "Car",
+   "Needed in Nanjo, very useful in Itoman"
+  ],
+  [
+   "Main work",
+   "Farming and tourism in Nanjo; fishing, farming and services in Itoman"
+  ]
+ ],
+ "good": [
+  "Close to Naha and its airport, so short stays and visitors are easy.",
+  "The warmest sea around the main island: about 22°C in February and 29°C in August.",
+  "Real fishing culture. Itoman and Ojima still keep their boat races on the old calendar day, even on a weekday.",
+  "Newcomers are not rare. One small district in Chinen grew again thanks to families who moved in."
+ ],
+ "hard": [
+  "Typhoons hit directly. In June 2026 the storm zone lasted about 15 hours around Naha, and some homes in the prefecture had no power for two days.",
+  "Ojima is small and low, and Chinen faces the winter north-east wind. Check the flood and tsunami maps for each address.",
+  "Nanjo has no police station and no high school of its own. People use the neighbouring towns.",
+  "Salt air makes the steel in old concrete rust and crack the walls. This matters for houses from before 1990.",
+  "Visitors fill Ojima. Its tempura shops have long queues, and its lanes are narrow and winding.",
+  "The sea can kill. Schoolchildren had bad accidents at Ojima in 2023 and 2024."
+ ],
+ "weather": [
+  "The figures are from Itokazu, on high ground in Nanjo. January has highs of 18.5°C and lows of 13°C, with about 95 hours of sun. July is the sunniest month, with 238 hours, and highs of about 30.5°C.",
+  "May and June are the wet months, with 244 and 289 mm of rain. October and November are easier, with highs of 27°C and 24°C. Typhoons come mainly from summer to autumn, but one struck on 1 June 2026.",
+  "The sea south of the island is 25°C or more on average from May to November."
+ ],
+ "nature": [
+  "Much of the south is a flat table of coral limestone that drops to the sea in cliffs, above all around Cape Kyan and Mabuni in Itoman. Water runs through the rock and comes out as springs. In Sakitari cave in Nanjo, researchers found fish hooks made from shell about 23,000 years ago.",
+  "Poisonous habu snakes live on Okinawa's main island and are active at night. The habu jellyfish is a danger near beaches from June to September."
+ ],
+ "sea": [
+  "Surfers come for the reefs near Komesu in Itoman, below high cliffs. There are several peaks, but the path down is difficult. Kudaka (久高島), a small island off Chinen, has a left-hand wave for intermediate surfers on big typhoon swells. For divers, the west side of Ojima is often calm when other places are too rough, and it is used for beginners. In February the water is at its clearest, and humpback whales pass offshore from late December to early April.",
+  "Reef beaches have a hidden danger. At Odo beach in Itoman, water leaves through gaps in the reef and can pull a swimmer out. A man in his sixties died there in 2023. We could not confirm lifeguards at Nashiro or Ojima."
+ ],
+ "culture": [
+  "The south is the holy heart of the old Ryukyu Kingdom, the state that once ruled these islands. Its highest place of prayer is Sefa Utaki (斎場御嶽), a forest with tall rocks in Nanjo, now World Heritage. From there people prayed towards Kudaka, where the goddess Amamikiyo is said to have come down and begun the islands. An utaki (御嶽) is a sacred grove.",
+  "Itoman's fishermen were famous. In open wooden boats called sabani (サバニ) they went as far as the Indian Ocean, while the women sold the fish in Naha.",
+  "In 1945 the Battle of Okinawa ended here. The Himeyuri museum in Itoman tells the story of schoolgirls sent to nurse soldiers in caves. Bones are still being found, as in Itoman in 2025."
+ ],
+ "customs": [
+  "On Ojima, one woman served as the island's priestess for 65 years, until 2021. The island also spent seven years writing a dictionary of its own speech. We found no published figure for district fees.",
+  "Do not touch incense stones, do not enter closed groves and do not photograph people at prayer. Thefts and bad behaviour by visitors have closed part of Sefa Utaki. On Kudaka the land belongs to the community and cannot be bought. In the sea, do not collect sea urchins, octopus, lobster, giant clams or mozuku seaweed, because the fishing cooperatives hold the rights."
+ ],
+ "festivals": [
+  {
+   "when": "May or June (4th day of the 5th old month)",
+   "name": "Itoman Hare (糸満ハーレー)",
+   "what": "Boat races and prayers for a safe sea. In one race the crews turn their boats over on purpose. Held on 18 June 2026."
+  },
+  {
+   "when": "Same day",
+   "name": "Ojima Hari (奥武島ハーリー)",
+   "what": "Ojima's own sea festival. Men jump from the bridge and swim to their boats. Held on 18 June 2026."
+  },
+  {
+   "when": "September or October (full moon)",
+   "name": "Itoman Great Tug of War (糸満大綱引)",
+   "what": "North and south pull a giant rope, and anybody may join. Held on 25 September 2026."
+  },
+  {
+   "when": "November",
+   "name": "High priestess ceremony (聞得大君御新下り)",
+   "what": "Actors replay the old royal ceremony at Sefa Utaki. Held on 14 November 2026."
+  },
+  {
+   "when": "December",
+   "name": "Okinawa 100K Ultramarathon (沖縄100Kウルトラマラソン)",
+   "what": "A long road race in the south. In 2026 bad weather stopped it halfway."
+  }
+ ],
+ "food": [
+  "This is fish country. Itoman has a large fishing port and a fish market, and Ojima has the small Imaiyu market with a covered eating area opened in 2025. In summer, squid dries in the sun along Ojima's harbour."
+ ],
+ "dishes": [
+  {
+   "name": "Okinawan tempura (沖縄天ぷら)",
+   "what": "Fish, squid or seaweed in a thick, salty batter, eaten in the hand as a snack."
+  },
+  {
+   "name": "Sashimi bowl (海鮮丼)",
+   "what": "Raw local fish on rice, sold at Ojima's market."
+  },
+  {
+   "name": "Dried flying squid (トビイカ)",
+   "what": "Ojima's summer speciality, eaten as a snack or with a drink."
+  },
+  {
+   "name": "Jushi (ジューシー)",
+   "what": "Seasoned rice, often cooked at home."
+  },
+  {
+   "name": "Sata andagi (サーターアンダギー)",
+   "what": "Round fried dough balls, something like a doughnut."
+  }
+ ],
+ "transport": [
+  "Itoman is about 25 minutes by car from Naha airport, and Ojima is about 40 to 45. Many buses link Itoman and Naha, and Itoman also has a small bus that you book by phone, which visitors may use.",
+  "In Nanjo you change at the city hall to the N Bus (Nバス), which stops on Ojima. The ferry to Kudaka leaves from Azama port in Chinen: about 15 minutes by fast boat or 25 by ferry, six trips a day in all. Bad weather can stop it."
+ ],
+ "daily": [
+  "Itoman has a big shopping centre at Shiozaki, near the city hall. Chinen and Ojima have small supermarkets close by. Large hospitals with emergency departments are in Yaese and Tomigusuku, about 15 to 25 minutes away.",
+  "Internet speed at the houses was not confirmed. Keep water, food and a lamp ready."
+ ],
+ "residents": [
+  "An American who taught at a high school in Yaese, between the two cities, in 2023 and 2024 wrote that she would live in Okinawa again. She made friends by joining a tennis club in Naha and the village tug of war.",
+  "In Yoshitomi, a district of Chinen, the newspaper Ryukyu Shimpo wrote in 2014 that eight more households had come in two years. A newcomer was even chosen to lead the parents' group. We found no critical account from a migrant in this area."
+ ],
+ "see": [
+  {
+   "name": "Sefa Utaki (斎場御嶽)",
+   "what": "The holiest forest of the old kingdom. It closes on some old calendar days, so check first."
+  },
+  {
+   "name": "Kudaka island (久高島)",
+   "what": "A flat, quiet island of about 240 people and many holy places."
+  },
+  {
+   "name": "Himeyuri Peace Museum (ひめゆり平和祈念資料館)",
+   "what": "The story of the student nurses."
+  },
+  {
+   "name": "Peace Memorial Park (平和祈念公園)",
+   "what": "The main memorial of the battle, on the cliffs at Mabuni."
+  },
+  {
+   "name": "Okinawa World (おきなわワールド)",
+   "what": "The Gyokusendo cave and a small park about snakes."
+  }
+ ],
+ "photo": {
+  "file": "File:Ou Island Nanjo 202208.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Ou_Island_Nanjo_202208.jpg/1280px-Ou_Island_Nanjo_202208.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ou_Island_Nanjo_202208.jpg",
+  "author": "Kugel~commonswiki",
+  "license": "CC BY-SA 4.0",
+  "alt": "Ojima (Ou) island off the coast of Nanjo, southern Okinawa"
+ },
+ "sources": [
+  {
+   "title": "News on Hari boat races (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/ハーリー",
+   "kind": "news"
+  },
+  {
+   "title": "Nanjō, Okinawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nanjō,_Okinawa",
+   "kind": "reference"
+  },
+  {
+   "title": "南城市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/南城市",
+   "kind": "reference"
+  },
+  {
+   "title": "Itoman, Okinawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Itoman,_Okinawa",
+   "kind": "reference"
+  },
+  {
+   "title": "糸満市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/糸満市",
+   "kind": "reference"
+  },
+  {
+   "title": "奥武島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/奥武島_(沖縄県南城市)",
+   "kind": "reference"
+  },
+  {
+   "title": "斎場御嶽 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/斎場御嶽",
+   "kind": "reference"
+  },
+  {
+   "title": "久高島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/久高島",
+   "kind": "reference"
+  },
+  {
+   "title": "糸満ハーレー (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/糸満ハーレー",
+   "kind": "reference"
+  },
+  {
+   "title": "糸満大綱引 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/糸満大綱引",
+   "kind": "reference"
+  },
+  {
+   "title": "Himeyuri students (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Himeyuri_students",
+   "kind": "reference"
+  },
+  {
+   "title": "Southern Okinawa (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Southern_Okinawa",
+   "kind": "travel"
+  },
+  {
+   "title": "Ojima Island (Visit Okinawa Japan)",
+   "url": "https://visitokinawajapan.com/destinations/okinawa-main-island/southern-okinawa-main-island/ou-island/",
+   "kind": "official"
+  },
+  {
+   "title": "Coastal sea temperatures, Okinawa (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan_OK.html",
+   "kind": "official"
+  },
+  {
+   "title": "About habu snakes (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005847.html",
+   "kind": "official"
+  },
+  {
+   "title": "Habu jellyfish warning (Okinawa Prefecture, 2026)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005068/1005048.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing rights (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1010995/1011045.html",
+   "kind": "official"
+  },
+  {
+   "title": "A teacher's year in Yaese (Japan Society of Boston, 2024)",
+   "url": "https://www.japansocietyboston.org/post/laura-escher-okinawa-2023-2024",
+   "kind": "resident"
+  },
+  {
+   "title": "Newcomers bring life back to Yoshitomi (Ryukyu Shimpo, 2014)",
+   "url": "https://ryukyushimpo.jp/news/prentry-226321.html",
+   "kind": "resident"
+  },
+  {
+   "title": "News from Nanjo (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/nanjo-city",
+   "kind": "news"
+  },
+  {
+   "title": "News from Itoman (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/糸満市",
+   "kind": "news"
+  },
+  {
+   "title": "News from Ojima (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/tag/奥武島",
+   "kind": "news"
+  },
+  {
+   "title": "News on the Itoman Hare races (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/糸満ハーレー",
+   "kind": "news"
+  },
+  {
+   "title": "News on Kudaka island (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/久高島",
+   "kind": "news"
+  },
+  {
+   "title": "News on Sefa Utaki (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/斎場御嶽",
+   "kind": "news"
+  },
+  {
+   "title": "A dictionary of Ojima's speech (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/news/entry-1019720.html",
+   "kind": "news"
+  },
+  {
+   "title": "New eating area at Ojima market (Ryukyu Shimpo, 2025)",
+   "url": "https://ryukyushimpo.jp/region/entry-4387361.html",
+   "kind": "news"
+  },
+  {
+   "title": "Rip currents on reef beaches (Ryukyu Shimpo, 2024)",
+   "url": "https://ryukyushimpo.jp/living/entry-3255332.html",
+   "kind": "news"
+  },
+  {
+   "title": "Two-day power cut after Typhoon No. 6 (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5290481.html",
+   "kind": "news"
+  },
+  {
+   "title": "Salt damage to houses near the sea (Financial Field, 2026)",
+   "url": "https://financial-field.com/living/entry-508850",
+   "kind": "news"
+  },
+  {
+   "title": "Guide to Ojima (Activity Japan)",
+   "url": "https://en.activityjapan.com/feature/oujima/",
+   "kind": "travel"
+  },
+  {
+   "title": "February diving in Okinawa (Activity Japan)",
+   "url": "https://en.activityjapan.com/feature/february-okinawa-diving/",
+   "kind": "travel"
+  },
+  {
+   "title": "Guide to Okinawa surf (Surf Atlas)",
+   "url": "https://thesurfatlas.com/surfing-in-japan/okinawa-surf/",
+   "kind": "travel"
+  }
+ ]
+}

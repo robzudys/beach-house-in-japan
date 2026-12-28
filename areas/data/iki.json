@@ -1,0 +1,376 @@
+{
+ "slug": "iki",
+ "name": "Iki island",
+ "ja": "壱岐島",
+ "prefecture": "Nagasaki",
+ "group": "Kyushu",
+ "houses": [
+  "K9"
+ ],
+ "climate": {
+  "station": "Ashibe",
+  "km": 7,
+  "high": [
+   8.7,
+   9.7,
+   12.7,
+   17.2,
+   21.5,
+   24.3,
+   28.1,
+   29.7,
+   26.1,
+   21.6,
+   16.4,
+   11.2
+  ],
+  "low": [
+   3.7,
+   4.3,
+   7.0,
+   10.8,
+   14.8,
+   18.5,
+   22.7,
+   23.9,
+   21.0,
+   16.4,
+   11.0,
+   5.8
+  ],
+  "rain": [
+   76.0,
+   79.0,
+   128.0,
+   149.0,
+   165.0,
+   273.0,
+   316.0,
+   251.0,
+   174.0,
+   94.0,
+   98.0,
+   79.0
+  ],
+  "sun": [
+   125.0,
+   138.0,
+   170.0,
+   190.0,
+   199.0,
+   134.0,
+   175.0,
+   195.0,
+   159.0,
+   174.0,
+   147.0,
+   134.0
+  ]
+ },
+ "tagline": "A low, green farming and fishing island between Kyushu and Tsushima, about an hour from Fukuoka by fast boat.",
+ "intro": [
+  "Iki (壱岐) is an island of about 134 square kilometres in the sea called Genkai-nada, about 20 km off the north coast of Kyushu. It measures about 17 km from north to south and about 14 km from east to west. It belongs to Nagasaki Prefecture, but the closest big city in daily life is Fukuoka.",
+  "The island is low and open. The highest point is only 213 metres, and most of the land is below 100 metres, so you see rice fields, cattle, small woods and scattered farmhouses instead of steep mountains. There are four old towns: Gonoura (郷ノ浦) in the southwest is the main port, Katsumoto (勝本) is in the north, Ashibe (芦辺) in the east and Ishida (石田) in the southeast.",
+  "People live from fishing, farming, Iki beef, shochu (焼酎, a distilled spirit) and visitors. In 2021 the population was about 25,600, about half of the number in the late 1970s. A foreign parent who lived in Ashibe then wrote that the family passed dozens of abandoned houses on a fifteen minute walk to school."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 25,600 (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Iki Airport, with small planes to Nagasaki only"
+  ],
+  [
+   "Nearest station",
+   "None on the island; the nearest railways are in Karatsu and Fukuoka, across the sea"
+  ],
+  [
+   "Nearest city",
+   "Fukuoka, about 65 minutes by jetfoil (fast passenger boat)"
+  ],
+  [
+   "Car",
+   "Needed for most errands and beaches; there are local buses"
+  ],
+  [
+   "Main work",
+   "Fishing, farming, beef cattle, shochu making, tourism"
+  ]
+ ],
+ "good": [
+  "It is a real island that is still close to a big city. The jetfoil from central Fukuoka takes about an hour.",
+  "There are several natural white sand beaches with watch posts in summer, and one of them, Kiyoshihama, also gets waves for surfing.",
+  "Summers are a little cooler than on the mainland. The average August high is about 30 degrees, against about 32 in Karatsu.",
+  "The land is gentle and open, which makes it easier to cycle, walk and garden than on steep islands.",
+  "The island has a long and visible history, from a town of 2,000 years ago to more than 150 shrines."
+ ],
+ "hard": [
+  "You depend on boats. There is no bridge, and boats can be cancelled in high waves.",
+  "There is no direct flight to Fukuoka or Tokyo. The only air route goes to Nagasaki.",
+  "Winter is cool, with average highs of only about 9 degrees in January.",
+  "The number of people falls, young adults leave after high school, and many service jobs have too few workers.",
+  "Some official matters cannot be done on the island. One foreign resident had to fly to Nagasaki just to collect a driving licence.",
+  "Newcomers do not always fit in at once. A man who moved there in 2007 said that he had a hard time at first, and he later started a group for other newcomers."
+ ],
+ "weather": [
+  "The sea makes the climate even. Winters are cool but not freezing: in January the average high is about 9 degrees and the low about 4. The warm Tsushima Current passes the island, but humidity is high in every season. Air out a closed house often to limit mould.",
+  "Spring is mild, with highs of about 17 in April and 22 in May. The rainy season brings about 270 mm in June and 315 mm in July. August is the hottest and sunniest summer month, with highs near 30 and nights near 24, but it also has about 250 mm of rain. October is the best month for being outside: highs of about 22 and only about 94 mm of rain. Strong southerly wind in early spring has a famous name, haru-ichiban (春一番, first wind of spring), and the word is said to come from the fishermen of Iki.",
+  "The normal sea surface temperature around Iki is about 14.5 degrees in February and March, 18 in May, 21 in June, 25 in July, 27 in August, 25.5 in September and 23 in October. Swimming without a wetsuit is comfortable from about July to September."
+ ],
+ "nature": [
+  "Iki is the worn top of an old volcano, and most of it is a flat sheet of basalt (dark volcanic rock). It is not active now. The whole city lies in the Iki-Tsushima Quasi-National Park (a nationally protected scenic area). The coast is cut into many bays and is about 167 km long, although the island is small. In the southeast there is a wide rice plain called Fukaetabaru (深江田原).",
+  "Sea turtles are recorded along the coast. Whales and dolphins are now rarely seen near the shore, although whaling was once a big business here. Snakes live in the fields, so watch your feet in long grass. Residents and local reports also speak about sea change: less seaweed and fish stocks that move north."
+ ],
+ "sea": [
+  "In 2026 Tsutsukihama (筒城浜), 600 metres of white sand in the southeast, was open for swimming from 18 July to 31 August, with two watch posts from 9:00 to 17:00. Kiyoshihama (清石浜) on the east coast is about 500 metres long. It has higher waves, is popular for surfing and also had a watch post in summer. On the small protected island of Tatsunoshima (辰ノ島) in the north there is a clear, shallow beach that you reach by boat in the season.",
+  "Surfing here is a bonus and not a daily habit. No surf forecast page for Iki was found in the Nagasaki list that was checked, so ask locally about the best wind and swell. Trial dives with a local operator are offered at Nishikihama (錦浜), and must be booked by phone at least three days before if you need transport. Winter sea is cold (about 14 to 16 degrees)."
+ ],
+ "culture": [
+  "About 2,000 years ago Iki was a small kingdom that is named in an old Chinese history book. Its capital was at Harunotsuji (原の辻), where people have found a large settlement with ditches, Chinese coins and one of the oldest landing places for ships in Japan. Later the island stood in the path of enemies: Mongol armies landed in 1274 and 1281 and killed many people.",
+  "There are more than 150 shrines on this small island. The shrine dance called Iki Kagura (壱岐神楽) has been recorded since 1435 and is national heritage. Only Shinto priests of Iki and their families may dance and play it, on a space of just two tatami mats. The dances include sword and acrobatic parts.",
+  "People are proud of their barley shochu. Iki is seen as the birthplace of barley shochu, and the name is protected internationally. There are seven distilleries. In the past shochu was the drink for guests and for daily evenings, while sake was for celebrations."
+ ],
+ "customs": [
+  "Place names tell you what kind of village you are in. A name that ends in ura (浦) is a dense fishing village by the harbour, and a name that ends in fure (触) is farmland with scattered houses.",
+  "In the Yahata area in the east, women called ama (海女) still dive for sea urchin and shellfish without air tanks. They work from May to September and wear leotards, because the community does not allow wetsuits, so that nobody takes too much. This shows how strictly sea food is controlled. Do not collect shellfish yourself. In Nagasaki Prefecture only simple tools such as a rod, hand line or small hand net are allowed to the public. Spear guns are not allowed, and taking abalone or sea cucumber is a crime all over Japan.",
+  "Shrine land is sacred. At Kojima Shrine (小島神社), an islet that you can walk to at low tide, you may not take away even a twig. Residents say that islanders help each other quickly when asked, and that everyone keeps an eye on the children."
+ ],
+ "festivals": [
+  {
+   "when": "Last weekend of July (26 to 27 July in 2025)",
+   "name": "Gonoura Gion Yamagasa (郷ノ浦祇園山笠)",
+   "what": "The biggest summer festival of the island, more than 270 years old. Teams carry a tall decorated float through Gonoura and run up stone steps."
+  },
+  {
+   "when": "13 August (2026 date)",
+   "name": "Iki Island Night Sky Festival (壱岐の島夜空の祭典)",
+   "what": "About 2,000 fireworks very close to the public at Katsumoto port."
+  },
+  {
+   "when": "August",
+   "name": "Daikagura (大神楽) at Tsutsukihama",
+   "what": "About three hours of Iki shrine dance at the beach, open to the public."
+  },
+  {
+   "when": "October (17 October in 2026)",
+   "name": "Iki Ultramarathon (壱岐ウルトラマラソン)",
+   "what": "Runners go 100 km around the hilly island, or 50 km."
+  },
+  {
+   "when": "December",
+   "name": "Daidaikagura (大大神楽) at Sumiyoshi Shrine",
+   "what": "The longest and most solemn form of the dance, with about 30 parts over seven to nine hours."
+  }
+ ],
+ "food": [
+  "Iki has its own beef, rice, barley, vegetables and fish. A farmer who came back from the city says that fresh fish is cheap. Sea urchin is the famous product, caught from about mid-April to mid-October."
+ ],
+ "dishes": [
+  {
+   "name": "Sea urchin (ウニ)",
+   "what": "Eaten fresh or on rice in the season, and sold in small bottles."
+  },
+  {
+   "name": "Hikitoshi (ひきとおし)",
+   "what": "Chicken hotpot with many vegetables, cooked for guests and at Bon, New Year and festivals."
+  },
+  {
+   "name": "Iki beef (壱岐牛)",
+   "what": "A small local brand, only about 900 animals a year, served as steak, barbecue or hamburger."
+  },
+  {
+   "name": "Swordtip squid (剣先イカ)",
+   "what": "A squid that is known for its sweet taste."
+  },
+  {
+   "name": "Iki shochu (壱岐焼酎)",
+   "what": "A spirit made from two parts barley and one part rice malt."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Fukuoka. The airport is close to Hakata port, where the boats leave. The jetfoil takes about 65 minutes to Iki (Gonoura or Ashibe). Slower car ferries run on the same route. Another car ferry goes from Karatsu in Saga Prefecture to Indoji (印通寺) in the south of Iki in about 1 hour 45 minutes, and this is a useful route for people with a car.",
+  "By air there are normally two return flights a day to Nagasaki, about 30 minutes each. The runway is only 1,200 metres long, so only small propeller planes can use it, and the future type of plane has been a worry.",
+  "On the island Iki Kotsu runs buses between the ports, towns, airport and hospital. Check the current timetable before you plan a life without a car. Boats can stop in high waves. Plan a spare day before a long flight."
+ ],
+ "daily": [
+  "The main hospital is Nagasaki Prefecture Iki Hospital (長崎県壱岐病院) in Gonoura, a public hospital with many departments, including surgery and children's medicine. It is also a disaster base hospital. Some departments may open only on certain days, so ask before you go. Difficult cases may need a transfer to the mainland; details are not confirmed.",
+  "In 2018 about 37 percent of the people were over 65. The island runs a programme that invites families and children from other places, also from abroad, to live there for a year. The city looks for remote workers too. Internet speed at a given address and the number of English speakers are not confirmed.",
+  "A house near the sea here meets salt wind, humidity and long empty periods. Plan somebody to open windows and check the roof. Summer is the main season for visitors."
+ ],
+ "residents": [
+  "A foreign father who moved to Iki with his family in 2020 wrote that the whole community knew his children and watched over them, and that they had a house close to the sea. He also described abandoned houses, empty fields and an almost complete lack of people in their twenties (Unseen Japan, 2021, and his own newsletter).",
+  "A health worker who came from Fukuoka in 2007 says that small actions show results on Iki, but that he found it hard to fit in at first (Nagasaki Prefecture magazine, 2018). Farmers who moved or returned speak of quick help and family-like care from older farmers. That article was paid for by the farm cooperative, so read it with some caution."
+ ],
+ "see": [
+  {
+   "name": "Harunotsuji (原の辻遺跡)",
+   "what": "The site of the 2,000-year-old capital, in the middle of a rice plain."
+  },
+  {
+   "name": "Kojima Shrine (小島神社)",
+   "what": "A shrine on an islet; a path to it appears for a few hours at low tide."
+  },
+  {
+   "name": "Saruiwa (猿岩)",
+   "what": "A sea rock that looks like a monkey in profile."
+  },
+  {
+   "name": "Tatsunoshima (辰ノ島)",
+   "what": "An uninhabited island with cliffs and clear water, reached by boat from Katsumoto."
+  },
+  {
+   "name": "Soroku burial mound (双六古墳)",
+   "what": "A 91-metre grave mound from the 6th century, the largest in Nagasaki Prefecture."
+  },
+  {
+   "name": "Yunomoto hot spring (湯本温泉)",
+   "what": "A hot spring village in the northwest with very hot natural water."
+  },
+  {
+   "name": "Takenotsuji (岳ノ辻)",
+   "what": "The highest hill, 213 metres, in the south of the island."
+  }
+ ],
+ "photo": {
+  "file": "File:日本の渚百選 筒城浜.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B8%9A%E7%99%BE%E9%81%B8_%E7%AD%92%E5%9F%8E%E6%B5%9C.jpg/1280px-%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B8%9A%E7%99%BE%E9%81%B8_%E7%AD%92%E5%9F%8E%E6%B5%9C.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B8%9A%E7%99%BE%E9%81%B8_%E7%AD%92%E5%9F%8E%E6%B5%9C.jpg",
+  "author": "Ubuhouse",
+  "license": "CC BY-SA 4.0",
+  "alt": "White sand and clear sea at Tsutsukihama beach on Iki, with a rocky point"
+ },
+ "sources": [
+  {
+   "title": "Iki island (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/壱岐島",
+   "kind": "reference"
+  },
+  {
+   "title": "Iki City (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/壱岐市",
+   "kind": "reference"
+  },
+  {
+   "title": "Iki Island (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Iki_Island",
+   "kind": "reference"
+  },
+  {
+   "title": "Iki Airport (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/壱岐空港",
+   "kind": "reference"
+  },
+  {
+   "title": "Iki Kagura (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/壱岐神楽",
+   "kind": "reference"
+  },
+  {
+   "title": "Iki shochu (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/壱岐焼酎",
+   "kind": "reference"
+  },
+  {
+   "title": "Harunotsuji site (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/原の辻遺跡",
+   "kind": "reference"
+  },
+  {
+   "title": "Shrines and kagura on Iki (Japan Tourism Agency texts)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00646.html",
+   "kind": "official"
+  },
+  {
+   "title": "Learn about Iki Island (Nagasaki tourism site)",
+   "url": "https://www.discover-nagasaki.com/en/featured-topics/about_iki",
+   "kind": "official"
+  },
+  {
+   "title": "Food of Iki (Nagasaki tourism site)",
+   "url": "https://www.discover-nagasaki.com/en/featured-topics/iki_gourmet",
+   "kind": "official"
+  },
+  {
+   "title": "Local dishes of Nagasaki (Ministry of Agriculture)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/nagasaki.html",
+   "kind": "official"
+  },
+  {
+   "title": "Schools on remote islands, by a father who lived on Iki (Unseen Japan, 2021)",
+   "url": "https://unseen-japan.com/how-schools-on-remote-japanese-islands-are-fighting-depopulation/",
+   "kind": "resident"
+  },
+  {
+   "title": "Newsletter from Iki (May 2020)",
+   "url": "https://buttondown.com/chadkoh/archive/22-made-it-to-the-island-made-it-to-safety",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview with a health worker who moved to Iki (Nagasaki Prefecture, 2018)",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2018/11/1542077410.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Young farmers on Iki (Mynavi Agri, sponsored, 2022)",
+   "url": "https://agri.mynavi.jp/2022_09_30_202218",
+   "kind": "resident"
+  },
+  {
+   "title": "Nagasaki beaches 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3320?page=2",
+   "kind": "travel"
+  },
+  {
+   "title": "Trial dive at Nishikihama (Furusato Choice)",
+   "url": "https://www.furusato-tax.jp/product/detail/42210/5120594",
+   "kind": "travel"
+  },
+  {
+   "title": "Gonoura Gion Yamagasa (Iko-yo)",
+   "url": "https://iko-yo.net/events/501742",
+   "kind": "travel"
+  },
+  {
+   "title": "Iki fireworks 2026 (Weathernews)",
+   "url": "https://weathernews.jp/hanabi/spot/5101019/",
+   "kind": "travel"
+  },
+  {
+   "title": "Iki Ultramarathon 2026 (Nippon Travel)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10634190.htm",
+   "kind": "travel"
+  },
+  {
+   "title": "Indoji ferry terminal (Tabi-mag)",
+   "url": "https://tabi-mag.jp/ns0330/",
+   "kind": "travel"
+  },
+  {
+   "title": "Domestic ferries from Hakata port (Fukuoka City, 2025)",
+   "url": "https://www.city.fukuoka.lg.jp/kowan/koei/hakata-port/ferry.html",
+   "kind": "official"
+  },
+  {
+   "title": "Iki Hospital (Medical Note)",
+   "url": "https://medicalnote.jp/hospitals/4840",
+   "kind": "reference"
+  },
+  {
+   "title": "Rules for fishing by the public (Nagasaki Prefecture)",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2025/05/1747874936.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "National ban on taking abalone and sea cucumber (Kumamoto Prefecture)",
+   "url": "https://www.pref.kumamoto.jp/soshiki/94/122478.html",
+   "kind": "official"
+  },
+  {
+   "title": "Sea temperature normals, Iki channel (Japan Meteorological Agency)",
+   "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area603-stat.txt",
+   "kind": "official"
+  }
+ ]
+}

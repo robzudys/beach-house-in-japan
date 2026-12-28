@@ -1,0 +1,310 @@
+{
+ "slug": "sadamisaki",
+ "name": "Ikata and the Sadamisaki peninsula",
+ "ja": "伊方町・佐田岬半島",
+ "prefecture": "Ehime",
+ "group": "Shikoku",
+ "houses": [
+  "S49"
+ ],
+ "climate": {
+  "station": "Seto",
+  "km": 7,
+  "high": [
+   8.8,
+   9.7,
+   12.7,
+   17.4,
+   21.5,
+   24.1,
+   27.9,
+   29.6,
+   26.3,
+   21.6,
+   16.7,
+   11.5
+  ],
+  "low": [
+   4.6,
+   4.9,
+   7.0,
+   11.0,
+   15.1,
+   18.7,
+   22.7,
+   24.0,
+   21.4,
+   17.2,
+   12.3,
+   7.1
+  ],
+  "rain": [
+   65.0,
+   75.0,
+   111.0,
+   118.0,
+   156.0,
+   286.0,
+   219.0,
+   105.0,
+   194.0,
+   139.0,
+   86.0,
+   74.0
+  ],
+  "sun": [
+   123.0,
+   138.0,
+   187.0,
+   202.0,
+   214.0,
+   151.0,
+   195.0,
+   238.0,
+   178.0,
+   171.0,
+   140.0,
+   117.0
+  ]
+ },
+ "tagline": "Japan's narrowest peninsula: steep citrus terraces, small fishing harbours, wind turbines and a nuclear power station.",
+ "intro": [
+  "The Sadamisaki peninsula (佐田岬半島) sticks out about 40 km from the west end of Shikoku towards Kyushu. Almost all of it is the town of Ikata (伊方町) in Ehime prefecture. A mountain ridge runs along the middle, with the Inland Sea on the north and the Uwa Sea on the south.",
+  "About 7,200 people live here (November 2026), down from about 12,000 in 2005. They live in roughly 50 small settlements squeezed between steep hills and the water, nearly all with a fishing harbour. People grow citrus fruit, catch fish, or work for the town and the power station. Oku (大久), on the south side, is one of the few villages with a sand beach."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 7,200 in Ikata town (November 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Matsuyama, about 2 hours by car from Misaki"
+  ],
+  [
+   "Nearest station",
+   "JR Yawatahama, about 1 hour by car from Misaki; no railway on the peninsula"
+  ],
+  [
+   "Nearest city",
+   "Yawatahama for shopping"
+  ],
+  [
+   "Car",
+   "Needed; only a few buses a day"
+  ],
+  [
+   "Main work",
+   "Citrus farming, fishing, electricity"
+  ]
+ ],
+ "good": [
+  "Wide sea views on both sides, and very little traffic.",
+  "Residents and seasonal workers describe warm neighbours who share fish, fruit and meals.",
+  "Fishing is possible close to almost every village.",
+  "A car ferry, about 16 times a day, reaches Kyushu in 70 minutes.",
+  "Winter is mild on the coast and snow is rare."
+ ],
+ "hard": [
+  "The only nuclear power station on Shikoku is here. The official plan treats everyone west of it as a special evacuation group, because Route 197 is the only main road out.",
+  "If road, port and air are all blocked, the plan is to stay indoors with supplies for about seven days.",
+  "The wind is strong, especially from the northwest in winter, and typhoons hit the south side.",
+  "The slopes are steep and the ground is weak in places, with known landslide areas.",
+  "A large supermarket, a full hospital and trains are all off the peninsula.",
+  "The town keeps shrinking and ageing."
+ ],
+ "weather": [
+  "The sea keeps the temperature even. January and February have average highs near 9 to 10°C and lows near 5°C. The northwest wind makes it feel colder. Snow usually falls only once or twice a year.",
+  "June is very wet (about 285 mm) and July still has about 220 mm. August is the best month: a high of 29.6°C, only about 105 mm of rain and the most sun. September brings rain and typhoon risk.",
+  "The beach season is July and August, and September if no typhoon is near. Japan Meteorological Agency averages for the northern Bungo Channel give about 15°C in February and 27°C in August."
+ ],
+ "nature": [
+  "Most of the shore is rock and cliff. Sand is rare and is found only on the south side, at places such as Oku, Kawanohama and Shionashi. The strait at the tip, between Shikoku and Kyushu, has strong currents and many reefs, and is dangerous for small boats. The cape is in the Seto Inland Sea National Park.",
+  "The ridge has 58 wind turbines and rows of wild cherry trees. Wild boar live in the hills. The Median Tectonic Line, a great fault, passes close to the peninsula."
+ ],
+ "sea": [
+  "Oku and Kawanohama are listed as swimming beaches. We found no surf spot, and no recent information about lifeguards.",
+  "We also found no dive shop or well-known dive point on the peninsula. Fishing is the real sea sport here, above all for horse mackerel."
+ ],
+ "culture": [
+  "Until the 1960s, buses did not reach the outer villages, and people travelled by boat from harbour to harbour. The old road 197 was so bad that people read its number as 'i-ku-na', or 'don't go'. The new ridge road opened in 1987 and is called the Melody Line.",
+  "Before the attack on Pearl Harbor, the navy secretly trained small submarines in Mitsukue Bay. A monument remembers nine men who died. The former town of Seto, which includes Oku, is also the birthplace of Shuji Nakamura, a Nobel Prize winner for the blue LED.",
+  "The country has registered the peninsula's first Bon ceremonies for the newly dead as an intangible folk culture property. The dialect is the southern form of Iyo speech, and 'kinahaiya' means 'come and visit'."
+ ],
+ "customs": [
+  "People give each other fish and fruit all the time, and they ask questions if they do not see you. One woman who married a farmer in a small village says almost everyone there is a relative, and she likes the attention.",
+  "Harvest time in November and December decides the rhythm of life, and work starts early. The peninsula lives from lobster, turban shell, abalone and seaweed, so do not take them yourself: these normally belong to the fishing cooperative. We could not confirm neighbourhood fees or duties for Oku."
+ ],
+ "festivals": [
+  {
+   "when": "September",
+   "name": "Shanshan Odori (しゃんしゃん踊り)",
+   "what": "People of Oku dance on the shore for the spirit of a woman whose body was washed up in the Edo period. The town says it is more than 300 years old; ask if it is held this year."
+  },
+  {
+   "when": "8 and 9 October",
+   "name": "Misaki Autumn Festival (三崎秋祭り)",
+   "what": "A 10 m 'ox demon' and a large drum float are raised and dropped against each other. It was announced again for 2026."
+  },
+  {
+   "when": "November (2026)",
+   "name": "Kinahaiya Ikata Festival (きなはいや伊方まつり)",
+   "what": "The main town festival, with food, music and fireworks. In 2026 it moved to autumn, on 1 November."
+  },
+  {
+   "when": "February",
+   "name": "Futanazu Oise Odori (お伊勢踊り)",
+   "what": "A shrine dance by about 40 villagers on 10 and 11 February, according to the town page."
+  }
+ ],
+ "food": [
+  "Meals are built on small fish, citrus and home-grown vegetables, and barley miso is made at home. The port of Misaki has a convenience store."
+ ],
+ "dishes": [
+  {
+   "name": "Shirasu-don (しらす丼)",
+   "what": "Rice with tiny young sardines, raw or lightly boiled, sold at Misaki port."
+  },
+  {
+   "name": "Jakoten (じゃこ天)",
+   "what": "A fried cake of minced small fish."
+  },
+  {
+   "name": "Misaki aji and saba (岬あじ・岬さば)",
+   "what": "Horse mackerel and mackerel from the fast strait, sold as a local brand."
+  },
+  {
+   "name": "Spiny lobster (伊勢えび)",
+   "what": "A local catch, also used in festival events."
+  },
+  {
+   "name": "Citrus (柑橘)",
+   "what": "Many kinds, from early mandarins in autumn to kiyomi in about March."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Tokyo or Osaka and then to Matsuyama, or go through Kyushu. The Kokudo 94 ferry crosses between Misaki and Saganoseki in Oita in 70 minutes, about 16 times a day. The basic fare was 1,200 yen for an adult and 9,800 yen for a car under 5 m, plus a fuel charge (December 2026). Sailings are cut for ship checks in winter.",
+  "Route 197 runs along the ridge and is fast, wide and almost without traffic lights. The roads down to the villages are narrow. Buses to Yawatahama and Matsuyama exist, but only one or a few run each day.",
+  "In a typhoon, expect the ferry to stop and the villages to depend on one road."
+ ],
+ "daily": [
+  "The town has small shops, clinics and a hot spring bath, Kamegaike. A visitor who came to check the area for a move found that everyday shopping is fine near the town hall, 15 minutes from Honai. Oku is much farther out. For serious illness, people go to Yawatahama or farther.",
+  "A cable TV network has served the area since the 1990s, but ask about real internet speed at your address."
+ ],
+ "residents": [
+  "A woman from Aichi came as a seasonal fruit picker, moved in 2021 and later married a farmer. In a 2024 interview on Ehime's migration site she says people are kind and warm, and that the town prepares well for disasters because of the power station. A picker from Kyoto wrote about six weeks in a beach village in 2021: a welcome party for 30 people, gifts of fresh fish, and farmers aged 65 to 75 carrying 20 kg boxes all day.",
+  "A man from Nagoya who visited in 2026 before a possible move liked the roads and the fishing. He also noted worry about medical care inside the town. These are mostly positive voices. We found no detailed account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Sadamisaki lighthouse (佐田岬灯台)",
+   "what": "The westernmost point of Shikoku, after a walk of about 25 minutes from the car park."
+  },
+  {
+   "name": "Melody Line (メロディーライン)",
+   "what": "The ridge road with sea on both sides and cherry trees in spring."
+  },
+  {
+   "name": "Seto Wind Hill Park (せと風の丘パーク)",
+   "what": "A viewpoint among the turbines."
+  },
+  {
+   "name": "Sadamisaki Peninsula Museum (佐田岬半島ミュージアム)",
+   "what": "A roadside station and museum about local life, opened in 2023."
+  },
+  {
+   "name": "Hanahana (佐田岬はなはな)",
+   "what": "Food, shops and tourist information beside the ferry port."
+  }
+ ],
+ "photo": {
+  "file": "File:Shores of Misaki.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Shores_of_Misaki.jpg/1280px-Shores_of_Misaki.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shores_of_Misaki.jpg",
+  "author": "Amake",
+  "license": "CC BY-SA 3.0",
+  "alt": "Stony shore, sea wall and breakwaters at Misaki in Ikata, with green hills behind"
+ },
+ "sources": [
+  {
+   "title": "Ikata town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/伊方町",
+   "kind": "reference"
+  },
+  {
+   "title": "Ikata (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ikata",
+   "kind": "reference"
+  },
+  {
+   "title": "Sadamisaki peninsula (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/佐田岬半島",
+   "kind": "reference"
+  },
+  {
+   "title": "Former Seto town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/瀬戸町_(愛媛県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Misaki port (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/三崎港_(愛媛県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Sadamisaki lighthouse (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/佐田岬灯台",
+   "kind": "reference"
+  },
+  {
+   "title": "Ikata town: events in Seto",
+   "url": "https://www.town.ikata.ehime.jp/soshiki/5/84.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ikata town: events in Misaki",
+   "url": "https://www.town.ikata.ehime.jp/soshiki/5/83.html",
+   "kind": "official"
+  },
+  {
+   "title": "Cabinet Office: Ikata nuclear emergency plan (2020)",
+   "url": "https://www8.cao.go.jp/genshiryoku_bousai/pdf/02_ikata_0403.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ikata Chamber of Commerce: festival 2026",
+   "url": "https://r.goope.jp/srb-38-40/info/6959960",
+   "kind": "official"
+  },
+  {
+   "title": "Sadamisaki tourism: restaurants",
+   "url": "https://www.sadamisaki.com/eat/restaurant-snack/",
+   "kind": "official"
+  },
+  {
+   "title": "Misaki to Saganoseki ferry times and fares",
+   "url": "https://ferryjikoku.lauttainfo.com/misaki-saganoseki-ferry/",
+   "kind": "travel"
+  },
+  {
+   "title": "Ehime Epuri: Misaki autumn festival 2026",
+   "url": "https://ehime-epuri.jp/79998",
+   "kind": "travel"
+  },
+  {
+   "title": "Ehime migration site: from Aichi to Ikata (2024)",
+   "url": "https://e-iju.net/interview/90/",
+   "kind": "resident"
+  },
+  {
+   "title": "Seasonal worker's diary (2021 to 2022)",
+   "url": "https://note.com/dodo55/n/n1b17cc9b6ac4",
+   "kind": "resident"
+  },
+  {
+   "title": "Visit report before a move (2026)",
+   "url": "https://hariq-oshima.com/ikata-iju-report/",
+   "kind": "travel"
+  }
+ ]
+}

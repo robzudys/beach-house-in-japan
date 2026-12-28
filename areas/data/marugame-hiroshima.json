@@ -1,0 +1,319 @@
+{
+ "slug": "marugame-hiroshima",
+ "name": "Hiroshima island, Marugame (Shiwaku islands)",
+ "ja": "丸亀市広島・塩飽諸島",
+ "prefecture": "Kagawa",
+ "group": "Shikoku",
+ "houses": [
+  "W5"
+ ],
+ "climate": {
+  "station": "Tadotsu",
+  "km": 13,
+  "high": [
+   9.6,
+   10.2,
+   13.6,
+   19.0,
+   23.8,
+   26.6,
+   30.9,
+   32.7,
+   28.7,
+   23.1,
+   17.3,
+   12.1
+  ],
+  "low": [
+   2.7,
+   2.6,
+   5.2,
+   10.0,
+   15.0,
+   19.5,
+   23.9,
+   25.1,
+   21.2,
+   15.2,
+   9.4,
+   4.8
+  ],
+  "rain": [
+   38.0,
+   46.0,
+   81.0,
+   80.0,
+   106.0,
+   161.0,
+   161.0,
+   89.0,
+   149.0,
+   106.0,
+   54.0,
+   46.0
+  ],
+  "sun": [
+   142.0,
+   151.0,
+   181.0,
+   199.0,
+   214.0,
+   163.0,
+   205.0,
+   234.0,
+   166.0,
+   172.0,
+   150.0,
+   139.0
+  ]
+ },
+ "tagline": "A small stone-quarry island in the Inland Sea with 141 people, no food shop and a deep seafaring history.",
+ "intro": [
+  "This Hiroshima (広島) is an island, not the famous city. It belongs to Marugame city in Kagawa prefecture and is often called Sanuki Hiroshima. It is about 12.5 km off the coast of Shikoku and covers 11.7 square km. It is the largest of the Shiwaku Islands (塩飽諸島), a group of 28.",
+  "In November 2026 only 141 people lived in its seven hamlets, down from 195 in 2018. Enoura (江の浦), where the boat arrives, had 38. The island is known for its granite, called Aoki stone. Life here is quiet, beautiful and inconvenient, and depends on the boat."
+ ],
+ "facts": [
+  [
+   "Population",
+   "141 (November 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Takamatsu, on the main island of Shikoku"
+  ],
+  [
+   "Nearest station",
+   "JR Marugame, after the boat"
+  ],
+  [
+   "Nearest city",
+   "Marugame, about 21 minutes by passenger boat"
+  ],
+  [
+   "Car",
+   "Useful on the island; a car ferry carries cars"
+  ],
+  [
+   "Main work",
+   "Stone quarrying"
+  ]
+ ],
+ "good": [
+  "A new passenger boat, in service since December 2026, takes only about 21 minutes.",
+  "The scenery is calm and open, with very little traffic.",
+  "Visitors and newcomers speak of kind, friendly islanders.",
+  "Young families and artists have moved in, and the school reopened in 2025.",
+  "The climate is dry and sunny."
+ ],
+ "hard": [
+  "There is no food shop. A mobile shop truck comes once a week.",
+  "Boats stop in wind of about 10 m per second or waves of 1 m, so you can be stuck on either side.",
+  "The population is tiny and old, and the boat company loses money on the route.",
+  "Quarry blasting can be loud.",
+  "Wild boar swam to the island some years ago and now live there.",
+  "There is no surf, and we found no dive shop."
+ ],
+ "weather": [
+  "The nearest climate data is from Tadotsu, on the coast of Shikoku. January has an average high of 9.6°C, a low of 2.7°C and only 38 mm of rain. Spring is mild, with a high of 19°C in April. Rain is highest in June and July, at about 160 mm a month, and the whole year has only about 1,100 mm.",
+  "August is hot, with an average high of 32.7°C, nights near 25°C and about 234 hours of sun. September has about 150 mm of rain, and October and November are pleasant.",
+  "The beach season is July to early September. Japan Meteorological Agency averages show a sea of about 10°C in February and 28°C in August, and 24°C or more only from July to September."
+ ],
+ "nature": [
+  "The island is steep and green. Mount Oto (王頭山), 312 m, is the highest point of the Shiwaku Islands. Parts of the hills have been cut open by quarries, and piles of stone stand by the road. Small beaches lie near Enoura and Moura.",
+  "Take the wild boar seriously. A visitor in 2026 was advised not to cycle the east side of the island."
+ ],
+ "sea": [
+  "The sea is the calm Inland Sea, so it suits short swims, paddling and fishing. Enoura has a beach with toilets and showers nearby. The beach at Moura (茂浦) has the joking nickname Florida of Hiroshima. We found no lifeguards or official swimming season for either beach.",
+  "There is no surf here. We found no diving either. For both, you would travel to the Pacific coast of Shikoku, first by boat and then by car."
+ ],
+ "culture": [
+  "The people of Shiwaku were famous sailors. In 1590 the ruler Toyotomi Hideyoshi gave the islands to 650 seamen, called ninmyo (人名), and they governed themselves until 1870. In 1860 the Kanrin Maru, a Japanese warship, crossed the Pacific to San Francisco. Of its 50 sailors, 35 came from Shiwaku, and 11 of them from this island.",
+  "When shipping declined, many islanders became carpenters. Stone was the other trade, and Aoki stone was used for Osaka Castle. The stone islands of this sea are now listed as Japan Heritage. The Onoe house, built on high stone walls by a shipping family, still stands.",
+  "The founder of Shingon Buddhism, Kukai, is said to have trained on Mount Shingyo (心経山), and small stone Buddhas stand all around the island."
+ ],
+ "customs": [
+  "Sharing is practical here. Older people grow vegetables and exchange them, and some use a food delivery co-op. When a visitor meets an islander on the road, both say hello.",
+  "In spring, on the pilgrimage day of Odaishi-mairi, local people offer free food to walkers. We could not confirm neighbourhood fees, or the rules on taking shellfish and seaweed. Ask the district head before you buy, and never take shellfish without asking."
+ ],
+ "festivals": [
+  {
+   "when": "Spring (7 May in 2026)",
+   "name": "Odaishi-mairi (お大師まいり)",
+   "what": "A walk around small Buddhist halls, where islanders give food to visitors."
+  },
+  {
+   "when": "November (21 November in 2026)",
+   "name": "Iroha Stone Walk (いろは石ウオーク)",
+   "what": "A 14 km walk around the island to find 43 carved stones. The 18th was held in 2026."
+  },
+  {
+   "when": "February",
+   "name": "Momote archery at Moura (ももて祭)",
+   "what": "A shrine event with bows and arrows. We could not confirm that it is still held every year."
+  }
+ ],
+ "food": [
+  "Most food comes by boat. A cafe opened in October 2026, the Island Log House, and the waiting room at the port has had a weekend cafe that serves pizza with wild boar. Do not arrive for a holiday without supplies, and expect to shop in Marugame."
+ ],
+ "dishes": [
+  {
+   "name": "Tako-meshi (たこ飯)",
+   "what": "Rice cooked with octopus, an island home dish."
+  },
+  {
+   "name": "Wild boar pizza (猪ピザ)",
+   "what": "A new island dish, sold at weekends at the port cafe when it was reported in 2024."
+  },
+  {
+   "name": "Sanuki udon (讃岐うどん)",
+   "what": "The firm wheat noodles of Kagawa."
+  },
+  {
+   "name": "Iriko-meshi (いりこ飯)",
+   "what": "Rice with small dried sardines."
+  },
+  {
+   "name": "Imotako (いもたこ)",
+   "what": "Taro and octopus cooked together."
+  },
+  {
+   "name": "Anmochi zoni (あん餅雑煮)",
+   "what": "New Year soup with a sweet filled rice cake."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Takamatsu, usually with a change in Tokyo, or to Osaka and go on by train to Marugame. The port is in the city.",
+  "The Bisan Ferry company runs to Enoura. The passenger boat makes five round trips a day and costs 580 yen one way. The car ferry usually makes three trips and takes about 45 minutes. A car of 3 to 4 m costs 4,020 yen with its driver, and you must book by telephone the day before. The first boat leaves Marugame at 6:05 and the last at 17:45. The last boat back leaves Enoura at 18:10 (December 2026).",
+  "On the island there is a community bus, which goes to Moura, and electric bicycles for rent at the port. In strong wind, check before you travel."
+ ],
+ "daily": [
+  "There is a small city clinic, but hospitals, supermarkets, banks and most offices are in Marugame. Vending machines are found in only two hamlets. We could not confirm internet speed or any English services. Two smaller neighbours, Teshima and Oteshima, have even fewer services.",
+  "Many houses are empty, yet people who want to move say they cannot find one to buy or rent. Before you buy, ask who will repair it, and what it costs to bring building materials by ferry."
+ ],
+ "residents": [
+  "A family from Chiba moved here in March 2025 and opened a cafe in October 2026. They told a local radio station that shopping is the main problem, and that before them no shop was open on weekdays. They also said that would-be newcomers cannot find homes, although many stand empty.",
+  "An artist who came after university, and works at a city cultural facility, says on the city website that the islanders have been kind. The lady at the visitor desk told a tourist in 2026 that some people move to Marugame when they get old. Most of these voices are positive or public ones, and we found none from a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Onoe house (尾上邸)",
+   "what": "A shipping merchant's house on high walls of Aoki stone."
+  },
+  {
+   "name": "Mount Oto (王頭山)",
+   "what": "The top of the island, at 312 m."
+  },
+  {
+   "name": "Aoki quarries (青木)",
+   "what": "The working stone hamlet with a small stone museum that needs booking."
+  },
+  {
+   "name": "Moura (茂浦)",
+   "what": "Old lanes, a beach and temple graves of Kanrin Maru sailors."
+  },
+  {
+   "name": "Honjima (本島)",
+   "what": "The next island, with the preserved village of Kasashima and the old Shiwaku government office of 1798."
+  }
+ ],
+ "photo": {
+  "file": "File:Onoe Residence, Hiroshima.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Onoe_Residence%2C_Hiroshima.jpg/1280px-Onoe_Residence%2C_Hiroshima.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Onoe_Residence,_Hiroshima.jpg",
+  "author": "LT sfm",
+  "license": "CC BY-SA 4.0",
+  "alt": "The old Onoe house on high stone walls on Hiroshima island"
+ },
+ "sources": [
+  {
+   "title": "Hiroshima island, Kagawa (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/広島_(香川県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Shiwaku Islands (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/塩飽諸島",
+   "kind": "reference"
+  },
+  {
+   "title": "Shiwaku Islands (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shiwaku_Islands",
+   "kind": "reference"
+  },
+  {
+   "title": "Honjima (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/本島_(香川県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Bisan Ferry (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/備讃フェリー",
+   "kind": "reference"
+  },
+  {
+   "title": "Marugame city: population by district (November 2026)",
+   "url": "https://www.city.marugame.lg.jp/page/2604.html",
+   "kind": "official"
+  },
+  {
+   "title": "Bisan Ferry: timetable and fares",
+   "url": "https://bisan-ferry.jp/time_table/",
+   "kind": "official"
+  },
+  {
+   "title": "New passenger boat Blue Bisan (December 2026)",
+   "url": "https://portai.jp/news-20261224-bisan-ferry-blue-bisan-marugame-hiroshima/",
+   "kind": "news"
+  },
+  {
+   "title": "Shimarebi: Sanuki Hiroshima",
+   "url": "https://shimarebi.com/island/sanukihiroshima/",
+   "kind": "travel"
+  },
+  {
+   "title": "KSB news: boar pizza cafe (2024)",
+   "url": "https://news.ksb.co.jp/article/15155112",
+   "kind": "news"
+  },
+  {
+   "title": "FM Kagawa: the Island Log House (November 2026)",
+   "url": "https://www.fmkagawa.co.jp/2026/11/15/570981.html",
+   "kind": "resident"
+  },
+  {
+   "title": "A day around the island (2026)",
+   "url": "https://note.com/light_love8318/n/ne85c7e0c2fc7?hl=en",
+   "kind": "travel"
+  },
+  {
+   "title": "Marugame migration site: Moura",
+   "url": "https://www.marugame-happylife.jp/islands/info/entry-103.html",
+   "kind": "official"
+  },
+  {
+   "title": "Marugame city: an artist on the island (2022)",
+   "url": "https://www.city.marugame.lg.jp/site/iju/2788.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Odaishi-mairi 2026",
+   "url": "https://www.marugame2.jp/events/121899",
+   "kind": "travel"
+  },
+  {
+   "title": "Iroha Stone Walk 2026",
+   "url": "https://stone-islands.jp/announce/detail/161/",
+   "kind": "official"
+  },
+  {
+   "title": "Student visit and interviews (2024)",
+   "url": "https://ameblo.jp/gsp2020/entry-12873466798.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Ministry of Agriculture: Kagawa dishes",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kagawa.html",
+   "kind": "official"
+  }
+ ]
+}

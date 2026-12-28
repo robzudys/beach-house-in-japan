@@ -1,0 +1,439 @@
+{
+ "slug": "rikuzentakata",
+ "name": "Rikuzentakata and the Hirota peninsula",
+ "ja": "陸前高田市・広田半島",
+ "prefecture": "Iwate",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S50"
+ ],
+ "climate": {
+  "station": "Rikuzentakata",
+  "km": 10,
+  "high": [
+   4.2,
+   5.2,
+   9.9,
+   14.6,
+   20.1,
+   22.4,
+   25.9,
+   27.9,
+   24.9,
+   19.2,
+   13.2,
+   6.7
+  ],
+  "low": [
+   -3.0,
+   -3.0,
+   0.1,
+   4.4,
+   10.2,
+   14.5,
+   19.0,
+   20.6,
+   16.7,
+   9.8,
+   3.7,
+   -0.9
+  ],
+  "rain": [
+   33.0,
+   34.0,
+   98.0,
+   124.0,
+   113.0,
+   138.0,
+   171.0,
+   167.0,
+   180.0,
+   161.0,
+   69.0,
+   52.0
+  ],
+  "sun": null
+ },
+ "tagline": "A small city rebuilt after the 2011 tsunami, with a quiet fishing peninsula, clear cold sea and oysters",
+ "intro": [
+  "Rikuzentakata (陸前高田市) is on the Pacific coast in the south-east corner of Iwate, in northern Japan. Hirota (広田) is its peninsula, with Hirota Bay on one side and Ono Bay on the other.",
+  "On 11 March 2011 the tsunami destroyed the town centre, and more than 1,700 people died or are missing. Waves reached Hirota from both sides and cut its road. The centre was rebuilt on ground raised by more than 10 m, so the shops, museum and city hall are new.",
+  "The city has about 16,400 people, and 42 percent are 65 or older. Hirota lives from the sea."
+ ],
+ "facts": [
+  [
+   "Population",
+   "16,395 in the whole city (2025 census)"
+  ],
+  [
+   "Nearest airport",
+   "Iwate Hanamaki; its expressway exit is about 1 hour 15 minutes by car"
+  ],
+  [
+   "Nearest station",
+   "Kesennuma or Sakari for trains; BRT buses serve the city"
+  ],
+  [
+   "Nearest city",
+   "Kesennuma and Ofunato are close; Sendai is the big one"
+  ],
+  [
+   "Car",
+   "Essential"
+  ],
+  [
+   "Main work",
+   "Oyster, scallop and seaweed farming, net fishing, apples, rice"
+  ]
+ ],
+ "good": [
+  "Hirota beach has some of the clearest water in Iwate, with guards, free warm showers and free parking in season.",
+  "For northern Japan the climate is mild, and snow seldom settles.",
+  "Newcomers are helped. A local group runs the city's relocation site and vacant house bank.",
+  "Neighbours share a lot of food, from fish to vegetables and deer meat."
+ ],
+ "hard": [
+  "Tsunami risk is very real. A 2022 prefecture model gives up to 10.3 m at Hirota port, with the first wave after 26 minutes.",
+  "The sea is cold. It reaches 20 degrees only from July to September.",
+  "No surf spot or dive shop on the peninsula was confirmed.",
+  "There are no trains in the city.",
+  "The population fell by about 10 percent in five years."
+ ],
+ "weather": [
+  "Winter is cold but dry. January days reach about 4 degrees, nights fall to minus 3, and only 33 mm of rain or snow falls. Snow rarely settles, but roads freeze and winter tyres are a must.",
+  "Days reach 10 degrees in March, 15 in April and 20 in May. July days reach 26 degrees and August days 28, with nights of 19 to 21. From June to October each month brings about 140 to 180 mm of rain.",
+  "The best beach months are late July and August. The sea off southern Iwate averages about 8 degrees in March and 23 in August."
+ ],
+ "nature": [
+  "This is part of the Sanriku Fukko National Park. Hirota has sea cliffs at Jagasaki (蛇ヶ崎) and a rocky gorge at Kurosaki Senkyo (黒崎仙峡). The Michinoku Coastal Trail, over 1,000 km long, crosses the peninsula.",
+  "Deer are the daily hazard. The local guide says that crashes are common at night. Bears live here too, and one newcomer wrote that they came near his house."
+ ],
+ "sea": [
+  "There are two official swimming beaches, both open in 2026 from 18 July to 16 August, 9:00 to 16:00, with guards. Hirota beach (広田海水浴場) is quiet and very clear. Takata Matsubara (高田松原), near the town, is a sand beach that opened again in 2021. It has a Blue Flag, a mark for clean, safe beaches.",
+  "Paddle boarding is on offer at the Ono coast in Hirota, where a shop gives lessons. We could not confirm any surf spot. One company sells beginner dives on the Sanriku coast, but does not name the town."
+ ],
+ "culture": [
+  "Hirota has been a fishing place for about 6,000 years, as an old shell mound shows. The old Kesen (気仙) region, which includes this city, had a gold mine and was known for its carpenters.",
+  "People speak Kesen-go (気仙語), a strong northern dialect. Newcomers from Yokohama and Akita say that it was hard to follow, above all with older people and at work on the boats.",
+  "One tree out of 70,000 pines stayed standing. It later died and is kept as a monument. The 40,000 new pines need about 50 years to grow. Do not press people about their losses."
+ ],
+ "customs": [
+  "Rules differ by district. You may be asked for money for the shrine and festivals. Neighbours cut grass together early in the morning, once or twice a month in the peak from May to July, with one person from each house. News goes round on a clipboard called kairanban (回覧板). If you cannot come, say so in advance.",
+  "Joining is a choice. The local guide advises you not to take on too much, and to say a clear no when you need to.",
+  "Never take abalone, sea urchin or sea cucumber. The coast guard warns that taking abalone or sea cucumber can bring up to 3 years in prison or a fine of up to 30 million yen. After a strong earthquake, go uphill at once."
+ ],
+ "festivals": [
+  {
+   "when": "7 August",
+   "name": "Ugoku Tanabata (うごく七夕), Takata",
+   "what": "Decorated neighbourhood floats are pulled through the town by day and lit at night. It also remembers the dead."
+  },
+  {
+   "when": "7 August",
+   "name": "Kenka Tanabata (けんか七夕), Kesen",
+   "what": "Two floats crash into each other, and visitors may help pull the ropes. Said to be 900 years old."
+  },
+  {
+   "when": "October, every four years",
+   "name": "Kurosaki Shrine grand festival (黒崎神社式年例大祭), Hirota",
+   "what": "Eight districts perform. In the Negasaki tiger dance, dancers climb a 20 m ladder without a safety line. The last was in 2023; the next is not confirmed."
+  },
+  {
+   "when": "October",
+   "name": "Takata Matsubara Fireworks (高田松原花火)",
+   "what": "One hour of fireworks with paid seats only; 11 October in 2026."
+  },
+  {
+   "when": "October",
+   "name": "City Industry Festival (産業まつり)",
+   "what": "Local food and rice cake throwing; 24 and 25 October in 2026."
+  }
+ ],
+ "food": [
+  "The habit of sharing, osusowake (おすそ分け), means that a neighbour who fishes, farms or hunts may bring you some. Expect wild plants in spring, river fish in summer, apples in autumn and oysters in winter. Few restaurants stay open late."
+ ],
+ "dishes": [
+  {
+   "name": "Hirota Bay oysters (広田湾の牡蠣)",
+   "what": "Farmed in the bay and known for their size."
+  },
+  {
+   "name": "Ishikage-gai (イシカゲ貝)",
+   "what": "A clam farmed in Hirota Bay."
+  },
+  {
+   "name": "Nama-uni don (生ウニ丼)",
+   "what": "Raw sea urchin on rice, served in summer at the Kurosaki hot spring."
+  },
+  {
+   "name": "Donko-jiru (どんこ汁)",
+   "what": "Winter soup with a soft white fish and its liver."
+  },
+  {
+   "name": "Ganzuki (がんづき)",
+   "what": "A steamed cake with sesame and walnuts."
+  },
+  {
+   "name": "Yonesaki apples (米崎りんご)",
+   "what": "Apples grown on slopes near the sea."
+  }
+ ],
+ "transport": [
+  "From Tokyo, take the bullet train to Ichinoseki, the local Ofunato line to Kesennuma and then the BRT, a fast bus that replaced the railway after 2011. A night bus, the Kesen Liner, runs from Ikebukuro in Tokyo. By car the city is about 6 and a half hours from Tokyo.",
+  "On the peninsula there are a few local buses and shared taxis that must be booked. They stop over New Year. Night driving is the hard part: some roads have no lights or pavement, and deer cross them."
+ ],
+ "daily": [
+  "The town has supermarkets, including a large Aeon store. The prefectural Takata Hospital takes outpatients on weekdays. Emergency cover and fibre internet were not confirmed.",
+  "The vacant house bank listed houses for sale in Hirota in December 2026. It is meant for people who live in the city or think of moving, and users sign a pledge. Ask first whether part-time use or holiday rental is accepted.",
+  "The city had only 198 foreign residents. Check the tsunami map and walk the escape route first. On 25 December 2026 the weather agency repeated that a giant earthquake and tsunami along the trench off northern Japan could come at any time."
+ ],
+ "residents": [
+  "A man from Ibaraki who came as a volunteer and moved to Hirota in 2012 values the room to try new things and life close to the sea. A man from Chiba who came to the city in 2021 praises his warm neighbours, but dislikes dark roads without pavements.",
+  "A man from Akita who became a net fisherman in 2024 enjoys the sea, but reports strict words at work and fewer salmon. Another newcomer listed bears, rivalry between districts and questions about marriage. He also said that neighbours bring meals and offer help. We found no account by a foreigner in Hirota."
+ ],
+ "see": [
+  {
+   "name": "Ono beach (大野海岸)",
+   "what": "Hirota's beach, with a marker for the midpoint of the Michinoku Coastal Trail."
+  },
+  {
+   "name": "Kurosaki Senkyo Onsen (黒崎仙峡温泉)",
+   "what": "Hot spring bath with a sea view, closed on Wednesdays."
+  },
+  {
+   "name": "Kurosaki Shrine (黒崎神社)",
+   "what": "Hirota shrine founded in 1172."
+  },
+  {
+   "name": "Tsunami Memorial Museum (東日本大震災津波伝承館)",
+   "what": "The story of 2011 and its lessons."
+  },
+  {
+   "name": "Miracle Pine (奇跡の一本松)",
+   "what": "The one pine that stood after the wave."
+  },
+  {
+   "name": "City Museum (陸前高田市立博物館)",
+   "what": "Rebuilt museum with a stuffed whale."
+  },
+  {
+   "name": "Mount Hikami (氷上山)",
+   "what": "An 874 m mountain with a view over the coast."
+  }
+ ],
+ "photo": {
+  "file": "File:Reforested Takata Matsubara.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Reforested_Takata_Matsubara.jpg/1280px-Reforested_Takata_Matsubara.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reforested_Takata_Matsubara.jpg",
+  "author": "Yasu",
+  "license": "CC BY-SA 3.0",
+  "alt": "Young pine trees between the sea wall and Hirota Bay at Takata Matsubara, with green hills behind"
+ },
+ "sources": [
+  {
+   "title": "陸前高田市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/陸前高田市",
+   "kind": "reference"
+  },
+  {
+   "title": "Rikuzentakata (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rikuzentakata,_Iwate",
+   "kind": "reference"
+  },
+  {
+   "title": "広田半島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/広田半島",
+   "kind": "reference"
+  },
+  {
+   "title": "広田湾 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/広田湾",
+   "kind": "reference"
+  },
+  {
+   "title": "高田松原 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/高田松原",
+   "kind": "reference"
+  },
+  {
+   "title": "奇跡の一本松 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/奇跡の一本松",
+   "kind": "reference"
+  },
+  {
+   "title": "Rikuzentakata tourism association, English guide",
+   "url": "https://takanavi.org/discover-takata/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, beaches 2026",
+   "url": "https://takanavi.org/spot/kaisuiyoku-2026/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, Tanabata 2026",
+   "url": "https://takanavi.org/spot/tanabana-matsuri/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, Kurosaki Shrine festival 2023",
+   "url": "https://takanavi.org/event/2023kurosakijinjya-reitaisai/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, fireworks 2026",
+   "url": "https://takanavi.org/spot/takatamatsubara_hanabi2026/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, Industry Festival 2026",
+   "url": "https://takanavi.org/spot/sangyo-matsuri2026/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, SUP day 2026",
+   "url": "https://takanavi.org/event/rikuzentakata_sup2026/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, Kurosaki hot spring",
+   "url": "https://takanavi.org/spot/%e3%80%90%e6%b8%a9%e6%b3%89%e3%80%91%e9%bb%92%e5%b4%8e%e4%bb%99%e5%b3%a1%e6%b8%a9%e6%b3%89/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, access",
+   "url": "https://takanavi.org/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, New Year transport 2026-2027",
+   "url": "https://takanavi.org/news/public-transport_2026-2027/",
+   "kind": "official"
+  },
+  {
+   "title": "Rikuzentakata tourism association, trail midpoint",
+   "url": "https://takanavi.org/spot/mctmidpoint-english/",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing village heritage, Negasaki ladder tiger dance",
+   "url": "https://www.gyokou.or.jp/100sen/pdf/100sen_018.pdf",
+   "kind": "reference"
+  },
+  {
+   "title": "Takata Kurashi, neighbours",
+   "url": "https://takatakurashi.jp/life/neighbor/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, food",
+   "url": "https://takatakurashi.jp/life/food/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, cars, ice and deer",
+   "url": "https://takatakurashi.jp/life/car/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, shopping",
+   "url": "https://takatakurashi.jp/life/shop/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, public transport",
+   "url": "https://takatakurashi.jp/life/transport/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, nature",
+   "url": "https://takatakurashi.jp/takata/nature/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, history",
+   "url": "https://takatakurashi.jp/takata/history/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, industry",
+   "url": "https://takatakurashi.jp/takata/industry/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, vacant house bank",
+   "url": "https://takatakurashi.jp/house-guide/",
+   "kind": "official"
+  },
+  {
+   "title": "Takata Kurashi, houses in Hirota (2026)",
+   "url": "https://takatakurashi.jp/house/area/hirota/",
+   "kind": "official"
+  },
+  {
+   "title": "Newcomer who became a net fisherman",
+   "url": "https://takatakurashi.jp/story/10930/",
+   "kind": "resident"
+  },
+  {
+   "title": "Column by a newcomer, what country life means",
+   "url": "https://takatakurashi.jp/column/2122/",
+   "kind": "resident"
+  },
+  {
+   "title": "Iwate Prefecture interview 1, Hirota",
+   "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/053/517/interview01.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Iwate Prefecture interview 31",
+   "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/053/517/interview31.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Iwate Prefecture interview 37",
+   "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/053/517/interview37.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Seikatsu Guide, city statistics",
+   "url": "https://www.seikatsu-guide.com/info/3/3210/1/",
+   "kind": "reference"
+  },
+  {
+   "title": "Iwate Prefecture, tsunami flood map for Rikuzentakata (2022)",
+   "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/053/312/12_rikuzentakata-2.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency, notice of 25 December 2026",
+   "url": "https://www.jma.go.jp/jma/press/2612/25e/202612251700.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kamaishi Coast Guard, poaching (2025)",
+   "url": "https://www.kaiho.mlit.go.jp/02kanku/kamaishi/news/20250723_ko_mituryou.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Nippon Travel, beginner diving in Iwate",
+   "url": "https://www.nta.co.jp/activity/sea/experience_diving/tohoku/iwate/",
+   "kind": "travel"
+  },
+  {
+   "title": "Medical Note, Takata Hospital",
+   "url": "https://medicalnote.jp/hospitals/5141",
+   "kind": "reference"
+  },
+  {
+   "title": "Ministry of Agriculture, donko soup",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/28_23_iwate.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, ganzuki",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/28_4_iwate.html",
+   "kind": "official"
+  }
+ ]
+}

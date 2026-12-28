@@ -1,0 +1,452 @@
+{
+ "slug": "fukutsu",
+ "name": "Fukutsu and Munakata",
+ "ja": "福津市・宗像",
+ "prefecture": "Fukuoka",
+ "group": "Kyushu",
+ "houses": [
+  "W3"
+ ],
+ "climate": {
+  "station": "Munakata",
+  "km": 6,
+  "high": [
+   9.7,
+   10.7,
+   13.9,
+   18.8,
+   23.5,
+   26.4,
+   29.8,
+   31.0,
+   27.4,
+   22.7,
+   17.5,
+   12.1
+  ],
+  "low": [
+   1.7,
+   1.9,
+   4.4,
+   8.6,
+   13.4,
+   18.6,
+   23.1,
+   23.8,
+   19.7,
+   13.4,
+   7.9,
+   3.3
+  ],
+  "rain": [
+   86.0,
+   76.0,
+   119.0,
+   134.0,
+   137.0,
+   230.0,
+   302.0,
+   177.0,
+   151.0,
+   85.0,
+   91.0,
+   76.0
+  ],
+  "sun": [
+   100.0,
+   118.0,
+   159.0,
+   185.0,
+   201.0,
+   140.0,
+   179.0,
+   209.0,
+   165.0,
+   173.0,
+   134.0,
+   107.0
+  ]
+ },
+ "tagline": "A growing seaside city of about 69,000 people between Fukuoka and Kitakyushu, with wide sunset beaches and old fishing harbours.",
+ "intro": [
+  "Fukutsu (福津) is a small city on the Genkai Sea (玄界灘), the open water north of Kyushu. It lies between two big cities, Fukuoka and Kitakyushu. It was made in 2005 from two towns, and they still feel different. Fukuma (福間), in the south, has the railway station, new housing, a large shopping mall and a lively beach. Tsuyazaki (津屋崎), in the north, is an old harbour town with quiet beaches.",
+  "The city has grown since 2010, because trains to Fukuoka are quick and new land was developed around Fukuma station. About 69,000 people live here. The growth is in the south. The northern end, around Katsuura (勝浦), is a different place, with a small fishing port, rice fields, burial mounds from 1,500 years ago and a long sand beach.",
+  "For someone who does not know Japan, this is one of the easier coasts to live on: a full hospital, a mall and a main railway line are close to the beach. The surf is modest and winter wind is strong."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 69,000 (January 2025)"
+  ],
+  [
+   "Nearest airport",
+   "Fukuoka Airport"
+  ],
+  [
+   "Nearest station",
+   "Fukuma, on the JR Kagoshima Line; Katsuura has no station"
+  ],
+  [
+   "Nearest city",
+   "Fukuoka, about 15 minutes by limited express from Fukuma to Hakata station, longer by normal train"
+  ],
+  [
+   "Car",
+   "Needed in Katsuura; useful in Tsuyazaki; not always needed near Fukuma station"
+  ],
+  [
+   "Main work",
+   "Commuting to Fukuoka, shops and services, fishing, farming, beach tourism"
+  ]
+ ],
+ "good": [
+  "The link to the city is strong. In the daytime about five trains an hour run from Fukuma towards Hakata, the main station of Fukuoka.",
+  "There is a general hospital in the city with an emergency department, so serious care is close to the beach.",
+  "The beaches face west, have fine sand and shallow water, and were rated in the best class (AA) for water quality at Fukuma and Tsuyazaki in 2026.",
+  "Fukuma beach has cafes, restaurants and marine sports shops that stay open all year, so the coast does not close after August.",
+  "Tsuyazaki has worked with newcomers and empty houses since 2009, so an outsider who repairs an old house is not a new idea there."
+ ],
+ "hard": [
+  "Wave surfing is limited. The coast is known more for windsurfing and paddle boarding, and good waves depend on wind from the north or west.",
+  "Diving is not a strong point. We did not confirm any dive shop or dive spot in Fukutsu.",
+  "Winter is grey and windy. In neighbouring Munakata, northwest wind often brings warnings for strong wind and high waves, and sometimes snow.",
+  "Fast growth has costs. Local news in 2025 reported three primary schools that had become far too large, a dispute about a school in a flood zone, and a tight city budget.",
+  "Low land by the rivers and the sea can flood. In August 2025 heavy rain caused a river flood in the city.",
+  "Katsuura does not share the easy life of Fukuma. You drive for a supermarket and for the train."
+ ],
+ "weather": [
+  "The numbers here come from the weather station in Munakata, the next city. In January the average high is about 10 degrees and the average low about 2. In winter the sky is often cloudy and the wind blows from the sea. By April the average high is about 19 degrees, and by May 23.5. May has about 200 hours of sun, close to August.",
+  "June and July are the wet months, with about 230 and 300 mm of rain, so an empty house needs air and care against mould. August is hot, about 31 degrees by day and 24 at night, and it is the sunniest month. September still has about 150 mm of rain, and typhoons can come. October to early December is dry and mild, with highs falling from about 23 to 12 degrees.",
+  "The normal sea temperature on this coast is about 14 degrees in February and March, 18 in May, 21 in June, 25 in July, 27 in August, 25.5 in September and 23 in October. Swimming without a wetsuit is comfortable from about July to September."
+ ],
+ "nature": [
+  "The coast is a line of wide sandy bays with headlands at each end, and pine trees behind the sand. When the tide is low and there is almost no wind, a thin layer of water on the flat sand reflects the sky. People call this Kagami no Umi (かがみの海), the mirror sea. North of Tsuyazaki the shore is quieter, with the small Shiraishi beach (白石浜) and the long sand of Katsuura.",
+  "Loggerhead turtles come to lay eggs on these beaches between about June and October. For this reason barbecues and fireworks on the sand are not welcome. The Tsuyazaki tidal flat (津屋崎干潟) is home to horseshoe crabs, an endangered animal, and visiting birds such as the black-faced spoonbill. Fireflies fly along a stream in the hills from late May to early June.",
+  "The coast is part of the Genkai Quasi-National Park (a protected scenic area). It is not free of problems: the city and prefecture name rising sea level, stronger typhoons and plastic rubbish as threats to the beaches."
+ ],
+ "sea": [
+  "For swimming, Tsuyazaki beach is wide and shallow and good for children. In 2026 it opened from early July to mid August, with two beach houses but no showers and no watch post. Fukuma is the busiest beach. Miyajihama (宮地浜) between them is calmer. Shiraishi beach is open in July and August, and the narrow road to it is closed to cars in other months.",
+  "For surfing, one list of spots names Tsuyazaki, which needs swell from the west or northwest and wind from the land (east or southeast). It also names the mouth of the Tsuri river and Kanezaki in Munakata, which take swell from the north. A 2015 guide says that the main season around Fukuoka is autumn to spring, that summer is often flat, and that waves are soft and suit beginners. Windsurfing is a real local sport, and shops at Fukuma offer lessons and rent paddle boards. For Katsuura beach we found no reliable surf or swimming report, so ask locally about currents."
+ ],
+ "culture": [
+  "Two big shrines shape the area. Miyajidake Shrine (宮地嶽神社) in Fukutsu gets over two million visitors a year, about half of them in the first three days of January. It is known for a huge straw rope of about five tons. Around 20 February and 20 October the sun sets exactly at the end of its long straight road to the sea. This is called Hikari no Michi (光の道), the path of light.",
+  "Munakata Taisha (宗像大社) in the next city has three shrines for three sea goddesses. One is on Okinoshima (沖ノ島), an island in the open sea where people have prayed for safe travel since ancient times. Ordinary visitors may not land there. In old times farmers here laid mats on Shiraishi beach after planting rice, and offered rice and sake towards the island.",
+  "The island and related places became a World Heritage site in 2017. One of these places is in Fukutsu: the Shimbaru-Nuyama burial mounds (新原・奴山古墳群), the graves of the Munakata sea clan from the 5th and 6th centuries. Tsuyazaki later became rich from salt and sea trade, and its centre was called Sengen (千軒), a thousand houses. The salt fields closed in 1911. An indigo dye house from 1901, a sake brewery and a family of clay doll makers remain."
+ ],
+ "customs": [
+  "Festivals are the way into the community in Tsuyazaki. Three neighbourhoods each carry their own float: the fishing side with pink headbands, the shop side with yellow and the farming side with red. Children and old people help, throw water and prepare the shared meal. Painted pieces from the floats hang at front doors as protection against illness, so do not take them for simple decoration.",
+  "The beach has unwritten rules. Residents clean it, and visitors are asked to take everything home. In turtle season, avoid fires and rubbish. Okinoshima is a serious religious subject. Only shrine priests may be there.",
+  "The sea belongs partly to the fishers. In Fukuoka Prefecture it is an offence to take shellfish, seaweed, sea urchin or octopus from areas where the fishing cooperative has the right. Abalone and sea cucumber are forbidden for everyone, with a fine of up to 30 million yen. Spear guns are not allowed."
+ ],
+ "festivals": [
+  {
+   "when": "1 to 3 January",
+   "name": "New Year visit at Miyajidake Shrine",
+   "what": "Over a million people come in three days, so roads near the shrine are very busy."
+  },
+  {
+   "when": "Around 20 February and 20 October (10 to 20 October in 2026)",
+   "name": "Path of light sunset festival (光の道 夕陽のまつり)",
+   "what": "People watch the sunset from the shrine steps. Numbered tickets are given out in the afternoon."
+  },
+  {
+   "when": "Weekend nearest 19 July (18 and 19 July in 2026)",
+   "name": "Tsuyazaki Gion Yamakasa (津屋崎祇園山笠)",
+   "what": "A festival since 1714. About 30 men carry each one-ton float and run through the narrow streets on Sunday morning."
+  },
+  {
+   "when": "9 September",
+   "name": "Konpira Shrine autumn festival (金刀比羅神社)",
+   "what": "People in old costumes carry a portable shrine to the sea and back. We did not confirm the 2026 event."
+  },
+  {
+   "when": "1 October",
+   "name": "Miare Festival (みあれ祭), Munakata",
+   "what": "Hundreds of fishing boats with flags bring the goddesses of the islands to the mainland shrine."
+  }
+ ],
+ "food": [
+  "Fish comes straight from the boats. At Tsuyazaki port the Umigame market (お魚センターうみがめ) sells sea bream, squid, yellowtail and shellfish, and staff will clean a fish for a small fee. On Sunday mornings fishing families sell from their boats. For vegetables, fruit and flowers, people go to Anzu no Sato (あんずの里), a farm market that began when farm women sold from small trucks. It is on the road near Katsuura."
+ ],
+ "dishes": [
+  {
+   "name": "Tai chazuke (鯛茶づけ)",
+   "what": "Slices of raw sea bream on rice with hot broth. Local restaurants usually hold a fair for it from mid May to the end of June."
+  },
+  {
+   "name": "Tsuyazaki Sengen oysters (津屋崎千軒かき)",
+   "what": "Winter oysters grown near the tidal flat with help from students of the local fisheries high school."
+  },
+  {
+   "name": "Tori suki (鶏すき)",
+   "what": "Chicken cooked like sukiyaki. It is a home dish of Munakata and Fukutsu."
+  },
+  {
+   "name": "Conger eel (穴子)",
+   "what": "Caught off Munakata from May to November and served raw, fried or grilled."
+  },
+  {
+   "name": "Tiger puffer fish (とらふぐ)",
+   "what": "A winter fish landed at Kanezaki in Munakata. Only licensed cooks may prepare it."
+  },
+  {
+   "name": "Matsugae mochi (松ヶ枝餅)",
+   "what": "Grilled rice cakes with sweet bean paste, sold on the road to Miyajidake Shrine."
+  }
+ ],
+ "transport": [
+  "Fukuma station is on the JR Kagoshima Line between Fukuoka and Kitakyushu. A few limited express trains stop in the morning and evening and take about 15 minutes to Hakata. Normal and rapid trains run all day and take longer. The nearest airport is Fukuoka Airport. Check the time and fare before you travel, because we did not confirm them.",
+  "Buses of the Nishitetsu company go from Fukuma station to the beach, Miyajidake Shrine and Tsuyazaki. By car Tsuyazaki beach is about 10 minutes from the station. The old private railway to Tsuyazaki closed in 2007.",
+  "Katsuura is further north and has no train. Plan to have a car there. The highway entrances at Koga and Wakamiya are inland, about 30 to 40 minutes from Miyajidake Shrine by the shrine's own access guide."
+ ],
+ "daily": [
+  "The main hospital, Munakata Suikokai General Hospital (宗像水光会総合病院), is in Fukutsu near Fukuma. It has surgery, heart, brain, children's and eye departments, and takes emergencies on Sundays and holidays. Aeon Mall Fukutsu is the large shopping centre, and there is a home centre in Tsuyazaki.",
+  "Life differs by a few kilometres. Near Fukuma there are many new houses and commuter families. In Tsuyazaki there are narrow old streets, small shops and strong festival groups. In Katsuura there are a fishing port, a primary school, farms and few services.",
+  "Look at the flood and tsunami map for the exact address before you choose a house. The Katsuura coast is a sand bar with former salt fields behind it, so check the height and the ground of a plot there. We did not confirm internet service for each address."
+ ],
+ "residents": [
+  "A family from Tokyo first visited Tsuyazaki, came back again and again for four years, and moved only after they had solved work and family questions. In a leaflet of the local empty house team (no date) they describe a repaired one-storey house, about 46 years old, on a small hill. Their days are busy with children and work, but they enjoy seeing the sun rise and the moon set. The leaflet was made to promote empty houses, so it does not mention problems.",
+  "The present mayor is a migrant too. He comes from a small island in Nagasaki and moved to Fukutsu in 2016, after he met people who were working to revive Tsuyazaki. He says the strength of the city is its different layers: easy trains in one part, and festivals and history in another. He also says that the city has few large employers and that services could not keep up with growth (interview, 2025). We found no account by a foreign resident, and none from Katsuura."
+ ],
+ "see": [
+  {
+   "name": "Miyajidake Shrine (宮地嶽神社)",
+   "what": "Steps with a straight view to the sea, and the giant rope."
+  },
+  {
+   "name": "Tsuyazaki Sengen (津屋崎千軒)",
+   "what": "Old merchant streets with the indigo house, a brewery and the doll workshop."
+  },
+  {
+   "name": "Shimbaru-Nuyama mounds (新原・奴山古墳群)",
+   "what": "World Heritage graves in open fields above the sea."
+  },
+  {
+   "name": "Mount Omine (大峰山)",
+   "what": "A 114 m hill on the Watari peninsula with a view of the islands and a monument to the naval battle of 1905."
+  },
+  {
+   "name": "Fukuma beach (福間海岸)",
+   "what": "Cafes, windsurfing and sunsets."
+  },
+  {
+   "name": "Munakata Taisha (宗像大社)",
+   "what": "The main sea shrine of the region, in the next city."
+  }
+ ],
+ "photo": {
+  "file": "File:Katsuurahama Beach 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Katsuurahama_Beach_02.jpg/1280px-Katsuurahama_Beach_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Katsuurahama_Beach_02.jpg",
+  "author": "STA3816",
+  "license": "CC BY-SA 4.0",
+  "alt": "Long empty sand beach at Katsuura in Fukutsu under a grey sky, with low islands behind"
+ },
+ "sources": [
+  {
+   "title": "Fukutsu (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fukutsu",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukutsu City (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/福津市",
+   "kind": "reference"
+  },
+  {
+   "title": "Tsuyazaki Town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/津屋崎町",
+   "kind": "reference"
+  },
+  {
+   "title": "Tsuyazaki burial mounds (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/津屋崎古墳群",
+   "kind": "reference"
+  },
+  {
+   "title": "Miyajidake Shrine (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/宮地嶽神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Munakata Taisha (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Munakata_Taisha",
+   "kind": "reference"
+  },
+  {
+   "title": "Miare Festival (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/みあれ祭",
+   "kind": "reference"
+  },
+  {
+   "title": "Munakata City (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/宗像市",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukuma Station (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/福間駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukuma beach (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/福間海岸",
+   "kind": "reference"
+  },
+  {
+   "title": "Tsuyazaki Sengen Historic District (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00405.html",
+   "kind": "official"
+  },
+  {
+   "title": "Tsuyazaki Gion Yamakasa (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R2-00407.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fukutsu Beaches (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00412.html",
+   "kind": "official"
+  },
+  {
+   "title": "Shiraishi Beach (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00402.html",
+   "kind": "official"
+  },
+  {
+   "title": "Mt. Omine Observatory (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00403.html",
+   "kind": "official"
+  },
+  {
+   "title": "Mt. Araji and Konpira Shrine (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00404.html",
+   "kind": "official"
+  },
+  {
+   "title": "Tsuyazaki Sengen Oysters (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R2-00408.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fukutsu Sea Bream Chazuke (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00409.html",
+   "kind": "official"
+  },
+  {
+   "title": "Anzu no Sato Farmers' Market (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00410.html",
+   "kind": "official"
+  },
+  {
+   "title": "Umigame Fish Center (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00411.html",
+   "kind": "official"
+  },
+  {
+   "title": "Conger Eels (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00416.html",
+   "kind": "official"
+  },
+  {
+   "title": "Tiger Puffer Fish (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00417.html",
+   "kind": "official"
+  },
+  {
+   "title": "Tsuyazaki Gion Yamakasa 2026 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/event/10497",
+   "kind": "official"
+  },
+  {
+   "title": "Path of light festival 2026 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/event/11692",
+   "kind": "official"
+  },
+  {
+   "title": "Tsuyazaki beach 2026 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/event/12420",
+   "kind": "official"
+  },
+  {
+   "title": "Summer festivals 2026 (Fukuoka Prefecture magazine)",
+   "url": "https://www.pref.fukuoka.lg.jp/somu/graph-f/2026summer/festival.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fukutsu nature and places (Fukuoka Prefecture magazine, 2015)",
+   "url": "https://www.pref.fukuoka.lg.jp/somu/graph-f/2015spring/mytown/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Tori suki and local chicken (Fukuoka Prefecture magazine, 2021)",
+   "url": "https://www.pref.fukuoka.lg.jp/somu/graph-f/2021autumn/pridefood/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Beach water quality 2026 (Fukuoka Prefecture)",
+   "url": "https://www.pref.fukuoka.lg.jp/press-release/press-releaser8kaisuiyokujohtml.html",
+   "kind": "official"
+  },
+  {
+   "title": "Rules for fishing by the public (Fukuoka Prefecture)",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/yugyo-rule.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fukuoka beaches 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3318",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf spots in Fukuoka (Surf Life)",
+   "url": "https://www.surf-life.blue/surf/spots/福岡県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukuoka surfing guide (Fukuoka Now, 2015)",
+   "url": "https://www.fukuoka-now.com/en/surfing-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Marine sports near Fukuma (Jalan)",
+   "url": "https://www.jalan.net/kankou/sta_017134/g1_A2/",
+   "kind": "travel"
+  },
+  {
+   "title": "Empty house leaflet with a migrant family, Tsuyazaki",
+   "url": "https://www.mlit.go.jp/common/001220346.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview with the new mayor (NetIB News, March 2025)",
+   "url": "https://data-max.co.jp/article/76788",
+   "kind": "resident"
+  },
+  {
+   "title": "Mayoral election and city problems (NetIB News, February 2025)",
+   "url": "https://data-max.co.jp/article/76144",
+   "kind": "news"
+  },
+  {
+   "title": "The story of newcomers in Tsuyazaki (NetIB News)",
+   "url": "https://data-max.co.jp/article/77301",
+   "kind": "news"
+  },
+  {
+   "title": "The mayor on coast protection (July 2026)",
+   "url": "https://go2senkyo.com/seijika/168513/posts/1439096",
+   "kind": "news"
+  },
+  {
+   "title": "Munakata Suikokai General Hospital (Doctors File)",
+   "url": "https://doctorsfile.jp/h/46639/",
+   "kind": "reference"
+  },
+  {
+   "title": "Sea temperature normals, Genkai Sea (Japan Meteorological Agency)",
+   "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area602-stat.txt",
+   "kind": "official"
+  }
+ ]
+}

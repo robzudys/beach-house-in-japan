@@ -1,0 +1,342 @@
+{
+ "slug": "kure",
+ "name": "Kure and Kurahashi island",
+ "ja": "呉市・倉橋島",
+ "prefecture": "Hiroshima",
+ "group": "Chugoku",
+ "houses": [
+  "B7",
+  "B8"
+ ],
+ "climate": {
+  "station": "Kure",
+  "km": 11,
+  "high": [
+   9.5,
+   10.2,
+   13.6,
+   18.7,
+   23.3,
+   26.1,
+   29.9,
+   31.5,
+   28.1,
+   22.9,
+   17.3,
+   11.9
+  ],
+  "low": [
+   2.8,
+   3.0,
+   5.7,
+   10.4,
+   15.2,
+   19.4,
+   23.8,
+   25.0,
+   21.5,
+   15.8,
+   10.0,
+   5.0
+  ],
+  "rain": [
+   42.0,
+   59.0,
+   107.0,
+   126.0,
+   147.0,
+   218.0,
+   251.0,
+   113.0,
+   144.0,
+   97.0,
+   65.0,
+   48.0
+  ],
+  "sun": [
+   141.0,
+   146.0,
+   182.0,
+   195.0,
+   212.0,
+   156.0,
+   184.0,
+   218.0,
+   167.0,
+   176.0,
+   151.0,
+   142.0
+  ]
+ },
+ "tagline": "A navy and shipbuilding city near Hiroshima, joined by bridge to a green island of oysters, mandarins and calm beaches.",
+ "intro": [
+  "Kure (呉市) is a port city of about 208,000 people in Hiroshima prefecture, on the main island of Japan. Steep hills stand close behind the harbour. The navy came in 1889, and ships are still built and repaired here.",
+  "This guide covers two different places. Kegoya (警固屋) is an old working district at the south end of the city, beside the bridge. Kurahashi Island (倉橋島) is across that bridge: 69 square km of hills, oyster rafts and small villages. The former town of Kurahashi, on the south side, had about 5,000 people in 2020. Kaigoe (海越) is one of its hamlets.",
+  "So you choose between a city district with ships, and an island village that needs a car."
+ ],
+ "facts": [
+  [
+   "Population",
+   "208,024 in Kure (2023); about 5,000 in the Kurahashi district (2020)"
+  ],
+  [
+   "Nearest airport",
+   "Hiroshima, about 1 hour by car from Kure"
+  ],
+  [
+   "Nearest station",
+   "JR Kure"
+  ],
+  [
+   "Nearest city",
+   "Kure; Hiroshima is about 30 to 45 minutes away"
+  ],
+  [
+   "Car",
+   "Needed on Kurahashi; less so in the city"
+  ],
+  [
+   "Main work",
+   "Navy base, shipbuilding, industry; oysters and citrus on the island"
+  ]
+ ],
+ "good": [
+  "A real city with hospitals, trains and shops is within reach by road, without a ferry.",
+  "Kurahashi has a well-known sandy beach with a hot spring bath across the road.",
+  "The sea is calm, and trial dives from the beach are offered.",
+  "Local food is good and varied, especially oysters.",
+  "People who moved to the island say the older residents are welcoming."
+ ],
+ "hard": [
+  "Landslides and floods are a proven danger. In the heavy rain of July 2018, 25 people died in Kure, and water and transport were cut.",
+  "There is no surf.",
+  "The island villages have few shops and few young people.",
+  "The city is ageing, and its big steelworks closed in 2023. The Defence Ministry agreed in August 2026 to buy the site for a new defence base.",
+  "Hospitals in the city are about 30 minutes from Kaigoe."
+ ],
+ "weather": [
+  "The climate is mild and fairly dry. January has an average high of 9.5°C, a low of 2.8°C and only 42 mm of rain.",
+  "June and July are the danger months for heavy rain, with about 220 and 250 mm. August is hot and drier, with an average high of 31.5°C and nights of 25°C. September has about 145 mm.",
+  "The beach season is July to early September. Japan Meteorological Agency averages show a sea of about 12°C in February and 26 to 27°C in August, and 24°C or more only from July to September."
+ ],
+ "nature": [
+  "Kurahashi has rocky hills over a clear sea. Mount Hiyama (火山), 408 m, stands behind the main beach and has a wide view of islands. Part of the area is in the Seto Inland Sea National Park. Finless porpoises, which are small grey whales, and horseshoe crabs live in these waters.",
+  "Wild boar live in the area, and a local plant processes the meat. After heavy rain, the steep slopes are the main risk, so check the hazard map for each house."
+ ],
+ "sea": [
+  "Katsuragahama (桂浜) in Kurahashi is one of Japan's 100 listed beaches, with white sand and old pine trees. It is not an official supervised beach, so there are no lifeguards. The water is calm.",
+  "An operator offers trial beach dives on the island for 19,800 yen, open all year except New Year (2026). For surf, you must cross to the Pacific or the Sea of Japan."
+ ],
+ "culture": [
+  "Kure was one of the main bases of the old navy, and the battleship Yamato was built here in 1940. The city was bombed in 1945, and Commonwealth occupation troops had their headquarters here until 1952. Today it is a base of the Maritime Self-Defense Force, with destroyers and submarines. The Yamato Museum tells this story.",
+  "Kurahashi was building ships in ancient times, including ships for missions to China. The narrow strait between Kegoya and the island, Ondo no Seto (音戸の瀬戸), has a legend: the warlord Taira no Kiyomori (平清盛) called back the setting sun to finish cutting it in one day. A bridge has crossed it since 1961, and a second since 2013."
+ ],
+ "customs": [
+  "On the island, joining in matters. A man who opened a cafe at Katsuragahama says people there are not closed to outsiders, but he also went to every event and joined every volunteer group. An American teacher was surprised that people in a village burned their rubbish.",
+  "The sea is a workplace. Keep away from oyster rafts, and do not take shellfish without asking the fishing cooperative. We could not confirm the fees or duties of the neighbourhood associations."
+ ],
+ "festivals": [
+  {
+   "when": "29 April",
+   "name": "Kure Port Festival (呉みなと祭)",
+   "what": "A big city parade with about 2,000 people. The 69th was held in 2026."
+  },
+  {
+   "when": "Weekend of the second Sunday of October",
+   "name": "Kameyama Shrine Autumn Festival (亀山神社秋祭り)",
+   "what": "Men dressed as ogres, called yabu, meet portable shrines made of rice bales. It was on 10 and 11 October in 2026."
+  },
+  {
+   "when": "About every five years",
+   "name": "Ondo Kiyomori Festival (音戸清盛祭)",
+   "what": "A procession in old costume on the island. The last one we found was in May 2023, and the next date is not confirmed."
+  }
+ ],
+ "food": [
+  "Kure's food mixes navy history and the sea. Between 50 and 60 producers grow oysters in Ondo, Kurahashi and Yasuura. The island also grows mandarins, lemons and sweet tomatoes. The island villages have few places to eat or shop, so people use the city."
+ ],
+ "dishes": [
+  {
+   "name": "Navy curry (海自カレー)",
+   "what": "Curry based on the recipes of the navy ships at Kure, which serve it on Fridays."
+  },
+  {
+   "name": "Kure cold noodles (呉冷麺)",
+   "what": "Flat cold noodles in a sweet, sour and spicy soup, sold since 1955."
+  },
+  {
+   "name": "Thin udon (細うどん)",
+   "what": "A Kure style of thin wheat noodles, quick to cook."
+  },
+  {
+   "name": "Oysters (牡蠣)",
+   "what": "Farmed in the bays around the island and eaten in winter."
+  },
+  {
+   "name": "Kure-yaki (呉焼き)",
+   "what": "The local savoury pancake with noodles, folded in half."
+  },
+  {
+   "name": "Nikujaga (肉じゃが)",
+   "what": "Meat and potato stew. Kure is one of two navy towns that say they invented it."
+  },
+  {
+   "name": "Otakara tomato (お宝とまと)",
+   "what": "A sweet tomato grown on Kurahashi."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Hiroshima airport, usually with a change in Tokyo, or take the bullet train to Hiroshima. The train from Hiroshima to Kure takes about 30 minutes and the highway bus about 45 (2023).",
+  "Buses go from Kure station over the bridge to Kurahashi. The trip takes about 30 to 60 minutes, costs about 390 to 840 yen, and there are one to three an hour (2023). By car, Katsuragahama is about 30 km and 40 minutes from the Kure expressway exit. The strait below the bridge is one of the busiest in the Inland Sea.",
+  "No ferry is needed, which is a real advantage in a storm. However, heavy rain can close the railway and roads, as in 2018."
+ ],
+ "daily": [
+  "Large hospitals, supermarkets and city offices are in Kure. From Kegoya they are close. From Kaigoe, plan about half an hour. We could not confirm internet speed for the hamlets. We found no English services on the island.",
+  "The navy museums are the main sights in the city. We found no sign of heavy tourism in the island hamlets."
+ ],
+ "residents": [
+  "An American who taught in Uwagi, a Kurahashi village, wrote in 2013 that people were kind and the views were good, and that it was easy to save money. The bad side was no shops, no young people, and a long, expensive trip to town. This is old, but it is the only foreign account we found.",
+  "A woman from Hiroshima city, in her third year of community work on the island, says older people welcomed her warmly. A father in Kure wrote in 2026 that the city is ageing and has fewer choices, but it is uncrowded and easy to live in."
+ ],
+ "see": [
+  {
+   "name": "Katsuragahama beach (桂浜)",
+   "what": "White sand, pine trees and an old shrine."
+  },
+  {
+   "name": "Nagato shipbuilding museum (長門の造船歴史館)",
+   "what": "A full-size copy of an ancient ship to China; closed on Mondays."
+  },
+  {
+   "name": "Ondo no Seto (音戸の瀬戸)",
+   "what": "The narrow strait with red bridges, and thousands of azaleas in early May."
+  },
+  {
+   "name": "Yamato Museum (大和ミュージアム)",
+   "what": "The story of the battleship and the city."
+  },
+  {
+   "name": "Iron Whale Museum (てつのくじら館)",
+   "what": "A real submarine that you can enter."
+  },
+  {
+   "name": "Mount Hiyama (火山)",
+   "what": "A hill with a wide view of the islands."
+  }
+ ],
+ "photo": {
+  "file": "File:倉橋島 桂ケ浜 Kurahashi Island Katsuragahama.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E5%80%89%E6%A9%8B%E5%B3%B6_%E6%A1%82%E3%82%B1%E6%B5%9C_Kurahashi_Island_Katsuragahama.jpg/1280px-%E5%80%89%E6%A9%8B%E5%B3%B6_%E6%A1%82%E3%82%B1%E6%B5%9C_Kurahashi_Island_Katsuragahama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%80%89%E6%A9%8B%E5%B3%B6_%E6%A1%82%E3%82%B1%E6%B5%9C_Kurahashi_Island_Katsuragahama.jpg",
+  "author": "KUNIO MIURA",
+  "license": "CC BY 3.0",
+  "alt": "A calm bay with a stone pier and a village under green hills at Katsuragahama, Kurahashi Island"
+ },
+ "sources": [
+  {
+   "title": "Kure (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kure,_Hiroshima",
+   "kind": "reference"
+  },
+  {
+   "title": "Kure (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/呉市",
+   "kind": "reference"
+  },
+  {
+   "title": "Kurahashi Island (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/倉橋島",
+   "kind": "reference"
+  },
+  {
+   "title": "Former Kurahashi town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/倉橋町",
+   "kind": "reference"
+  },
+  {
+   "title": "Ondo no Seto (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/音戸の瀬戸",
+   "kind": "reference"
+  },
+  {
+   "title": "Ondo bridges (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/音戸大橋",
+   "kind": "reference"
+  },
+  {
+   "title": "Kure cold noodles (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/呉冷麺",
+   "kind": "reference"
+  },
+  {
+   "title": "Kure city: the July 2018 disaster",
+   "url": "https://www.city.kure.lg.jp/soshiki/72/3007gousai.html",
+   "kind": "official"
+  },
+  {
+   "title": "Defence Ministry: Kure site contract (August 2026)",
+   "url": "https://www.mod.go.jp/j/press/news/2026/08/28d.html",
+   "kind": "official"
+  },
+  {
+   "title": "Katsurahama beach guide (2026)",
+   "url": "https://yutaka-kanko.jp/kurahashijima-katsurahama-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Trial diving on Kurahashi",
+   "url": "https://dive-hiroshima.com/explore/4054/",
+   "kind": "travel"
+  },
+  {
+   "title": "Access to Kurahashi (2023)",
+   "url": "https://rito-guide.com/kurabasijima-access/",
+   "kind": "travel"
+  },
+  {
+   "title": "Kure Port Festival",
+   "url": "https://hiroshima-news.jp/area/kure/minato/",
+   "kind": "news"
+  },
+  {
+   "title": "Kameyama shrine: festivals",
+   "url": "https://www.kameyama-jinja.com/gyoujimaturi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kameyama shrine autumn festival 2026",
+   "url": "https://hiroshima-news.jp/news/kameyama-matsuri/",
+   "kind": "news"
+  },
+  {
+   "title": "Ondo Kiyomori Festival",
+   "url": "https://omoshiro-matsuri.jp/event/ondo-kiyomori-matsuri/",
+   "kind": "travel"
+  },
+  {
+   "title": "Kure food guide",
+   "url": "https://kure-trip.jp/features/21",
+   "kind": "official"
+  },
+  {
+   "title": "Teacher's blog from Uwagi (2013)",
+   "url": "https://jordanjetdiary.blogspot.com/2013/10/jet-placement-uwagi-village-kurahashi.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Sotokoto: a cafe at Katsurahama (2020)",
+   "url": "https://sotokoto-online.jp/life/3377",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview with a community worker on Kurahashi",
+   "url": "https://www.tabi-samurai-japan.com/travel-castle/010/interview.html",
+   "kind": "resident"
+  },
+  {
+   "title": "A father's view of life in Kure (2026)",
+   "url": "https://note.com/grow_kure/n/n6101351d2508?hl=en",
+   "kind": "resident"
+  }
+ ]
+}

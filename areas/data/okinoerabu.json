@@ -1,0 +1,366 @@
+{
+ "slug": "okinoerabu",
+ "name": "Okinoerabu island",
+ "ja": "沖永良部島",
+ "prefecture": "Kagoshima",
+ "group": "Amami islands",
+ "houses": [
+  "B4"
+ ],
+ "climate": {
+  "station": "Okinoerabu",
+  "km": 19,
+  "high": [
+   18.8,
+   19.1,
+   20.8,
+   23.0,
+   25.7,
+   28.6,
+   31.3,
+   31.3,
+   30.2,
+   27.5,
+   24.2,
+   20.6
+  ],
+  "low": [
+   14.2,
+   14.3,
+   15.8,
+   18.2,
+   21.0,
+   24.0,
+   26.4,
+   26.5,
+   25.5,
+   23.1,
+   19.9,
+   16.1
+  ],
+  "rain": [
+   92.0,
+   93.0,
+   142.0,
+   146.0,
+   197.0,
+   318.0,
+   145.0,
+   176.0,
+   177.0,
+   172.0,
+   108.0,
+   92.0
+  ],
+  "sun": [
+   84.0,
+   87.0,
+   119.0,
+   136.0,
+   150.0,
+   165.0,
+   271.0,
+   253.0,
+   209.0,
+   170.0,
+   122.0,
+   92.0
+  ]
+ },
+ "tagline": "A flat coral farming island of about 11,000 people, closer to Okinawa than to mainland Kagoshima.",
+ "intro": [
+  "Okinoerabu (沖永良部島) lies about 550 km south of Kagoshima city and about 60 km north of Okinawa's main island. A drive around it takes about one hour. Two towns share it: Wadomari (和泊町) in the east, with the airport and main port, and China (知名町, \"Chee-na\") in the west. The house here is in Yakomo (屋子母), in China town.",
+  "Farming comes first and tourism second. Fields of sugar cane, potatoes and flowers cover the low land. The coast is mostly raised coral rock with a few white beaches, and about 300 limestone caves lie below. The population is falling."
+ ],
+ "facts": [
+  [
+   "Population",
+   "about 11,100 on the island (March 2026); China town 5,123 (December 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Okinoerabu Airport, at the north-east end of the island"
+  ],
+  [
+   "Nearest station",
+   "None; there is no railway"
+  ],
+  [
+   "Nearest city",
+   "Naha in Okinawa, about 1 h by plane or 7 h by ferry"
+  ],
+  [
+   "Car",
+   "Needed; buses and taxis exist but are few"
+  ],
+  [
+   "Main work",
+   "Farming (sugar cane, potatoes, flowers, wood-ear mushrooms), cattle, brown-sugar spirit"
+  ]
+ ],
+ "good": [
+  "Warm all year: January nights stay near 14°C, and the sea is above 21°C even in February.",
+  "There are no habu, the poisonous snakes of Amami and Okinawa.",
+  "Diving goes on all year, with turtles, big schools of fish, and humpback whales from about January to March.",
+  "Good services for a small island: a general hospital, drugstores, supermarkets, a home centre and mostly fibre internet."
+ ],
+ "hard": [
+  "When storms stop the ferry, fresh food disappears from the shops. One former resident says this can last a week.",
+  "Damp and mould are the biggest surprise for newcomers, and weeds grow back at once.",
+  "Termites fly in large numbers in the rainy season, so a wooden house needs regular checks.",
+  "Hamlet life costs money and time: fees, donations, cleaning days and events.",
+  "Difficult illness or major surgery often means a trip to Kagoshima, Amami or Okinawa.",
+  "We found no regular surf spot here."
+ ],
+ "weather": [
+  "Winter is mild but grey. January days reach about 19°C, with only about 84 hours of sun in the month, and the north wind feels cold. The rainy season starts around early May, and June is the wettest month (about 318 mm).",
+  "July and August are sunny, with highs of about 31°C and nights above 26°C. Typhoons are the main danger, mostly from late July to October. In 1977 one damaged or destroyed almost two thirds of the homes. In August 2026 typhoons moved or cancelled several festivals.",
+  "The sea averages 21.5°C in February and 29.5°C in August, and is 24°C or more from May to November. The driest warm months for the beach are July and October; May is warm, but the rains have begun. Plan for dehumidifiers all through the rainy season."
+ ],
+ "nature": [
+  "The island is coral reef that rose from the sea, and its highest hill is only about 240 m. Rain sinks into the limestone, so there are almost no rivers. People once climbed down to underground streams called kurago (暗川) for water. Tap water is hard, and many homes use a softener.",
+  "Parts of the coast are in the Amami Gunto National Park. Three kinds of sea turtle live here. A poisonous sea snake, the erabu umihebi, lives on the reefs. It is calm, but never touch it. Indoors, expect geckos, large spiders, cockroaches and centipedes."
+ ],
+ "sea": [
+  "This is a diving and snorkelling island. One attraction is the \"trevally tornado\", a turning column of hundreds of fish. Whale watching and swimming with whales are offered in winter, when north wind closes some sites.",
+  "Wanjo Beach (ワンジョビーチ) in Wadomari is the most popular beach and has showers and toilets. Yakomo Beach (屋子母海岸), near the house here, is known for winter sunsets. We could not confirm lifeguards at any beach."
+ ],
+ "culture": [
+  "The island belonged to northern Okinawa's Hokuzan kingdom and then to the Ryukyu Kingdom, until the Satsuma clan of Kagoshima took it in 1609. It became a place of exile. The samurai leader Saigo Takamori (西郷隆盛) was held here from 1862 to 1864, and a shrine and museum remember him. The United States governed the island after the war until 25 December 1953.",
+  "Local culture is closer to Okinawa than to Kagoshima. Folk songs use the Okinawan scale, and some people still speak shimamuni (島ムニ), the island language. Large tombs cut into the rock in the Ryukyu style became a national historic site in February 2026. People are also proud of the white Erabu lily (えらぶゆり)."
+ ],
+ "customs": [
+  "The hamlet, called aza (字), is the centre of life. In China town the yearly fee is about 4,000 to 15,000 yen per household, and donations of about 1,000 to 10,000 yen are collected for events. Joining is not forced, but it is hard to refuse, and some hamlets fine people who miss events. Ask the head of the hamlet, the kucho (区長), before you buy.",
+  "Neighbours share cleaning days and bring small gifts of money to school parties, new-house parties and funerals. News travels fast, and people know who was where from the parked cars. Do not collect seafood: spiny lobster, for example, may only be caught by fishers with fishing rights."
+ ],
+ "festivals": [
+  {
+   "when": "March",
+   "name": "Flower Island Jogging Race (花の島沖えらぶジョギング大会)",
+   "what": "A run of 3 km up to a half marathon in Wadomari, set for 14 March 2027."
+  },
+  {
+   "when": "July",
+   "name": "Jikkyonuho spring festival (ジッキョヌホー祭り)",
+   "what": "A hamlet in China town honours its spring; planned for 19 July in 2026."
+  },
+  {
+   "when": "Late July or early August",
+   "name": "China Town Summer Festival (知名町ふるさと夏まつり)",
+   "what": "Parade, boat races, dancing and fireworks; the two towns swap weekends every year."
+  },
+  {
+   "when": "Late July or early August",
+   "name": "Wadomari Port Festival (和泊町港まつり)",
+   "what": "Boat races, a parade and more than 2,000 fireworks."
+  },
+  {
+   "when": "October",
+   "name": "Kamihirakawa snake dance (上平川字 大蛇踊り)",
+   "what": "A large-snake dance offered at a shrine in China town; listed for 25 October 2026."
+  }
+ ],
+ "food": [
+  "Island food mixes Okinawan stir-fries and goat soup with Kagoshima's sweet soy sauce and shochu spirit. People shop at A-Coop supermarkets, local shops and farm stands. Choice is limited and prices are a little higher than on the mainland. Many restaurants close between lunch and dinner."
+ ],
+ "dishes": [
+  {
+   "name": "Hiruagi (ヒルアギ)",
+   "what": "Garlic leaves fried with pork or tofu."
+  },
+  {
+   "name": "Shibui-jiru (シブイ汁)",
+   "what": "A light soup of winter melon and chicken."
+  },
+  {
+   "name": "Yagi-jiru (ヤギ汁)",
+   "what": "Goat soup with salt or miso."
+  },
+  {
+   "name": "Yukimishi (ゆきみし)",
+   "what": "A steamed cake of rice flour and brown sugar for weddings and funerals."
+  },
+  {
+   "name": "Kikurage (きくらげ)",
+   "what": "Thick wood-ear mushrooms grown on sugar-cane waste."
+  },
+  {
+   "name": "Kokuto shochu (黒糖焼酎)",
+   "what": "A brown-sugar spirit made only in the Amami islands."
+  }
+ ],
+ "transport": [
+  "There are no direct flights from Tokyo or Osaka. Change at Kagoshima (about three flights a day, 75 to 90 minutes) or Naha (one a day, about 1 hour). One flight a day also links Tokunoshima and Amami Oshima.",
+  "One ferry a day goes in each direction. Wadomari is about 17.5 hours from Kagoshima and 7 hours from Naha. In bad weather it may use Inobe Port (伊延港) or not stop at all. The smaller ferry to China Port has been suspended since June 2025.",
+  "Most people drive. Buses are few, though airport buses meet the Kagoshima flights. Fuel stations close by about 20:00. Transport is cancelled in typhoons and also in winter wind."
+ ],
+ "daily": [
+  "The general hospital, Okinoerabu Tokushukai (沖永良部徳洲会病院), is in China town. Some specialists only visit. A doctor helicopter flies in daylight. There is one high school, and most young people leave after it.",
+  "Fibre internet covers most of the island, but not every house has a line. In China town a new connection takes about one and a half months. There are two small local convenience stores, no national chain and no city bank. Online orders usually take two to three days. Very little English is spoken. Few homes are advertised, and most are found through people."
+ ],
+ "residents": [
+  "A father who moved with a baby wrote in 2025 that the closeness surprised him most. Old people treat his child like family, but private news spreads by the next day. He worried that there is no children's specialist, and he checks the weather map before shopping. A woman who lived in a Wadomari trial house for eight months in 2021 loved the friendships and sunsets, but described termites, mould, insects and panic buying before typhoons.",
+  "In a 2026 survey of 68 people who moved to the Amami islands, ten of them here, the common complaints were finding a house, damp, cancelled ferries and many hamlet events. The common praise was nature and kind people."
+ ],
+ "see": [
+  {
+   "name": "Shoryudo Cave (昇竜洞)",
+   "what": "A limestone cave in China town with a 600 m walk that needs no guide."
+  },
+  {
+   "name": "Cape Tamina (田皆岬)",
+   "what": "A 51 m cliff over the East China Sea."
+  },
+  {
+   "name": "Fucha (フーチャ)",
+   "what": "A blowhole where rough seas push spray high into the air."
+  },
+  {
+   "name": "Kunigami school banyan (日本一のガジュマル)",
+   "what": "A huge banyan tree in a school yard, more than 120 years old."
+  },
+  {
+   "name": "Kasaishi Seaside Park (笠石海浜公園)",
+   "what": "Lily fields that flower from about mid-April to early May."
+  },
+  {
+   "name": "Saigo Nanshu Museum (西郷南洲記念館)",
+   "what": "A small museum about Saigo's exile."
+  }
+ ],
+ "photo": {
+  "file": "File:Amami okinoerabu.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amami_okinoerabu.jpg/1280px-Amami_okinoerabu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amami_okinoerabu.jpg",
+  "author": "Paipateroma",
+  "license": "CC BY-SA 4.0",
+  "alt": "The whole of flat Okinoerabu island seen from an aeroplane, surrounded by blue sea"
+ },
+ "sources": [
+  {
+   "title": "Okinoerabu Island Tourism Association: first-time guide",
+   "url": "https://okinoerabujima.info/pickup/beginner",
+   "kind": "official"
+  },
+  {
+   "title": "Okinoerabu Island Tourism Association: access",
+   "url": "https://okinoerabujima.info/pickup/access",
+   "kind": "official"
+  },
+  {
+   "title": "Okinoerabu Island Tourism Association: questions and answers",
+   "url": "https://okinoerabujima.info/organization/faq",
+   "kind": "official"
+  },
+  {
+   "title": "Okinoerabu Island Tourism Association: food guide",
+   "url": "https://okinoerabujima.info/pickup/gourmet",
+   "kind": "official"
+  },
+  {
+   "title": "Okinoerabu Island Tourism Association: sea activities",
+   "url": "https://okinoerabujima.info/pickup/umi",
+   "kind": "official"
+  },
+  {
+   "title": "Summer festivals of the two towns, 2026",
+   "url": "https://okinoerabujima.info/news/87",
+   "kind": "official"
+  },
+  {
+   "title": "Hamlet festival list, 2026",
+   "url": "https://okinoerabujima.info/news/88",
+   "kind": "official"
+  },
+  {
+   "title": "Okinoerabu old tombs, national historic site",
+   "url": "https://okinoerabujima.info/pickup/erabukobo",
+   "kind": "official"
+  },
+  {
+   "title": "Flower Island Jogging Race 2027",
+   "url": "https://okinoerabujima.info/pickup/jog-festival-2027",
+   "kind": "official"
+  },
+  {
+   "title": "China town website (population)",
+   "url": "https://www.town.china.lg.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Neriyakanaya: Okinoerabu basics",
+   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_basic",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: hamlet life on Okinoerabu",
+   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_shima",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: medical care on Okinoerabu",
+   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_medical",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: internet on Okinoerabu",
+   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_internet",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: shopping on Okinoerabu",
+   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_shop",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: water on Okinoerabu",
+   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_water",
+   "kind": "reference"
+  },
+  {
+   "title": "Neriyakanaya: survey of 68 migrants to the Amami islands, 2026",
+   "url": "https://www.neriyakanaya.jp/contents/message",
+   "kind": "resident"
+  },
+  {
+   "title": "Note: the reality of island life, by a father who moved to Okinoerabu",
+   "url": "https://note.com/erabukurashi/n/n702b7a17ce89",
+   "kind": "resident"
+  },
+  {
+   "title": "Note: eight months living on Okinoerabu",
+   "url": "https://note.com/aitabi_/n/nc164b534582c",
+   "kind": "resident"
+  },
+  {
+   "title": "Veltra: interview with a guesthouse owner, 2020",
+   "url": "https://www.veltra.com/jp/yokka/article/okinoerabujima-nouhaku/",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia: Okinoerabujima (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/沖永良部島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Okinoerabujima (English)",
+   "url": "https://en.wikipedia.org/wiki/Okinoerabujima",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Setouchi town (ferry suspension at China Port)",
+   "url": "https://ja.wikipedia.org/wiki/瀬戸内町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Okinoerabujima",
+   "url": "https://en.wikivoyage.org/wiki/Okinoerabujima",
+   "kind": "travel"
+  },
+  {
+   "title": "JNTO: Okinoerabu Island Caves",
+   "url": "https://www.japan.travel/en/sports/diving/travel/okinoerabu-island-caves/",
+   "kind": "travel"
+  }
+ ]
+}

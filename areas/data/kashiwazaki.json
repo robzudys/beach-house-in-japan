@@ -1,0 +1,346 @@
+{
+ "slug": "kashiwazaki",
+ "name": "Kashiwazaki",
+ "ja": "柏崎市",
+ "prefecture": "Niigata",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S11"
+ ],
+ "climate": {
+  "station": "Kashiwazaki",
+  "km": 13,
+  "high": [
+   6.3,
+   6.7,
+   10.1,
+   15.9,
+   21.1,
+   24.3,
+   28.3,
+   30.1,
+   26.3,
+   20.8,
+   15.1,
+   9.4
+  ],
+  "low": [
+   -0.2,
+   -0.8,
+   1.0,
+   5.4,
+   11.1,
+   16.3,
+   20.9,
+   21.7,
+   17.7,
+   11.6,
+   5.8,
+   1.9
+  ],
+  "rain": [
+   288.0,
+   169.0,
+   149.0,
+   109.0,
+   101.0,
+   141.0,
+   222.0,
+   176.0,
+   181.0,
+   199.0,
+   321.0,
+   356.0
+  ],
+  "sun": [
+   39.0,
+   64.0,
+   126.0,
+   184.0,
+   212.0,
+   171.0,
+   167.0,
+   216.0,
+   148.0,
+   133.0,
+   92.0,
+   53.0
+  ]
+ },
+ "tagline": "Long sandy beaches and sunsets over a warm summer sea, with grey snowy winters and a large nuclear plant next door.",
+ "intro": [
+  "Kashiwazaki (柏崎市) is a mid-sized city on the Sea of Japan, near the middle of the long coast of Niigata prefecture. It is an ordinary working city with a rice plain behind it, three mountains around it and 42 km of coast. It was once a stop on the old highway to the north and a port for trading ships.",
+  "The quiet beach villages of Miyagawa (宮川) and Shiiya (椎谷) are at the northern end, away from the city centre. Between them and the city stands the Kashiwazaki-Kariwa nuclear plant, described as the largest in the world by capacity. One of its reactors started again in January 2026.",
+  "Think of this as two places in one year. From June to September it is a warm beach town. From December to February it is grey, wet and windy, and it snows."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 78,000 in 35,000 households (2025 report)"
+  ],
+  [
+   "Nearest airport",
+   "Niigata; travel time not confirmed"
+  ],
+  [
+   "Nearest station",
+   "Kashiwazaki; the bus to the Takahama beaches takes about 40 minutes"
+  ],
+  [
+   "Nearest city",
+   "Kashiwazaki itself; Nagaoka for the bullet train"
+  ],
+  [
+   "Car",
+   "Essential in the beach villages"
+  ],
+  [
+   "Main work",
+   "Car parts and other factories, sweets, the power plant, rice, some fishing"
+  ]
+ ],
+ "good": [
+  "The summer sea is warm: over 24°C from July to September and about 28°C in August.",
+  "The northern beaches are long, shallow and quiet, and surfing is allowed there.",
+  "There is a real city nearby, with shops, two universities and factory jobs.",
+  "The coast gets much less snow than the mountains of Niigata.",
+  "The city helps newcomers and holds meetings where they can get to know each other."
+ ],
+ "hard": [
+  "The nuclear plant is running. People within 5 km must leave at once in a serious accident, and about 18,000 live in that zone. Miyagawa is about 3.5 km away.",
+  "Critics say that evacuation would be very hard if snow, an earthquake and an accident came together. The governor has said some escape roads need ten years.",
+  "Winter is dark: only 39 hours of sun in January and 53 in December.",
+  "The whole city is legally a heavy-snow zone. An empty house needs someone to check it.",
+  "Strong earthquakes happen. The 2007 one reached upper 6 on Japan's scale of 7.",
+  "The Takahama beaches had no lifeguards in 2026."
+ ],
+ "weather": [
+  "Summer is the reason to come. August averages 30°C by day and 22°C at night with 216 hours of sun, and May is dry and bright with 212 hours. Spring and early summer are the driest time, at about 100 to 150 mm a month.",
+  "From November the wind turns and blows in from the sea. December has 356 mm of rain and snow, the wettest month of the year, and January has 288 mm. January days reach about 6°C and nights fall just below zero. Add dampness and wind, and it feels colder than the numbers.",
+  "Snow varies greatly inside the city. About 2.9 m falls in total in an average winter, but it melts between falls, and a report for newcomers says that it rarely lies deeper than 1 m on the plain. On 28 December 2026 there were 14 cm on the ground in town, 1 cm in Nishiyama in the north and 33 cm in one mountain village."
+ ],
+ "nature": [
+  "Three mountains stand around the city: Yoneyama (米山), Kurohime (黒姫山) and Hachikoku (八石山). Rice fields fill the plain between them. The north is a line of sand and low hills. South of the centre the coast becomes rocky, with small coves and headlands.",
+  "The sun sets into the sea all year, and on clear days you can see Sado Island from Ishiji beach."
+ ],
+ "sea": [
+  "The three Takahama beaches (高浜海水浴場) lie along the northern road: Ominato, Miyagawa and Shiiya. The sand is long and the water shallow. Surfers and bodyboarders go to Ominato, while Miyagawa and Shiiya are for quieter family swimming. In 2026 the season opened on 5 July. Miyagawa had two beach huts. Ishiji (石地), further north, and Kujiranami (鯨波), south-west of the centre, had lifeguards on set dates but do not allow surfing.",
+  "Waves need wind, so the summer sea is often calm. Strong west winds in winter bring big, rough surf: 2 to 3 m was forecast for the end of December 2026. The water is only about 11°C in March. Divers use Banjin (番神) beach all year, with sand, rock and seaweed, sea slugs and seahorses. A dive school is in the city, and two guided dives cost from about 9,860 yen."
+ ],
+ "culture": [
+  "The city grew from trade. Its merchants travelled across Japan selling fine cloth, and ships stopped at its harbour. Then came oil. A field at Nishiyama was opened around 1890, and one of Japan's biggest oil companies began here. Later came the piston-ring works, the Bourbon biscuit company and the power plant.",
+  "The plant divides opinion. It gives work and money to the area, but in a prefecture survey in 2025 more than six in ten people had doubts about restarting it. Friends and neighbours may work there. Listen before you give your own opinion.",
+  "In the mountain area of Onnadani, villagers keep Ayako-mai (綾子舞), a dance about 500 years old. It is on the national list of important folk traditions."
+ ],
+ "customs": [
+  "Snow sets the rules of winter. City ploughs go out when 10 cm or more is expected by morning, and aim to finish by 7 am. You must clear the snow that the plough leaves at your own gate. Do not push snow into the road or a stream, and do not park on the street.",
+  "In a rural hamlet people expect you to share simple jobs such as cleaning. Fees and duties in Miyagawa are not confirmed, so ask the head of the residents' association before you buy."
+ ],
+ "festivals": [
+  {
+   "when": "14 to 16 June",
+   "name": "Enma-ichi (えんま市)",
+   "what": "A street fair more than 200 years old, named after the judge of the dead. About 500 stalls fill the centre."
+  },
+  {
+   "when": "24 to 26 July",
+   "name": "Gion Kashiwazaki Matsuri (ぎおん柏崎まつり)",
+   "what": "Three days of dancing and parades. It ends with fireworks over the sea, about 16,000 in 2026."
+  },
+  {
+   "when": "Second Sunday of September",
+   "name": "Ayako-mai performance (綾子舞), Onnadani",
+   "what": "The old dance is shown on an open-air stage in the hills."
+  }
+ ],
+ "food": [
+  "This is rice country beside the sea, so everyday food is simple: excellent rice, fish, pickles and vegetables. Most local dishes are shared with the rest of Niigata. Bourbon, a national maker of biscuits and sweets, has its head office here."
+ ],
+ "dishes": [
+  {
+   "name": "Sasa dango (笹団子)",
+   "what": "Green rice cake with mugwort and sweet bean paste, wrapped in bamboo leaves."
+  },
+  {
+   "name": "Noppe (のっぺ)",
+   "what": "Mild stew of taro and other vegetables, eaten warm or cold and always at New Year."
+  },
+  {
+   "name": "Hegi soba (へぎそば)",
+   "what": "Smooth buckwheat noodles made with seaweed and served in small bundles on a wooden tray."
+  },
+  {
+   "name": "Kujira-jiru (くじら汁)",
+   "what": "Summer miso soup with salted whale skin and aubergine. Ask first if you do not eat whale."
+  },
+  {
+   "name": "Sazae gohan (サザエの混ぜご飯)",
+   "what": "Rice mixed with turban shell, a sea snail from the rocky coast."
+  },
+  {
+   "name": "Kiri-zai (きりざい)",
+   "what": "Finely cut pickles mixed with sticky fermented beans, eaten on rice."
+  }
+ ],
+ "transport": [
+  "From Tokyo take the Joetsu bullet train to Nagaoka (長岡) and change to a local line. The best connections take about two hours. By car it is about 300 km and three hours on the expressway. The Echigo Line, with local trains only, also runs from Kashiwazaki along the coastal plain to Niigata city, 84 km away.",
+  "The northern beaches are on National Route 352, about 20 minutes from the Nishiyama motorway exit. The bus from Kashiwazaki station towards Izumozaki takes about 40 minutes to the Takahama stop. Check the timetable for the number of buses.",
+  "You need a car with winter tyres. When snow is very heavy the city clears main, hospital and bus roads first, and small lanes may wait."
+ ],
+ "daily": [
+  "Shopping, hospitals and offices are in the city centre, so from Miyagawa most errands are a drive. Before you buy, ask about the septic tank, internet line and winter road clearing on that lane. None of these is confirmed here.",
+  "Ask the city for its nuclear evacuation guide: your zone, the meeting place, the escape route and iodine tablets. The national plan says that when snow makes travel dangerous, people should first stay indoors until the roads are clear.",
+  "If you are away in winter, turn off and drain the water, because the city warns of frozen pipes. Pay someone to look at the roof after storms. Salt wind is hard on metal and outdoor units."
+ ],
+ "residents": [
+  "The city runs small evening meetings for people who moved in during the last five years, with 10 to 15 guests. A report from early 2025 says that newcomers were happy to learn practical things, such as which butcher or hospital to use, and to meet others with the same worries. The city's advisers say that they also explain the inconvenient sides before people move.",
+  "An Australian who moved to another part of Niigata from Tokyo in 2017 wrote that roofs and roads are built for snow, with water sprinklers in the streets. A neighbour offered help with shovelling before the first winter. No first-hand account from Miyagawa or Shiiya was found."
+ ],
+ "see": [
+  {
+   "name": "Kujiranami beach (鯨波)",
+   "what": "A 440 m bay, one minute from its small station. It is said to be the first swimming beach on the Sea of Japan side."
+  },
+  {
+   "name": "Ishiji beach (石地)",
+   "what": "About 1 km of sand with a view of Sado and the sunset."
+  },
+  {
+   "name": "Lovers' Cape (恋人岬)",
+   "what": "A viewpoint above the rocky southern coast, with rows of padlocks left by couples."
+  },
+  {
+   "name": "Banjin (番神)",
+   "what": "A headland and small beach used by divers all year."
+  },
+  {
+   "name": "Enma Street (えんま通り)",
+   "what": "The shopping street of the June fair, rebuilt after the 2007 earthquake."
+  }
+ ],
+ "photo": {
+  "file": "File:Ishiji Beach, Kashiwazaki, Niigata, Japan, July 2024.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ishiji_Beach%2C_Kashiwazaki%2C_Niigata%2C_Japan%2C_July_2024.jpg/1280px-Ishiji_Beach%2C_Kashiwazaki%2C_Niigata%2C_Japan%2C_July_2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ishiji_Beach,_Kashiwazaki,_Niigata,_Japan,_July_2024.jpg",
+  "author": "Tail furry",
+  "license": "CC BY-SA 4.0",
+  "alt": "Wide empty sand and small waves at Ishiji beach, with low green hills behind"
+ },
+ "sources": [
+  {
+   "title": "Kashiwazaki city (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/柏崎市",
+   "kind": "reference"
+  },
+  {
+   "title": "Kashiwazaki, Niigata (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kashiwazaki,_Niigata",
+   "kind": "reference"
+  },
+  {
+   "title": "Kashiwazaki (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Kashiwazaki",
+   "kind": "travel"
+  },
+  {
+   "title": "Echigo Line (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/越後線",
+   "kind": "reference"
+  },
+  {
+   "title": "Status of the Kashiwazaki-Kariwa plant (Niigata prefecture)",
+   "url": "https://www.pref.niigata.lg.jp/sec/genshiryoku/202611jyoukyou.html",
+   "kind": "official"
+  },
+  {
+   "title": "One year after approval of the restart (Kanaloco, Kyodo)",
+   "url": "https://www.kanaloco.jp/news/culture/bunka/article-1323525.html",
+   "kind": "news"
+  },
+  {
+   "title": "Criticism of the evacuation plan (Livedoor News)",
+   "url": "https://news.livedoor.com/article/detail/30366734/",
+   "kind": "news"
+  },
+  {
+   "title": "Questions and answers on nuclear evacuation (Cabinet Office)",
+   "url": "https://www.kantei.go.jp/jp/singi/genshiryoku_bousai/dai13/sankou_1.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Road snow clearing (Kashiwazaki city)",
+   "url": "https://www.city.kashiwazaki.lg.jp/bosai_bohan_shobo/snowinfo/dorojoho/24459.html",
+   "kind": "official"
+  },
+  {
+   "title": "Snow depth at eight points (Kashiwazaki city)",
+   "url": "https://www.city.kashiwazaki.lg.jp/bosai_bohan_shobo/snowinfo/kishojoho/24352.html",
+   "kind": "official"
+  },
+  {
+   "title": "Winter information (Kashiwazaki city)",
+   "url": "https://www.city.kashiwazaki.lg.jp/bosai_bohan_shobo/snowinfo/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Takahama beaches (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/spot/detail_6067.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Ishiji beach (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/spot/detail_6062.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Kujiranami beach (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/spot/detail_6066.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Diving at Banjin beach (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/spot/detail_42131.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Gion Kashiwazaki festival (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/event/detail_2011.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Local dishes of Niigata (Niigata tourism)",
+   "url": "https://niigata-kankou.or.jp/feature/kyodoryori",
+   "kind": "travel"
+  },
+  {
+   "title": "Enma-ichi fair (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/えんま市",
+   "kind": "reference"
+  },
+  {
+   "title": "Ayako-mai dance (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/綾子舞",
+   "kind": "reference"
+  },
+  {
+   "title": "Niigata surf spots and forecast (Surf Life)",
+   "url": "https://www.surf-life.blue/surf/spots/新潟県/",
+   "kind": "travel"
+  },
+  {
+   "title": "Meetings for newcomers to Kashiwazaki (Mynavi News, January 2025)",
+   "url": "https://news.mynavi.jp/article/20250117-3093133/",
+   "kind": "news"
+  },
+  {
+   "title": "Moving to Kashiwazaki (Mynavi News, December 2024)",
+   "url": "https://news.mynavi.jp/article/20241207-3060380/",
+   "kind": "news"
+  },
+  {
+   "title": "Winter life in Niigata by an Australian resident (City-Cost)",
+   "url": "https://www.city-cost.com/blogs/genkidesu/wemq5-living",
+   "kind": "resident"
+  }
+ ]
+}

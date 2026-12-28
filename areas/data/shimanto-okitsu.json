@@ -1,0 +1,335 @@
+{
+ "slug": "shimanto-okitsu",
+ "name": "Okitsu, Shimanto town",
+ "ja": "四万十町興津",
+ "prefecture": "Kochi",
+ "group": "Shikoku",
+ "houses": [
+  "M4"
+ ],
+ "climate": {
+  "station": "Kubokawa",
+  "km": 9,
+  "high": [
+   10.6,
+   11.9,
+   15.2,
+   19.9,
+   23.9,
+   26.1,
+   30.4,
+   31.0,
+   28.0,
+   23.6,
+   18.2,
+   12.8
+  ],
+  "low": [
+   -1.1,
+   -0.3,
+   2.9,
+   7.6,
+   12.9,
+   17.7,
+   21.7,
+   22.2,
+   18.9,
+   12.4,
+   6.1,
+   0.7
+  ],
+  "rain": [
+   85.0,
+   116.0,
+   207.0,
+   254.0,
+   309.0,
+   426.0,
+   378.0,
+   416.0,
+   525.0,
+   281.0,
+   158.0,
+   97.0
+  ],
+  "sun": [
+   174.0,
+   166.0,
+   189.0,
+   190.0,
+   187.0,
+   124.0,
+   169.0,
+   192.0,
+   140.0,
+   169.0,
+   161.0,
+   172.0
+  ]
+ },
+ "tagline": "One fishing village behind a mountain pass, with a two-kilometre sand beach and a very serious tsunami risk.",
+ "intro": [
+  "Okitsu (興津) is a village on the Pacific coast of Kochi prefecture, in the south of Shikoku island. It is the seaside end of Shimanto town (四万十町), which is mostly inland hills and rice fields. Do not confuse it with Shimanto City, a different place further west.",
+  "About 700 people live in Okitsu. One winding road over Okitsu pass connects it to Kubokawa, the main centre of the town, where the station is. People fish, and grow green peppers and myoga ginger in greenhouses. Houses with hedges of living bamboo stand near a long white beach with pine trees."
+ ],
+ "facts": [
+  [
+   "Population",
+   "704 in Okitsu (July 2023); about 15,000 in Shimanto town (2025)"
+  ],
+  [
+   "Nearest airport",
+   "Kochi, about 1.5 to 1.75 hours by car"
+  ],
+  [
+   "Nearest station",
+   "JR Kubokawa, 35 to 45 minutes by bus"
+  ],
+  [
+   "Nearest city",
+   "Kochi, about 1 hour 10 minutes by limited express from Kubokawa"
+  ],
+  [
+   "Car",
+   "Needed"
+  ],
+  [
+   "Main work",
+   "Fishing, greenhouse vegetables"
+  ]
+ ],
+ "good": [
+  "The beach is long, sandy and has lifeguards during summer swimming hours.",
+  "There is a gentle surf break that surf guides call suitable for beginners.",
+  "For its size, the village is well equipped: a supermarket, a police box and a post office.",
+  "Newcomers describe neighbours who help with tools, seedlings and advice.",
+  "The village has prepared for disasters since 2001."
+ ],
+ "hard": [
+  "The tsunami risk is extreme. After a great Nankai Trough earthquake, the first wave is expected in about 15 minutes, and water could be 5 to 10 m deep over a wide area and 15 to 20 m on the beach side.",
+  "There is one road only, over a pass with more than 200 m of climbing. The village expects to be cut off after a disaster.",
+  "It is one of the rainier places in Japan. Kubokawa gets about 3,250 mm a year.",
+  "In 2020 about 58 percent of residents were 65 or older. The junior high school closed in 2021 and the primary school in 2024.",
+  "The well-known dive area of Kashiwajima is 2 to 2.5 hours away by car."
+ ],
+ "weather": [
+  "The nearest weather station is at Kubokawa, about 210 m above the sea, so the coast is probably milder than these numbers. January there has an average high of 10.6°C and a low of -1.1°C, but it is sunny, with about 174 hours of sun. Rain grows quickly in spring, to about 310 mm in May and 430 mm in June.",
+  "August has an average high of 31°C and nights near 22°C. September is the wettest month, with about 525 mm, and typhoons are a real danger. December is the driest month, with less than 100 mm.",
+  "Swimming season is July and August. Japan Meteorological Agency averages for the coast to the southwest show a sea of about 17.5°C in February and 28°C in August, and 24°C or more from July to October."
+ ],
+ "nature": [
+  "Green hills drop to the sea around the village, and a cape shelters the beach. Rocks and small islets lie off the shore. Inland, the Shimanto river (四万十川) winds through the town. It is known for low bridges that go under water in a flood."
+ ],
+ "sea": [
+  "Okitsu beach, also called Komuro no Hama (小室の浜), is about 2 km long and is on a national list of 100 good bathing beaches. In 2026 it was open from 1 July to 31 August, 9:00 to 17:00, with lifeguards, free parking, hot showers for 100 yen and rental gear. Surf guides describe a soft sand-bottom wave that works with south-west or typhoon swell, mainly in summer and autumn, with wind from the north. The cape shelters the beach, so waves are often small. Surfers must keep out of the swimming zone in season.",
+  "We found no surf school. A map listing shows one dive business about 8 km away, but we could not confirm it. Rock fishing is popular all year, and boats take anglers to the offshore rocks."
+ ],
+ "culture": [
+  "The village was called Yotsu until 1948. It joined Kubokawa in 1955, and Kubokawa became part of Shimanto town in 2006. Its shrine is Okitsu Hachimangu (興津八幡宮). Its October festival is more than 400 years old and is protected by the prefecture.",
+  "Preparing for the tsunami is now part of local culture. Residents started a disaster group in 2001, built evacuation towers before the great 2011 disaster in the northeast, and made hazard maps with the school children. The former school is now used as a disaster museum.",
+  "Kubokawa has Iwamotoji (岩本寺), number 37 of the 88 temples on the Shikoku pilgrimage."
+ ],
+ "customs": [
+  "The shrine festival shows how village life works. A small group does the preparation, some rules are kept in silence, and there are worries about money and hands. The sacred children's dance has stopped because there are too few children.",
+  "Go to the evacuation drills and learn the way to high ground on your first day. In summer, follow the beach zones. We could not confirm the neighbourhood fees, or the local rules on taking shellfish, so ask the district head and the fishing cooperative."
+ ],
+ "festivals": [
+  {
+   "when": "15 October",
+   "name": "Okitsu Hachimangu Grand Festival (興津八幡宮大祭)",
+   "what": "About 20 people walk in procession, and the portable shrine is washed in the sea at the beach. It was held in 2026."
+  },
+  {
+   "when": "Early November",
+   "name": "Rice Festival (米こめフェスタ)",
+   "what": "A rice event in Kubokawa, listed by the town in 2026."
+  }
+ ],
+ "food": [
+  "Shimanto town is proud of its farm food: Niida rice, pork, ginger, chestnuts and river fish. Okitsu adds sea fish such as mahi-mahi. Okitsu has a small supermarket, and Kubokawa has more shops and a roadside station, Aguri Kubokawa (あぐり窪川)."
+ ],
+ "dishes": [
+  {
+   "name": "Seared bonito (鰹のたたき)",
+   "what": "The classic Kochi dish: bonito grilled fast on the outside, then sliced thick."
+  },
+  {
+   "name": "Niida rice (仁井田米)",
+   "what": "Local rice from the high fields around Kubokawa."
+  },
+  {
+   "name": "Kubokawa pork (窪川ポーク)",
+   "what": "Local pork, also used in the steamed buns sold at the roadside station."
+  },
+  {
+   "name": "Ayu (鮎)",
+   "what": "A river fish from the Shimanto."
+  },
+  {
+   "name": "River shrimp (川えび)",
+   "what": "Small shrimps from the same river."
+  },
+  {
+   "name": "Shiitake no tataki (しいたけのたたき)",
+   "what": "Mushrooms prepared in the style of seared bonito."
+  },
+  {
+   "name": "Dabada Hiburi (ダバダ火振)",
+   "what": "A strong spirit made from chestnuts."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Tokyo or Osaka and then to Kochi airport. An express bus also links Kubokawa with Kyoto, Osaka and Kobe. The expressway has an exit at Kubokawa, called Shimanto-cho Chuo. From there it is about 17 km and 30 minutes to the beach.",
+  "Prefectural road 52 is the only way in. It has many bends. Buses run between Kubokawa station and Okitsu, but check the timetable before you rely on them.",
+  "Heavy rain and typhoons are the main worry. If the road closes, nobody can drive in or out, so keep food and water in the house."
+ ],
+ "daily": [
+  "Okitsu covers basic shopping. For more choice, trains and the town office, people cross the pass to Kubokawa. We could not confirm the internet connection or English services in the village. Children must travel out for school.",
+  "In the 2020 census, 186 of 396 homes had one person living alone. A family that moved to the town from Tokyo in 2022 still said that finding a house was very hard. Beach visitors come in July and August, and surfers have helped to pay for a guesthouse run by local people."
+ ],
+ "residents": [
+  "A man from Takarazuka, near Osaka, moved to Okitsu with his family in October 2025. He told the town's own blog that a neighbour looked happy already at the house viewing, and that people have since brought a tractor, fertiliser, seedlings and nets for his field. He also loves the clear sea. This is a town page, so read it with care.",
+  "People elsewhere in Shimanto town are more mixed. One couple, after 12 years in the Towa area, said life was busier than they expected and that they wanted to go home after three years. A person from Tokyo on a trial stay in 2026 said shops are far, roads are narrow and a car is essential. We found no account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Okitsu beach (小室の浜)",
+   "what": "Two kilometres of pale sand with pine trees."
+  },
+  {
+   "name": "Okitsu Hachimangu (興津八幡宮)",
+   "what": "The village shrine, home of the October festival."
+  },
+  {
+   "name": "Iwamotoji temple (岩本寺)",
+   "what": "A pilgrimage temple in Kubokawa."
+  },
+  {
+   "name": "Ittohyo low-water bridge (一斗俵沈下橋)",
+   "what": "Built in 1935, it is the oldest surviving bridge of its kind on the Shimanto river."
+  },
+  {
+   "name": "Aguri Kubokawa (あぐり窪川)",
+   "what": "A roadside station with local rice, pork and vegetables."
+  },
+  {
+   "name": "Kaiyodo Hobby Museum (海洋堂ホビー館)",
+   "what": "A museum of models and figures."
+  }
+ ],
+ "photo": {
+  "file": "File:興津 - panoramio (11).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%E8%88%88%E6%B4%A5_-_panoramio_%2811%29.jpg/1280px-%E8%88%88%E6%B4%A5_-_panoramio_%2811%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%88%88%E6%B4%A5_-_panoramio_(11).jpg",
+  "author": "kohtaro",
+  "license": "CC BY-SA 3.0",
+  "alt": "Green rocky coast with a small rock islet at Okitsu"
+ },
+ "sources": [
+  {
+   "title": "Okitsu, Shimanto town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/興津_(四万十町)",
+   "kind": "reference"
+  },
+  {
+   "title": "Shimanto town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/四万十町",
+   "kind": "reference"
+  },
+  {
+   "title": "Shimanto, Kochi (town) (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Shimanto,_Kōchi_(town)",
+   "kind": "reference"
+  },
+  {
+   "title": "Kubokawa station (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/窪川駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Iwamotoji (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/岩本寺",
+   "kind": "reference"
+  },
+  {
+   "title": "Shimanto town migration site: living in Okitsu",
+   "url": "https://shimanto-iju.jp/live/okitsu",
+   "kind": "official"
+  },
+  {
+   "title": "Okitsu census figures 2020",
+   "url": "https://towncheck.jp/areas/394120810/detail",
+   "kind": "reference"
+  },
+  {
+   "title": "Kochi Shimbun: tsunami forecast for Okitsu (October 2025)",
+   "url": "https://www.kochinews.co.jp/article/detail/922711",
+   "kind": "news"
+  },
+  {
+   "title": "Cabinet Office: disaster work in Okitsu (2023)",
+   "url": "https://www.bousai.go.jp/kohou/kouhoubousai/r05/109/leader_01.html",
+   "kind": "official"
+  },
+  {
+   "title": "Shimanto town: Okitsu beach",
+   "url": "https://www.town.shimanto.lg.jp/outer/kanko/okitsu.php",
+   "kind": "official"
+  },
+  {
+   "title": "Shimanto town: events",
+   "url": "https://www.town.shimanto.lg.jp/outer/kanko/event01.php",
+   "kind": "official"
+  },
+  {
+   "title": "Shimanto town: local food",
+   "url": "https://www.town.shimanto.lg.jp/outer/tokusan/tokusan01.php",
+   "kind": "official"
+  },
+  {
+   "title": "Kochi beaches 2026",
+   "url": "https://kokoharekochi.com/article/feature/recommend/n22574/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf guide: Komuro no Hama",
+   "url": "https://japan.surfride.net/west-japan/sikoku/komuronohama",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf guide: Okitsu",
+   "url": "https://wagaya-no-surfin.com/point/okitsu/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surfer's blog: Okitsu guesthouse (August 2025)",
+   "url": "https://ameblo.jp/5m-mii-ume/entry-12923528610.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Shimanto town note: the Okitsu festival",
+   "url": "https://shimanto-town.note.jp/n/n73bef4274b8a",
+   "kind": "official"
+  },
+  {
+   "title": "Shimanto town note: a family who moved to Okitsu",
+   "url": "https://shimanto-town.note.jp/n/n9d1493aa6cbd",
+   "kind": "resident"
+  },
+  {
+   "title": "Shimanto town note: 12 years in Towa",
+   "url": "https://shimanto-town.note.jp/n/n726a23759b4c",
+   "kind": "resident"
+  },
+  {
+   "title": "Trial stay in Shimanto town (2026)",
+   "url": "https://note.com/fujiken_mayumi/n/n7d562d86b697",
+   "kind": "resident"
+  },
+  {
+   "title": "Kochi migration site: a family from Tokyo",
+   "url": "https://kochi-iju.jp/interview/details_434.html",
+   "kind": "resident"
+  }
+ ]
+}
