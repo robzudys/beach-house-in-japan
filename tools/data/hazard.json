@@ -2964,5 +2964,35 @@
    "name": "片浦児童公園",
    "m": 80
   }
+ },
+ "W9": {
+  "at": [
+   34.466048,
+   134.824921
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 2.3,
+  "shelter": {
+   "name": "江井体育センター",
+   "m": 70
+  }
  }
 }
