@@ -565,7 +565,7 @@
    "estate": false
   },
   "climate": {
-   "weather": "About 641 m above the sea. Clearly cooler than the coast. In winter expect cloud, mist and damp, with nights under 10°C: you will want heating and dehumidifiers.",
+   "weather": "About 642 m above the sea. Clearly cooler than the coast. In winter expect cloud, mist and damp, with nights under 10°C: you will want heating and dehumidifiers.",
    "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
    "salt": "low to moderate at this distance from the sea"
   },
@@ -590,7 +590,7 @@
    "n": 9
   },
   "hazard": {
-   "elev": 641,
+   "elev": 642,
    "volcano": {
     "pin": "Bajo",
     "near": []
@@ -887,7 +887,7 @@
    "estate": false
   },
   "climate": {
-   "weather": "About 418 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
+   "weather": "About 468 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
    "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
    "salt": "low to moderate at this distance from the sea"
   },
@@ -904,11 +904,11 @@
    "n": 4
   },
   "hazard": {
-   "elev": 418,
+   "elev": 468,
    "volcano": {
-    "pin": "Muy bajo",
+    "pin": "Bajo",
     "near": [
-     "Bajo"
+     "Muy bajo"
     ]
    },
    "fire": {
@@ -918,10 +918,10 @@
     ]
    },
    "slope": {
-    "pin": "Medio",
+    "pin": null,
     "near": [
-     "Alto",
-     "Bajo"
+     "Bajo",
+     "Muy bajo"
     ]
    },
    "zari": {

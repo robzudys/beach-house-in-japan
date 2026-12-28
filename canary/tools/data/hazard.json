@@ -148,10 +148,10 @@
 },
 "4": {
 "at": [
-28.4864,
--16.3658
+28.4856,
+-16.366
 ],
-"elev": 641,
+"elev": 642,
 "volcano": {
 "pin": "Bajo",
 "near": []
@@ -236,14 +236,14 @@
 },
 "6": {
 "at": [
-28.0405,
--15.4774
+28.0381,
+-15.4764
 ],
-"elev": 418,
+"elev": 468,
 "volcano": {
-"pin": "Muy bajo",
+"pin": "Bajo",
 "near": [
-"Bajo"
+"Muy bajo"
 ]
 },
 "fire": {
@@ -253,10 +253,10 @@
 ]
 },
 "slope": {
-"pin": "Medio",
+"pin": null,
 "near": [
-"Alto",
-"Bajo"
+"Bajo",
+"Muy bajo"
 ]
 },
 "zari": {

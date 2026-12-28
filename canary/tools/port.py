@@ -146,7 +146,7 @@ rep("document.getElementById('cat').value='';document.getElementById('region').v
 rep("['cat','region','sort','hidegone','intnew','pfilter']", "['cat','sea','region','sort','hidegone','intnew','pfilter']")
 rep("center:{lat:31.5,lng:132},zoom:5", "center:{lat:28.45,lng:-15.2},zoom:8")
 rep("title:`${d.id}. ${d.title} – ¥${d.price_yen_m}M ($${d.price_usd_k}k) / all-in ¥${d.allin_yen_m}M ($${d.allin_usd_k}k)`", "title:`${d.id}. ${d.title} – ${eur(d.price_eur)} / all-in ${eur(d.allin_eur)}`")
-s = s.replace('__RKEY__', "[['#38a800','Very low'],['#d1ff73','Low'],['#ffff00','Medium'],['#ffaa00','High'],['#ff0000','Very high']]")
+s = s.replace('__RKEY__', "[['#4c7300','Very low'],['#98e600','Low'],['#ffff00','Medium'],['#ffaa00','High'],['#ff0000','Very high']]")
 left = [m for m in re.finditer(r'yen|usd_k|¥|Japan(?!ese and)|gsi\.go|k\$|u\$|y\$|yk0', s)]
 for m in left: print('LEFT:', s[max(0, m.start() - 70):m.end() + 50].replace('\n', ' '))
 open(out, 'w', encoding='utf-8').write(s)
