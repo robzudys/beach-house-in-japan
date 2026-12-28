@@ -1,0 +1,959 @@
+{
+"1": {
+"at": [
+-33.396645,
+115.626101
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+10,
+10
+],
+"tide_m": 1962,
+"tide": "sea",
+"erosion": null
+},
+"2": {
+"at": [
+-32.358835,
+115.747806
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 747,
+"tide": "sea",
+"erosion": null
+},
+"3": {
+"at": [
+-32.4009,
+115.769183
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+6
+],
+"tide_m": 2423,
+"tide": "sea",
+"erosion": null
+},
+"4": {
+"at": [
+-28.673192,
+114.620086
+],
+"bush": false,
+"flood": true,
+"noise": true,
+"elev": [
+16,
+22
+],
+"tide_m": 817,
+"tide": "sea",
+"erosion": "Drummond Cove"
+},
+"5": {
+"at": [
+-32.353586,
+115.749765
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+8
+],
+"tide_m": 733,
+"tide": "sea",
+"erosion": null
+},
+"6": {
+"at": [
+-28.818483,
+114.633804
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+52,
+54
+],
+"tide_m": 976,
+"tide": "sea",
+"erosion": null
+},
+"7": {
+"at": [
+-32.348009,
+115.755824
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 1181,
+"tide": "sea",
+"erosion": null
+},
+"8": {
+"at": [
+-28.81112,
+114.633177
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+46,
+46
+],
+"tide_m": 1136,
+"tide": "sea",
+"erosion": null
+},
+"9": {
+"at": [
+-31.539121,
+115.631983
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+18,
+26
+],
+"tide_m": 1239,
+"tide": "sea",
+"erosion": null
+},
+"10": {
+"at": [
+-32.534694,
+115.694906
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+12,
+16
+],
+"tide_m": 372,
+"tide": "sea",
+"erosion": null
+},
+"11": {
+"at": [
+-28.817388,
+114.636319
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+50,
+52
+],
+"tide_m": 1247,
+"tide": "sea",
+"erosion": null
+},
+"12": {
+"at": [
+-31.631384,
+115.706461
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+44,
+46
+],
+"tide_m": 2827,
+"tide": "sea",
+"erosion": null
+},
+"13": {
+"at": [
+-32.341097,
+115.747675
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+10
+],
+"tide_m": 352,
+"tide": "sea",
+"erosion": null
+},
+"14": {
+"at": [
+-32.348274,
+115.749838
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 628,
+"tide": "sea",
+"erosion": null
+},
+"15": {
+"at": [
+-32.332226,
+115.759992
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+8
+],
+"tide_m": 1542,
+"tide": "sea",
+"erosion": null
+},
+"16": {
+"at": [
+-32.338484,
+115.765811
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+8,
+10
+],
+"tide_m": 2059,
+"tide": "sea",
+"erosion": null
+},
+"17": {
+"at": [
+-32.624922,
+115.636167
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+20,
+26
+],
+"tide_m": 528,
+"tide": "sea",
+"erosion": null
+},
+"18": {
+"at": [
+-33.147371,
+115.692002
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+10,
+24
+],
+"tide_m": 541,
+"tide": "sea",
+"erosion": "the Binningup seawall"
+},
+"19": {
+"at": [
+-31.510024,
+115.603999
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+16,
+22
+],
+"tide_m": 723,
+"tide": "sea",
+"erosion": "Two Rocks"
+},
+"20": {
+"at": [
+-28.823144,
+114.636798
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+58,
+64
+],
+"tide_m": 1067,
+"tide": "sea",
+"erosion": null
+},
+"21": {
+"at": [
+-32.627507,
+115.636054
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+22,
+30
+],
+"tide_m": 521,
+"tide": "sea",
+"erosion": null
+},
+"22": {
+"at": [
+-28.792829,
+114.616524
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+6
+],
+"tide_m": 536,
+"tide": "sea",
+"erosion": null
+},
+"23": {
+"at": [
+-28.818688,
+114.626905
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+10
+],
+"tide_m": 331,
+"tide": "sea",
+"erosion": null
+},
+"24": {
+"at": [
+-28.824661,
+114.63242
+],
+"bush": true,
+"flood": false,
+"noise": true,
+"elev": [
+14,
+20
+],
+"tide_m": 608,
+"tide": "sea",
+"erosion": null
+},
+"25": {
+"at": [
+-28.772122,
+114.616773
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+22,
+26
+],
+"tide_m": 643,
+"tide": "sea",
+"erosion": null
+},
+"26": {
+"at": [
+-28.786502,
+114.61951
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+20,
+24
+],
+"tide_m": 1237,
+"tide": "sea",
+"erosion": null
+},
+"27": {
+"at": [
+-32.567827,
+115.671403
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+2,
+6
+],
+"tide_m": 412,
+"tide": "sea",
+"erosion": "Falcon Bay"
+},
+"28": {
+"at": [
+-31.539986,
+115.625675
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+12,
+24
+],
+"tide_m": 711,
+"tide": "sea",
+"erosion": null
+},
+"29": {
+"at": [
+-31.503834,
+115.604873
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+22,
+26
+],
+"tide_m": 1238,
+"tide": "sea",
+"erosion": "Two Rocks"
+},
+"30": {
+"at": [
+-33.376223,
+115.655599
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+24,
+26
+],
+"tide_m": 3927,
+"tide": "sea",
+"erosion": null
+},
+"31": {
+"at": [
+-33.37224,
+115.621315
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+28,
+36
+],
+"tide_m": 736,
+"tide": "sea",
+"erosion": null
+},
+"32": {
+"at": [
+-33.372494,
+115.64948
+],
+"bush": true,
+"flood": false,
+"noise": true,
+"elev": [
+10,
+24
+],
+"tide_m": 3267,
+"tide": "sea",
+"erosion": null
+},
+"33": {
+"at": [
+-33.349621,
+115.632667
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 1121,
+"tide": "sea",
+"erosion": null
+},
+"34": {
+"at": [
+-33.405273,
+115.614843
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+22,
+28
+],
+"tide_m": 1235,
+"tide": "sea",
+"erosion": null
+},
+"35": {
+"at": [
+-33.260148,
+115.726853
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+10,
+14
+],
+"tide_m": 1049,
+"tide": "estuary",
+"erosion": null
+},
+"36": {
+"at": [
+-33.278948,
+115.719844
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+20,
+34
+],
+"tide_m": 635,
+"tide": "estuary",
+"erosion": null
+},
+"37": {
+"at": [
+-33.287893,
+115.721083
+],
+"bush": true,
+"flood": true,
+"noise": false,
+"elev": [
+18,
+28
+],
+"tide_m": 842,
+"tide": "estuary",
+"erosion": null
+},
+"38": {
+"at": [
+-32.633361,
+115.634182
+],
+"bush": true,
+"flood": false,
+"noise": true,
+"elev": [
+12,
+20
+],
+"tide_m": 871,
+"tide": "sea",
+"erosion": null
+},
+"39": {
+"at": [
+-32.545769,
+115.729526
+],
+"bush": false,
+"flood": true,
+"noise": false,
+"elev": [
+4,
+4
+],
+"tide_m": 83,
+"tide": "estuary",
+"erosion": null
+},
+"40": {
+"at": [
+-32.544345,
+115.732996
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+4
+],
+"tide_m": 436,
+"tide": "estuary",
+"erosion": null
+},
+"41": {
+"at": [
+-32.550657,
+115.747972
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+6
+],
+"tide_m": 863,
+"tide": "estuary",
+"erosion": null
+},
+"42": {
+"at": [
+-32.52081,
+115.734735
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+4
+],
+"tide_m": 795,
+"tide": "sea",
+"erosion": "the northern beaches of Mandurah"
+},
+"43": {
+"at": [
+-32.481077,
+115.76101
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+6
+],
+"tide_m": 1476,
+"tide": "sea",
+"erosion": null
+},
+"44": {
+"at": [
+-32.483862,
+115.757893
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+10
+],
+"tide_m": 1244,
+"tide": "sea",
+"erosion": null
+},
+"45": {
+"at": [
+-32.399887,
+115.763744
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+2,
+14
+],
+"tide_m": 1968,
+"tide": "sea",
+"erosion": null
+},
+"46": {
+"at": [
+-32.363436,
+115.754787
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 1556,
+"tide": "sea",
+"erosion": null
+},
+"47": {
+"at": [
+-32.346791,
+115.767232
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+10
+],
+"tide_m": 2228,
+"tide": "sea",
+"erosion": null
+},
+"48": {
+"at": [
+-32.335774,
+115.761478
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 1651,
+"tide": "sea",
+"erosion": null
+},
+"49": {
+"at": [
+-32.31757,
+115.757018
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+6
+],
+"tide_m": 1619,
+"tide": "sea",
+"erosion": null
+},
+"50": {
+"at": [
+-32.316223,
+115.763991
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+6
+],
+"tide_m": 2286,
+"tide": "sea",
+"erosion": null
+},
+"51": {
+"at": [
+-32.28828,
+115.77
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+6
+],
+"tide_m": 3647,
+"tide": "sea",
+"erosion": null
+},
+"52": {
+"at": [
+-31.662242,
+115.715787
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+14,
+20
+],
+"tide_m": 2489,
+"tide": "sea",
+"erosion": null
+},
+"53": {
+"at": [
+-31.668453,
+115.715274
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+20,
+24
+],
+"tide_m": 2210,
+"tide": "sea",
+"erosion": null
+},
+"54": {
+"at": [
+-31.674954,
+115.727417
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+30,
+36
+],
+"tide_m": 2736,
+"tide": "sea",
+"erosion": null
+},
+"55": {
+"at": [
+-31.681341,
+115.732873
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+28,
+36
+],
+"tide_m": 2892,
+"tide": "sea",
+"erosion": null
+},
+"56": {
+"at": [
+-31.686693,
+115.734172
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+26,
+28
+],
+"tide_m": 2893,
+"tide": "sea",
+"erosion": null
+},
+"57": {
+"at": [
+-28.716726,
+114.645246
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+40,
+40
+],
+"tide_m": 2562,
+"tide": "sea",
+"erosion": null
+},
+"58": {
+"at": [
+-28.718067,
+114.642515
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+34,
+36
+],
+"tide_m": 2278,
+"tide": "sea",
+"erosion": null
+},
+"59": {
+"at": [
+-28.676202,
+114.612354
+],
+"bush": true,
+"flood": true,
+"noise": false,
+"elev": [
+8,
+14
+],
+"tide_m": 164,
+"tide": "sea",
+"erosion": "Drummond Cove"
+},
+"60": {
+"at": [
+-17.956464,
+122.212436
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": null,
+"tide_m": 990,
+"tide": "sea",
+"erosion": null
+}
+}

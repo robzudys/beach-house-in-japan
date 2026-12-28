@@ -1,0 +1,61 @@
+# id|supermarkets|hospital|surf spots|dive spots|beaches on foot (name:km:walking minutes). Others are name:km:driving minutes. Valhalla/OpenStreetMap routing from the exact parcel, no traffic, 28 Dec 2026
+1|Woolworths Dalyellup:1.1:2,Aldi Dalyellup:1.4:3|Bunbury Hospital:5.2:9|Dalyellup Beach:3.2:6,Back Beach (Bunbury):7.7:10|Koombana Beach:12.1:16|Dalyellup Beach (Norton Promenade):2.32:29
+2|Farmer Jacks Port Kennedy:1.3:3,Coles Warnbro:2.7:6|Rockingham General Hospital:10.5:17|Secret Harbour:7.7:14|Palm Beach:12.6:17,Point Peron:13.8:20|Port Kennedy beach (Bayeux Avenue):1.20:15
+3|Woolworths Secret Harbour:1.8:4,Coles Secret Harbour:1.9:5|Rockingham General Hospital:13.5:16|Secret Harbour:3.8:8|Palm Beach:19.5:22,Point Peron:21:25|Secret Harbour beach:2.98:36
+4|Glenfield IGA:7.4:7,Midwest Fresh Market:8.6:7|Geraldton Regional Hospital:14.4:14|Drummond Cove:1.7:3,Sunset Beach:8.1:8|Drummond Cove:1.7:3,Point Moore:16.2:15|Drummond Cove beach:1.13:13
+5|Farmer Jacks Port Kennedy:0.5:2,Coles Warnbro:2.0:4|Rockingham General Hospital:9.6:16|Secret Harbour:8.7:14|Palm Beach:11.8:15,Point Peron:13.0:19|Port Kennedy beach (Bayeux Avenue):0.73:10
+6|Woolworths Seacrest:1.5:4,Rigters IGA Durlacher:5.8:7|Geraldton Regional Hospital:5.9:7|Tarcoola Beach:2.2:4,Back Beach:5.5:8|Point Moore:9.2:11|Tarcoola Beach:1.67:19
+7|Farmer Jacks Port Kennedy:1.3:4,Coles Warnbro:1.3:4|Rockingham General Hospital:8.6:15|Secret Harbour:8.3:14|Palm Beach:12.7:16,Point Peron:13.9:19|Port Kennedy beach (Cote d'Azur Gardens):1.60:19
+8|Woolworths Seacrest:0.3:2,Rigters IGA Durlacher:4.4:6|Geraldton Regional Hospital:4.5:7|Tarcoola Beach:1.8:4,Back Beach:4.1:7|Point Moore:7.8:10|Tarcoola Beach:1.69:20
+9|Woolworths Yanchep:2.0:4,Coles Yanchep:2.2:4|Joondalup Health Campus:31.0:28|The Spot (Two Rocks):4.2:5,Alkimos:10.4:13|Yanchep Lagoon:2.0:3,Mindarie Marina:22.2:26|Yanchep beach (Mary Lindsay Homestead):1.44:17
+10|Aldi Halls Head:2.2:5,Coles Halls Head:2.5:7|Peel Health Campus:8.0:12|Avalon Point:11.4:15,Pyramids:12.6:15|Blue Bay, Halls Head:1.3:2,Dawesville boat ramp (charters):13.6:15|Hunch Bowl beach, Halls Head:0.58:7
+11|Woolworths Seacrest:1.3:4,Rigters IGA Durlacher:6.0:7|Geraldton Regional Hospital:6.1:8|Tarcoola Beach:2.3:4,Back Beach:5.6:8|Point Moore:9.3:11|Tarcoola Beach:1.91:22
+12|Coles Trinity Village:1.9:4,Spudshed Butler:1.9:4|Joondalup Health Campus:15.2:16|Alkimos:7.7:12,Quinns Beach:8.0:11|Mindarie Marina:10.3:14,Yanchep Lagoon:14.3:17|Eden Beach, Jindalee:3.73:44
+13|Farmer Jacks Port Kennedy:2.1:5,Woolworths Warnbro:2.2:5|Rockingham General Hospital:8.1:15|Secret Harbour:10.0:16|Palm Beach:10.4:13,Point Peron:11.6:16|Warnbro beach (south-west car park):0.68:9
+14|Farmer Jacks Port Kennedy:1.2:4,Coles Warnbro:2.0:5|Rockingham General Hospital:9.3:17|Secret Harbour:9.3:16|Palm Beach:11.5:16,Point Peron:12.7:19|Port Kennedy beach (Cote d'Azur Gardens):0.73:9
+15|Woolworths Waikiki:2.6:6,Woolworths Warnbro:2.8:6|Rockingham General Hospital:5.8:11|Secret Harbour:10.7:16|Palm Beach:10.4:13,Point Peron:11.5:16|Waikiki Foreshore:2.55:31
+16|Woolworths Warnbro:1.4:4,Coles Warnbro:1.6:4|Rockingham General Hospital:6.6:12|Secret Harbour:9.5:15|Palm Beach:11.5:14,Point Peron:12.7:18|Warnbro beach (south-west car park):2.67:32
+17|Coles Florida:1.4:3,IGA Dawesville:1.6:3|Peel Health Campus:18.7:21|Pyramids:3.5:6,Avalon Point:4.9:8|Dawesville boat ramp (charters):1.2:3,Blue Bay, Halls Head:14.5:16|Florida Beach, Dawesville:1.43:17
+18282205|Glenfield IGA:2.5:5,Midwest Fresh Market:3.7:4|Geraldton Regional Hospital:9.5:11|Sunset Beach:3.2:6,Drummond Cove:9.3:9|Drummond Cove:9.3:9,Point Moore:11.4:12|Sunset Beach:2.78:33
+18251049|Glenfield IGA:2.1:4,Midwest Fresh Market:3.3:3|Geraldton Regional Hospital:9.1:11|Sunset Beach:2.8:5,Drummond Cove:8.9:9|Drummond Cove:8.9:9,Point Moore:11.0:12|Sunset Beach:2.52:30
+18297554|Woolworths Geraldton:0.6:1,Coles Geraldton:0.7:2|Geraldton Regional Hospital:1.8:3|Back Beach:3.8:7,Tarcoola Beach:5.2:7|Point Moore:4.2:6,Drummond Cove:13.6:13|Geraldton Foreshore (swimming beach):0.93:11
+18224021|Rigters IGA Durlacher:0.7:1,Woolworths Geraldton:1.7:3|Geraldton Regional Hospital:1.3:3|Back Beach:3.0:6,Tarcoola Beach:4.0:6|Point Moore:5.3:7,Drummond Cove:16.0:16|Back Beach:1.98:24
+18347239|Rigters IGA Durlacher:1.6:3,Woolworths Geraldton:2.2:3|Geraldton Regional Hospital:1.7:3|Back Beach:1.3:3,Tarcoola Beach:2.9:4|Point Moore:4.8:6,Drummond Cove:16.5:16|Back Beach, Mahomets Flats:0.42:5
+18334573|Woolworths Seacrest:3.3:5,Rigters IGA Durlacher:5.1:6|Geraldton Regional Hospital:5.1:7|Tarcoola Beach:1.0:2,Back Beach:4.7:7|Point Moore:8.4:10|Tarcoola Beach:0.24:3
+17691375|Woolworths Seacrest:4.6:7,Rigters IGA Durlacher:6.3:8|Geraldton Regional Hospital:6.4:8|Tarcoola Beach:2.7:4,Back Beach:6.0:9|Point Moore:9.7:11|Tarcoola Beach:1.57:18
+18233379|Woolworths Seacrest:3.9:5,Rigters IGA Durlacher:5.6:6|Geraldton Regional Hospital:5.7:6|Tarcoola Beach:2.0:3,Back Beach:5.3:7|Point Moore:9.0:10|Tarcoola Beach:0.84:10
+18158895|Glenfield IGA:6.1:10,Midwest Fresh Market:8.8:10|Geraldton Regional Hospital:14.6:17|Drummond Cove:3.6:7,Sunset Beach:6.3:11|Drummond Cove:3.6:7,Point Moore:16.5:18|Drummond Cove beach:0.33:4
+18167617|Woolworths Two Rocks:3.1:4,IGA Two Rocks:3.3:5|Joondalup Health Campus:36.4:33|The Spot (Two Rocks):3.4:5,Alkimos:15.9:17|Yanchep Lagoon:6.5:7,Mindarie Marina:27.6:31|Two Rocks beach (Whitfield Drive):1.01:12
+18344233|Woolworths Two Rocks:2.8:4,IGA Two Rocks:3.1:5|Joondalup Health Campus:35.5:33|The Spot (Two Rocks):2.5:4,Alkimos:15.0:17|Yanchep Lagoon:5.6:7,Mindarie Marina:26.6:30|Two Rocks beach (Whitfield Drive):1.14:14
+18052690|Woolworths Yanchep:2.3:4,Coles Yanchep:2.5:4|Joondalup Health Campus:31.4:28|The Spot (Two Rocks):4.3:5,Alkimos:10.9:13|Yanchep Lagoon:1.2:2,Mindarie Marina:22.6:26|Yanchep beach (Mary Lindsay Homestead):0.80:9
+18267135|IGA Merriwa:1.5:3,Farmer Jacks Butler:1.6:3|Joondalup Health Campus:14.6:18|Quinns Beach:3.8:7,Alkimos:11.0:16|Mindarie Marina:6.1:10,Yanchep Lagoon:17.6:21|Quinns Rocks beach (Mary Street):3.28:41
+18292790|IGA Merriwa:0.4:1,IGA Quinns Rocks:1.6:4|Joondalup Health Campus:11.8:15|Quinns Beach:3.2:5,Alkimos:11.6:15|Mindarie Marina:4.9:8,Yanchep Lagoon:18.2:20|Quinns Beach:2.61:33
+17872499|IGA Merriwa:2.1:4,IGA Quinns Rocks:3.1:6|Joondalup Health Campus:11.2:14|Quinns Beach:4.7:8,Alkimos:13.6:18|Mindarie Marina:5.9:10,Yanchep Lagoon:23.1:22|Mindarie Foreshore:3.75:45
+18077191|Coles Ocean Keys:2.6:6,Woolworths Clarkson:2.9:8|Joondalup Health Campus:9.5:14|Quinns Beach:5.5:10,Alkimos:14.4:20|Mindarie Marina:5.3:10,Yanchep Lagoon:23.9:24|South Mindarie Foreshore:3.83:47
+18269077|Coles Ocean Keys:2.1:5,Woolworths Clarkson:3.2:6|Joondalup Health Campus:8.6:12|Quinns Beach:7.3:11,Alkimos:16.1:19|Mindarie Marina:4.4:8,Yanchep Lagoon:25.0:24|South Mindarie Foreshore:3.46:42
+18278893|Cooloongup IGA:1.4:3,Woolworths Waikiki:4.8:9|Rockingham General Hospital:1.1:4|Secret Harbour:16.2:23|Palm Beach:7.4:11,Point Peron:11.4:17|Rockingham beach (Victoria Street):4.95:61
+18294361|Woolworths Waikiki:1.6:4,Cooloongup IGA:3.4:6|Rockingham General Hospital:4.1:8|Secret Harbour:12.5:19|Palm Beach:7.5:12,Point Peron:12.8:18|Waikiki beach (Warnbro Beach Road):3.17:39
+18169569|Woolworths Waikiki:0.9:3,Cooloongup IGA:3.8:6|Rockingham General Hospital:4.5:9|Secret Harbour:11.7:18|Palm Beach:6.9:11,Point Peron:12.1:17|Waikiki beach (Warnbro Beach Road):2.47:30
+18184885|Woolworths Warnbro:1.7:4,Coles Warnbro:1.8:4|Rockingham General Hospital:6.7:12|Secret Harbour:9.6:15|Palm Beach:10.8:13,Point Peron:12.0:16|Warnbro beach (south-west car park):2.05:25
+17879397|Coles Warnbro:1.0:3,Woolworths Warnbro:1.0:3|Rockingham General Hospital:7.8:12|Secret Harbour:9.2:14|Palm Beach:12.8:16,Point Peron:14.0:19|Port Kennedy beach (Cote d'Azur Gardens):2.73:33
+18338578|PK Fresh Village Grocer:0.7:3,Coles Warnbro:2.7:5|Rockingham General Hospital:12.7:16|Secret Harbour:6.2:10|Palm Beach:14.4:18,Point Peron:15.6:21|Port Kennedy beach (Bayeux Avenue):3.09:38
+17804326|Woolworths Secret Harbour:1.6:4,Coles Secret Harbour:1.7:4|Rockingham General Hospital:13.8:16|Secret Harbour:3.2:7|Palm Beach:19.9:23,Point Peron:21:26|Secret Harbour beach:2.44:29
+18012964|Aldi Lakelands:1.5:3,Coles Lakelands:2.0:4|Peel Health Campus:9.7:14|Secret Harbour:14.0:19,Avalon Point:22.3:27|Blue Bay, Halls Head:11.6:17,Dawesville boat ramp (charters):24.8:27|Madora Beach:2.06:25
+18204632|Coles Meadow Springs:2.0:4,Aldi Lakelands:2.2:4|Peel Health Campus:8.7:12|Secret Harbour:14.3:20,Avalon Point:21.3:26|Blue Bay, Halls Head:10.6:16,Dawesville boat ramp (charters):23.8:26|Madora Beach:1.44:17
+18261848|IGA Mandurah:0.5:1,Aldi Mandurah:1.7:3|Peel Health Campus:4.2:8|Avalon Point:14.5:19,Pyramids:15.7:19|Blue Bay, Halls Head:5.7:9,Dawesville boat ramp (charters):16.9:19|Silver Sands Beach:0.91:11
+18253517|Aldi Mandurah:1.8:4,Woolworths Mandurah Forum:1.8:5|Peel Health Campus:5.7:9|Avalon Point:13.0:17,Pyramids:14.2:17|Blue Bay, Halls Head:4.8:8,Dawesville boat ramp (charters):15.5:16|Mandurah foreshore estuary pool:2.21:26
+18133776|Coles Mandurah Forum:2.8:4,Aldi Mandurah:2.8:5|Peel Health Campus:5.1:8|Avalon Point:12.5:15,Pyramids:13.7:16|Blue Bay, Halls Head:5.1:8,Dawesville boat ramp (charters):14.9:15|Mandurah foreshore estuary pool:1.95:23
+18244101|Woolworths Mandurah Forum:2.8:6,Coles Mandurah Forum:2.9:5|Peel Health Campus:3.9:8|Avalon Point:13.8:18,Pyramids:15.1:18|Blue Bay, Halls Head:8.0:12,Dawesville boat ramp (charters):16.3:18|Mandurah foreshore estuary pool:4.30:52
+18227528|Coles Erskine:2.5:5,Woolworths Miami Plaza:3.0:4|Peel Health Campus:11.2:15|Avalon Point:6.6:9,Pyramids:7.8:9|Blue Bay, Halls Head:7.3:11,Dawesville boat ramp (charters):9.1:9|Falcon beach (Josephine Te-Puni Reserve):0.58:8
+18174586|IGA Dawesville:1.1:2,Coles Florida:1.4:3|Peel Health Campus:19.2:21|Pyramids:3.9:7,Avalon Point:5.3:8|Dawesville boat ramp (charters):1.0:3,Blue Bay, Halls Head:14.9:16|Florida Beach, Dawesville:1.66:19
+18035026|IGA Dawesville:0.6:2,Coles Florida:1.4:3|Peel Health Campus:20.0:21|Pyramids:4.8:7,Avalon Point:6.2:9|Dawesville boat ramp (charters):1.7:3,Blue Bay, Halls Head:15.8:17|Melros Beach, Dawesville:2.06:26
+18321270|Coles Australind:18.3:17,Spudshed Australind:19.0:19|Bunbury Hospital:42.7:33|Binningup Beach:0.7:1,Back Beach (Bunbury):32.9:33|Koombana Beach:29.0:30|Binningup main beach:0.68:8
+18310924|Coles Australind:2.8:3,Woolworths Treendale:6.2:8|Bunbury Hospital:16.2:19|Binningup Beach:16.2:15,Back Beach (Bunbury):17.5:20|Koombana Beach:13.5:16|
+18085767|Coles Australind:1.2:2,Woolworths Treendale:3.0:5|Bunbury Hospital:14.5:17|Back Beach (Bunbury):15.8:18,Binningup Beach:19.6:19|Koombana Beach:11.8:15|
+18281971|Coles Australind:2.2:4,Woolworths Treendale:4.0:7|Bunbury Hospital:13.5:17|Back Beach (Bunbury):14.7:18,Binningup Beach:20.6:20|Koombana Beach:10.8:14|
+18131292|South Bunbury Marketplace:1.5:2,Woolworths Bunbury Plaza:1.7:3|Bunbury Hospital:3.6:7|Back Beach (Bunbury):1.5:2,Dalyellup Beach:11.7:16|Koombana Beach:5.9:8|Back Beach, South Bunbury:1.27:17
+18249984|South Bunbury Marketplace:2.0:3,Coles South Bunbury:3.8:7|Bunbury Hospital:3.8:8|Back Beach (Bunbury):3.9:4,Dalyellup Beach:9.8:14|Koombana Beach:8.3:10|Back Beach, South Bunbury:2.52:31
+18315405|Coles South Bunbury:3.4:6,Woolworths Dalyellup:3.6:6|Bunbury Hospital:2.1:5|Back Beach (Bunbury):6.6:9,Dalyellup Beach:8.0:11|Koombana Beach:8.4:12|Back Beach, South Bunbury:5.13:63
+18164969|Coles South Bunbury:3.7:7,Woolworths Dalyellup:4.3:7|Bunbury Hospital:3.1:6|Back Beach (Bunbury):7.2:10,Dalyellup Beach:8.6:12|Koombana Beach:8.7:13|Back Beach, South Bunbury:5.74:71
+17887969|Woolworths Dalyellup:2.6:5,Aldi Dalyellup:2.9:6|Bunbury Hospital:7.9:11|Dalyellup Beach:1.5:3,Back Beach (Bunbury):12.4:15|Koombana Beach:14.2:18|Dalyellup Beach (Dalyellup Road):1.50:19
+17919613|IGA Xpress Broome:0.8:2,Woolworths Broome:3.0:6|Broome Hospital:4.0:6|Cable Beach:3.5:5|Town Beach:3.8:7|Cable Beach (southern access):1.26:16

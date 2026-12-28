@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Western Australia house map</title>
+<title>Western Australia coast house map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -21,6 +21,7 @@ aside{overflow:auto;border-right:1px solid var(--line);display:flex;flex-directi
 .controls{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;position:sticky;top:0;background:var(--bg);z-index:1;border-bottom:1px solid var(--line)}
 select,button,input{font:inherit;font-size:16px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:0 10px}
 button{cursor:pointer}
+.controls select{flex:1 1 150px;width:0}
 button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
 .item{display:block;width:100%;text-align:left;padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:transparent;cursor:pointer;min-height:auto;border-radius:0}
 .item:hover,.item.sel{background:#fff}
@@ -65,29 +66,70 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 #delbar li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:4px 0}
 #delbar button{font-size:13px;min-height:32px;flex:none}
 .card .del{flex:none;min-height:44px;margin-top:0}
+.sum{border-left:4px solid var(--acc);padding:2px 0 2px 10px;margin:0 0 10px}
+.sum p{margin:0 0 6px}.sum p:last-child{margin:0}
+.blk{border-top:1px solid var(--line);padding:10px 0;margin:0}
+.blk h3{font:600 15px/1.3 Inter,system-ui,sans-serif;margin:0 0 6px}
+.blk p{margin:0 0 6px}
+.blk table{width:100%;border-collapse:collapse;font-size:14px}
+.blk td{padding:3px 0;vertical-align:top}.blk td:last-child{text-align:right;white-space:nowrap;padding-left:10px}
+.blk tr.t td{border-top:1px solid var(--line);font-weight:600}
+.small{font-size:13px;color:var(--muted)}
+.ck{list-style:none;margin:0 0 8px;padding:0}
+.ck li{display:grid;grid-template-columns:88px 1fr;gap:8px;padding:4px 0;align-items:start}
+.st{font-size:12px;font-weight:600;border-radius:10px;padding:2px 0;text-align:center;color:#fff}
+.st.C{background:var(--ok)}.st.P{background:var(--bad)}.st.A{background:#fff;color:#7a5a00;box-shadow:inset 0 0 0 1px #b8860b}
+.prog{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}
+.prog input{grid-column:1/-1;width:100%}
+.prog select{width:100%}
+.prog [aria-pressed=true]{background:var(--ink);color:#fff}
+.tag.pr{background:#06222e}
+#haz{position:absolute;left:10px;bottom:26px;z-index:4;background:#fff;border-radius:8px;box-shadow:0 2px 10px rgba(6,34,46,.35);font-size:13px;max-width:min(270px,calc(100% - 80px))}
+#haz summary{padding:10px 12px;cursor:pointer;font-weight:600}
+#haz .in{padding:0 12px 10px;max-height:46vh;overflow:auto}
+#haz label{display:flex;gap:8px;align-items:center;min-height:36px}
+#haz input{min-height:20px;width:20px;height:20px}
+.key{display:grid;grid-template-columns:18px 1fr;gap:3px 8px;align-items:center;margin:6px 0}
+.key i{width:18px;height:14px;border:1px solid rgba(6,34,46,.3)}
+.cmpbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;grid-column:1/-1;flex-basis:100%}
+.cmpbar:empty{display:none}
+.cmpbar button{font-size:14px;min-height:40px}
+.cmpbar .go{background:var(--ink);color:#fff}
+#cmp{border:0;border-radius:10px;padding:0;width:min(1000px,calc(100% - 20px));max-height:calc(100% - 20px);color:var(--ink)}
+#cmp::backdrop{background:rgba(6,34,46,.55)}
+#cmp .hd{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;position:sticky;top:0;left:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}
+#cmp h2{font:500 20px/1.2 "Space Grotesk",Inter,sans-serif;margin:0}
+#cmp .wrap{overflow-x:auto}
+#cmp table{border-collapse:collapse;width:100%;font-size:14px}
+#cmp th,#cmp td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);min-width:190px}
+#cmp th:first-child{min-width:104px;width:104px;color:var(--muted);position:sticky;left:0;background:#fff}
+#cmp img{width:100%;height:110px;object-fit:cover;border-radius:6px;display:block;margin-bottom:6px}
 .note{padding:12px 14px;font-size:13px;color:var(--muted)}
 #nokey{display:none;padding:24px;font-size:15px}
-@media(max-width:800px){main{grid-template-columns:1fr;grid-template-rows:55vh auto}aside{order:2;border-right:0}#mapwrap{order:1;min-height:0}.card{top:6px;right:6px;width:calc(100% - 12px);max-height:calc(100% - 12px)}}
+@media(max-width:800px){.card{position:fixed;top:10px;right:10px;left:10px;width:auto;max-height:calc(100dvh - 20px);z-index:15}.card .hd{flex-wrap:wrap}.card .hd h2{flex-basis:100%;order:1}.card .int{margin-left:0;margin-right:auto}main{grid-template-columns:1fr;grid-template-rows:55vh auto}aside{order:2;border-right:0}#mapwrap{order:1;min-height:0}.card{top:6px;right:6px;width:calc(100% - 12px);max-height:calc(100% - 12px)}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Western Australia coast family houses</h1>
+  <h1>WA coast family houses with a pool</h1>
   <span class="meta" id="meta">Loading listings…</span>
   <div class="legend" id="legend" role="group" aria-label="Colour legend: click a colour to show only those houses"></div>
 </header>
 <main>
   <aside>
     <div class="controls">
-      <select id="cat" aria-label="Budget"><option value="">All houses</option><option value="b1">All-in under €565k</option><option value="b2">All-in €565k to €585k</option><option value="b3">All-in over €585k</option></select>
-      <select id="region" aria-label="Area"><option value="">All areas</option><option>Bunbury</option><option>Mandurah</option><option>Rockingham</option><option>Perth north coast</option><option>Geraldton</option></select>
-      <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
+      <select id="cat" aria-label="Budget"><option value="">Any price</option><option value="b1">All-in under A$850k ($554k)</option><option value="b2">All-in A$850k to A$925k ($554k to $603k)</option><option value="b3">All-in over A$925k ($603k)</option><option value="np">No price given</option></select>
+      <select id="sea" aria-label="Sea"><option value="">Sea: any</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachwalk">Beach on foot, no sea view</option><option value="anysea">Any of these</option></select>
+      <select id="region" aria-label="Area"><option value="">All areas</option><option>Geraldton</option><option>Perth north coast</option><option>Rockingham</option><option>Mandurah</option><option>Bunbury</option><option>Broome</option></select>
+      <select id="sort" aria-label="Sort"><option value="rank">Map number</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
+      <select id="pfilter" aria-label="My progress"><option value="">My progress: all</option><option value="any">Any progress</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="intnew" style="min-height:auto">Interesting and new</label>
+      <div class="cmpbar" id="cmpside"></div>
       <div id="delbar" aria-live="polite"></div>
     </div>
     <div id="list"></div>
-    <p class="note">Pins sit at the street in the advert, not the exact house. All-in = advertised price + WA transfer duty for a local buyer + about A$4,000 for settlement agent, registration and inspections, at A$1.6412 per euro (24 Dec 2026), before any works. “From” and “offers over” prices often sell higher. Budget is €600,000 all-in.</p>
+    <p class="note">Pins sit on the plot itself, checked against the state land map. All-in = price + transfer duty for a local buyer + A$4,000 ($2,610) for settlement agent, registration and inspections. US dollars are shown in brackets at <span id="fxnote">$0.65</span> per Australian dollar. The budget is A$984,720 ($642k) all-in.</p>
   </aside>
   <div id="mapwrap">
     <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list on the left still works.</div></div>
@@ -95,8 +137,11 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
       <div class="hd"><h2 id="cardtitle"></h2><button class="int" id="cardint" type="button" aria-pressed="false" title="Mark this house as interesting">Interesting</button><button class="del" id="carddel" type="button" title="Remove this house from the map">Delete</button><button class="x" id="cardx" type="button" aria-label="Close" title="Close (Esc)">×</button></div>
       <div class="bd" id="cardbody"></div>
     </section>
+    <details id="haz" hidden><summary>Bushfire areas</summary><div class="in"><div id="hazlist"></div><div id="hazkey"></div>
+      <p class="small">No colour does not mean safe. Source: the state's <a href="https://services.slip.wa.gov.au/public/rest/services/Landgate_Public_Maps/Map_of_Bush_Fire_Prone_Areas_3/MapServer" target="_blank" rel="noopener">map of bushfire-prone areas</a>. Floodplain, road noise, height and distance to the water are in each house's card.</p></div></details>
   </div>
 </main>
+<dialog id="cmp" aria-labelledby="cmptitle"><div class="hd"><h2 id="cmptitle">Side by side</h2><button type="button" id="cmpclose">Close</button></div><div class="wrap" id="cmpbody"></div></dialog>
 <script src="../config.js"></script>
 <script>
 {
@@ -104,15 +149,28 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
 // One entry per pin colour; the legend, pins, list and filter all read this table.
 const GROUPS=[
-  ['b1','#11875d','All-in under €565k: €35k+ left'],
-  ['b2','#c27a00','All-in €565k to €585k'],
-  ['b3','#5b5f97','All-in over €585k: at or over the limit']];
+  ['beachfront','#d62828','Beachfront'],
+  ['seaview','#0077b6','Sea view, open'],
+  ['seaview_partial','#ffe100','Sea view, partial'],
+  ['beachwalk','#ec4899','Beach on foot, no sea view'],
+  ['over','#8e24aa','Over budget, standout'],
+  ['b1','#11875d','All-in under A$850k ($554k)'],
+  ['b2','#c27a00','All-in A$850k to A$925k ($554k to $603k)'],
+  ['b3','#5b5f97','All-in over A$925k ($603k), near the limit'],
+  ['np','#795548','No price given']];
 const GC=Object.fromEntries(GROUPS.map(g=>[g[0],g]));
-const group=d=>d.status_code==='gone'?'gone':d.allin_eur<565000?'b1':d.allin_eur<=585000?'b2':'b3';
+const budget=d=>!d.allin_aud?'np':d.allin_aud<850000?'b1':d.allin_aud<=925000?'b2':'b3';
+const group=d=>d.status_code==='gone'?'gone':d.category||budget(d);
 const colour=d=>(GC[group(d)]||[0,'#666'])[1];
-const eur=n=>'€'+Math.round(n).toLocaleString('en-GB');
-const aud=n=>'A$'+Math.round(n).toLocaleString('en-GB');
-const glyphColour=d=>'#fff';
+const glyphColour=d=>group(d)==='seaview_partial'?'#06222e':'#fff';
+// what the listing photos show about the sea (checked photo by photo)
+const SEA={beachfront:['#d62828','Beachfront'],seaview:['#0077b6','Sea view, open'],seaview_partial:['#ffe100','Sea view, partial'],beachwalk:['#ec4899','Beach on foot, no sea view']};
+const fx=()=>(metaInfo&&metaInfo.fx_usd_per_aud)||0.6517;
+const aud0=n=>'A$'+Math.round(n).toLocaleString('en-AU');
+const usd=n=>{const v=n*fx();return v>=10000?'$'+Math.round(v/1000)+'k':'$'+(Math.round(v/10)*10).toLocaleString('en-US')};
+const aud=n=>`${aud0(n)} (${usd(n)})`;
+const priceOf=d=>d.price_aud?aud(d.price_aud):'No price given';
+const allin=d=>d.allin_aud?`All-in ≈${aud(d.allin_aud)}`:'All-in not known';
 let leg='';
 const SHOW=['Verdict','Building','Pool','Beach','Sea view','Living there','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null;
@@ -145,29 +203,184 @@ const isNew=d=>!d.seen&&!seen.has(d.id)&&d.status_code!=='gone';
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 // found = the day we first came across the house, not the agent's own listing date
 const foundText=d=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(d.found||'');return m?`Found ${+m[3]} ${MONTHS[m[2]-1]} ${m[1]}`:'Found date not recorded'};
+// Progress and compare live only in this browser (listings.json is public, so they are never copied into it).
+const PK='wam_progress',CK='wam_compare';
+const STEPS=['To contact','Emailed','Answered','Viewed','Offer made','Not for me'];
+const load=(k,v)=>{try{return JSON.parse(localStorage.getItem(k))||v}catch(e){return v}};
+const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let prog=load(PK,{}),cmp=load(CK,[]);
+const localDay=()=>{const n=new Date();return `${n.getDate()} ${MONTHS[n.getMonth()]}`};
+// The deal-breaker checklist: label, and the question to send when the listing does not answer it.
+const CHECKS={
+  land:['Title is clean','Is the title in the seller\'s name, and are there any easements, covenants, caveats or strata rules on it? Please send the certificate of title.'],
+  appr:['House, extensions and patios are approved','Do the house and every extension, patio, shed and pool have council approval? Please send the approved plans.'],
+  pool:['Pool and fence pass inspection','When was the pool barrier last inspected by the council, and did it pass? How old are the pump, filter and lining, and are there any leaks?'],
+  zone:['No bushfire or flood limits','Is the property in a bushfire-prone or flood area, and does it have a bushfire attack level rating or any building limits?'],
+  struct:['Structure, roof and wiring are sound','In which year was the house built, extended and last rewired or re-roofed? Is there asbestos, and is there a building report?'],
+  termite:['No termites','Is there a recent termite inspection, any past damage, and a treatment barrier in place?'],
+  util:['Mains water, sewer and internet','Is the house on mains water and sewer or a septic tank, and which type of NBN connection does it have?'],
+  alarms:['Smoke alarms and safety switches','Are the mains smoke alarms less than 10 years old, and are there two safety switches (RCDs)?'],
+  tenant:['Sold empty','Is the house vacant at settlement? If there is a tenant, when does the lease end and what is the rent?'],
+  ins:['Insurance at a fair price','What does the owner pay for building insurance, and have there been any storm, flood or fire claims?'],
+  buyer:['You are allowed to buy','For the settlement agent: do any foreign-buyer rules or taxes apply to me?']};
+const LIMIT=()=>(metaInfo&&metaInfo.budget_aud_allin)||984720;
+const ST={C:'Confirmed',P:'Problem',A:'Ask'};
+const mrange=a=>`${aud0(a[0])} to ${aud0(a[1])} (${usd(a[0])} to ${usd(a[1])})`;
+const yk=v=>aud(v);
+const yrange=a=>a[0]===a[1]?aud(a[0]):mrange(a);
+const CAR={need:'You need a car.',ok:'You can manage without a car at times, but one helps.',no:'You can live here without a car.'};
+const days=s=>/^\d{4}-\d\d-\d\d$/.test(s||'')?Math.max(0,Math.floor(daysAgo(s))):null;
+function hazText(h){
+  if(!h)return null;
+  const yes=t=>`<b>${t}</b>`;
+  const out=[h.bush?yes('Bushfire: inside the mapped bushfire-prone area'):'Bushfire: outside the mapped bushfire-prone area',
+    h.flood?yes('Flooding: inside a mapped floodplain layer'):'Flooding: not in a mapped floodplain',
+    h.erosion?yes(`Coast erosion: the state lists ${esc(h.erosion)} as an erosion hotspot`):'Coast erosion: no state hotspot listed for this stretch',
+    h.noise?yes('Road or rail noise: inside the mapped noise zone'):'Road or rail noise: outside the mapped noise zone',
+    `Distance to the ${h.tide==='estuary'?'estuary':'high-tide line'}: about ${h.tide_m} m`,
+    h.elev?`Ground height: ${h.elev[0]===h.elev[1]?h.elev[0]:h.elev[0]+' to '+h.elev[1]} m above the sea`:'Ground height: not confirmed'];
+  return out;
+}
+function progBlock(d){
+  const s=prog[d.id]||{};
+  return `<div class="prog"><select id="pstep" aria-label="My progress"><option value="">My progress: none</option>${STEPS.map(x=>`<option${s.s===x?' selected':''}>${x}</option>`).join('')}</select>
+  <button type="button" id="pcmp" aria-pressed="${cmp.includes(d.id)}">${cmp.includes(d.id)?'✓ In compare':'Add to compare'}</button>
+  <div class="cmpbar" id="cmpcard"></div>
+  <input id="pnote" type="text" maxlength="300" placeholder="My note (only in this browser)" aria-label="My note" value="${esc(s.n||'')}">${s.d?`<span class="small" style="grid-column:1/-1">Updated ${esc(s.d)}</span>`:''}</div>`;
+}
+function plusTop(d){
+  const p=d.plus;if(!p)return '';
+  return `<div class="sum"><p><b>Why this price:</b> ${esc(p.why)}</p><p><b>The trade-off:</b> ${esc(p.trade)}</p><p><b>Not for you if</b> ${esc(p.notfor)}</p></div>`;
+}
+function plusBlocks(d){
+  const p=d.plus;if(!p)return '';
+  const c=p.cost,h=hazText(p.hazard);
+  const row=(a,b,t)=>`<tr${t?' class="t"':''}><td>${a}</td><td>${b}</td></tr>`;
+  const money=`<div class="blk"><h3>What it costs</h3><table>
+   ${row('Price',priceOf(d))}${c.buy?row('Cost to buy',mrange(c.buy)):''}${row('First repairs',mrange(c.fix))}
+   ${c.total?row('All-in with first repairs',mrange(c.total),1):''}
+   ${row('Every year after that',yrange(c.year),1)}</table>
+   ${!c.total?'<p>The agent gives no price, so the total is not known.</p>':c.total[0]>LIMIT()?`<p><b>Over the ${aud(LIMIT())} budget.</b> It only fits if the price comes down.</p>`:c.total[1]>LIMIT()?`<p><b>The high end is over the ${aud(LIMIT())} budget.</b> It fits if little needs repair.</p>`:''}
+   <details><summary>What is in the yearly cost</summary><table>${c.rows.map(r=>row(esc(r[0]),yrange([r[1],r[2]]))).join('')}</table></details>
+   <p class="small">These are my estimates, not quotes. Mortgage costs, furniture and moving are not included.</p></div>`;
+  const haz=`<div class="blk"><h3>Fire, flood and sea hazards</h3>${h?`<p>${h.join('<br>')}</p><p class="small">Read from the state's official maps at the exact plot, and the state's <a href="https://www.transport.wa.gov.au/getmedia/DC6951B6-1A10-48FE-B03A-FED19DB3692C/mac_p_coastalerosionhotspotsinformationsheet.pdf" target="_blank" rel="noopener">coastal erosion hotspot list</a>. Ask the council before an offer.</p>`:'<p>Not looked up yet for this house.</p>'}</div>`;
+  const ask=Object.keys(CHECKS).filter(k=>p.checks[k][0]!=='C').length;
+  const chk=`<div class="blk"><h3>Deal-breaker checklist</h3><ul class="ck">${Object.entries(CHECKS).map(([k,v])=>{const [s,n]=p.checks[k];return `<li><span class="st ${s}">${ST[s]}</span><span>${v[0]}${n?`<br><span class="small">${esc(n)}</span>`:''}</span></li>`}).join('')}</ul>
+   ${ask?'<button type="button" id="askcopy">Copy the open questions for the agent</button>':''}<p class="small" id="askmsg" role="status">Confirmed means the listing or agent says so. It is not a legal check.</p></div>`;
+  const hist=p.history,ch=hist.length>1?`Price history: ${hist.map(x=>`${x[1]?aud(x[1]):'no price'}${/^\d/.test(x[0])?' ('+esc(foundText({found:x[0]}).replace('Found ',''))+')':' (earlier)'}`).join(', then ')}.`:'No price change seen since we found it.';
+  const dd=days(d.found),pm=p.ppm;
+  const price=`<div class="blk"><h3>Is the price good?</h3><p>${dd!=null?`We found it ${dd} day${dd===1?'':'s'} ago. `:''}${esc(p.market)} ${ch}</p>
+   ${pm?`<p>${yk(pm.own)} per m² of floor. The middle house of ${pm.n} on our map in ${esc(d.region)} costs ${yk(pm.median)}.</p>`:''}
+   <p class="small">These are asking prices. Ask the agent for recent sales in the same streets, or look the suburb up on <a href="https://reiwa.com.au/" target="_blank" rel="noopener">REIWA</a>.</p></div>`;
+  const drive=`<div class="blk"><h3>Traffic</h3><p>${esc(p.traffic)} ${CAR[p.car]||''}</p></div>`;
+  const aw=`<div class="blk"><h3>Living here all year</h3><p>${esc(p.climate.weather)}</p><p><b>Storms and heat:</b> ${esc(p.climate.storm)}<br><b>Salt exposure:</b> ${esc(p.climate.salt)}</p></div>`;
+  return money+haz+chk+price+drive+aw;
+}
+function askText(d){
+  const ks=Object.keys(CHECKS).filter(k=>d.plus.checks[k][0]!=='C');
+  const url=(d.links[0]||{}).url||'';
+  return `${d.title}\n${url}\n\n${ks.map((k,i)=>`${i+1}. ${CHECKS[k][1]}`).join('\n')}`;
+}
+function setProg(id,f){const s={...(prog[id]||{}),...f,d:localDay()};if(!s.s&&!s.n)delete prog[id];else prog[id]=s;store(PK,prog)}
+function reselect(){const keep=sel;render();if(sel===keep)document.querySelectorAll('.item').forEach(e=>e.classList.toggle('sel',e.dataset.id===keep))}
+function paintCmp(){
+  cmp=cmp.filter(i=>data.some(d=>d.id===i&&!del.has(i)));store(CK,cmp);
+  document.querySelectorAll('.cmpbar').forEach(b=>{b.innerHTML=!cmp.length?'':`<span>Compare: ${esc(cmp.join(', '))}${cmp.length<2?'. Add one or two more.':''}</span>${cmp.length>1?'<button type="button" class="go" data-cmp="open">Side by side</button>':''}<button type="button" data-cmp="clear">Clear</button>`});
+}
+function openCmp(){
+  const v=cmp.map(i=>data.find(d=>d.id===i)).filter(Boolean),P=(d,f)=>d.plus?f(d.plus):'Not available';
+  const list=(p,s)=>Object.entries(CHECKS).filter(([k])=>p.checks[k][0]===s).map(([k,x])=>esc(p.checks[k][1]||x[0])).join('<br>')||'None';
+  const rows=[
+   ['House',d=>`${d.photo?`<img src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer">`:''}<b>${esc(d.id)}. ${esc(d.title)}</b>`],
+   ['Price',d=>priceOf(d)],
+   ['All-in',d=>P(d,p=>p.cost.total?mrange(p.cost.total):'Not known')],
+   ['Per year',d=>P(d,p=>yrange(p.cost.year))],
+   ['Pool',d=>md((d.fields||{}).Pool||'')],
+   ['Beach',d=>md((d.fields||{}).Beach||'')],
+   ['School',d=>md((d.fields||{}).School||'')],
+   ['Hospital',d=>md((d.fields||{}).Hospital||'')],
+   ['Building',d=>md((d.fields||{}).Building||'')],
+   ['Sea view',d=>md((d.fields||{})['Sea view']||'')],
+   ['Hazards',d=>P(d,p=>(hazText(p.hazard)||['Not looked up yet']).join('<br>'))],
+   ['Problems',d=>P(d,p=>list(p,'P'))],
+   ['Still to ask',d=>P(d,p=>String(Object.keys(CHECKS).filter(k=>p.checks[k][0]==='A').length)+' of '+Object.keys(CHECKS).length+' points')],
+   ['Traffic',d=>P(d,p=>`${esc(p.traffic)} ${CAR[p.car]||''}`)],
+   ['Trade-off',d=>P(d,p=>esc(p.trade))],
+   ['Not for you if',d=>P(d,p=>esc(p.notfor))],
+   ['My progress',d=>esc((prog[d.id]||{}).s||'None')+((prog[d.id]||{}).n?'<br>'+esc(prog[d.id].n):'')]];
+  document.getElementById('cmpbody').innerHTML=`<table>${rows.map(([n,f])=>`<tr><th scope="row">${n}</th>${v.map(d=>`<td>${f(d)}</td>`).join('')}</tr>`).join('')}</table>`;
+  document.getElementById('cmp').showModal();
+}
+// Government hazard tiles, drawn over the map
+const BUSH='https://services.slip.wa.gov.au/public/rest/services/Landgate_Public_Maps/Map_of_Bush_Fire_Prone_Areas_3/MapServer/export';
+const HAZ=[['bush','Bushfire-prone areas',[[BUSH,'11']]]];
+const hazOn=new Set(),hazLay={};
+function initHaz(){
+  const M=20037508.342789244;
+  for(const [k,,sets] of HAZ)hazLay[k]=sets.map(([base,layer])=>new google.maps.ImageMapType({name:layer,tileSize:new google.maps.Size(256,256),minZoom:2,maxZoom:19,opacity:.6,
+    getTileUrl:(c,z)=>{const n=1<<z;if(c.y<0||c.y>=n||z<8)return null;const x=((c.x%n)+n)%n,w=2*M/n,x0=-M+x*w,y1=M-c.y*w;
+      return `${base}?bbox=${x0},${y1-w},${x0+w},${y1}&bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&layers=show:${layer}&f=image`}}));
+  document.getElementById('hazlist').innerHTML=HAZ.map(h=>`<label><input type="checkbox" data-h="${h[0]}">${h[1]}</label>`).join('');
+  document.getElementById('haz').hidden=false;
+}
+document.getElementById('hazlist').addEventListener('change',e=>{
+  const k=e.target.dataset.h;if(!k)return;
+  e.target.checked?hazOn.add(k):hazOn.delete(k);
+  map.overlayMapTypes.clear();for(const h of HAZ)if(hazOn.has(h[0]))hazLay[h[0]].forEach(l=>map.overlayMapTypes.push(l));
+  document.getElementById('hazkey').innerHTML=hazOn.size?'<p class="small">Zoom in to a town to see the areas.</p>':'';
+});
+document.getElementById('cardbody').addEventListener('change',e=>{
+  if(!sel)return;
+  if(e.target.id==='pstep')setProg(sel,{s:e.target.value});
+  else if(e.target.id==='pnote')setProg(sel,{n:e.target.value.trim()});
+  else return;
+  reselect();
+});
+document.getElementById('cardbody').addEventListener('click',async e=>{
+  const d=data.find(x=>x.id===sel);if(!d)return;
+  if(e.target.id==='pcmp'){
+    const on=cmp.includes(d.id);
+    if(on)cmp=cmp.filter(i=>i!==d.id);else{if(cmp.length>2)cmp.shift();cmp.push(d.id)}
+    e.target.setAttribute('aria-pressed',!on);e.target.textContent=on?'Add to compare':'✓ In compare';paintCmp();
+  }
+  if(e.target.id==='askcopy'){
+    const m=document.getElementById('askmsg');
+    try{await navigator.clipboard.writeText(askText(d));m.textContent='Copied. Paste it into your message to the agent.'}
+    catch(err){m.style.whiteSpace='pre-wrap';m.textContent=askText(d)}
+  }
+});
+document.getElementById('cmpclose').addEventListener('click',()=>document.getElementById('cmp').close());
+document.addEventListener('click',e=>{
+  const a=e.target.dataset&&e.target.dataset.cmp;
+  if(a==='open')openCmp();
+  if(a==='clear'){cmp=[];paintCmp();const b=document.getElementById('pcmp');if(b){b.setAttribute('aria-pressed','false');b.textContent='Add to compare'}}
+});
 function popup(d){
   const f=d.fields||{};
   const rows=SHOW.filter(k=>f[k]).map(k=>`<dt>${esc(k)}</dt><dd>${md(f[k])}</dd>`).join('');
   const links=(d.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ');
-  const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>${d.photo_note?`<p class="price">${esc(d.photo_note)}</p>`:''}`:'<p class="price">Photos are on the original listing.</p>';
+  const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>`:'<p class="price">No photo on the listing.</p>';
   const g=GC[group(d)];
-  const cat=`<div class="catline"><i class="dot" style="background:${g?g[1]:'#666'}"></i><b>${esc(g?g[2]:'Sold or removed')}</b></div>`;
-  return `<div class="iw">${cat}${ph}
-  <div class="big"><b>Price ${aud(d.price_aud)} (≈${eur(d.price_eur)})</b> · <b>All-in ≈${eur(d.allin_eur)}</b></div>
+  const bg=d.category&&d.status_code!=='gone'?GC[budget(d)]:null;
+  const cat=`<div class="catline"><i class="dot" style="background:${g?g[1]:'#666'}"></i><b>${esc(g?g[2]:'Sold or removed')}</b>${bg&&d.category!=='over'?` · ${esc(bg[2])}`:''}</div>`;
+  return `<div class="iw">${cat}${ph}${progBlock(d)}
+  <div class="big"><b>${d.price_aud?'Price ':''}${priceOf(d)}</b> · <b>${allin(d)}</b></div>
+  ${plusTop(d)}
   <div class="price">${md(f['Price / all-in']||'')}</div>
   <p class="price"><b>${esc(foundText(d))}</b>${d.status?' · '+esc(d.status):''}</p>
+  ${plusBlocks(d)}<div class="blk"><h3>Everything else we know</h3></div>
   <dl>${rows}</dl>${d.area_notes?`<details><summary>Area surf and dive notes</summary>${md(d.area_notes).replace(/\n/g,'<br>')}</details>`:''}
   <p>${links}</p></div>`;
 }
 function render(){
-  const c=document.getElementById('cat').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked,inw=document.getElementById('intnew').checked;
-  let v=data.filter(d=>!del.has(d.id)&&(!inw||isInt(d)||isNew(d))&&(!leg||group(d)===leg)&&(!c||group(d)===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
-  if(s==='allin')v=[...v].sort((a,b)=>a.allin_eur-b.allin_eur);
+  const c=document.getElementById('cat').value,sea=document.getElementById('sea').value,r=document.getElementById('region').value,s=document.getElementById('sort').value,hg=document.getElementById('hidegone').checked,inw=document.getElementById('intnew').checked,pf=document.getElementById('pfilter').value;
+  let v=data.filter(d=>!del.has(d.id)&&(!inw||isInt(d)||isNew(d))&&(!pf||(pf==='any'?!!(prog[d.id]||{}).s:(prog[d.id]||{}).s===pf))&&(!leg||group(d)===leg)&&(!c||budget(d)===c)&&(!sea||(sea==='anysea'?!!SEA[d.category]:d.category===sea))&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
+  if(s==='allin')v=[...v].sort((a,b)=>(a.allin_aud||9e9)-(b.allin_aud||9e9));
   if(s==='new')v=[...v].sort((a,b)=>(b.found||'').localeCompare(a.found||''));
-  document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">Photos on listing</span>'}<div>
-    <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isInt(d)?'<span class="tag int">Interesting</span>':''}${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
-    <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>${aud(d.price_aud)}</span><span>all-in ≈${eur(d.allin_eur)}</span></div>
-    <div class="price">${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
+  document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
+    <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isInt(d)?'<span class="tag int">Interesting</span>':''}${(prog[d.id]||{}).s?`<span class="tag pr">${esc(prog[d.id].s)}</span>`:''}${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
+    <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>${priceOf(d)}</span><span>${d.allin_aud?allin(d):''}</span></div>
+    <div class="price">${d.category&&GC[d.category]?`<b>${GC[d.category][2]}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
     <div class="price">${esc(foundText(d))}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
@@ -178,10 +391,10 @@ function render(){
 }
 function renderDel(){
   const bar=document.getElementById('delbar'),gone=data.filter(d=>del.has(d.id));
-  if(metaInfo){const live=data.filter(d=>!del.has(d.id)&&d.status_code!=='gone').length;document.getElementById('meta').textContent=`${live} houses on the market · last checked ${metaInfo.updated} · budget ${eur(metaInfo.budget_eur_allin)} all-in`}
+  if(metaInfo){const live=data.filter(d=>!del.has(d.id)&&d.status_code!=='gone').length;document.getElementById('meta').textContent=`${live} houses on the market · last checked ${metaInfo.updated} · budget ${aud(metaInfo.budget_aud_allin)} all-in`;document.getElementById('fxnote').textContent='$'+fx()}
   if(!gone.length){bar.style.display='none';bar.innerHTML='';delOpen=false;return}
   bar.style.display='block';
-  bar.innerHTML=`<button type="button" id="deltoggle" aria-expanded="${delOpen}">Deleted by you (${gone.length}): ${delOpen?'hide':'show'}</button>`+(delOpen?`<ul>${gone.map(d=>`<li><span>${esc(d.id)}. ${esc(d.title)}</span><button type="button" data-restore="${esc(d.id)}">Restore</button></li>`).join('')}</ul><div class="price">These are hidden in this browser. You can restore them here.</div>`:'');
+  bar.innerHTML=`<button type="button" id="deltoggle" aria-expanded="${delOpen}">Deleted by you (${gone.length}): ${delOpen?'hide':'show'}</button>`+(delOpen?`<ul>${gone.map(d=>`<li><span>${esc(d.id)}. ${esc(d.title)}</span><button type="button" data-restore="${esc(d.id)}">Restore</button></li>`).join('')}</ul><div class="price">These are removed from the shared map at the next daily update. Until then you can restore them here.</div>`:'');
 }
 document.getElementById('delbar').addEventListener('click',e=>{
   const r=e.target.closest('[data-restore]');
@@ -206,18 +419,18 @@ document.getElementById('cardint').addEventListener('click',()=>{
 });
 document.getElementById('carddel').addEventListener('click',()=>{
   if(!sel)return;
-  del.add(sel);saveDel();delOpen=true;closeCard();render();
+  del.add(sel);saveDel();delOpen=true;closeCard();render();paintCmp();
 });
 function fit(v){
   if(!map||!v.length)return;
   const b=new google.maps.LatLngBounds();v.forEach(d=>b.extend({lat:d.lat,lng:d.lng}));
   map.fitBounds(b,60);
-  google.maps.event.addListenerOnce(map,'idle',()=>{if(map.getZoom()>11)map.setZoom(11)});
+  google.maps.event.addListenerOnce(map,'idle',()=>{if(map.getZoom()>13)map.setZoom(13)});
 }
 document.getElementById('legend').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   const g=b.dataset.g;leg=leg===g?'':g;
-  document.getElementById('cat').value='';document.getElementById('region').value='';
+  document.getElementById('cat').value='';document.getElementById('sea').value='';document.getElementById('region').value='';
   fit(render());
   document.querySelector(`#legend button[data-g="${g}"]`)?.focus();
 });
@@ -225,12 +438,12 @@ function choose(id,pan){
   sel=id;const d=data.find(x=>x.id===id);if(!d)return;
   document.querySelectorAll('.item').forEach(e=>e.classList.toggle('sel',e.dataset.id===id));
   document.getElementById('cardtitle').textContent=`${d.id}. ${d.title}`;
-  const body=document.getElementById('cardbody');body.innerHTML=popup(d);body.scrollTop=0;
+  const body=document.getElementById('cardbody');body.innerHTML=popup(d);body.scrollTop=0;paintCmp();
   paintInt(d);
   card.style.borderTop=`8px solid ${colour(d)}`;
   card.hidden=false;
   if(map&&pan){
-    if(map.getZoom()<9)map.setZoom(9);
+    if(map.getZoom()<13)map.setZoom(13);
     map.panTo({lat:d.lat,lng:d.lng});
     // keep the pin in the part of the map the card does not cover
     const w=document.getElementById('map').clientWidth,cw=card.offsetWidth;
@@ -246,16 +459,16 @@ document.getElementById('cardx').addEventListener('click',closeCard);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard()});
 document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b)choose(b.dataset.id,true)});
 document.getElementById('cat').addEventListener('change',()=>{leg=''});
-['cat','region','sort','hidegone','intnew'].forEach(i=>document.getElementById(i).addEventListener('change',render));
+['cat','sea','region','sort','hidegone','intnew','pfilter'].forEach(i=>document.getElementById(i).addEventListener('change',render));
 
 async function initMap(){
   const {Map}=await google.maps.importLibrary('maps');
   const {AdvancedMarkerElement,PinElement}=await google.maps.importLibrary('marker');
-  map=new Map(document.getElementById('map'),{center:{lat:-31.2,lng:115.4},zoom:6,mapId:(window.SITE_CONFIG&&SITE_CONFIG.mapId)||'DEMO_MAP_ID',mapTypeControl:true});
-  map.addListener('click',closeCard);
+  map=new Map(document.getElementById('map'),{center:{lat:-31.2,lng:115.4},zoom:7,mapId:(window.SITE_CONFIG&&SITE_CONFIG.mapId)||'DEMO_MAP_ID',mapTypeControl:true});
+  map.addListener('click',closeCard);initHaz();
   for(const d of data){
     const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:glyphColour(d),glyph:d.id});
-    const m=new AdvancedMarkerElement({position:{lat:d.lat,lng:d.lng},title:`${d.id}. ${d.title} – ${aud(d.price_aud)} / all-in ${eur(d.allin_eur)}`,content:pin.element,gmpClickable:true});
+    const m=new AdvancedMarkerElement({position:{lat:d.lat,lng:d.lng},title:`${d.id}. ${d.title} – ${priceOf(d)}`,content:pin.element,gmpClickable:true});
     m.addListener('click',()=>choose(d.id,false));
     markers[d.id]=m;
   }
@@ -266,7 +479,10 @@ function loadMaps(key){
   (g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=m.querySelector("script[nonce]")?.nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({key,v:"weekly"});
   initMap().catch(err=>{console.error(err);document.getElementById('nokey').style.display='block'});
 }
-fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
+// plus.json (made by tools/enrich.py) holds the summary, costs, checklist and hazards; the map still works without it
+const plusFile=fetch('plus.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(async j=>{
+  const plus=await plusFile;for(const d of j.listings)if(plus[d.id])d.plus=plus[d.id];
   // "deleted" is set by the daily update once the owner has deleted a house: it is then hidden on every device
   data=j.listings.filter(d=>!d.deleted);
   metaInfo=j;
@@ -277,7 +493,8 @@ fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
   // forget local interesting changes that listings.json already reflects
   const by=Object.fromEntries(data.map(d=>[d.id,d]));
   intCh.add=intCh.add.filter(i=>by[i]&&!by[i].interesting);intCh.remove=intCh.remove.filter(i=>by[i]&&by[i].interesting);saveInt();
-  render();
+  document.getElementById('pfilter').insertAdjacentHTML('beforeend',STEPS.map(s=>`<option>${s}</option>`).join(''));
+  render();paintCmp();
   const key=window.SITE_CONFIG&&SITE_CONFIG.mapsKey;
   if(key&&!/^PASTE/.test(key))loadMaps(key);else document.getElementById('nokey').style.display='block';
 }).catch(e=>{document.getElementById('meta').textContent='Could not load listings.json';console.error(e)});
