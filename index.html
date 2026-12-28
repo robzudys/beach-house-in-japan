@@ -212,9 +212,11 @@ const CHECKS={
 const ST={C:'Confirmed',P:'Problem',A:'Ask'};
 const fx=()=>(metaInfo&&metaInfo.fx_yen_per_usd)||162;
 const k$=m=>'$'+Math.round(m*1000/fx())+'k';                 // yen millions to US$ thousands
-const mrange=a=>`¥${a[0].toFixed(1)}M to ¥${a[1].toFixed(1)}M`;
-const yk=v=>v>=1000?`¥${(v/1000).toFixed(2)}M`:`¥${v}k`;     // yen thousands
-const yrange=a=>a[0]===a[1]?yk(a[0]):`${yk(a[0])} to ${yk(a[1])}`;
+const mrange=a=>`¥${a[0].toFixed(1)}M to ¥${a[1].toFixed(1)}M (${k$(a[0])} to ${k$(a[1])})`;
+const yk0=v=>v>=1000?`¥${(v/1000).toFixed(2)}M`:`¥${v}k`;    // yen thousands
+const u$=v=>{const n=v*1000/fx();return n>=10000?'$'+Math.round(n/1000)+'k':'$'+(Math.round(n/10)*10).toLocaleString('en-US')}; // yen thousands to US$
+const yk=v=>`${yk0(v)} (${u$(v)})`;
+const yrange=a=>a[0]===a[1]?yk(a[0]):`${yk0(a[0])} to ${yk0(a[1])} (${u$(a[0])} to ${u$(a[1])})`;
 const y$=a=>`$${(a[0]/fx()).toFixed(1)}k to $${(a[1]/fx()).toFixed(1)}k`;
 const CAR={need:'You need a car.',ok:'You can manage without a car at times, but one helps.',no:'You can live here without a car.'};
 const days=s=>/^\d{4}-\d\d-\d\d$/.test(s||'')?Math.max(0,Math.floor(daysAgo(s))):null;
@@ -244,9 +246,9 @@ function plusBlocks(d){
   const c=p.cost,h=hazText(p.hazard);
   const row=(a,b,t)=>`<tr${t?' class="t"':''}><td>${a}</td><td>${b}</td></tr>`;
   const money=`<div class="blk"><h3>What it costs</h3><table>
-   ${row('Price',`¥${d.price_yen_m}M`)}${row('Cost to buy',mrange(c.buy))}${row('Repairs to make it liveable',mrange(c.fix))}
-   ${row('All-in',`${mrange(c.total)}<br><span class="small">${k$(c.total[0])} to ${k$(c.total[1])}</span>`,1)}
-   ${row('Every year after that',`${yrange(c.year)}<br><span class="small">${y$(c.year)}</span>`,1)}</table>
+   ${row('Price',`¥${d.price_yen_m}M ($${d.price_usd_k}k)`)}${row('Cost to buy',mrange(c.buy))}${row('Repairs to make it liveable',mrange(c.fix))}
+   ${row('All-in',mrange(c.total),1)}
+   ${row('Every year after that',yrange(c.year),1)}</table>
    ${c.estate?'<p><b>Plus an estate or association fee.</b> The amount is not known: ask.</p>':''}
    <details><summary>What is in the yearly cost</summary><table>${c.rows.map(r=>row(esc(r[0]),yrange([r[1],r[2]]))).join('')}</table></details>
    <p class="small">These are my estimates, not quotes.</p></div>`;
@@ -254,13 +256,13 @@ function plusBlocks(d){
   const ask=Object.keys(CHECKS).filter(k=>p.checks[k][0]!=='C').length;
   const chk=`<div class="blk"><h3>Deal-breaker checklist</h3><ul class="ck">${Object.entries(CHECKS).map(([k,v])=>{const [s,n]=p.checks[k];return `<li><span class="st ${s}">${ST[s]}</span><span>${v[0]}${n?`<br><span class="small">${esc(n)}</span>`:''}</span></li>`}).join('')}</ul>
    ${ask?'<button type="button" id="askcopy">Copy the open questions (Japanese and English)</button>':''}<p class="small" id="askmsg" role="status">Confirmed means the listing or agent says so. It is not a legal check.</p></div>`;
-  const hist=p.history,ch=hist.length>1?`Price history: ${hist.map(x=>`¥${x[1]}M${/^\d/.test(x[0])?' ('+esc(foundText({found:x[0]}).replace('Found ',''))+')':''}`).join(', then ')}.`:'No price change seen since we found it.';
+  const hist=p.history,ch=hist.length>1?`Price history: ${hist.map(x=>`¥${x[1]}M (${k$(x[1])})${/^\d/.test(x[0])?' ('+esc(foundText({found:x[0]}).replace('Found ',''))+')':''}`).join(', then ')}.`:'No price change seen since we found it.';
   const dd=days(d.found),pm=p.ppm;
   const price=`<div class="blk"><h3>Is the price good?</h3><p>${dd!=null?`We found it ${dd} day${dd===1?'':'s'} ago. `:''}${esc(p.market)} ${ch}</p>
-   ${pm?`<p>¥${pm.own}k per m² of floor. The middle house of ${pm.n} on our map in ${esc(d.region)} costs ¥${pm.median}k.</p>`:''}
+   ${pm?`<p>${yk(pm.own)} per m² of floor. The middle house of ${pm.n} on our map in ${esc(d.region)} costs ${yk(pm.median)}.</p>`:''}
    <p class="small">These are asking prices. Look up real sales nearby in the <a href="https://www.reinfolib.mlit.go.jp/" target="_blank" rel="noopener">government property library</a>.</p></div>`;
   const drive=`<div class="blk"><h3>Traffic</h3><p>${esc(p.traffic)} ${CAR[p.car]||''}</p></div>`;
-  const aw=`<div class="blk"><h3>When you are away</h3><p>${esc(p.away.who)} A monthly check is likely to cost ¥60k to ¥300k a year.</p><p><b>Storms:</b> ${esc(p.away.storm)}<br><b>Salt exposure:</b> ${esc(p.away.salt)}</p></div>`;
+  const aw=`<div class="blk"><h3>When you are away</h3><p>${esc(p.away.who)} A monthly check is likely to cost ${yrange([60,300])} a year.</p><p><b>Storms:</b> ${esc(p.away.storm)}<br><b>Salt exposure:</b> ${esc(p.away.salt)}</p></div>`;
   return money+haz+chk+price+drive+aw;
 }
 function askText(d){
@@ -280,7 +282,7 @@ function openCmp(){
   const rows=[
    ['House',d=>`${d.photo?`<img src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer">`:''}<b>${esc(d.id)}. ${esc(d.title)}</b>`],
    ['Price',d=>`¥${d.price_yen_m}M ($${d.price_usd_k}k)`],
-   ['All-in',d=>P(d,p=>`${mrange(p.cost.total)}<br>${k$(p.cost.total[0])} to ${k$(p.cost.total[1])}`)],
+   ['All-in',d=>P(d,p=>mrange(p.cost.total))],
    ['Per year',d=>P(d,p=>yrange(p.cost.year)+(p.cost.estate?' plus estate fee':''))],
    ['Building',d=>md((d.fields||{}).Building||'')],
    ['Sea view',d=>md((d.fields||{})['Sea view']||'')],
@@ -362,7 +364,7 @@ function render(){
   if(s==='new')v=[...v].sort((a,b)=>(b.found||'').localeCompare(a.found||''));
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isInt(d)?'<span class="tag int">Interesting</span>':''}${(prog[d.id]||{}).s?`<span class="tag pr">${esc(prog[d.id].s)}</span>`:''}${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
-    <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈$${d.allin_usd_k}k</span></div>
+    <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈¥${d.allin_yen_m}M ($${d.allin_usd_k}k)</span></div>
     <div class="price">${GC[d.category]?`<i class="dot" style="background:${GC[d.category][1]}"></i><b>${esc(GC[d.category][2])}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
     <div class="price">${esc(foundText(d))}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
@@ -451,7 +453,7 @@ async function initMap(){
   map.addListener('click',closeCard);initHaz();
   for(const d of data){
     const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:glyphColour(d),glyph:d.id});
-    const m=new AdvancedMarkerElement({position:{lat:d.lat,lng:d.lng},title:`${d.id}. ${d.title} – ¥${d.price_yen_m}M / all-in $${d.allin_usd_k}k`,content:pin.element,gmpClickable:true});
+    const m=new AdvancedMarkerElement({position:{lat:d.lat,lng:d.lng},title:`${d.id}. ${d.title} – ¥${d.price_yen_m}M ($${d.price_usd_k}k) / all-in ¥${d.allin_yen_m}M ($${d.allin_usd_k}k)`,content:pin.element,gmpClickable:true});
     m.addListener('click',()=>choose(d.id,false));
     markers[d.id]=m;
   }
