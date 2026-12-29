@@ -3364,5 +3364,95 @@
    "name": "深江コミュニティセンター",
    "m": 940
   }
+ },
+ "M8": {
+  "at": [
+   35.18533,
+   140.34617
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [
+    "steep slope"
+   ],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 6.2,
+  "shelter": {
+   "name": "御宿中学校",
+   "m": 1590
+  }
+ },
+ "S52": {
+  "at": [
+   36.3474,
+   140.6057
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 21.1,
+  "shelter": {
+   "name": "那珂湊保健相談センター",
+   "m": 600
+  }
+ },
+ "S53": {
+  "at": [
+   26.3585,
+   127.8719
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": false
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 23.6,
+  "shelter": {
+   "name": "田場児童公園",
+   "m": 1440
+  }
  }
 }
