@@ -102,7 +102,7 @@
   "Warm all year: January nights stay near 14°C, and the sea is above 21°C even in February.",
   "There are no habu, the poisonous snakes of Amami and Okinawa.",
   "Diving goes on all year, with turtles, big schools of fish, and humpback whales from about January to March.",
-  "Good services for a small island: a general hospital, drugstores, supermarkets, a home centre and mostly fibre internet."
+  "Good services for a small island: a general hospital, drugstores, supermarkets and a home centre."
  ],
  "hard": [
   "When storms stop the ferry, fresh food disappears from the shops. One former resident says this can last a week.",
@@ -196,7 +196,7 @@
  ],
  "daily": [
   "The general hospital, Okinoerabu Tokushukai (沖永良部徳洲会病院), is in China town. Some specialists only visit. A doctor helicopter flies in daylight. There is one high school, and most young people leave after it.",
-  "Fibre internet covers most of the island, but not every house has a line. In China town a new connection takes about one and a half months. There are two small local convenience stores, no national chain and no city bank. Online orders usually take two to three days. Very little English is spoken. Few homes are advertised, and most are found through people."
+  "There are two small local convenience stores, no national chain and no city bank. Online orders usually take two to three days. Very little English is spoken. Few homes are advertised, and most are found through people."
  ],
  "residents": [
   "A father who moved with a baby wrote in 2025 that the closeness surprised him most. Old people treat his child like family, but private news spreads by the next day. He worried that there is no children's specialist, and he checks the weather map before shopping. A woman who lived in a Wadomari trial house for eight months in 2021 loved the friendships and sunsets, but described termites, mould, insects and panic buying before typhoons.",
@@ -300,11 +300,6 @@
   {
    "title": "Neriyakanaya: medical care on Okinoerabu",
    "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_medical",
-   "kind": "reference"
-  },
-  {
-   "title": "Neriyakanaya: internet on Okinoerabu",
-   "url": "https://www.neriyakanaya.jp/contents/okinoerabujima_internet",
    "kind": "reference"
   },
   {

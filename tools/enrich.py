@@ -12,7 +12,7 @@ LIST = os.path.join(HERE, '..', 'listings.json')
 OUT = os.path.join(HERE, '..', 'plus.json')
 HAZ = os.path.join(HERE, 'data', 'hazard.json')
 
-KEYS = ['land', 'rebuild', 'reg', 'zone', 'quake', 'util', 'net', 'abroad', 'ins']
+KEYS = ['land', 'rebuild', 'reg', 'zone', 'quake', 'util', 'abroad', 'ins']
 NO_FEE = {'6', 'M3', 'K11', 'B4', 'X1', 'S25'}                    # the seller sells directly
 HALF_FEE = {'S8', 'S10', 'S11', 'S32', 'S36', 'S38'}              # owner sales through the Ieichiba board
 FIXED = {'B2': (36, 'common fee ¥3,000 a month'), 'S22': (24, 'parking ¥2,000 a month'),

@@ -213,7 +213,6 @@ const CHECKS={
   zone:['Land is ordinary housing land','Is all the land registered as residential land, with no farmland or forest that needs permission?','地目はすべて宅地ですか。農地や山林など、許可が必要な土地は含まれますか。'],
   quake:['Built to modern earthquake rules','When was the building permit issued, and is there an inspection certificate or an earthquake check?','建築確認の日付はいつですか。検査済証や耐震診断の結果はありますか。'],
   util:['Water and sewage are clear','Is it public water? Is it a public sewer or a septic tank, and what does it cost per year?','水道は公営ですか。下水は公共下水道ですか、浄化槽ですか。年間の費用も教えてください。'],
-  net:['Fibre internet','Is fibre internet connected, or can it be installed at this address?','光回線は引き込み済みですか。この住所で契約できますか。'],
   abroad:['Buyer living abroad accepted','Will the seller accept a foreign buyer who lives abroad?','海外在住の外国人でも購入できますか。'],
   ins:['Can be insured as a holiday home','Can the house get fire and earthquake insurance when used as a holiday home?','別荘として使う場合、火災保険と地震保険に加入できますか。']};
 const ST={C:'Confirmed',P:'Problem',A:'Ask'};
@@ -295,7 +294,7 @@ function openCmp(){
    ['Sea view',d=>md((d.fields||{})['Sea view']||'')],
    ['Hazards',d=>P(d,p=>(hazText(p.hazard)||['Not looked up yet']).join('<br>'))],
    ['Problems',d=>P(d,p=>list(p,'P'))],
-   ['Still to ask',d=>P(d,p=>String(Object.keys(CHECKS).filter(k=>p.checks[k][0]==='A').length)+' of 9 points')],
+   ['Still to ask',d=>P(d,p=>String(Object.keys(CHECKS).filter(k=>p.checks[k][0]==='A').length)+' of 8 points')],
    ['Traffic',d=>P(d,p=>`${esc(p.traffic)} ${CAR[p.car]||''}`)],
    ['Trade-off',d=>P(d,p=>esc(p.trade))],
    ['Not for you if',d=>P(d,p=>esc(p.notfor))],

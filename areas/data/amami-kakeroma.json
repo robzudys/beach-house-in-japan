@@ -101,7 +101,6 @@
  ],
  "good": [
   "A sheltered strait with clear water for diving and kayaking.",
-  "Fibre internet can be ordered on the whole island.",
   "Newcomers say people are kind and slowly invite them in."
  ],
  "hard": [
@@ -196,7 +195,7 @@
  ],
  "daily": [
   "Seso has a clinic, and Koniya has two hospitals. The prefectural hospital is in Naze. A doctor helicopter flies only until sunset.",
-  "Fibre works on Kakeroma, but a new line takes about one month and about 30,000 yen. Mobile signal is weak in parts. Parcels come about one day late. Finding a house is one of the main problems named by migrants. We found no information on English help, so expect to need Japanese."
+  "Mobile signal is weak in parts. Parcels come about one day late. Finding a house is one of the main problems named by migrants. We found no information on English help, so expect to need Japanese."
  ],
  "residents": [
   "A father who moved from Osaka with his family in 2026 writes openly on his blog. Moving cost about 2.4 million yen in three months, and building a house was far dearer than he expected. Taking a child to kindergarten by ferry used about six hours a day. He also says that he sleeps better, and that neighbours slowly began to invite him to eat fish.",
@@ -295,11 +294,6 @@
   {
    "title": "Neriyakanaya: village life and fees",
    "url": "https://www.neriyakanaya.jp/contents/oshima_shima",
-   "kind": "reference"
-  },
-  {
-   "title": "Neriyakanaya: internet",
-   "url": "https://www.neriyakanaya.jp/contents/oshima_internet",
    "kind": "reference"
   },
   {
