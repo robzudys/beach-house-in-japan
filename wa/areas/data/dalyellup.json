@@ -1,0 +1,304 @@
+{
+ "slug": "dalyellup",
+ "name": "Dalyellup",
+ "local": "Wardandi Noongar country",
+ "region": "South West",
+ "group": "Bunbury and the South West",
+ "houses": [
+  "1",
+  "34"
+ ],
+ "climate": {
+  "station": "Bunbury",
+  "high": [
+   29.9,
+   30.0,
+   27.7,
+   24.2,
+   21.0,
+   18.5,
+   17.3,
+   17.7,
+   18.6,
+   21.1,
+   24.4,
+   27.5
+  ],
+  "low": [
+   15.4,
+   15.9,
+   14.4,
+   11.8,
+   9.2,
+   8.1,
+   7.3,
+   7.6,
+   8.5,
+   9.7,
+   12.1,
+   13.6
+  ],
+  "rain": [
+   10.8,
+   8.8,
+   19.9,
+   38.4,
+   99.5,
+   134.5,
+   145.5,
+   118.2,
+   80.1,
+   36.7,
+   21.5,
+   16.3
+  ],
+  "period": "1995 to now",
+  "km": 6
+ },
+ "tagline": "A modern suburb between forest and ocean, with schools, shops and beach together, ten minutes from Bunbury.",
+ "intro": [
+  "Dalyellup (say dal-YEL-up) is on the coast just south of Bunbury. It was planned as one estate from 1999, sold as \"a village in the forest by the sea\". The houses are newer than in Bunbury and many are large, with pools.",
+  "It has its own supermarkets, three state schools, a private school, a surf club and a park of old tuart trees. It belongs to the Shire of Capel, not to the City of Bunbury."
+ ],
+ "facts": [
+  [
+   "Character",
+   "Planned suburb, built since 1999"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about 2 hours by car"
+  ],
+  [
+   "Nearest train",
+   "Bunbury, two trains a day to Perth"
+  ],
+  [
+   "Nearest city",
+   "Bunbury, about 10 minutes by car"
+  ],
+  [
+   "Car",
+   "Needed. Buses run to Bunbury"
+  ],
+  [
+   "Main work",
+   "Bunbury, mining shifts, trades, health"
+  ]
+ ],
+ "good": [
+  "Beach, shops and schools up to year 12 inside the suburb.",
+  "Residents call it quiet and very safe.",
+  "About 100 hectares of tuart forest with paths.",
+  "A beginner surf beach and a local surf club.",
+  "Bunbury hospital is about 11 minutes away."
+ ],
+ "hard": [
+  "Residents complain about hoon drivers on the main roads.",
+  "Few restaurants.",
+  "Perth is about two hours by car.",
+  "A site near the suburb took industrial waste from a pigment factory for about 20 years, which residents fought from 2009. Ask the Shire what was done since and how far it is from the house.",
+  "Forest and dunes close to the houses mean bushfire rules may apply."
+ ],
+ "weather": [
+  "The figures are from Bunbury, about 6 km north. Summer is dry and pleasant: 28 to 30°C by day and 14 to 16°C at night. The sea breeze is strong on the streets near the dunes.",
+  "Winter days reach about 17°C and nights 7 to 8°C, with about 400 mm of rain from June to August."
+ ],
+ "sea": [
+  "Dalyellup Beach is open ocean with a beach break that suits beginners on small days. The local surf club patrols in summer. Check the days each year. Rips are common, so swim between the flags.",
+  "For calm water go to Koombana Bay in Bunbury, about 15 minutes away. The Lena, an illegal fishing boat sunk on purpose, lies at 18 m, 3 km off Back Beach. It is a boat dive for most levels. Summer has the clearest water. There are three dive shops in Bunbury.",
+  "Helicopters watch for sharks from Bunbury to Hamelin Bay, daily in school holidays. Blue swimmer crabs may be caught from 1 December, and the season is closed in spring. The shell must be at least 127 mm wide. Rock lobster needs a licence and has bag and size limits. Boat fishing for bottom fish such as dhufish and pink snapper is banned on this coast until spring 2027. Line fishing from the beach is allowed."
+ ],
+ "nature": [
+  "The Usher-Dalyellup park protects tuart trees, which grow only on this coast. There is a walk with signs through to Usher. South of the houses are about 120 hectares of dunes and foreshore.",
+  "Black cockatoos and kangaroos live in the forest. Humpback and southern right whales pass from about June to December."
+ ],
+ "culture": [
+  "This is the land of the Wardandi people of the Noongar nation. \"Up\" at the end of a name means \"place of\", which is why so many towns in the south-west end that way.",
+  "The suburb is too young for old buildings. For history and culture people go to Bunbury, which has a gallery, a theatre and a museum."
+ ],
+ "customs": [
+  "The surf club, sports teams and schools are the centre of social life. New families are normal here because the whole suburb is new.",
+  "Some streets may have building rules from the developer about fences, colours and sheds. Ask for them before you plan works."
+ ],
+ "festivals": [
+  {
+   "when": "26 January",
+   "name": "SkyFest, Bunbury",
+   "what": "Music and fireworks on the Koombana foreshore."
+  },
+  {
+   "when": "October",
+   "name": "Surf club registration",
+   "what": "Sign-up day for junior lifesavers. In 2025 it was on 12 October."
+  },
+  {
+   "when": "Early March, 6 to 8 March in 2026",
+   "name": "Harvey Harvest Festival",
+   "what": "Food and wine in Harvey, about 45 minutes away."
+  },
+  {
+   "when": "Second Sunday in December",
+   "name": "Christmas in the City, Bunbury",
+   "what": "Street party in the centre."
+  }
+ ],
+ "food": [
+  "Local choices are takeaways, a tavern and a few cafes. Bunbury has the restaurants, and the wineries of Capel and the Ferguson Valley are close."
+ ],
+ "dishes": [
+  {
+   "name": "Capel and Ferguson Valley wine",
+   "what": "Small cellar doors within half an hour."
+  },
+  {
+   "name": "Harvey beef and cheese",
+   "what": "In every supermarket and at farm gates."
+  },
+  {
+   "name": "Beach barbecue",
+   "what": "Free electric barbecues in the parks. Clean them after use."
+  }
+ ],
+ "transport": [
+  "Buses 842 and 843 go to Bunbury. The 843 to the central bus station takes about 35 minutes. The Australind train links Bunbury with Perth twice a day each way in about 2 hours 30 minutes. The government plans to double that from early 2027. ",
+  "The Wilman Wadandi Highway starts near the suburb since 2024 and joins Forrest Highway north of Bunbury, so you no longer cross the city to reach Perth."
+ ],
+ "daily": [
+  "Woolworths and Aldi are in the suburb. Bunbury Regional Hospital has the emergency department for the whole region. A rebuild worth A$572 million is under way, with a seven-storey tower, more beds and a larger maternity ward. No opening date was given in November 2026.",
+  "Dalyellup College, two state primary schools and a Baptist college are here. The scores are on the house cards.",
+  "Garden sprinklers must stay off from 1 June to 31 August."
+ ],
+ "residents": [
+  "Five residents on Homely give 4.3 of 5: parks, beach, quiet and very safe. They complain about hoon drivers and few restaurants.",
+  "On a British parents' forum in 2022, a woman whose sister lives in Dalyellup described nice beaches and most of what you need, but limited shopping and some high costs for health care and school."
+ ],
+ "see": [
+  {
+   "name": "Dalyellup Beach",
+   "what": "Long and open, with a lookout."
+  },
+  {
+   "name": "Usher-Dalyellup Regional Park",
+   "what": "Tuart forest walk."
+  },
+  {
+   "name": "Koombana Bay",
+   "what": "Dolphins and calm water, 15 minutes away."
+  },
+  {
+   "name": "Capel Vale and nearby wineries",
+   "what": "Lunch among the vines."
+  }
+ ],
+ "photo": {
+  "file": "File:Back Beach, Bunbury, January 2021 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Back_Beach%2C_Bunbury%2C_January_2021_02.jpg/1280px-Back_Beach%2C_Bunbury%2C_January_2021_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Back_Beach,_Bunbury,_January_2021_02.jpg",
+  "author": "Calistemon",
+  "license": "CC BY-SA 4.0",
+  "alt": "Back Beach in Bunbury, the next town beach north of Dalyellup. No free photo of Dalyellup Beach was found"
+ },
+ "sources": [
+  {
+   "title": "Dalyellup (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dalyellup,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Bunbury (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bunbury,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Surf spots south of Perth (Wannasurf)",
+   "url": "https://en.wannasurf.com/spot/Australia_Pacific/Australia/WA/Perth_South",
+   "kind": "travel"
+  },
+  {
+   "title": "Dalyellup Beach Surf Life Saving Club (Shire of Capel)",
+   "url": "https://www.capel.wa.gov.au/events/dalyellup-beach-surf-life-saving-club/340",
+   "kind": "official"
+  },
+  {
+   "title": "Lena dive wreck (Visit Bunbury Geographe)",
+   "url": "https://visitbunburygeographe.com.au/business/lena-dive-wreck/",
+   "kind": "travel"
+  },
+  {
+   "title": "Snorkelling and diving in Bunbury (WA Holiday Guide)",
+   "url": "https://www.waholidayguide.com.au/blog/bunbury-s-marine-life-top-spots-for-snorkeling-and-diving",
+   "kind": "travel"
+  },
+  {
+   "title": "Koombana Bay (Tourism WA)",
+   "url": "https://www.westernaustralia.com/au/attraction/koombana-bay/59631ea7db6641663340d834",
+   "kind": "travel"
+  },
+  {
+   "title": "Helicopter beach patrols 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Helicopter-patrols-keeping-an-eye-on-WA-beaches-20260911",
+   "kind": "official"
+  },
+  {
+   "title": "Crabbing season 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/announcements/west-coast-crabbing-season-reopens-first-day-of-summer",
+   "kind": "official"
+  },
+  {
+   "title": "Ban on boat fishing for bottom fish until spring 2027 (DPIRD)",
+   "url": "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/west-coast-demersal-scalefish-resource/west-coast-demersal-scalefish--information-for-recreational-fishers",
+   "kind": "official"
+  },
+  {
+   "title": "Rock lobster fishing (WA Fisheries)",
+   "url": "https://fish.wa.gov.au/Species/Rock-Lobster/Pages/Lobster-Recreational-Fishing.aspx",
+   "kind": "official"
+  },
+  {
+   "title": "Events (City of Bunbury)",
+   "url": "https://bunbury.wa.gov.au/play/events",
+   "kind": "official"
+  },
+  {
+   "title": "Harvey Harvest Festival 2026 (Shire of Harvey)",
+   "url": "https://www.harvey.wa.gov.au/news-and-events/latest-news/2026/02/harvey-harvest-festival-2",
+   "kind": "official"
+  },
+  {
+   "title": "Food and drink (Visit Bunbury Geographe)",
+   "url": "https://visitbunburygeographe.com.au/see-do/food-and-drink-lovers/",
+   "kind": "travel"
+  },
+  {
+   "title": "Australind train timetable (Transwa)",
+   "url": "https://transwa.wa.gov.au/Plan-your-Journey/Train-lines/australind",
+   "kind": "official"
+  },
+  {
+   "title": "Full Australind train service, October 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Full-Australind-train-services-to-return-next-week-20261006",
+   "kind": "official"
+  },
+  {
+   "title": "Bunbury Regional Hospital, November 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Bunbury-Regional-Hospital-redevelopment-reaching-new-heights-20261120",
+   "kind": "official"
+  },
+  {
+   "title": "Does anyone know Bunbury in Australia? 2022 (Mumsnet)",
+   "url": "https://www.mumsnet.com/talk/_chat/4702479-does-anyone-know-bunbury-in-australia",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Dalyellup (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/dalyellup-wa-6230",
+   "kind": "resident"
+  }
+ ]
+}

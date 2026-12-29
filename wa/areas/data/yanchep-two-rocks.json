@@ -1,0 +1,277 @@
+{
+ "slug": "yanchep-two-rocks",
+ "name": "Yanchep and Two Rocks",
+ "local": "Yandjip, the Noongar word for a reed",
+ "region": "Perth, far north",
+ "group": "Perth north coast",
+ "houses": [
+  "9",
+  "19",
+  "28",
+  "29"
+ ],
+ "climate": {
+  "station": "Swanbourne",
+  "high": [
+   29.8,
+   30.4,
+   28.8,
+   25.2,
+   22.1,
+   19.4,
+   18.4,
+   18.9,
+   19.9,
+   22.2,
+   25.3,
+   28.0
+  ],
+  "low": [
+   18.3,
+   18.7,
+   17.6,
+   15.2,
+   12.5,
+   10.7,
+   9.9,
+   10.1,
+   11.0,
+   12.4,
+   14.7,
+   16.7
+  ],
+  "rain": [
+   17.5,
+   12.5,
+   22.0,
+   39.9,
+   88.0,
+   128.5,
+   152.7,
+   118.9,
+   79.3,
+   44.5,
+   22.4,
+   10.2
+  ],
+  "period": "all years to now",
+  "km": 48
+ },
+ "tagline": "The last seaside towns of Perth: a famous lagoon, a national park with koalas, and now a train.",
+ "intro": [
+  "Yanchep and Two Rocks are at the northern end of Perth, 56 and 61 km from the centre. Beyond them the coast is empty for a long way. Yanchep had 11,022 people in 2021, up from about 2,000 twenty years before, and it is still growing fast.",
+  "In the 1970s the businessman Alan Bond planned a city of 200,000 people here called Sun City. It failed, but it left a marina and a giant statue of King Neptune. Building has now caught up with the plan, so expect new estates and building work for years."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Yanchep 11,022 (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about an hour by car"
+  ],
+  [
+   "Nearest train",
+   "Yanchep, opened in July 2024"
+  ],
+  [
+   "Perth centre",
+   "49 minutes by train from Yanchep"
+  ],
+  [
+   "Car",
+   "Needed for most things"
+  ],
+  [
+   "Main work",
+   "Many people work in Perth or fly in and out to the mines"
+  ]
+ ],
+ "good": [
+  "Yanchep Lagoon, one of the best beaches near Perth for snorkelling and children.",
+  "A train to central Perth in 49 minutes.",
+  "A national park with caves, kangaroos and koalas next door.",
+  "More quiet and space than closer suburbs.",
+  "New schools up to year 12."
+ ],
+ "hard": [
+  "The hospital is far: Joondalup is about 33 minutes by car.",
+  "Everything to the south goes along one or two roads that are slow at busy hours.",
+  "Fire. In December 2019 a bushfire burnt 14,000 hectares here and one home was lost.",
+  "Fast growth means building noise and stretched services.",
+  "Parts of Two Rocks are fenced off because of old military explosives, and the coast there is on the state's list for erosion."
+ ],
+ "weather": [
+  "The figures are from Swanbourne, a coastal station in Perth, about 50 km south. Summers are hot and dry: about 30°C from January to February with a strong sea breeze after lunch. Days near 40°C come every summer.",
+  "Winter is mild and wet, about 18°C by day and 10°C at night. Most of the 740 mm of rain falls from May to September."
+ ],
+ "sea": [
+  "Yanchep Lagoon is a natural pool behind a reef. It is calm and clear at the shore end, but a strong current runs out at the outlet, so stay away from that side. The surf club patrols in summer.",
+  "The Spot at Two Rocks is the best-known surf break on this stretch. We did not confirm how hard it is, so watch it first. Summer brings little swell and a lot of wind. Boats leave from the marina in Two Rocks.",
+  "The sea is about 23°C in February and 17°C in August. Helicopters watch for sharks from Mandurah to Yanchep every day from late September to the end of April. Rock lobster needs a licence and has bag and size limits. Boat fishing for bottom fish such as dhufish and pink snapper is banned on this coast until spring 2027. Line fishing from the beach is allowed."
+ ],
+ "nature": [
+  "Yanchep National Park has wetlands, tuart trees, limestone caves and mobs of grey kangaroos. The koalas live in a protected area. They are not native to this side of the country. A joey was born there recently, the first in 15 years.",
+  "Carnaby's black cockatoos feed in the banksia and pine trees around town. They are endangered, so clearing trees needs care and sometimes a permit. Humpback whales pass from September to November."
+ ],
+ "culture": [
+  "The land belongs to the Whadjuk and Yued groups of the Noongar people. The wetlands were a meeting and hunting place. The name Yanchep comes from the bulrush that grows there. In the national park you can join an Aboriginal culture talk at Wangi Mia.",
+  "From 1981 to 1990 Two Rocks had Atlantis Marine Park, with dolphin shows. The limestone King Neptune above the marina is what remains. It was restored in 2015, and the old Sun City area has been heritage listed since 2023."
+ ],
+ "customs": [
+  "Many neighbours are British: 17.5% of Yanchep was born in England. It is a young family place where people meet at the beach, the school and the sports clubs.",
+  "Fires, even in a barbecue, are limited on hot, windy days. Owners must clear dry grass from their plot before summer, and the council checks it. Dogs are not allowed in the national park."
+ ],
+ "festivals": [
+  {
+   "when": "Saturday 30 January 2027",
+   "name": "Wanneroo Festival",
+   "what": "Free evening of music, dance and food from many cultures, with a drone show."
+  },
+  {
+   "when": "Late November, 29 November in 2025",
+   "name": "Yanchep Sunset Sounds",
+   "what": "Free concert in the park, with food trucks."
+  },
+  {
+   "when": "May",
+   "name": "Beach to Bush Arts Festival",
+   "what": "Two weeks of art across the City of Wanneroo."
+  }
+ ],
+ "food": [
+  "There are few restaurants. People cook at home, go to the pub or eat fish and chips by the marina. For more choice you drive to Clarkson or Joondalup."
+ ],
+ "dishes": [
+  {
+   "name": "Fish and chips",
+   "what": "The default beach dinner."
+  },
+  {
+   "name": "Pub lunch at the Yanchep Inn",
+   "what": "A 1936 inn in the national park, with kangaroos on the lawn."
+  },
+  {
+   "name": "Rock lobster",
+   "what": "Yanchep began as a crayfish settlement. You need a licence to catch your own."
+  }
+ ],
+ "transport": [
+  "The Yanchep line opened on 14 July 2024 and takes 49 minutes to the centre of Perth. Buses 494, 495 and 496 run through Yanchep, and bus 498 links Two Rocks with the station.",
+  "A trip anywhere on the Perth network costs from A$2.80 ($1.82) with a SmartRider card, and Sundays are free.",
+  "By car, Marmion Avenue and Wanneroo Road lead south to the Mitchell Freeway. Both are slow at busy hours."
+ ],
+ "daily": [
+  "Yanchep has a Woolworths, a Coles, a medical centre and an aged care home, but no hospital. Two Rocks got a new shopping centre in June 2026.",
+  "There are three state primary schools and Yanchep Secondary College, which goes up to year 12. Two Rocks has its own primary school.",
+  "Garden sprinklers must stay off from 1 June to 31 August. The rest of the year there are fixed watering days."
+ ],
+ "residents": [
+  "Thirteen residents on Homely give Yanchep 4.3 of 5 for the lagoon, peace and safety. They miss shops and find the city far away. Those reviews may be older than the train.",
+  "Four residents give Two Rocks 3.9 of 5. They like the marina and beach, and mention fast building work and long drives to big shops."
+ ],
+ "see": [
+  {
+   "name": "Yanchep Lagoon",
+   "what": "Swim and snorkel early, before the wind and the crowd."
+  },
+  {
+   "name": "Yanchep National Park",
+   "what": "A$18 ($12) a car. Koalas, Crystal Cave and walks."
+  },
+  {
+   "name": "King Neptune, Two Rocks",
+   "what": "A large limestone sculpture above the marina."
+  },
+  {
+   "name": "Two Rocks Marina",
+   "what": "Boat ramp, small shops and sunset views."
+  }
+ ],
+ "photo": {
+  "file": "File:Yanchep Lagoon Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Yanchep_Lagoon_Beach.jpg/1280px-Yanchep_Lagoon_Beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yanchep_Lagoon_Beach.jpg",
+  "author": "Jpoeta2",
+  "license": "CC BY-SA 4.0",
+  "alt": "Yanchep Lagoon, with the reef just off the beach"
+ },
+ "sources": [
+  {
+   "title": "Yanchep (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yanchep,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Two Rocks (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Two_Rocks,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Climate of Perth, with Swanbourne station (Wikipedia, from Bureau of Meteorology data)",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Perth",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Yanchep National Park (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/yanchep-national-park",
+   "kind": "official"
+  },
+  {
+   "title": "Yanchep Lagoon (Tourism WA)",
+   "url": "https://www.westernaustralia.com/au/attraction/yanchep-lagoon/5e6b40c87a82947726760112",
+   "kind": "travel"
+  },
+  {
+   "title": "Sea temperature, Perth (weather-and-climate.com)",
+   "url": "https://weather-and-climate.com/average-monthly-water-Temperature,Perth-au,Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Helicopter beach patrols 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Helicopter-patrols-keeping-an-eye-on-WA-beaches-20260911",
+   "kind": "official"
+  },
+  {
+   "title": "Ban on boat fishing for bottom fish until spring 2027 (DPIRD)",
+   "url": "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/west-coast-demersal-scalefish-resource/west-coast-demersal-scalefish--information-for-recreational-fishers",
+   "kind": "official"
+  },
+  {
+   "title": "Rock lobster fishing (WA Fisheries)",
+   "url": "https://fish.wa.gov.au/Species/Rock-Lobster/Pages/Lobster-Recreational-Fishing.aspx",
+   "kind": "official"
+  },
+  {
+   "title": "Wanneroo Festival (City of Wanneroo)",
+   "url": "https://www.wanneroo.wa.gov.au/events/event/1001/wanneroo_festival",
+   "kind": "official"
+  },
+  {
+   "title": "Free event series 2025-26 (City of Wanneroo)",
+   "url": "https://www.wanneroo.wa.gov.au/news/article/1777/fun_festivals_and_free_entertainment_in_city_s_signature_event_series",
+   "kind": "official"
+  },
+  {
+   "title": "Fares from January 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/80s-public-transport-fares-to-ring-in-the-new-year-20251218",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Yanchep (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/yanchep-wa-6035",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Two Rocks (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/two-rocks-wa-6037",
+   "kind": "resident"
+  }
+ ]
+}

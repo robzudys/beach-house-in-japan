@@ -1,0 +1,312 @@
+{
+ "slug": "rockingham-warnbro",
+ "name": "Rockingham: Warnbro, Waikiki and Cooloongup",
+ "local": "Mooriboordap, in Noongar",
+ "region": "Perth, south",
+ "group": "Rockingham",
+ "houses": [
+  "13",
+  "15",
+  "16",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51"
+ ],
+ "climate": {
+  "station": "Garden Island",
+  "high": [
+   27.6,
+   28.4,
+   27.2,
+   24.0,
+   21.5,
+   19.1,
+   17.9,
+   18.2,
+   19.1,
+   21.0,
+   23.9,
+   25.9
+  ],
+  "low": [
+   19.1,
+   19.4,
+   18.4,
+   16.0,
+   13.8,
+   12.1,
+   11.4,
+   11.3,
+   12.1,
+   13.6,
+   15.7,
+   17.5
+  ],
+  "rain": [
+   11.6,
+   14.0,
+   19.6,
+   35.8,
+   72.3,
+   118.5,
+   129.1,
+   99.6,
+   60.6,
+   29.3,
+   19.4,
+   8.5
+  ],
+  "period": "2001 to 2026",
+  "km": 12
+ },
+ "tagline": "Calm bays, penguins and dolphins, with trains, shops and a hospital close by.",
+ "intro": [
+  "Rockingham is a seaside city on the southern edge of Perth, 47 km from the centre. It grew as a port for timber in the 1800s and later became a holiday town. The older suburbs of Waikiki and Warnbro sit behind the long, curved beach of Warnbro Sound. Cooloongup is inland, next to a salt lake.",
+  "The navy base on Garden Island and the shipyards to the north shape the town. It is a working place more than a resort."
+ ],
+ "facts": [
+  [
+   "Character",
+   "Established suburbs behind a sheltered bay"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about 50 minutes by car"
+  ],
+  [
+   "Nearest train",
+   "Warnbro and Rockingham, on the Mandurah line"
+  ],
+  [
+   "Perth centre",
+   "47 km"
+  ],
+  [
+   "Car",
+   "Useful. Buses link to the trains"
+  ],
+  [
+   "Main work",
+   "Navy, shipbuilding, industry, health, shops"
+  ]
+ ],
+ "good": [
+  "Sheltered beaches that suit small children, snorkelling and learning to dive.",
+  "Penguins, dolphins and sea lions in a marine park at the edge of town.",
+  "Hospital, stations, schools and large shops within minutes.",
+  "A full-time dive school in Rockingham, with several shore dives.",
+  "Flat streets that are easy for bikes and prams."
+ ],
+ "hard": [
+  "Residents report burglaries in some streets, and one difficult pocket in Warnbro called Green Meadows. Check the street.",
+  "The Kwinana Freeway to Perth is one of the worst queues in the state at peak hours. Widening work is due to start in 2026-27.",
+  "Heavy industry in Kwinana, north of the city, can be seen and at times smelt from Rockingham.",
+  "No waves in the bay. Surfers drive to Secret Harbour or further.",
+  "The land is low and flat, so ask about storms and insurance for the exact address."
+ ],
+ "weather": [
+  "The figures are from Garden Island, just offshore and about 12 km north, so the suburbs are a little hotter by day and cooler by night. Summer days are about 28°C and nights about 19°C, with a strong afternoon breeze from the south-west. Only about 35 mm of rain falls from December to February.",
+  "Winter is mild and wet: 18°C by day, 11°C at night and about 120 mm of rain a month in June and July. Storms come from the west."
+ ],
+ "sea": [
+  "Swimming is best at Rockingham Beach, Palm Beach and Waikiki. Warnbro has more small waves. Safety Bay is one of the best places near Perth to learn windsurfing and kitesurfing.",
+  "Diving is the strong point. The Palm Beach dive trail starts from the shore and suits all levels. Point Peron has caves and reefs. The Saxon Ranger wreck lies at 18 m and is reached by boat. You can see up to about 15 m from October to April. The water is about 23°C in February and 17°C in August.",
+  "Never walk the sandbar to Penguin Island. People have drowned there. Helicopters watch for sharks from late September to the end of April. Blue swimmer crabs may be caught from 1 December, and the season is closed in spring. The shell must be at least 127 mm wide. In Cockburn Sound the limit is 5 a day."
+ ],
+ "nature": [
+  "Shoalwater Islands Marine Park has little penguins, sea lions, dolphins and pelicans. Penguin Island is open from 15 October to the first week of June and shuts in winter so the penguins can breed. It also closes on days above 35°C in summer. In late 2026 the ferry tours were not running, so check first.",
+  "Lake Richmond is a 15 m deep lake with thrombolites: living rocks built by microbes, like the first life on Earth. A 3 km path and a boardwalk go around it."
+ ],
+ "culture": [
+  "Noongar people have lived here for thousands of years. The city uses the name Mooriboordap beside Rockingham. A man called Galyute led the local people when settlers arrived in 1830.",
+  "The town is named after a ship, the Rockingham, which brought settlers and was blown ashore in May 1830. The port lost its timber trade to Fremantle, and it saw none after 1908."
+ ],
+ "customs": [
+  "People from Britain, New Zealand and navy families from all over Australia live here, so newcomers are normal.",
+  "Beach parking fills early on hot weekends. Many beaches have set areas for dogs, swimmers, boats and kites. Read the signs."
+ ],
+ "festivals": [
+  {
+   "when": "Saturday 20 February 2027",
+   "name": "Symphony on the Green",
+   "what": "Free evening of orchestra music outdoors. Bring a rug."
+  },
+  {
+   "when": "26 January 2027",
+   "name": "Australia Day",
+   "what": "Fireworks and family entertainment on the foreshore. Some Aboriginal people see it as a day of mourning."
+  },
+  {
+   "when": "Each year",
+   "name": "Castaways Sculpture Awards",
+   "what": "Sculptures made of recycled material on the beach. The city sets the dates."
+  },
+  {
+   "when": "Early December, 4 December in 2026",
+   "name": "Christmas Lights Launch",
+   "what": "Market, music and lights at Churchill Park."
+  },
+  {
+   "when": "31 December",
+   "name": "New Year's Eve",
+   "what": "Music, rides and fireworks at 9 pm and midnight."
+  }
+ ],
+ "food": [
+  "The foreshore has a row of cafes and restaurants facing the calm water. There are small breweries in Shoalwater and Kennedy Bay, and an old winery, Peel Estate, to the south-east."
+ ],
+ "dishes": [
+  {
+   "name": "Oysters and seafood platters",
+   "what": "On the Rockingham foreshore."
+  },
+  {
+   "name": "Salt and pepper squid",
+   "what": "On almost every menu."
+  },
+  {
+   "name": "Blue swimmer crab",
+   "what": "Boiled and eaten with the hands, in summer."
+  },
+  {
+   "name": "Peel Estate Zinfandel",
+   "what": "Red wine from a local winery."
+  },
+  {
+   "name": "Vietnamese pho",
+   "what": "At Little Hanoi."
+  }
+ ],
+ "transport": [
+  "Trains from Warnbro and Rockingham go to central Perth and to Mandurah. The 555 bus links Rockingham station with the beach, and the 549 goes to Fremantle.",
+  "A trip costs from A$2.80 ($1.82) with a SmartRider card, however far you go, and Sundays are free. The Kwinana Freeway to Perth is one of the worst queues in the state at peak hours. Widening work is due to start in 2026-27."
+ ],
+ "daily": [
+  "Rockingham General Hospital has an emergency department and is close to all these suburbs. For the most serious cases people go to Fiona Stanley Hospital, up the freeway.",
+  "There is a large shopping centre in Rockingham and smaller ones in Warnbro and Waikiki. State and private schools are near, and Murdoch University has a campus building in town.",
+  "Garden sprinklers must stay off from 1 June to 31 August."
+ ],
+ "residents": [
+  "On Homely, 19 residents give Warnbro 4.1 of 5 and 11 give Waikiki 4.3. They call them family friendly, with shops, schools, trains and quiet streets. Some report burglaries.",
+  "Six residents give Cooloongup 4.3. They like the price, the big plots, the lake and the hospital nearby, and say that some streets are rough."
+ ],
+ "see": [
+  {
+   "name": "Penguin Island",
+   "what": "Small island with penguins, birds and picnic beaches, in season only."
+  },
+  {
+   "name": "Point Peron",
+   "what": "Limestone cliffs, rock pools and old gun positions."
+  },
+  {
+   "name": "Lake Richmond",
+   "what": "Thrombolites and birds."
+  },
+  {
+   "name": "Palm Beach Jetty",
+   "what": "Shore dive and evening walk."
+  },
+  {
+   "name": "Rockingham Beach",
+   "what": "Calm water and cafes."
+  }
+ ],
+ "photo": {
+  "file": "File:Warnbro Sound, Western Australia, July 2019.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Warnbro_Sound%2C_Western_Australia%2C_July_2019.jpg/1280px-Warnbro_Sound%2C_Western_Australia%2C_July_2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warnbro_Sound,_Western_Australia,_July_2019.jpg",
+  "author": "Calistemon",
+  "license": "CC BY-SA 4.0",
+  "alt": "Warnbro Beach, looking south over Warnbro Sound"
+ },
+ "sources": [
+  {
+   "title": "Rockingham (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rockingham,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Climate statistics for Garden Island (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/climate/averages/tables/cw_009256.shtml",
+   "kind": "official"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Snorkelling and diving (City of Rockingham)",
+   "url": "https://rockingham.wa.gov.au/facilities-and-recreation/sports-and-hobbies/snorkelling-and-diving",
+   "kind": "official"
+  },
+  {
+   "title": "Scuba diving in Rockingham (WA Holiday Guide)",
+   "url": "https://www.waholidayguide.com.au/blog/scuba-diving-in-rockingham-exploring-the-underwater-world",
+   "kind": "travel"
+  },
+  {
+   "title": "Sea temperature, Perth (weather-and-climate.com)",
+   "url": "https://weather-and-climate.com/average-monthly-water-Temperature,Perth-au,Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf spots south of Perth (Wannasurf)",
+   "url": "https://en.wannasurf.com/spot/Australia_Pacific/Australia/WA/Perth_South",
+   "kind": "travel"
+  },
+  {
+   "title": "Penguin Island (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/penguin-island",
+   "kind": "official"
+  },
+  {
+   "title": "Lake Richmond (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/site/lake-richmond",
+   "kind": "official"
+  },
+  {
+   "title": "Crabbing season 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/announcements/west-coast-crabbing-season-reopens-first-day-of-summer",
+   "kind": "official"
+  },
+  {
+   "title": "Helicopter beach patrols 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Helicopter-patrols-keeping-an-eye-on-WA-beaches-20260911",
+   "kind": "official"
+  },
+  {
+   "title": "Major yearly events (City of Rockingham)",
+   "url": "https://rockingham.wa.gov.au/events,-culture-and-tourism/events/major-annual-events",
+   "kind": "official"
+  },
+  {
+   "title": "Castaways Sculpture Awards (City of Rockingham)",
+   "url": "https://rockingham.wa.gov.au/events,-culture-and-tourism/awards-and-competitions/castaways-sculpture-awards/about-castaways",
+   "kind": "official"
+  },
+  {
+   "title": "A foodie's guide to Rockingham (Destination Perth)",
+   "url": "https://www.destinationperth.com.au/blog/post/a-foodies-guide-to-rockingham/",
+   "kind": "travel"
+  },
+  {
+   "title": "Fares from January 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/80s-public-transport-fares-to-ring-in-the-new-year-20251218",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Warnbro (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/warnbro-wa-6169",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Cooloongup (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/cooloongup-wa-6168",
+   "kind": "resident"
+  }
+ ]
+}

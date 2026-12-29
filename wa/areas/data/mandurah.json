@@ -1,0 +1,318 @@
+{
+ "slug": "mandurah",
+ "name": "Mandurah: Halls Head, Dudley Park, Lakelands and Meadow Springs",
+ "local": "Mandjar, \"meeting place\" in Noongar",
+ "region": "Peel",
+ "group": "Mandurah and Peel",
+ "houses": [
+  "10",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44"
+ ],
+ "climate": {
+  "station": "Mandurah",
+  "high": [
+   29.7,
+   29.9,
+   27.9,
+   24.2,
+   21.2,
+   18.6,
+   17.6,
+   18.1,
+   19.4,
+   21.9,
+   25.0,
+   27.6
+  ],
+  "low": [
+   19.0,
+   19.4,
+   18.3,
+   15.8,
+   13.4,
+   11.6,
+   10.9,
+   11.1,
+   12.0,
+   13.5,
+   15.6,
+   17.5
+  ],
+  "rain": [
+   13.5,
+   11.1,
+   19.2,
+   36.2,
+   79.3,
+   117.6,
+   117.1,
+   95.1,
+   56.2,
+   32.4,
+   21.9,
+   12.9
+  ],
+  "period": "2001 to 2026",
+  "km": 4
+ },
+ "tagline": "A holiday city of canals, dolphins and crabs, with a direct train to Perth.",
+ "intro": [
+  "Mandurah is the second largest city in the state, with about 108,000 people, 72 km south of Perth. It lies between the ocean and a huge, shallow estuary, about twice the size of Sydney Harbour. Canals with houses and private jetties branch off it.",
+  "It grew very fast from a fishing village, first with retired people and then with families, after the train opened in 2007. The houses on the map are in four parts. Halls Head is between the ocean and the canals. Dudley Park is on the estuary side near the centre. Lakelands and Meadow Springs, in the north, are newer and closer to the freeway and train."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 107,600 (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about an hour by car"
+  ],
+  [
+   "Nearest train",
+   "Mandurah and Lakelands"
+  ],
+  [
+   "Perth centre",
+   "About 50 minutes by train"
+  ],
+  [
+   "Car",
+   "Needed for most things"
+  ],
+  [
+   "Main work",
+   "Building, tourism, shops, health, alumina and mines inland"
+  ]
+ ],
+ "good": [
+  "Water on both sides: calm estuary for boats and children, ocean beaches for swimming.",
+  "A train to Perth in about 50 minutes.",
+  "Real city services, seven-day shopping and a waterfront with restaurants.",
+  "The best crabbing and easy boating near Perth.",
+  "A new, larger public hospital is being built."
+ ],
+ "hard": [
+  "Residents mention crime, drugs and rude service in parts of the older centre. It varies street by street.",
+  "The bridges and Pinjarra Road jam at school hours and on summer weekends.",
+  "Mosquitoes breed around the estuary and can carry Ross River virus.",
+  "Many retired people and holiday homes, so some streets are empty in winter.",
+  "Not much surf near town, and no dive shop was found."
+ ],
+ "weather": [
+  "The station is on the coast at Mandurah, so the figures fit the beachside suburbs. Lakelands and Meadow Springs are a few kilometres inland and can be 4 or 5 degrees hotter on summer afternoons.",
+  "Summer is dry, about 30°C by day and 19°C at night. June and July bring about 117 mm of rain each, with strong wind. Small tornadoes happen in winter storms more often than people expect, so keep the roof and trees in good order."
+ ],
+ "sea": [
+  "The surf clubs patrol four beaches in summer: Town Beach and San Remo in Mandurah, Falcon Bay and Pyramids to the south. Town Beach and Silver Sands are gentle. The estuary is shallow and warm but can smell of weed, and algae warnings happen, so check signs before you swim.",
+  "Diving is by boat: Bouvard Reef for beginners and intermediates, Five Fathom Bank for experienced divers and the James Service wreck. The nearest good dive school is in Rockingham, 30 to 40 km north. The sea is about 23°C in February and 17°C in August.",
+  "Blue swimmer crabs may be caught from 1 December, and the season is closed in spring. The shell must be at least 127 mm wide. The limit in the estuary is 10 a day. Mosquitoes near the wetlands can carry Ross River virus, which gives sore joints and tiredness for weeks. There is no vaccine, so use repellent and window screens in spring and summer."
+ ],
+ "nature": [
+  "About 120 bottlenose dolphins live in these waters, the largest known group in the state. You often see them from the bridge or from a cafe table.",
+  "The estuary and its wetlands are full of birds: ospreys, spoonbills, pelicans and waders from the northern half of the world. Creery Wetlands has boardwalks and hides, close to Halls Head. Kangaroos live on the Meadow Springs golf course."
+ ],
+ "culture": [
+  "The name comes from Mandjar, the Noongar word for a meeting or trading place. The people of this district are the Pindjarup. On 28 October 1834 soldiers, police and settlers attacked a camp at Pinjarra, 20 km inland, and killed at least 15 people and probably many more. The descendants, who spell the name Bindjareb, remember it there every 28 October.",
+  "Europeans arrived in 1830 with Thomas Peel, whose settlement failed. Hall's Cottage from 1833 still stands in Halls Head. Fish canning kept the village alive until tourism came.",
+  "The Giants of Mandurah, large wooden trolls by the Danish artist Thomas Dambo, stand in the bush around the city."
+ ],
+ "customs": [
+  "Crabbing is a family ritual. People walk in the shallows with a scoop net and measure every crab. Inspectors do check, and fines are heavy.",
+  "On canals, the wall and jetty belong to the owner's duties. Ask who pays for the wall, the dredging and any extra council rate. Boats must go slowly.",
+  "Around Christmas, canal owners cover their houses with lights and thousands of people come by boat to look."
+ ],
+ "festivals": [
+  {
+   "when": "13 and 14 March 2027",
+   "name": "Channel 7 Mandurah Crab Fest",
+   "what": "The biggest event of the year: seafood, cooking shows and concerts by the water."
+  },
+  {
+   "when": "July 2027",
+   "name": "Winter in Mandurah",
+   "what": "A month of evening events and lights."
+  },
+  {
+   "when": "September to October",
+   "name": "Mandurah Arts Festival",
+   "what": "In 2026 it ran from 11 September to 11 October."
+  },
+  {
+   "when": "December and early January",
+   "name": "Canal Christmas lights",
+   "what": "Decorated houses, seen on foot or by boat."
+  },
+  {
+   "when": "31 December",
+   "name": "New Year's Eve",
+   "what": "Fireworks on the waterfront."
+  }
+ ],
+ "food": [
+  "Seafood first, above all blue swimmer crab. The Boardwalk, Mandurah Terrace and Dolphin Quay have most of the restaurants. A small wine region lies inland."
+ ],
+ "dishes": [
+  {
+   "name": "Blue swimmer crab",
+   "what": "Boiled, in chilli, or in a roll at Crab Fest."
+  },
+  {
+   "name": "Seafood tower",
+   "what": "At Redmanna, on the Terrace."
+  },
+  {
+   "name": "Abrolhos scallops",
+   "what": "On the menu at Brewvino."
+  },
+  {
+   "name": "Fried squid and pizza",
+   "what": "At Boundary Island Brewery, on the estuary."
+  },
+  {
+   "name": "Slow-cooked lamb shoulder",
+   "what": "A local favourite to share."
+  }
+ ],
+ "transport": [
+  "The train to central Perth takes about 50 minutes from Mandurah and less from Lakelands. Buses 591 to 594 serve Halls Head and the southern suburbs. A trip costs from A$2.80 ($1.82) with a SmartRider card, and Sundays are free.",
+  "By car, the Kwinana Freeway starts just east of the city. The Kwinana Freeway to Perth is one of the worst queues in the state at peak hours. Widening work is due to start in 2026-27. Forrest Highway leads south to Bunbury in a little over an hour."
+ ],
+ "daily": [
+  "Peel Health Campus is the public hospital, with an emergency department, 5 to 15 minutes from these houses. Work on a new hospital next to it began in August 2026. It will replace all services and add more than 110 beds. No opening date was given.",
+  "Mandurah Forum is the large mall, and there are supermarkets in Halls Head, Meadow Springs and Lakelands. State, Catholic and Baptist schools go up to year 12.",
+  "Garden sprinklers must stay off from 1 June to 31 August."
+ ],
+ "residents": [
+  "On Homely, 15 residents give Mandurah 4 of 5. They like the beaches, foreshore, dining and train. Some mention crime, drugs and rude service.",
+  "Halls Head gets 4.6 from 3 residents, who call it neighbourly and safe. Lakelands gets 4.3 from 7 and Meadow Springs 4.4 from 2: quiet, with good parks, but few places to eat."
+ ],
+ "see": [
+  {
+   "name": "Giants of Mandurah",
+   "what": "Wooden trolls hidden in the bush. Pick up a map first."
+  },
+  {
+   "name": "Dolphin cruise",
+   "what": "An hour through the canals and estuary."
+  },
+  {
+   "name": "Creery Wetlands",
+   "what": "Boardwalks and birds."
+  },
+  {
+   "name": "Eastern and Western Foreshore",
+   "what": "Playgrounds, swimming pool in the estuary and cafes."
+  },
+  {
+   "name": "Lake Clifton thrombolites",
+   "what": "Living rocks, 25 minutes south. The boardwalk is closed until about early 2027."
+  }
+ ],
+ "photo": {
+  "file": "File:Mandurah Foreshore (3142447037).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mandurah_Foreshore_(3142447037).jpg/1280px-Mandurah_Foreshore_(3142447037).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mandurah_Foreshore_(3142447037).jpg",
+  "author": "Michael Spencer",
+  "license": "CC BY 2.0",
+  "alt": "The estuary foreshore in the centre of Mandurah"
+ },
+ "sources": [
+  {
+   "title": "Mandurah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mandurah",
+   "kind": "reference"
+  },
+  {
+   "title": "Halls Head (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Halls_Head,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Pinjarra massacre (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pinjarra_massacre",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Major events (City of Mandurah)",
+   "url": "https://mandurah.wa.gov.au/events-arts-heritage/major-events-and-festivals",
+   "kind": "official"
+  },
+  {
+   "title": "Beach patrols (City of Mandurah)",
+   "url": "https://mandurah.wa.gov.au/community/health-and-safety/beach-patrols",
+   "kind": "official"
+  },
+  {
+   "title": "Diving in Mandurah (WA Travel)",
+   "url": "https://watravel.com.au/mandurah/mandurah-diving/",
+   "kind": "travel"
+  },
+  {
+   "title": "Sea temperature, Perth (weather-and-climate.com)",
+   "url": "https://weather-and-climate.com/average-monthly-water-Temperature,Perth-au,Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Crabbing season 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/announcements/west-coast-crabbing-season-reopens-first-day-of-summer",
+   "kind": "official"
+  },
+  {
+   "title": "Ross River virus in the South West, October 2025 (WA Health)",
+   "url": "https://www.health.wa.gov.au/Media-releases/2025/October/Ross-River-virus-detected-in-mosquitoes-in-the-South-West",
+   "kind": "official"
+  },
+  {
+   "title": "Guide to Mandurah (WA Good Food Guide)",
+   "url": "https://wagoodfoodguide.com/the-wagfg-guide-to-mandurah/",
+   "kind": "travel"
+  },
+  {
+   "title": "Lake Clifton thrombolites (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/site/lake-clifton-thrombolites",
+   "kind": "official"
+  },
+  {
+   "title": "New boardwalk at Lake Clifton, June 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/New-boardwalk-for-world-famous-thrombolites-in-Mandurah--20260610",
+   "kind": "official"
+  },
+  {
+   "title": "Construction starts on the new Mandurah hospital, August 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Construction-commences-at-New-Mandurah-Hospital-20260804",
+   "kind": "official"
+  },
+  {
+   "title": "Fares from January 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/80s-public-transport-fares-to-ring-in-the-new-year-20251218",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Mandurah (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/mandurah-wa-6210",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Halls Head (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/halls-head-wa-6210",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Lakelands (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/lakelands-wa-6180",
+   "kind": "resident"
+  }
+ ]
+}

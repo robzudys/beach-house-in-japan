@@ -9,6 +9,7 @@ A copy of the Japan beach-house map in the parent folder, adapted for a large fa
 - `index.html`: the page, adapted from `canary/index.html` and edited directly.
 - `listings.json`: one record per house, the source of truth. Prices in A$; `fx_usd_per_aud` is the rate for the US dollars in brackets.
 - `plus.json`: summary, costs, checklist, price check, traffic, climate and hazards. Built by `python3 wa/tools/enrich.py` from `listings.json`, `tools/notes.txt` (one hand-written line per house) and `tools/data/hazard.json`.
+- `areas/`: the area guides, one page per area, a list of all guides and a "WA basics" page. The text is in `areas/data/<area>.json` and `areas/data/_basics.html`. Never edit the `.html` pages by hand: run `python3 wa/tools/areas_build.py`. A new house gets the guide of the nearest known house (up to 20 km) by itself. When the script or the guide list names a house without a guide, it is in a new area: write `areas/data/<area>.json` with sources (copy the keys of an existing one), add its name to `areas/data/_order.json` and run the script.
 - `tools/price.py`: changes one price and everything that depends on it.
 - `tools/money.py`: duty table, all-in formula, US dollar brackets.
 - `tools/official_check.js`: exact plot position and hazards from the state map server. Run it in a browser tab on https://services.slip.wa.gov.au/ (the container cannot reach it).
@@ -18,6 +19,7 @@ A copy of the Japan beach-house map in the parent folder, adapted for a large fa
 
 - Private pool required. All-in = price + transfer duty for a local buyer + A$4,000. Highest price about A$940,000.
 - Every card has the same fields: Price / all-in, Building, Pool, Beach, Sea view, Living there, School, Hospital, Shops, Surf, Dive, Water, Visibility, Best dive months, Dive shops, Rental, Risk, Agent, and a link to the live advert. Unknown means "not confirmed".
+- No home internet (fibre, NBN, speed) on cards, checklists or guides: the owner does not need it.
 - Every amount is `A$x ($y)`, US dollars in brackets. No euros on the page.
 - `category`, set only after looking at every advert photo: `beachfront` (at most a road between), `seaview` (open), `seaview_partial` (say what blocks it), `beachwalk` (ocean beach within 1.0 km on foot, no sea view), `over` (standout above the budget), or `null` (the page then colours it by all-in price).
 - `found` is the day we found the advert and never changes. `status_code` is `live` or `gone`. IDs are never reused.

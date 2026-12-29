@@ -1,0 +1,325 @@
+{
+ "slug": "bunbury",
+ "name": "Bunbury: Withers, College Grove and South Bunbury",
+ "local": "Goomburrup, in Noongar",
+ "region": "South West",
+ "group": "Bunbury and the South West",
+ "houses": [
+  "30",
+  "31",
+  "32",
+  "33"
+ ],
+ "climate": {
+  "station": "Bunbury",
+  "high": [
+   29.9,
+   30.0,
+   27.7,
+   24.2,
+   21.0,
+   18.5,
+   17.3,
+   17.7,
+   18.6,
+   21.1,
+   24.4,
+   27.5
+  ],
+  "low": [
+   15.4,
+   15.9,
+   14.4,
+   11.8,
+   9.2,
+   8.1,
+   7.3,
+   7.6,
+   8.5,
+   9.7,
+   12.1,
+   13.6
+  ],
+  "rain": [
+   10.8,
+   8.8,
+   19.9,
+   38.4,
+   99.5,
+   134.5,
+   145.5,
+   118.2,
+   80.1,
+   36.7,
+   21.5,
+   16.3
+  ],
+  "period": "1995 to now",
+  "km": 4
+ },
+ "tagline": "A real small city on the ocean, with dolphins in the bay, all services and wine country behind it.",
+ "intro": [
+  "Bunbury is the main city of the South West, 175 km south of Perth. About 76,000 people live in the urban area. It has a port, a university campus, a regional hospital, theatres and an art gallery, and the ocean is five to ten minutes from every house.",
+  "South Bunbury is the old part near Back Beach. Withers, just behind the dunes, is cheaper and mixed. College Grove is greener, near the hospital, university and bush."
+ ],
+ "facts": [
+  [
+   "Population",
+   "76,452 in the urban area (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about 2 hours by car. Bunbury has a small airfield"
+  ],
+  [
+   "Nearest train",
+   "Bunbury, two trains a day to Perth"
+  ],
+  [
+   "Perth",
+   "About 2 hours by car"
+  ],
+  [
+   "Car",
+   "Useful. City buses exist"
+  ],
+  [
+   "Main work",
+   "Port, mining and minerals, health, education, farming"
+  ]
+ ],
+ "good": [
+  "City services without city traffic.",
+  "Back Beach is long, wild and close.",
+  "Wild dolphins in Koombana Bay all year.",
+  "Dive shops, a wreck dive and surf nearby.",
+  "Close to the Ferguson Valley, Busselton and Margaret River."
+ ],
+ "hard": [
+  "Rents and prices have gone up fast.",
+  "Residents mention drug use in places. Withers has a mixed name, so check the street at night.",
+  "The best surf is an hour or more to the south.",
+  "Winter is wet and windy.",
+  "For some specialists you still go to Perth."
+ ],
+ "weather": [
+  "The figures are from Bunbury, only a few kilometres from the houses. Summer is pleasant: 28 to 30°C by day and 14 to 16°C at night, with cool sea breezes and little rain from December to February.",
+  "Winter is wet. About 730 mm of rain falls in a year, most of it from May to September. July days reach 17°C and nights 7°C."
+ ],
+ "sea": [
+  "Back Beach runs along the open ocean. It suits all levels of surfer, with better waves from autumn to spring. The surf club patrols in summer. Watch for rips.",
+  "Koombana Bay is the calm side, good for children. More than 100 bottlenose dolphins live around it, and in the warm months some come to the shallow water in front of the Dolphin Discovery Centre. Swim tours run from October to April.",
+  "The Lena, an illegal fishing boat sunk on purpose, lies at 18 m, 3 km off Back Beach. It is a boat dive for most levels. Summer has the clearest water. There are three dive shops in Bunbury. We found no measured sea temperature for Bunbury. Perth has about 23°C in February and 17°C in August. Helicopters watch for sharks from Bunbury to Hamelin Bay."
+ ],
+ "nature": [
+  "Tuart trees, which grow only on this coast, stand in Maidens Reserve and the Usher-Dalyellup park. White mangroves grow beside a boardwalk at the inlet, further south than any others in the state. Black basalt rocks at Wyalup are about 130 million years old.",
+  "The western ringtail possum, which is critically endangered, lives in peppermint trees on this coastal plain. Mosquitoes near the wetlands can carry Ross River virus, which gives sore joints and tiredness for weeks. There is no vaccine, so use repellent and window screens in spring and summer."
+ ],
+ "culture": [
+  "The Wardandi people, part of the Noongar nation, call the place Goomburrup. Wyalup, at the rocky point, was a burial ground, and its name means place of mourning.",
+  "French explorers mapped the coast in 1803, which explains names such as Casuarina, Leschenault and Geographe. The town grew with the port, which sent hardwood around the world. The Irish rebel and writer John Boyle O'Reilly escaped from here on a whaling ship in 1869.",
+  "The city has a regional art gallery, a museum and a theatre."
+ ],
+ "customs": [
+  "People have time. Shops close early, and most kitchens stop serving by 8 or 9 pm.",
+  "Football is the main religion in winter. North Melbourne plays one national league game a year here under a three-year deal that started in 2025.",
+  "Dolphins must not be touched or fed. Stand still in the water and let them come."
+ ],
+ "festivals": [
+  {
+   "when": "26 January",
+   "name": "SkyFest",
+   "what": "Music, food and fireworks on the Koombana foreshore."
+  },
+  {
+   "when": "Autumn or winter",
+   "name": "AFL match at Hands Oval",
+   "what": "National league football, once a year. The first was on 8 June 2025."
+  },
+  {
+   "when": "2027",
+   "name": "Australian Open Water Championships",
+   "what": "The city hosts this ocean swimming event with a public swim festival. Check the dates."
+  },
+  {
+   "when": "Second Sunday in December",
+   "name": "Christmas in the City",
+   "what": "Street party with a pageant in the centre."
+  }
+ ],
+ "food": [
+  "The land behind Bunbury gives beef, cheese, oranges, olive oil and wine. The Ferguson Valley, about 20 minutes away, has small wineries, breweries and cider makers with good prices. The farmers market sells most of it seven days a week."
+ ],
+ "dishes": [
+  {
+   "name": "Ferguson Valley wine and platters",
+   "what": "Lunch with a view over the hills."
+  },
+  {
+   "name": "Harvey beef",
+   "what": "On most menus."
+  },
+  {
+   "name": "Local cheese and olive oil",
+   "what": "From farm gates and the farmers market."
+  },
+  {
+   "name": "Bakery pies",
+   "what": "The region holds them in high regard, especially in winter."
+  },
+  {
+   "name": "Fish and chips",
+   "what": "On the wall at Back Beach at sunset."
+  }
+ ],
+ "transport": [
+  "The Australind train links Bunbury with Perth twice a day each way in about 2 hours 30 minutes. The government plans to double that from early 2027. It leaves Bunbury at 6.00 am and 2.45 pm.",
+  "By car, Perth is about two hours on Forrest Highway. The new Wilman Wadandi Highway takes long-distance traffic around the city since 2024. TransBunbury runs 12 bus lines in the area."
+ ],
+ "daily": [
+  "Bunbury Regional Hospital has the emergency department for the whole region. A rebuild worth A$572 million is under way, with a seven-storey tower, more beds and a larger maternity ward. No opening date was given in November 2026. St John of God is the private hospital on the same site.",
+  "There are state and private schools up to year 12, a campus of Edith Cowan University and a TAFE college. All main supermarkets and big stores are in town.",
+  "Houses let for about A$645 ($420) a week in mid 2026. Garden sprinklers must stay off from 1 June to 31 August."
+ ],
+ "residents": [
+  "On Homely, 4 residents give Bunbury 3.2 of 5. They like the schools, health care, parks and coast, and mention rising prices and drug use in places. Withers gets 2.8 from 2 residents, who like the location.",
+  "On a British parents' forum in 2022, one woman who lived here about 2012 found it closed to outsiders and heard casual racism. Others who know the city disagreed and said it is improving, with friends who moved there and love it."
+ ],
+ "see": [
+  {
+   "name": "Dolphin Discovery Centre",
+   "what": "Aquariums and wild dolphins in the shallows."
+  },
+  {
+   "name": "Back Beach",
+   "what": "Ocean path, cafes and sunset."
+  },
+  {
+   "name": "Bunbury lookout and lighthouse",
+   "what": "A black and white lighthouse and a wide view."
+  },
+  {
+   "name": "Ferguson Valley and Gnomesville",
+   "what": "Wine, hills and thousands of garden gnomes."
+  },
+  {
+   "name": "Bunbury Wildlife Park",
+   "what": "Native birds and kangaroos, easy with children."
+  }
+ ],
+ "photo": {
+  "file": "File:Back Beach, Bunbury, January 2021 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Back_Beach%2C_Bunbury%2C_January_2021_01.jpg/1280px-Back_Beach%2C_Bunbury%2C_January_2021_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Back_Beach,_Bunbury,_January_2021_01.jpg",
+  "author": "Calistemon",
+  "license": "CC BY-SA 4.0",
+  "alt": "Back Beach and its path, Bunbury"
+ },
+ "sources": [
+  {
+   "title": "Bunbury (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bunbury,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Wyalup Rocky Point (Tourism WA)",
+   "url": "https://www.westernaustralia.com/en/attraction/wyalup-rocky-point/5d2be4a36df8c91948aae3bf",
+   "kind": "travel"
+  },
+  {
+   "title": "Nature in Bunbury (City of Bunbury)",
+   "url": "https://www.bunbury.wa.gov.au/bunbury-brighter/itineraries-in-bunbury/nature-in-bunbury",
+   "kind": "official"
+  },
+  {
+   "title": "Western ringtail possum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Western_ringtail_possum",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Lena dive wreck (Visit Bunbury Geographe)",
+   "url": "https://visitbunburygeographe.com.au/business/lena-dive-wreck/",
+   "kind": "travel"
+  },
+  {
+   "title": "Snorkelling and diving in Bunbury (WA Holiday Guide)",
+   "url": "https://www.waholidayguide.com.au/blog/bunbury-s-marine-life-top-spots-for-snorkeling-and-diving",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf spots south of Perth (Wannasurf)",
+   "url": "https://en.wannasurf.com/spot/Australia_Pacific/Australia/WA/Perth_South",
+   "kind": "travel"
+  },
+  {
+   "title": "Sea temperature, Perth (weather-and-climate.com)",
+   "url": "https://weather-and-climate.com/average-monthly-water-Temperature,Perth-au,Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Koombana Bay (Tourism WA)",
+   "url": "https://www.westernaustralia.com/au/attraction/koombana-bay/59631ea7db6641663340d834",
+   "kind": "travel"
+  },
+  {
+   "title": "Dolphin Discovery Centre (WA Visitor Centre)",
+   "url": "https://www.wavisitorcentre.com.au/dolphin-discovery-centre",
+   "kind": "travel"
+  },
+  {
+   "title": "Helicopter beach patrols 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Helicopter-patrols-keeping-an-eye-on-WA-beaches-20260911",
+   "kind": "official"
+  },
+  {
+   "title": "Ross River virus in the South West, October 2025 (WA Health)",
+   "url": "https://www.health.wa.gov.au/Media-releases/2025/October/Ross-River-virus-detected-in-mosquitoes-in-the-South-West",
+   "kind": "official"
+  },
+  {
+   "title": "Events (City of Bunbury)",
+   "url": "https://bunbury.wa.gov.au/play/events",
+   "kind": "official"
+  },
+  {
+   "title": "Food and drink (Visit Bunbury Geographe)",
+   "url": "https://visitbunburygeographe.com.au/see-do/food-and-drink-lovers/",
+   "kind": "travel"
+  },
+  {
+   "title": "Australind train timetable (Transwa)",
+   "url": "https://transwa.wa.gov.au/Plan-your-Journey/Train-lines/australind",
+   "kind": "official"
+  },
+  {
+   "title": "Full Australind train service, October 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Full-Australind-train-services-to-return-next-week-20261006",
+   "kind": "official"
+  },
+  {
+   "title": "Bunbury Regional Hospital, November 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Bunbury-Regional-Hospital-redevelopment-reaching-new-heights-20261120",
+   "kind": "official"
+  },
+  {
+   "title": "Regional rents, mid 2026 (Geraldton Guardian)",
+   "url": "https://www.geraldtonguardian.com.au/news/geraldton-guardian/geraldton-rental-prices-up-almost-10-per-cent-over-the-year-still-seen-as-affordable-to-live-in-regional-wa-c-22560419",
+   "kind": "news"
+  },
+  {
+   "title": "Does anyone know Bunbury in Australia? 2022 (Mumsnet)",
+   "url": "https://www.mumsnet.com/talk/_chat/4702479-does-anyone-know-bunbury-in-australia",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Bunbury (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/bunbury-wa-6230",
+   "kind": "resident"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "slug": "clarkson-butler",
+ "name": "Clarkson, Merriwa and Butler",
+ "local": "Noongar country, Whadjuk",
+ "region": "Perth, north",
+ "group": "Perth north coast",
+ "houses": [
+  "12",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56"
+ ],
+ "climate": {
+  "station": "Swanbourne",
+  "high": [
+   29.8,
+   30.4,
+   28.8,
+   25.2,
+   22.1,
+   19.4,
+   18.4,
+   18.9,
+   19.9,
+   22.2,
+   25.3,
+   28.0
+  ],
+  "low": [
+   18.3,
+   18.7,
+   17.6,
+   15.2,
+   12.5,
+   10.7,
+   9.9,
+   10.1,
+   11.0,
+   12.4,
+   14.7,
+   16.7
+  ],
+  "rain": [
+   17.5,
+   12.5,
+   22.0,
+   39.9,
+   88.0,
+   128.5,
+   152.7,
+   118.9,
+   79.3,
+   44.5,
+   22.4,
+   10.2
+  ],
+  "period": "all years to now",
+  "km": 32
+ },
+ "tagline": "Practical family suburbs near Quinns Beach, with a train, a big shopping centre and the city within reach.",
+ "intro": [
+  "These suburbs are 34 to 41 km north of central Perth, a few minutes inland from Quinns Beach. Clarkson is the local centre, with over 100 shops. Merriwa is older and quiet. Butler is newer.",
+  "It is ordinary suburban Perth, not a seaside village: single-storey houses, wide roads, parks and a lot of families. You get more house for the money and drive five to ten minutes to the sand."
+ ],
+ "facts": [
+  [
+   "Character",
+   "Suburbs built since about 1990"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about 45 minutes by car"
+  ],
+  [
+   "Nearest train",
+   "Clarkson and Butler, on the Yanchep line"
+  ],
+  [
+   "Perth centre",
+   "About 40 minutes by train or car, more at busy hours"
+  ],
+  [
+   "Car",
+   "Useful. The train and buses work for commuting"
+  ],
+  [
+   "Main work",
+   "Shops, health, building, and jobs in Perth"
+  ]
+ ],
+ "good": [
+  "Shops, schools, doctors and train close together.",
+  "Quinns Beach has a swimming area with a shark barrier.",
+  "Joondalup hospital is 15 to 20 minutes away.",
+  "Good value for a large house with a pool.",
+  "Many newcomers from Britain, New Zealand and South Africa, so it is easy to arrive as a stranger."
+ ],
+ "hard": [
+  "No house here is within a short walk of the sea.",
+  "Residents report break-ins, bored teenagers and hoon drivers on some streets.",
+  "Marmion Avenue and the Mitchell Freeway are slow at busy hours.",
+  "Sandy beaches at Quinns are on a coast that loses sand, so ask the council about erosion works.",
+  "Few places to eat out beyond chains and pubs."
+ ],
+ "weather": [
+  "The figures are from Swanbourne, a coastal station in Perth, about 30 km south. January and February are hot and dry, about 30°C by day, with a strong sea breeze after lunch. A few days each summer pass 38°C, and these suburbs are a little hotter than the shore.",
+  "Winter days are about 18°C and nights about 10°C. June to August is the wet season. Homes are built for heat, so they can feel cold inside."
+ ],
+ "sea": [
+  "Quinns Beach has a barrier net area for swimmers, a surf club, a dog beach, playgrounds and barbecues. The club patrols at weekends in summer.",
+  "For surf, Alkimos is the nearest break to the north and Trigg, closer to Perth, is the classic one. Summer brings little swell. For diving, boats leave from Mindarie Marina, where there is a dive shop.",
+  "The sea is about 23°C in February and 17°C in August. Helicopters watch for sharks from late September to the end of April. Rock lobster needs a licence and has bag and size limits. Boat fishing for bottom fish such as dhufish and pink snapper is banned on this coast until spring 2027. Line fishing from the beach is allowed."
+ ],
+ "nature": [
+  "Neerabup National Park runs along the railway, with banksia bush, kangaroos and wildflowers in spring. The coast between Mindarie and Quinns has limestone cliffs and dunes.",
+  "Snakes live in the bush and sometimes come into gardens in spring. Leave them alone and call a snake catcher."
+ ],
+ "culture": [
+  "This is Whadjuk Noongar country. The Yaberoo Budjara trail follows the lakes that Noongar people walked between Joondalup and Yanchep.",
+  "Europeans came late. The Clarkson family ran sheep here from 1888, and the ruins of their homestead are in a park on Connolly Drive. Quinns Rocks grew from beach shacks in the 1930s and 1940s. The rest was bush until the 1990s."
+ ],
+ "customs": [
+  "Neighbours say hello but give each other space. Families meet at school, sport and the beach. Saturday morning means junior sport, all year.",
+  "People put bins out the night before and take them in the same day. Noise late at night and dogs left barking are the usual complaints."
+ ],
+ "festivals": [
+  {
+   "when": "Saturday 30 January 2027",
+   "name": "Wanneroo Festival",
+   "what": "Free evening of music, dance and food from many cultures at the showgrounds."
+  },
+  {
+   "when": "Early November, 8 November in 2025",
+   "name": "Quinns Rocks Sunset Sounds",
+   "what": "Free outdoor concert."
+  },
+  {
+   "when": "Early March, 7 March in 2026",
+   "name": "Butler Fun Fest",
+   "what": "Free afternoon for families in Kingsbridge Park."
+  },
+  {
+   "when": "May",
+   "name": "Beach to Bush Arts Festival",
+   "what": "Art events across the City of Wanneroo."
+  }
+ ],
+ "food": [
+  "Clarkson has the shops: Coles, Woolworths, Aldi and small Asian and African grocers. Mindarie Marina, ten minutes away, is the nicest place for a drink or dinner by the water."
+ ],
+ "dishes": [
+  {
+   "name": "Fish and chips at Quinns Beach",
+   "what": "Eaten on the grass above the sand."
+  },
+  {
+   "name": "Sunday roast",
+   "what": "The British influence is easy to find in the pubs."
+  },
+  {
+   "name": "Marina dinner in Mindarie",
+   "what": "Pub food and seafood with boats in front."
+  }
+ ],
+ "transport": [
+  "Clarkson and Butler stations are on the Yanchep line. A trip costs from A$2.80 ($1.82) with a SmartRider card, however far you go, and Sundays are free.",
+  "The Mitchell Freeway leads to Perth. Marmion Avenue follows the coast and is crowded at busy hours. Local buses go to the stations."
+ ],
+ "daily": [
+  "Ocean Keys in Clarkson has over 100 shops, and there is a library, a police station and several medical centres. Joondalup, 15 minutes south, has the hospital, a university and a larger mall.",
+  "State schools are close to every house. Butler College, Mindarie Senior College and Quinns Baptist College cover the later years. The scores are on the house cards.",
+  "Garden sprinklers must stay off from 1 June to 31 August."
+ ],
+ "residents": [
+  "On Homely, 20 residents give Clarkson 4.2 of 5 and 9 give Merriwa 4.2. They like the train, shops, schools and the nearness of the beach. Some mention break-ins and noisy neighbours, and a few are harsh about the reputation of Merriwa.",
+  "Butler gets 3.8 of 5 from 43 residents. Opinions on safety are split, with more complaints from the south and east. It really depends on the street, so visit in the evening and at a weekend."
+ ],
+ "see": [
+  {
+   "name": "Quinns Beach",
+   "what": "Swimming enclosure, playground and cafe."
+  },
+  {
+   "name": "Mindarie Marina",
+   "what": "Boats, restaurants and an easy walk."
+  },
+  {
+   "name": "Neerabup National Park",
+   "what": "Bush walks and spring flowers beside the suburbs."
+  },
+  {
+   "name": "Yanchep National Park",
+   "what": "About 25 minutes north, with koalas and caves."
+  }
+ ],
+ "photo": {
+  "file": "File:Quinn Beach gn.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Quinn_Beach_gn.jpg/1280px-Quinn_Beach_gn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quinn_Beach_gn.jpg",
+  "author": "Gnangcomapp",
+  "license": "CC BY-SA 4.0",
+  "alt": "White sand and dunes at Quinns Beach"
+ },
+ "sources": [
+  {
+   "title": "Clarkson (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Clarkson,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Quinns Rocks (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Quinns_Rocks,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Climate of Perth, with Swanbourne station (Wikipedia, from Bureau of Meteorology data)",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Perth",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Beach enclosures (SharkSmart)",
+   "url": "https://www.sharksmart.com.au/staying-safe/beach-enclosures/",
+   "kind": "official"
+  },
+  {
+   "title": "Sea temperature, Perth (weather-and-climate.com)",
+   "url": "https://weather-and-climate.com/average-monthly-water-Temperature,Perth-au,Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Helicopter beach patrols 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Helicopter-patrols-keeping-an-eye-on-WA-beaches-20260911",
+   "kind": "official"
+  },
+  {
+   "title": "Ban on boat fishing for bottom fish until spring 2027 (DPIRD)",
+   "url": "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/west-coast-demersal-scalefish-resource/west-coast-demersal-scalefish--information-for-recreational-fishers",
+   "kind": "official"
+  },
+  {
+   "title": "Rock lobster fishing (WA Fisheries)",
+   "url": "https://fish.wa.gov.au/Species/Rock-Lobster/Pages/Lobster-Recreational-Fishing.aspx",
+   "kind": "official"
+  },
+  {
+   "title": "Wanneroo Festival (City of Wanneroo)",
+   "url": "https://www.wanneroo.wa.gov.au/events/event/1001/wanneroo_festival",
+   "kind": "official"
+  },
+  {
+   "title": "Free event series 2025-26 (City of Wanneroo)",
+   "url": "https://www.wanneroo.wa.gov.au/news/article/1777/fun_festivals_and_free_entertainment_in_city_s_signature_event_series",
+   "kind": "official"
+  },
+  {
+   "title": "Fares from January 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/80s-public-transport-fares-to-ring-in-the-new-year-20251218",
+   "kind": "official"
+  },
+  {
+   "title": "Yanchep National Park (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/yanchep-national-park",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Clarkson (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/clarkson-wa-6030",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Merriwa (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/merriwa-wa-6030",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Butler (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/butler-wa-6036",
+   "kind": "resident"
+  }
+ ]
+}

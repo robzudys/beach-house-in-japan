@@ -1,0 +1,300 @@
+{
+ "slug": "dawesville-falcon",
+ "name": "Dawesville and Falcon",
+ "local": "Pindjarup Noongar country",
+ "region": "Peel",
+ "group": "Mandurah and Peel",
+ "houses": [
+  "17",
+  "21",
+  "27",
+  "38"
+ ],
+ "climate": {
+  "station": "Mandurah",
+  "high": [
+   29.7,
+   29.9,
+   27.9,
+   24.2,
+   21.2,
+   18.6,
+   17.6,
+   18.1,
+   19.4,
+   21.9,
+   25.0,
+   27.6
+  ],
+  "low": [
+   19.0,
+   19.4,
+   18.3,
+   15.8,
+   13.4,
+   11.6,
+   10.9,
+   11.1,
+   12.0,
+   13.5,
+   15.6,
+   17.5
+  ],
+  "rain": [
+   13.5,
+   11.1,
+   19.2,
+   36.2,
+   79.3,
+   117.6,
+   117.1,
+   95.1,
+   56.2,
+   32.4,
+   21.9,
+   12.9
+  ],
+  "period": "2001 to 2026",
+  "km": 10
+ },
+ "tagline": "A narrow strip between surf and estuary, quiet all year and busy in the summer holidays.",
+ "intro": [
+  "South of Mandurah the land becomes a strip a few kilometres wide, with the ocean on one side and the Peel-Harvey Estuary on the other. Falcon is the older beach suburb, with a sheltered bay. Dawesville is further south, across a deep channel, and is greener and quieter.",
+  "The channel, called the Cut, was dug in 1994 to let sea water into the estuary and stop algae. It is now a good place to fish and to watch dolphins. Many houses here are holiday homes or belong to retired people, but more families stay all year now."
+ ],
+ "facts": [
+  [
+   "Character",
+   "Beach suburbs between ocean and estuary"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about 1 hour 15 minutes by car"
+  ],
+  [
+   "Nearest train",
+   "Mandurah, 10 to 20 km north"
+  ],
+  [
+   "Perth centre",
+   "About 85 to 95 km"
+  ],
+  [
+   "Car",
+   "Needed"
+  ],
+  [
+   "Main work",
+   "Mandurah, trades, tourism, or work from home"
+  ]
+ ],
+ "good": [
+  "Surf, a sheltered bay and the estuary within minutes of each other.",
+  "Dawesville has the highest resident score of all the areas on this map: 4.9 of 5.",
+  "Quiet streets, bush and birds.",
+  "Two surf breaks for all levels nearby, Avalon Point and Pyramids.",
+  "Close to Yalgorup National Park."
+ ],
+ "hard": [
+  "Old Coast Road is the only way to Mandurah and it is slow on summer weekends.",
+  "The hospital is about 20 minutes away, and longer in holiday traffic.",
+  "Shops, restaurants and nightlife are limited.",
+  "Mosquitoes from the estuary, some with Ross River virus.",
+  "Falcon Bay is on the state's list for coastal erosion, and the bush brings fire risk."
+ ],
+ "weather": [
+  "The figures are from Mandurah, about 10 km north, also on the coast. Summer is dry: about 30°C by day and 19°C at night, with a strong afternoon sea breeze.",
+  "Winter days reach about 18°C, and June to August bring about 330 mm of rain with strong wind from the west. The strip is narrow and open, so wind is part of life."
+ ],
+ "sea": [
+  "Pyramids is a sand bar at the mouth of the Cut, and Avalon Point is a point break. Both work for all levels on the right day. Summer brings little swell. The strong current in the Cut is dangerous, so never swim there.",
+  "Falcon Bay is the family beach, with calm water. The Port Bouvard surf club patrols Falcon Bay and Pyramids in summer. Check the days on the Surf Life Saving website.",
+  "Divers go by boat to Bouvard Reef and Five Fathom Bank. The sea is about 23°C in February and 17°C in August. Blue swimmer crabs may be caught from 1 December, and the season is closed in spring. The shell must be at least 127 mm wide. The limit is 10 a day here."
+ ],
+ "nature": [
+  "Yalgorup National Park starts just south, with ten lakes, tuart trees and quiet beaches. At Lake Clifton there are thrombolites, living rocks built by microbes. The old boardwalk closed in July 2026, and a new one is due in early 2027.",
+  "Dolphins feed in the Cut. Black swans, pelicans and ospreys live on the estuary, and kangaroos walk through the streets of Dawesville at dusk. Mosquitoes near the wetlands can carry Ross River virus, which gives sore joints and tiredness for weeks. There is no vaccine, so use repellent and window screens in spring and summer."
+ ],
+ "culture": [
+  "This is the land of the Pindjarup people. The estuary fed them for thousands of years. In 1834 many were killed by soldiers and settlers at Pinjarra, on the other side of the estuary.",
+  "Dawesville is named after Louis Dawe, who canned fish here in the early 1900s. His house from 1913 still stands. Falcon was called Miami until 1967, and the shopping centre and the famous bakery still use that name."
+ ],
+ "customs": [
+  "People drive slowly, wave and fish. Summer visitors change the mood from Christmas to the end of January, and at Easter. Neighbours look after empty holiday homes for each other.",
+  "Clean up after crabbing and return small crabs to the water. Do not feed the dolphins or kangaroos."
+ ],
+ "festivals": [
+  {
+   "when": "13 and 14 March 2027",
+   "name": "Channel 7 Mandurah Crab Fest",
+   "what": "Seafood and concerts in Mandurah. Take the bus, because parking is hard."
+  },
+  {
+   "when": "July 2027",
+   "name": "Winter in Mandurah",
+   "what": "Evening events in the city."
+  },
+  {
+   "when": "September to October",
+   "name": "Mandurah Arts Festival",
+   "what": "Shows and exhibitions around the city."
+  },
+  {
+   "when": "December",
+   "name": "Canal Christmas lights",
+   "what": "Also at Port Bouvard and Wannanup, close by."
+  }
+ ],
+ "food": [
+  "Eat what you catch: crab, squid, herring and whiting. There is a tavern, a few cafes and the bakery in Falcon. Mandurah has the restaurants."
+ ],
+ "dishes": [
+  {
+   "name": "Pies from the Miami Bakehouse",
+   "what": "A bakery in Falcon known across the state for its pies."
+  },
+  {
+   "name": "Blue swimmer crab",
+   "what": "From the estuary, in summer."
+  },
+  {
+   "name": "Fried whiting or herring",
+   "what": "Caught from the beach."
+  },
+  {
+   "name": "Fish and chips",
+   "what": "On the grass at Falcon Bay."
+  }
+ ],
+ "transport": [
+  "Buses 592, 593 and 594 run to Mandurah station, and 593 and 594 every day. From there the train to Perth takes about 50 minutes. A trip costs from A$2.80 ($1.82) with a SmartRider card, and Sundays are free.",
+  "Old Coast Road goes north to Mandurah and south to Forrest Highway and Bunbury. To reach Perth by car you first cross Mandurah."
+ ],
+ "daily": [
+  "Dawesville has a Coles and an IGA, and Falcon has a Woolworths. Peel Health Campus in Mandurah has the emergency department.",
+  "There are primary schools in Falcon and Dawesville. The later years are in Halls Head, Mandurah or at private schools. The scores are on the house cards.",
+  "Clear leaves and dry grass before summer, because the bush comes close to the houses."
+ ],
+ "residents": [
+  "On Homely, 7 residents give Dawesville 4.9 of 5: safe, quiet, and close to both the ocean and the estuary. They say shops and nightlife are limited.",
+  "Five residents give Falcon 3.9. They like the beaches, estuary, friendly people and shops. One says that beaches and shops have become crowded."
+ ],
+ "see": [
+  {
+   "name": "Dawesville Cut",
+   "what": "Walk, fish and look for dolphins."
+  },
+  {
+   "name": "Pyramids Beach",
+   "what": "Surf and sunset."
+  },
+  {
+   "name": "Falcon Bay",
+   "what": "The calm family beach."
+  },
+  {
+   "name": "Lake Clifton",
+   "what": "Thrombolites and a lakeside loop walk, about 15 minutes south."
+  }
+ ],
+ "photo": {
+  "file": "File:Dawesville Channel opening 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Dawesville_Channel_opening_1.jpg/1280px-Dawesville_Channel_opening_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dawesville_Channel_opening_1.jpg",
+  "author": "Orderinchaos",
+  "license": "CC BY-SA 3.0",
+  "alt": "The Dawesville Cut where it meets the Indian Ocean"
+ },
+ "sources": [
+  {
+   "title": "Dawesville (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dawesville,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Falcon (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Falcon,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Mandurah (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mandurah",
+   "kind": "reference"
+  },
+  {
+   "title": "Pinjarra massacre (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pinjarra_massacre",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Surf spots south of Perth (Wannasurf)",
+   "url": "https://en.wannasurf.com/spot/Australia_Pacific/Australia/WA/Perth_South",
+   "kind": "travel"
+  },
+  {
+   "title": "Beach patrols (City of Mandurah)",
+   "url": "https://mandurah.wa.gov.au/community/health-and-safety/beach-patrols",
+   "kind": "official"
+  },
+  {
+   "title": "Diving in Mandurah (WA Travel)",
+   "url": "https://watravel.com.au/mandurah/mandurah-diving/",
+   "kind": "travel"
+  },
+  {
+   "title": "Sea temperature, Perth (weather-and-climate.com)",
+   "url": "https://weather-and-climate.com/average-monthly-water-Temperature,Perth-au,Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Crabbing season 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/announcements/west-coast-crabbing-season-reopens-first-day-of-summer",
+   "kind": "official"
+  },
+  {
+   "title": "Ross River virus in the South West, October 2025 (WA Health)",
+   "url": "https://www.health.wa.gov.au/Media-releases/2025/October/Ross-River-virus-detected-in-mosquitoes-in-the-South-West",
+   "kind": "official"
+  },
+  {
+   "title": "Major events (City of Mandurah)",
+   "url": "https://mandurah.wa.gov.au/events-arts-heritage/major-events-and-festivals",
+   "kind": "official"
+  },
+  {
+   "title": "Lake Clifton thrombolites (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/site/lake-clifton-thrombolites",
+   "kind": "official"
+  },
+  {
+   "title": "New boardwalk at Lake Clifton, June 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/New-boardwalk-for-world-famous-thrombolites-in-Mandurah--20260610",
+   "kind": "official"
+  },
+  {
+   "title": "Construction starts on the new Mandurah hospital, August 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Construction-commences-at-New-Mandurah-Hospital-20260804",
+   "kind": "official"
+  },
+  {
+   "title": "Fares from January 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/80s-public-transport-fares-to-ring-in-the-new-year-20251218",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Dawesville (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/dawesville-wa-6211",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Falcon (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/falcon-wa-6210",
+   "kind": "resident"
+  }
+ ]
+}

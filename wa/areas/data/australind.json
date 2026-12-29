@@ -1,0 +1,279 @@
+{
+ "slug": "australind",
+ "name": "Australind",
+ "local": "Derbal Elaap, the estuary, in Noongar",
+ "region": "South West",
+ "group": "Bunbury and the South West",
+ "houses": [
+  "35",
+  "36",
+  "37"
+ ],
+ "climate": {
+  "station": "Bunbury",
+  "high": [
+   29.9,
+   30.0,
+   27.7,
+   24.2,
+   21.0,
+   18.5,
+   17.3,
+   17.7,
+   18.6,
+   21.1,
+   24.4,
+   27.5
+  ],
+  "low": [
+   15.4,
+   15.9,
+   14.4,
+   11.8,
+   9.2,
+   8.1,
+   7.3,
+   7.6,
+   8.5,
+   9.7,
+   12.1,
+   13.6
+  ],
+  "rain": [
+   10.8,
+   8.8,
+   19.9,
+   38.4,
+   99.5,
+   134.5,
+   145.5,
+   118.2,
+   80.1,
+   36.7,
+   21.5,
+   16.3
+  ],
+  "period": "1995 to now",
+  "km": 12
+ },
+ "tagline": "A leafy estuary town next to Bunbury, good for boats, birds and family life, but not on the ocean.",
+ "intro": [
+  "Australind is a town of about 16,000 people on the eastern shore of the Leschenault Estuary, 12 km from the centre of Bunbury. The name joins Australia and India, because the founders hoped to breed horses here for the army in India.",
+  "The water in front is the estuary: wide, shallow and calm. The ocean beaches are on the other side, 15 to 20 minutes by car. People choose Australind for space, trees and good shops rather than for surf."
+ ],
+ "facts": [
+  [
+   "Population",
+   "15,988 (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Perth, about 1 hour 45 minutes by car"
+  ],
+  [
+   "Nearest train",
+   "Bunbury"
+  ],
+  [
+   "Nearest city",
+   "Bunbury, 15 to 20 minutes by car"
+  ],
+  [
+   "Car",
+   "Needed. One bus line runs to Bunbury"
+  ],
+  [
+   "Main work",
+   "Industry at Kemerton, mining, trades, health, farming"
+  ]
+ ],
+ "good": [
+  "Large plots, old trees and long paths by the water.",
+  "Coles, Aldi, Woolworths and Spudshed in town.",
+  "Two high schools and six primary schools.",
+  "Calm water for kayaks, small boats, crabbing and children.",
+  "The new highway takes through traffic around Bunbury since 2024."
+ ],
+ "hard": [
+  "The ocean is 15 to 20 minutes away by car.",
+  "Mosquitoes around the wetlands, some with Ross River virus.",
+  "The estuary can smell in warm, still weather.",
+  "Few reviews from residents, and two of three tell of trouble with neighbours.",
+  "Few places to go out in the evening."
+ ],
+ "weather": [
+  "The figures are from Bunbury, about 12 km south-west. Summer is dry and warm: 28 to 30°C by day and about 15°C at night. Away from the ocean, afternoons can be hotter than in Bunbury.",
+  "Winter brings about 400 mm of rain from June to August, with days of 17 to 18°C and nights of 7 to 8°C."
+ ],
+ "sea": [
+  "There is no surf and no ocean swimming in town. For the ocean, go to Bunbury's Back Beach, Binningup or Dalyellup. Koombana Bay in Bunbury is the calm bay with dolphins.",
+  "The estuary is for sailing, windsurfing, kayaks and crabs. Blue swimmer crabs may be caught from 1 December, and the season is closed in spring. The shell must be at least 127 mm wide. The limit is 10 a day here.",
+  "Divers use the Lena wreck, at 18 m off Bunbury, and Binningup Reef. The dive shops are in Bunbury. Mosquitoes near the wetlands can carry Ross River virus, which gives sore joints and tiredness for weeks. There is no vaccine, so use repellent and window screens in spring and summer."
+ ],
+ "nature": [
+  "Kalgulup Regional Park protects wetlands, tuart forest and the river mouths. Black swans, pelicans and waders are common. The Collie and Brunswick rivers meet here and have shady paths through paperbark trees.",
+  "Dolphins come into the estuary. Tiger snakes live near the wetlands, so stay on the path in warm weather."
+ ],
+ "culture": [
+  "The Elaap and Pindjarup groups of the Noongar people lived by this water, which they call Derbal Elaap.",
+  "In 1841 an English company brought about 440 settlers here to build a planned town. The soil was poor, the summers dry and the winters flooded, and the plan failed. St Nicholas Church, 3.6 by 8.2 m, is said to be the smallest church in Australia. Henton Cottage, from the same year, was the first hotel."
+ ],
+ "customs": [
+  "It is a quiet town where people look after gardens, boats and caravans. Many families came from Britain.",
+  "Say hello early to the neighbours on both sides before you put up a fence or cut a tree. Fences are normally paid half and half."
+ ],
+ "festivals": [
+  {
+   "when": "16 January 2027",
+   "name": "True Blue Ultra",
+   "what": "Running race from Ridley Place, on the foreshore."
+  },
+  {
+   "when": "Early March, 6 to 8 March in 2026",
+   "name": "Harvey Harvest Festival",
+   "what": "Food, wine and grape stomping in Harvey."
+  },
+  {
+   "when": "June",
+   "name": "South West Open",
+   "what": "Golf at the Bunbury Golf Club, in Clifton Park."
+  },
+  {
+   "when": "Late September",
+   "name": "SportsFest WA",
+   "what": "A weekend of sport in and around the Leschenault Leisure Centre."
+  }
+ ],
+ "food": [
+  "You live next to one of the best food regions of the state: beef and oranges from Harvey, wine from the Ferguson Valley and crab from the estuary. The town has cafes, takeaways and a small brewery called Adrift."
+ ],
+ "dishes": [
+  {
+   "name": "Blue swimmer crab",
+   "what": "From the jetty or a kayak, in summer."
+  },
+  {
+   "name": "Harvey beef and cheese",
+   "what": "From the farms to the north-east."
+  },
+  {
+   "name": "Ferguson Valley wine",
+   "what": "From small family wineries, half an hour away."
+  },
+  {
+   "name": "Country bakery pies",
+   "what": "A winter habit in the whole region."
+  }
+ ],
+ "transport": [
+  "Bus 841 goes to Bunbury in about 32 minutes. Despite its name, the Australind train does not stop in Australind. The Australind train links Bunbury with Perth twice a day each way in about 2 hours 30 minutes. The government plans to double that from early 2027. ",
+  "The Wilman Wadandi Highway, open since 2024, takes you south past Bunbury. Perth is about 1 hour 45 minutes by car on Forrest Highway. Old Coast Road is busy at school and office hours."
+ ],
+ "daily": [
+  "Treendale and Australind Village have the supermarkets. Bunbury Regional Hospital has the emergency department for the whole region. A rebuild worth A$572 million is under way, with a seven-storey tower, more beds and a larger maternity ward. No opening date was given in November 2026. It is 16 to 20 minutes by car.",
+  "Australind Senior High School is the state school, and Our Lady of Mercy College is the Catholic one. The scores are on the house cards.",
+  "Garden sprinklers must stay off from 1 June to 31 August."
+ ],
+ "residents": [
+  "Only three reviews were found on Homely, with 2.3 of 5. They praise the shops, schools, bushland and inlet. Two people tell of trouble with neighbours and gossip.",
+  "Three voices are too few for a town of 16,000. Walk the street in the evening and talk to the neighbours."
+ ],
+ "see": [
+  {
+   "name": "St Nicholas Church and Henton Cottage",
+   "what": "Small buildings from the 1840s."
+  },
+  {
+   "name": "Leschenault Waterways Discovery Centre",
+   "what": "Jetty walk about the life of the estuary."
+  },
+  {
+   "name": "Danjoo Bilya boardwalk",
+   "what": "Through paperbark trees by the river."
+  },
+  {
+   "name": "Ferguson Valley",
+   "what": "Hills, wineries and Gnomesville, a village of garden gnomes."
+  }
+ ],
+ "photo": {
+  "file": "File:Leschenault Estuary view north, January 2021.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Leschenault_Estuary_view_north%2C_January_2021.jpg/1280px-Leschenault_Estuary_view_north%2C_January_2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leschenault_Estuary_view_north,_January_2021.jpg",
+  "author": "Calistemon",
+  "license": "CC BY-SA 4.0",
+  "alt": "Leschenault Estuary, looking north"
+ },
+ "sources": [
+  {
+   "title": "Australind (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Australind,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Bunbury (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Bunbury,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Nyoongar calendar of six seasons (Bureau of Meteorology)",
+   "url": "https://www.bom.gov.au/resources/indigenous-weather-knowledge/indigenous-seasonal-calendars/nyoongar-calendar",
+   "kind": "official"
+  },
+  {
+   "title": "Crabbing season 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/announcements/west-coast-crabbing-season-reopens-first-day-of-summer",
+   "kind": "official"
+  },
+  {
+   "title": "Ross River virus in the South West, October 2025 (WA Health)",
+   "url": "https://www.health.wa.gov.au/Media-releases/2025/October/Ross-River-virus-detected-in-mosquitoes-in-the-South-West",
+   "kind": "official"
+  },
+  {
+   "title": "Lena dive wreck (Visit Bunbury Geographe)",
+   "url": "https://visitbunburygeographe.com.au/business/lena-dive-wreck/",
+   "kind": "travel"
+  },
+  {
+   "title": "Koombana Bay (Tourism WA)",
+   "url": "https://www.westernaustralia.com/au/attraction/koombana-bay/59631ea7db6641663340d834",
+   "kind": "travel"
+  },
+  {
+   "title": "Yearly events (Harvey Region)",
+   "url": "https://harveyregion.com.au/events/category/annual-event",
+   "kind": "travel"
+  },
+  {
+   "title": "Harvey Harvest Festival 2026 (Shire of Harvey)",
+   "url": "https://www.harvey.wa.gov.au/news-and-events/latest-news/2026/02/harvey-harvest-festival-2",
+   "kind": "official"
+  },
+  {
+   "title": "Food and drink (Visit Bunbury Geographe)",
+   "url": "https://visitbunburygeographe.com.au/see-do/food-and-drink-lovers/",
+   "kind": "travel"
+  },
+  {
+   "title": "Australind train timetable (Transwa)",
+   "url": "https://transwa.wa.gov.au/Plan-your-Journey/Train-lines/australind",
+   "kind": "official"
+  },
+  {
+   "title": "Full Australind train service, October 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Full-Australind-train-services-to-return-next-week-20261006",
+   "kind": "official"
+  },
+  {
+   "title": "Bunbury Regional Hospital, November 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Bunbury-Regional-Hospital-redevelopment-reaching-new-heights-20261120",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Australind (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/australind-wa-6233",
+   "kind": "resident"
+  }
+ ]
+}

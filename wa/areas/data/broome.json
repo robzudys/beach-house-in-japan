@@ -1,0 +1,310 @@
+{
+ "slug": "broome",
+ "name": "Broome and Cable Beach",
+ "local": "Rubibi, in the Yawuru language",
+ "region": "Kimberley",
+ "group": "Mid West and Kimberley",
+ "houses": [
+  "60"
+ ],
+ "climate": {
+  "station": "Broome Airport",
+  "high": [
+   33.3,
+   33.0,
+   34.0,
+   34.3,
+   31.7,
+   29.3,
+   29.0,
+   30.4,
+   31.9,
+   33.0,
+   33.7,
+   33.9
+  ],
+  "low": [
+   26.4,
+   26.1,
+   25.5,
+   22.7,
+   18.3,
+   15.3,
+   13.7,
+   14.9,
+   18.5,
+   22.5,
+   25.3,
+   26.6
+  ],
+  "rain": [
+   198.7,
+   177.8,
+   98.8,
+   25.6,
+   27.0,
+   18.3,
+   6.2,
+   2.1,
+   1.4,
+   1.4,
+   9.6,
+   63.0
+  ],
+  "sun": [
+   257.3,
+   223.2,
+   269.7,
+   294.0,
+   291.4,
+   282.0,
+   303.8,
+   325.5,
+   312.0,
+   334.8,
+   333.0,
+   294.5
+  ],
+  "period": "1939 to 2024",
+  "km": 4
+ },
+ "tagline": "Red cliffs, turquoise water and pearling history in the tropics, with a glorious dry season and a hard wet one.",
+ "intro": [
+  "Broome is the largest town of the Kimberley, on the tropical north coast, 2,046 km from Perth by road. It had 14,660 people in 2021. Cable Beach is both the famous 22 km beach and the suburb behind it, where the house on the map is.",
+  "The town has two lives. From May to October it is full of visitors, dry and about 30°C. From December to March it is very humid, many people leave and some businesses close.",
+  "It is unlike any other place on this map. Choose it for the life there, not as a cheaper version of Perth."
+ ],
+ "facts": [
+  [
+   "Population",
+   "14,660 (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Broome, in the middle of town"
+  ],
+  [
+   "Nearest train",
+   "None"
+  ],
+  [
+   "Perth",
+   "About 2 hours 35 minutes by plane"
+  ],
+  [
+   "Car",
+   "Needed. There is one public bus line"
+  ],
+  [
+   "Main work",
+   "Tourism, pearls, government, mining supply, cattle"
+  ]
+ ],
+ "good": [
+  "The dry season: warm, sunny days, cool nights and almost no rain from May to October.",
+  "A superb beach a short walk from the house.",
+  "A mix of Aboriginal, Asian and European culture found nowhere else in Australia.",
+  "Little traffic and a short drive to everything in town.",
+  "The dearest rents in regional WA, about A$1,100 ($717) a week in June 2026, which helps if you let the house."
+ ],
+ "hard": [
+  "The wet season: 33 to 34°C by day, 26°C at night and very humid.",
+  "Cyclones. The season is roughly November to April, and insurance costs far more than in the south.",
+  "Box jellyfish and Irukandji make swimming risky in the wet season, and crocodiles are seen now and then.",
+  "High prices for food, building work and flights.",
+  "Residents mention antisocial behaviour in town.",
+  "No real surf and little diving near town."
+ ],
+ "weather": [
+  "The tropics have two seasons here. The dry runs from about April to November, with clear skies and 29 to 34°C by day. July nights drop to about 14°C. The wet runs from December to March, with 33 to 34°C, heavy air and sudden storms. Three quarters of the year's rain falls from January to March.",
+  "Rain is very uneven. January 1922 had 3 mm and January 2018 had 945 mm. The sea is warm all year: about 25°C in July and August and 30°C in March.",
+  "The Yawuru people count six seasons, and locals still use some of the names."
+ ],
+ "sea": [
+  "Cable Beach is wide, flat and mostly gentle from May to October. Lifeguards patrol it daily in the dry season only. Swim between the red and yellow flags.",
+  "Box jellyfish may be in the water between November and April, and the tiny Irukandji also appears. Its sting is extremely painful and needs hospital treatment. Lifeguards drag a net twice a day in the season to check. Many residents swim only in a pool during the wet months.",
+  "The tide can rise and fall by more than 9 m. It cuts off beaches and strands boats, so read the tide table every time. This is not a surf town, and big tides cloud the water for diving. Fishing is very good, and Broome is known for sailfish."
+ ],
+ "nature": [
+  "Red pindan soil, white sand and green sea meet at Gantheaume Point. At very low tide you can see dinosaur footprints there, about 130 million years old. Dolphins pass all year and humpback whales pass in winter.",
+  "Roebuck Bay is one of the great places on Earth for migrating shorebirds. They fly here from northern Asia, with the largest numbers in summer. The Broome Bird Observatory runs tours. About 50,000 fruit bats live in the mangroves beside town and fly out at dusk."
+ ],
+ "culture": [
+  "This is the land of the Yawuru people, who were recognised as native title holders in 2006. About 23% of the population is Aboriginal. Yawuru names are on signs and used in daily speech.",
+  "Pearls built the town. From the 1880s boats collected pearl shell. Aboriginal women and men were forced to dive in the early years. Later divers came from Japan, Malaysia, the Philippines and China. The Japanese cemetery holds 919 divers. Racial separation was normal until the 1970s, and people still talk about it.",
+  "On 3 March 1942 Japanese planes attacked and killed at least 86 people, many of them Dutch refugees. The wrecks of the flying boats still show at the lowest tides."
+ ],
+ "customs": [
+  "Life runs on \"Broome time\": slower, with little hurry and little formality. Work outside starts early because of the heat.",
+  "Some places are important to Aboriginal people. Follow signs, do not touch fish traps, rock art or footprints, and ask before you photograph people. On the Dampier Peninsula you enter Aboriginal communities, so check the rules before you go.",
+  "The northern part of Cable Beach is for four-wheel drives, and clothes are optional there."
+ ],
+ "festivals": [
+  {
+   "when": "27 August to 12 September 2027",
+   "name": "Shinju Matsuri",
+   "what": "The Festival of the Pearl: a mix of Japanese, Chinese, Malay and Aboriginal traditions, with a long dinner table on the beach."
+  },
+  {
+   "when": "Two or three nights a month, March to October",
+   "name": "Staircase to the Moon",
+   "what": "The full moon rises over wet mudflats and looks like a staircase. A night market opens at Town Beach on some of the nights."
+  },
+  {
+   "when": "July",
+   "name": "NAIDOC Week",
+   "what": "Aboriginal and Torres Strait Islander culture, with events in town."
+  },
+  {
+   "when": "July, 25 July in 2026",
+   "name": "Broome Chilli Festival",
+   "what": "Hot food and music."
+  },
+  {
+   "when": "May to August",
+   "name": "Broome races",
+   "what": "Horse races in the dry season, and the social event of the winter."
+  }
+ ],
+ "food": [
+  "Broome eats Asian and Australian food side by side, a gift of the pearling days. Barramundi and threadfin are the local fish. Prices are higher than in Perth because most goods come a long way by road."
+ ],
+ "dishes": [
+  {
+   "name": "Barramundi",
+   "what": "Whole and roasted with chilli and lime, or in tacos."
+  },
+  {
+   "name": "Pearl meat",
+   "what": "The white muscle of the pearl oyster, rare and expensive. Ask at restaurants in the dry season."
+  },
+  {
+   "name": "Mango or ginger beer",
+   "what": "From Matso's, the brewery by the bay."
+  },
+  {
+   "name": "Dishes with rosella and other native fruit",
+   "what": "For example fried rice with rosella pork."
+  },
+  {
+   "name": "Walaja lamb",
+   "what": "Lamb raised near Broome, served by local restaurants."
+  }
+ ],
+ "transport": [
+  "Qantas and Virgin Australia fly to Perth in about 2 hours 35 minutes. Direct flights to Melbourne and Sydney run only in part of the year. Airnorth flies to Darwin and Nexus to Geraldton.",
+  "Residents can buy capped fares to Perth for personal trips: A$299 ($195) one way, or up to A$385 ($251) at busy times, booked as a return, up to 12 trips a year.",
+  "By road Perth is more than 2,000 km. In the wet season roads out of town can close. Bus 890 links Cable Beach, the centre and Town Beach."
+ ],
+ "daily": [
+  "Broome Hospital is about 6 minutes by car from the house. Serious cases go to Perth by plane, often with the Royal Flying Doctor Service.",
+  "There are two big supermarkets, five state schools and St Mary's, a Catholic school up to year 12. Shelves can be thin when floods cut the road.",
+  "Before you buy, ask about the cyclone rating of the house, the insurance price, termites and the power bill. Air conditioning runs day and night for months."
+ ],
+ "residents": [
+  "Two residents on Homely give Cable Beach 3.1 of 5: a superb beach and low stress, against high costs, three to five humid months and antisocial behaviour in town.",
+  "A writer who runs a Kimberley guide says that work is easy to find in the dry season, housing is scarce and dear, and the best time to look for a home is the start of the wet, when many people leave. Newcomers on an expat site name distance, cost, humidity and the slow pace as the hard parts."
+ ],
+ "see": [
+  {
+   "name": "Gantheaume Point",
+   "what": "Red cliffs, a lighthouse and dinosaur footprints at very low tide."
+  },
+  {
+   "name": "Sun Pictures",
+   "what": "The oldest open-air cinema still running in the world."
+  },
+  {
+   "name": "Chinatown",
+   "what": "The old pearling quarter, now shops and cafes."
+  },
+  {
+   "name": "Japanese Cemetery",
+   "what": "Graves of 919 pearl divers."
+  },
+  {
+   "name": "Broome Bird Observatory",
+   "what": "On Roebuck Bay, best from September to April."
+  }
+ ],
+ "photo": {
+  "file": "File:Dusk at Cable Beach, Broome, WA, Australia 08.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Dusk_at_Cable_Beach%2C_Broome%2C_WA%2C_Australia_08.jpg/1280px-Dusk_at_Cable_Beach%2C_Broome%2C_WA%2C_Australia_08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dusk_at_Cable_Beach,_Broome,_WA,_Australia_08.jpg",
+  "author": "Ridiculopathy",
+  "license": "CC0",
+  "alt": "Camels and palm trees above Cable Beach at dusk"
+ },
+ "sources": [
+  {
+   "title": "Broome (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Broome,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Cable Beach (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cable_Beach,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Tropical marine jellyfish (Shire of Broome)",
+   "url": "https://www.broome.wa.gov.au/Community/Recreation/Beaches/Tropical-Marine-Jellyfish",
+   "kind": "official"
+  },
+  {
+   "title": "Beach patrol (Shire of Broome)",
+   "url": "https://www.broome.wa.gov.au/Community/Recreation/Beaches/Broome-Shire-Beach-Patrol",
+   "kind": "official"
+  },
+  {
+   "title": "Staircase to the Moon dates (Visit Broome)",
+   "url": "https://www.visitbroome.com.au/info/staircase-to-the-moon-dates",
+   "kind": "travel"
+  },
+  {
+   "title": "Shinju Matsuri 2027 (Visit Broome)",
+   "url": "https://www.visitbroome.com.au/events/shinju-matsuri-festival-2027",
+   "kind": "travel"
+  },
+  {
+   "title": "Major events 2026 (Visit Broome)",
+   "url": "https://www.visitbroome.com.au/uploads/resources/2026-YEARLY-CALENDAR-BROOME-MAJOR-EVENTS_summary-by-month.pdf",
+   "kind": "travel"
+  },
+  {
+   "title": "Broome eating and drinking guide (Tourism WA)",
+   "url": "https://www.westernaustralia.com/au/plan-my-trip/planning-tools/travel-stories/the-ultimate-broome-eating-and-drinking-guide",
+   "kind": "travel"
+  },
+  {
+   "title": "Flights to the Kimberley (Visit Broome)",
+   "url": "https://www.visitbroome.com.au/info/flights-to-the-kimberley",
+   "kind": "travel"
+  },
+  {
+   "title": "Capped air fares for regional residents (WA Government)",
+   "url": "https://www.wa.gov.au/organisation/department-of-transport-and-major-infrastructure/updated-razc-scheme",
+   "kind": "official"
+  },
+  {
+   "title": "Regional rents, mid 2026 (Geraldton Guardian)",
+   "url": "https://www.geraldtonguardian.com.au/news/geraldton-guardian/geraldton-rental-prices-up-almost-10-per-cent-over-the-year-still-seen-as-affordable-to-live-in-regional-wa-c-22560419",
+   "kind": "news"
+  },
+  {
+   "title": "Moving to Broome (Kimberley Australia)",
+   "url": "https://www.kimberleyaustralia.com/moving-to-broome.html",
+   "kind": "resident"
+  },
+  {
+   "title": "What newcomers find hard in Broome (Expat Exchange)",
+   "url": "https://www.expatexchange.com/gdcview/348/1/2/9720/Australia/Broome/What-do-expats-find-most-challenging",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Cable Beach (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/cable-beach-wa-6726",
+   "kind": "resident"
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "slug": "geraldton",
+ "name": "Geraldton",
+ "local": "Jambinu, in the Wajarri language",
+ "region": "Mid West",
+ "group": "Mid West and Kimberley",
+ "houses": [
+  "4",
+  "6",
+  "8",
+  "11",
+  "20",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "57",
+  "58",
+  "59"
+ ],
+ "climate": {
+  "station": "Geraldton Airport",
+  "high": [
+   31.6,
+   32.8,
+   31.2,
+   28.2,
+   24.5,
+   21.2,
+   19.6,
+   20.0,
+   22.1,
+   24.8,
+   27.6,
+   29.5
+  ],
+  "low": [
+   18.0,
+   19.1,
+   18.0,
+   15.6,
+   13.3,
+   11.1,
+   9.5,
+   9.1,
+   9.4,
+   11.0,
+   14.0,
+   16.3
+  ],
+  "rain": [
+   5.5,
+   5.0,
+   10.7,
+   18.9,
+   19.5,
+   65.2,
+   82.5,
+   87.5,
+   63.5,
+   34.4,
+   15.9,
+   10.4
+  ],
+  "sun": [
+   365.8,
+   294.0,
+   291.4,
+   249.0,
+   213.1,
+   198.0,
+   201.5,
+   229.4,
+   276.0,
+   344.1,
+   345.0,
+   359.6
+  ],
+  "period": "1981 to 2020",
+  "km": 10
+ },
+ "tagline": "A sunny, windy port city with crayfish, kitesurfers and coral islands offshore, 4.5 hours from Perth.",
+ "intro": [
+  "Geraldton is the main city of the Mid West, 424 km north of Perth. About 38,600 people live in the urban area. It is a working town: grain, iron ore and mineral sands leave through the port, and the crayfish boats and wheat farms matter as much as tourism.",
+  "Two groups of houses on the map are here. Tarcoola Beach, Wandina and Mahomets Flats are in the south, close to the surf beaches. Drummond Cove and Glenfield are on the northern edge, 12 km from the centre, near a small bay behind a reef. Waggrakine is on larger plots inland of the northern beaches.",
+  "It is far enough from Perth to have everything of its own: hospitals, high schools, a theatre, a museum and an airport."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 38,600 in the city (2021)"
+  ],
+  [
+   "Nearest airport",
+   "Geraldton, about 10 km inland"
+  ],
+  [
+   "Nearest train",
+   "None. A coach runs to Perth"
+  ],
+  [
+   "Perth",
+   "About 4.5 hours by car, under an hour by plane"
+  ],
+  [
+   "Car",
+   "Needed for daily life"
+  ],
+  [
+   "Main work",
+   "Port, mining, farming, fishing, health, education"
+  ]
+ ],
+ "good": [
+  "The sunniest place on this list after Broome: about 3,370 hours of sun a year and only about 420 mm of rain.",
+  "Everything in town is within about 10 minutes, with hardly any traffic.",
+  "The sea is warmer than in Perth, about 24°C in February and 19°C in late winter.",
+  "Houses with a pool cost less here than near Perth.",
+  "A new emergency department and intensive care unit opened in 2026."
+ ],
+ "hard": [
+  "The wind. Strong southerly sea breezes blow from September to April and spoil many summer afternoons on the beach.",
+  "Extreme heat happens. The airport reached 49.3°C in February 2024 and again in January 2025.",
+  "Perth is a long day away for specialists, big shops and international flights.",
+  "Residents name crime and drugs in some inner suburbs, mainly Rangeway and Spalding.",
+  "Drummond Cove has beach erosion. In 2016 the shore land there went back to the Crown, and the houses on it were demolished or moved."
+ ],
+ "weather": [
+  "The figures are from the airport, about 10 km inland. The coastal suburbs, such as Tarcoola Beach and Drummond Cove, are cooler on summer afternoons. Expect 30 to 33°C by day from December to March, warm nights, and almost no rain from November to March.",
+  "Winter is short and mild: about 20°C by day and 9°C at night, with most of the rain from June to September. In winter the wind turns to the east in the mornings, so the sea is often smooth then."
+ ],
+ "sea": [
+  "Back Beach is the main surf break and Sunset Beach works on bigger swells in spring and autumn. A reef along the coast takes much of the power out of the waves. The best surf is from June to August. From September to April the wind makes Geraldton one of the best windsurfing and kitesurfing towns in Australia, mainly at Point Moore, Separation Point and St Georges.",
+  "For diving, Point Moore and Champion Bay suit beginners and Drummond Cove suits all levels. The South Tomi, a 59 m fishing ship sunk on purpose in 2004, lies in about 24 m of water off the city. The Abrolhos Islands, 60 to 80 km out, have coral and are the real prize, but you need a boat or a tour.",
+  "Town Beach and Pages Beach are the calm ones for swimming. Mahomets and Champion Bay have had weekend patrols by the surf club. Rip currents run through the gaps in the reef when the swell is big. Rock lobster needs a licence and has bag and size limits. Boat fishing for bottom fish such as dhufish and pink snapper is banned on this coast until spring 2027. Line fishing from the beach is allowed."
+ ],
+ "nature": [
+  "The Houtman Abrolhos are 210 low islands with a national park. Sea lions breed there at the northern limit of their range, and huge numbers of seabirds nest there. Day trips are allowed but camping is not.",
+  "From late July to early October the inland roads fill with wildflowers. Coalseam park is known for carpets of everlastings, and Mullewa for the rare wreath flower that grows in a ring. Inside the city, Chapman River Regional Park has over 300 native plant species."
+ ],
+ "culture": [
+  "The first people of the area are the Amangu. Today Aboriginal families of the region mostly call themselves Yamatji or Wajarri. Yamatji art is made of thousands of dots in ochre colours. The museum at the marina has a permanent exhibition on their culture and history.",
+  "In 1629 the Dutch ship Batavia hit a reef in the Abrolhos. The survivors turned on each other in a mutiny and massacre that is still told here. The museum holds cannons, coins and a stone doorway from the ship.",
+  "On the hill above town stands the memorial to HMAS Sydney, lost with all 645 people on board in November 1941. Its dome is made of 645 steel seagulls."
+ ],
+ "customs": [
+  "People are informal and practical. A local writer gives newcomers this advice: possessions do not impress anyone, and character does. Shorts and thongs (flip-flops) are normal almost everywhere.",
+  "Driving on the beach is normal here and allowed on many beaches, but some are cut off at high tide. Let your tyres down first and keep off the dunes.",
+  "Beach life happens in the morning, before the wind. Plan sport, walks and boat trips for before noon in summer."
+ ],
+ "festivals": [
+  {
+   "when": "October",
+   "name": "Geraldton Sunshine Festival",
+   "what": "A volunteer festival first held in 1959, with a parade of floats, bikes and pets, and stalls. It has moved to Maitland Park. Check the date each year."
+  },
+  {
+   "when": "August",
+   "name": "Goodness Festival",
+   "what": "Talks and events about innovation and sustainability across the Mid West."
+  },
+  {
+   "when": "Late July to early October",
+   "name": "Wildflower season",
+   "what": "Not a festival but the busiest time on the inland roads."
+  },
+  {
+   "when": "Until 7 February 2027",
+   "name": "Stitched and Bound",
+   "what": "Show of modern quilts by artists of the state, held every two years."
+  },
+  {
+   "when": "Each year",
+   "name": "Geraldton Gold Cup",
+   "what": "Horse race day, run since 1887."
+  }
+ ],
+ "food": [
+  "Western rock lobster, called crayfish or cray, is the local pride. Most of the catch is exported alive, but restaurants and the wharf sell it. Scallops come from the Abrolhos. There are farmers markets on Saturday morning in Maitland Park and on Sunday at the old railway station."
+ ],
+ "dishes": [
+  {
+   "name": "Rock lobster roll",
+   "what": "Sold on the wharf at Barnacles, with fried fish."
+  },
+  {
+   "name": "Whole baked groper",
+   "what": "At Skeetas, by the marina."
+  },
+  {
+   "name": "Abrolhos scallops",
+   "what": "Small, sweet and best seared for a few seconds."
+  },
+  {
+   "name": "Kangaroo and crocodile",
+   "what": "Native meats on the menu at RT Café."
+  },
+  {
+   "name": "Wood-fired pizza",
+   "what": "At The Provincial, one of the busiest places in town."
+  }
+ ],
+ "transport": [
+  "By car Perth is about 4.5 hours on Brand Highway or Indian Ocean Drive. The Transwa coach takes 6 hours and leaves Perth at 8.30 am every day except Sunday.",
+  "Qantas and Nexus fly to Perth in under an hour. People who live in the region can buy capped fares for personal trips: A$199 ($130) one way, or up to A$265 ($173) at busy times, booked as a return, up to 12 trips a year.",
+  "Inside the city you will drive. Trucks use the highway and the port road."
+ ],
+ "daily": [
+  "Geraldton Health Campus has a new emergency department, intensive care and mental health unit, all open since September 2026. A cancer radiation unit is due in 2027. St John of God is the private hospital, and there are about 40 family doctors in town.",
+  "The city has two big supermarket chains, several independent ones, state and private schools up to year 12, a TAFE college and a university centre. The school scores near each house are on the house cards.",
+  "A local guide says the tap water tastes bad and advises a filter, bottled water or a rainwater tank. Salt and wind are hard on cars, metal roofs and pool pumps, so budget for more upkeep. Houses let for about A$580 ($378) a week in June 2026."
+ ],
+ "residents": [
+  "Twelve residents on Homely give the city 3.7 of 5. They like the beaches and the community. They complain about constant wind, few shops, few childcare places and crime in some suburbs.",
+  "A local guide from 2016 says that plots are large, everything is about eight minutes away and people from Perth often change their minds about the town once they spend time there."
+ ],
+ "see": [
+  {
+   "name": "Museum of Geraldton",
+   "what": "Shipwreck gallery and Yamatji history, at the marina."
+  },
+  {
+   "name": "HMAS Sydney II Memorial",
+   "what": "On Mount Scott, with a view over the whole city."
+  },
+  {
+   "name": "Point Moore Lighthouse",
+   "what": "Red and white iron tower, 35 m high, in use since 1878."
+  },
+  {
+   "name": "St Francis Xavier Cathedral",
+   "what": "Striped church by the priest and architect John Hawes, finished in 1938."
+  },
+  {
+   "name": "Abrolhos Islands",
+   "what": "Coral, sea lions and shipwreck history by plane or boat."
+  }
+ ],
+ "photo": {
+  "file": "File:Geraldton Foreshore October 2023 06.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Geraldton_Foreshore_October_2023_06.jpg/1280px-Geraldton_Foreshore_October_2023_06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Geraldton_Foreshore_October_2023_06.jpg",
+  "author": "DaHuzyBru",
+  "license": "CC BY-SA 4.0",
+  "alt": "Beach on the Geraldton foreshore, with the port in the distance"
+ },
+ "sources": [
+  {
+   "title": "Geraldton (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Geraldton",
+   "kind": "reference"
+  },
+  {
+   "title": "Drummond Cove (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Drummond_Cove,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Sea temperature, Geraldton",
+   "url": "https://seatemperature.info/geraldton-water-temperature.html",
+   "kind": "reference"
+  },
+  {
+   "title": "Surfing in Geraldton (Surf Atlas)",
+   "url": "https://thesurfatlas.com/australia-surfing/geraldton-surf/",
+   "kind": "travel"
+  },
+  {
+   "title": "Snorkelling and diving in Geraldton (WA Holiday Guide)",
+   "url": "https://www.waholidayguide.com.au/blog/geraldton-s-best-snorkeling-and-diving-spots",
+   "kind": "travel"
+  },
+  {
+   "title": "Houtman Abrolhos Islands (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/houtman-abrolhos-islands",
+   "kind": "official"
+  },
+  {
+   "title": "Wildflowers (Visit Geraldton)",
+   "url": "https://www.visitgeraldton.com.au/wildflowers.aspx",
+   "kind": "travel"
+  },
+  {
+   "title": "Rock lobster fishing (WA Fisheries)",
+   "url": "https://fish.wa.gov.au/Species/Rock-Lobster/Pages/Lobster-Recreational-Fishing.aspx",
+   "kind": "official"
+  },
+  {
+   "title": "Ban on boat fishing for bottom fish until spring 2027 (DPIRD)",
+   "url": "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/west-coast-demersal-scalefish-resource/west-coast-demersal-scalefish--information-for-recreational-fishers",
+   "kind": "official"
+  },
+  {
+   "title": "Sunshine Festival",
+   "url": "https://www.sunshinefestival.com.au/thefestival",
+   "kind": "official"
+  },
+  {
+   "title": "Events (Visit Geraldton)",
+   "url": "https://www.visitgeraldton.com.au/events",
+   "kind": "travel"
+  },
+  {
+   "title": "Restaurants in Geraldton (Perth is OK)",
+   "url": "https://perthisok.com/eat-drink/best-restaurants-geraldton",
+   "kind": "travel"
+  },
+  {
+   "title": "Coach N1 to Geraldton (Transwa)",
+   "url": "https://transwa.wa.gov.au/Plan-your-Journey/Coach-lines/N1",
+   "kind": "official"
+  },
+  {
+   "title": "Capped air fares for regional residents (WA Government)",
+   "url": "https://www.wa.gov.au/organisation/department-of-transport-and-major-infrastructure/updated-razc-scheme",
+   "kind": "official"
+  },
+  {
+   "title": "Geraldton Health Campus fully operational, September 2026 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Geraldton-Health-Campus-redevelopment-now-fully-operational-20260921",
+   "kind": "official"
+  },
+  {
+   "title": "Regional rents, mid 2026 (Geraldton Guardian)",
+   "url": "https://www.geraldtonguardian.com.au/news/geraldton-guardian/geraldton-rental-prices-up-almost-10-per-cent-over-the-year-still-seen-as-affordable-to-live-in-regional-wa-c-22560419",
+   "kind": "news"
+  },
+  {
+   "title": "Seven things to know if you plan on moving to Geraldton, 2016 (Everything Geraldton)",
+   "url": "https://www.everythinggeraldton.com.au/geraldton-news/2016/9/9/7-things-you-should-know-if-you-plan-on-moving-to-geraldton",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Geraldton (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/geraldton-wa-6530",
+   "kind": "resident"
+  }
+ ]
+}
