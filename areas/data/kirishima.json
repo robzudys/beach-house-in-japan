@@ -1,0 +1,438 @@
+{
+ "slug": "kirishima",
+ "name": "Kirishima and the head of Kagoshima Bay",
+ "ja": "霧島市・鹿児島湾奥",
+ "prefecture": "Kagoshima",
+ "group": "Kyushu",
+ "houses": [
+  "W11"
+ ],
+ "climate": {
+  "station": "Mizobe (Kagoshima Airport, 270 m high)",
+  "km": 8,
+  "high": [
+   10.5,
+   12.4,
+   15.7,
+   20.3,
+   24.3,
+   26.0,
+   30.0,
+   30.9,
+   28.3,
+   23.8,
+   18.2,
+   12.7
+  ],
+  "low": [
+   0.5,
+   1.6,
+   4.5,
+   8.9,
+   13.5,
+   18.2,
+   22.0,
+   22.3,
+   19.3,
+   13.6,
+   7.7,
+   2.4
+  ],
+  "rain": [
+   70.0,
+   119.0,
+   177.0,
+   207.0,
+   227.0,
+   626.0,
+   451.0,
+   264.0,
+   252.0,
+   111.0,
+   106.0,
+   83.0
+  ],
+  "sun": null
+ },
+ "tagline": "A working city on calm bay water, with an airport, factories and hot springs, and volcanoes on two sides",
+ "intro": [
+  "Kirishima (霧島市) is a city in the middle of Kagoshima Prefecture, in the far south of Kyushu. This page is mainly about its coast: Hayato (隼人) and Kokubu (国分), at the inner end of Kagoshima Bay. Behind them are the airport plateau, hot spring valleys and the Kirishima volcanoes.",
+  "It is no fishing village. The city is the second largest in the prefecture, and about three quarters of its people live in Hayato and Kokubu. Kyocera and Sony have factories here, and there is an army base.",
+  "The sea is a sheltered bay. From Obama (小浜), a beach in Hayato, you look over flat water to Sakurajima (桜島), an active volcano."
+ ],
+ "facts": [
+  [
+   "Population",
+   "122,736 in the city; 38,703 in Hayato (July 2025)"
+  ],
+  [
+   "Nearest airport",
+   "Kagoshima Airport, inside the city, about 20 minutes by car from central Hayato"
+  ],
+  [
+   "Nearest station",
+   "Hayato and Kokubu, on the JR Nippo line"
+  ],
+  [
+   "Nearest city",
+   "Kokubu is the city centre; Kagoshima city is the big one"
+  ],
+  [
+   "Car",
+   "Needed; residents say so"
+  ],
+  [
+   "Main work",
+   "Electronics factories, tea, beef and other farming, tourism"
+  ]
+ ],
+ "good": [
+  "The airport is about 20 minutes away by car, with flights of about 100 minutes to Tokyo Haneda and 70 to Osaka.",
+  "Supermarkets, home stores and a hospital with 24-hour emergency care are all in the city.",
+  "Obama beach is shallow and calm. In 2023 its water had the top official grade for the seventh year in a row.",
+  "Hot springs are part of normal life, with old public baths in Hayato itself."
+ ],
+ "hard": [
+  "There is no surf at the head of the bay.",
+  "Volcanic ash falls here, and you must clean it up.",
+  "Rain can be dangerous. In August 2025 floods entered hundreds of homes, and about 19,500 households in Hayato lost water.",
+  "June is extreme, with about 626 mm of rain at the airport."
+ ],
+ "weather": [
+  "The figures come from the airport, about 270 m above the sea, so the coast is a little warmer. January days reach 10.5 degrees and nights fall to 0.5. July and August days are 30 to 31, with nights of 22. October, with 24 degrees by day and about 110 mm of rain, is one of the best months.",
+  "The year brings about 2,700 mm of rain, and June and July have 40 percent of it. An empty house will need airing in these months.",
+  "For the beach, late July and August are best. No sea temperature was found for the inner bay."
+ ],
+ "nature": [
+  "The bay is a drowned volcanic crater. An eruption about 30,000 years ago left a hollow 22 km wide, and the sea filled it. In the north-east corner, volcanic gas bubbles up, called tagiri (たぎり). Dolphins live in the bay, and the three small Kamitsukuri Islands (神造島) lie off Hayato.",
+  "Sakurajima is active every month. It had 39 eruptions in July 2026, with the alert at level 3. On the other side, the Kirishima mountains rise to 1,700 m, with wild azaleas and many deer. Their crater Shinmoedake (新燃岳) last erupted in September 2025 and was at level 2 in October 2026, so check which paths are open before you walk."
+ ],
+ "sea": [
+  "The city has two swimming beaches. Obama beach (小浜海水浴場) has showers, changing rooms and about 20 free parking places, and opens around the Marine Day holiday in July. Kokubu Camp Beach (国分キャンプ海水浴場) has 700 m of sand, pine trees and a campsite, and opened on 1 July in 2025. Lifeguards were not confirmed.",
+  "For surfing you must leave the bay. The flat water is good for kayaks and paddle boards, and a centre in the next city, Aira (姶良), teaches both. A dive shop in the south of Kagoshima city runs beach dives to lava rocks under Sakurajima."
+ ],
+ "culture": [
+  "Above Kokubu is Uenohara (上野原), a village more than 10,000 years old and one of the oldest large settlements known in Japan.",
+  "In Hayato, Kagoshima Shrine (鹿児島神宮) honours a prince who, in the story, married the daughter of the sea god. In the mountains, Kirishima Shrine (霧島神宮) is linked to gods coming down from heaven to a nearby peak. Eruptions burned its older buildings. The main hall, from 1715, is a National Treasure.",
+  "Saigo Takamori (西郷隆盛), the samurai leader who is still a hero in Kagoshima, often came to bathe at Hinatayama (日当山) in Hayato."
+ ],
+ "customs": [
+  "The neighbourhood association, jichikai (自治会), runs the rubbish collection points, looks after street lamps, cleans roads and holds summer festivals. The city asks every household to join, with a drive in April and May, and members may visit you. If you will often be away, ask what is expected.",
+  "For ash, the city gives out free ash bags, which you put out on the day for non-burnable rubbish.",
+  "Shellfish and seaweed can belong to the local fishing cooperative, and taking them can bring a fine of up to 1 million yen. Ordinary people may not collect sea life with scuba gear or use a spear gun. Volunteers cleaned Obama beach on 11 July 2026."
+ ],
+ "festivals": [
+  {
+   "when": "February or March",
+   "name": "Hatsuuma Festival (初午祭), Kagoshima Shrine",
+   "what": "About 20 horses with bells dance to music with some 1,200 people. The next one is on 28 February 2027, and roads are closed."
+  },
+  {
+   "when": "July",
+   "name": "Kirishima Kokubu Summer Festival (霧島国分夏まつり)",
+   "what": "Mass dancing one day and a portable shrine race by firelight the next; 18 and 19 July in 2026."
+  },
+  {
+   "when": "16 August",
+   "name": "Hangiri-dashi (はんぎり出し), Kokubu Hirose",
+   "what": "People catch young mullet in a tidal pond with shallow tubs and eat them on the spot with vinegar miso."
+  },
+  {
+   "when": "Third Sunday of October",
+   "name": "Hayato Hamakudari (隼人浜下り)",
+   "what": "A procession in samurai armour walks from Kagoshima Shrine to Hamanoichi port."
+  },
+  {
+   "when": "23 November",
+   "name": "Hoze Festival (ほぜ祭り), Kirishima Shrine",
+   "what": "The shrine's autumn festival."
+  }
+ ],
+ "food": [
+  "Kokubu and Hayato have large supermarkets and discount stores. Some places stay open late. Local products include tea, beef and eel. Raw chicken is a normal dish in Kagoshima. It can cause food poisoning, so decide for yourself."
+ ],
+ "dishes": [
+  {
+   "name": "Tsubozukuri kurozu (壺造り黒酢)",
+   "what": "Black vinegar made from rice in outdoor clay jars for over a year, in Fukuyama and Hayato."
+  },
+  {
+   "name": "Gane (がね)",
+   "what": "Fried sweet potato, carrot and chives in batter."
+  },
+  {
+   "name": "Torisashi (鶏刺し)",
+   "what": "Sliced raw or lightly seared chicken."
+  },
+  {
+   "name": "Kibinago no sashimi (きびなごの刺身)",
+   "what": "Tiny silver fish, eaten raw with vinegar miso."
+  },
+  {
+   "name": "Akumaki (あくまき)",
+   "what": "Sticky rice boiled in ash water inside bamboo skin, eaten around 5 May."
+  },
+  {
+   "name": "Getanha (げたんは)",
+   "what": "A brown sugar cake from Yokogawa, inland in this city."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Kagoshima through Tokyo or Osaka. In the winter 2025 timetable there were also direct flights to Seoul, Taipei and Shanghai. A bus links the airport, Hayato and Kokubu, but only three times a day each way.",
+  "The JR Nippo line serves Hayato and Kokubu. The August 2025 rain stopped trains and closed National Route 10. The small inland Hisatsu line was due to reopen in July 2026, which we could not confirm."
+ ],
+ "daily": [
+  "The city medical centre in Hayato (霧島市立医師会医療センター) is listed as open for emergencies 24 hours a day. English-speaking doctors were not confirmed.",
+  "There are coworking spaces, and in 2021 the city planned fibre everywhere. Confirm it per house. Check the hazard map for every plot too. Demand for a holiday rental by the bay was not confirmed."
+ ],
+ "residents": [
+  "Most accounts we found come from the city, so they lean positive. A family who moved from Tokyo to Kokubu in 2021 works online, finds everything nearby and enjoys the view of Sakurajima on the way to nursery. Others say that a car is a must. A person who came from Tokyo in 2022 says the hardest part was finding a house to rent in the hills, though many stand empty.",
+  "In a 2021 article, a man who moved from Osaka to the hill district of Makizono said that locals are unsure at first but then warm, and share vegetables. He also said that clinics are few there and phones do not work in some spots. We found no account by a foreigner, and none from Obama itself."
+ ],
+ "see": [
+  {
+   "name": "Kagoshima Shrine (鹿児島神宮)",
+   "what": "Large shrine from 1756 in Hayato, with painted ceilings."
+  },
+  {
+   "name": "Hinatayama Saigo-don Village (日当山西郷どん村)",
+   "what": "Free footbath, restaurant and shop."
+  },
+  {
+   "name": "Uenohara Jomon Forest (上野原縄文の森)",
+   "what": "Museum park on the site of the ancient village; closed on Mondays."
+  },
+  {
+   "name": "Kareigawa station (嘉例川駅)",
+   "what": "Wooden station from 1903, with lunch boxes at weekends."
+  },
+  {
+   "name": "Kirishima Shrine (霧島神宮)",
+   "what": "National Treasure shrine below the volcanoes."
+  },
+  {
+   "name": "Shiroyama Park (城山公園)",
+   "what": "Hilltop in Kokubu with a view of the bay and Sakurajima."
+  }
+ ],
+ "photo": {
+  "file": "File:Port of Hayato, zenkei.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Port_of_Hayato%2C_zenkei.jpg/1280px-Port_of_Hayato%2C_zenkei.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Hayato,_zenkei.jpg",
+  "author": "Saigen Jiro",
+  "license": "CC0",
+  "alt": "Small fishing boats in the calm harbour of Hayato at the head of Kagoshima Bay"
+ },
+ "sources": [
+  {
+   "title": "霧島市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/霧島市",
+   "kind": "reference"
+  },
+  {
+   "title": "隼人町 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/隼人町",
+   "kind": "reference"
+  },
+  {
+   "title": "鹿児島神宮 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/鹿児島神宮",
+   "kind": "reference"
+  },
+  {
+   "title": "霧島神宮 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/霧島神宮",
+   "kind": "reference"
+  },
+  {
+   "title": "霧島山 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/霧島山",
+   "kind": "reference"
+  },
+  {
+   "title": "日当山温泉 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/日当山温泉",
+   "kind": "reference"
+  },
+  {
+   "title": "上野原遺跡 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/上野原遺跡",
+   "kind": "reference"
+  },
+  {
+   "title": "Kirishima City, sights in Hayato (2026)",
+   "url": "https://www.city-kirishima.jp/kirikan/kanko/leisure/hayato/sisetu.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, sights in Kokubu (2026)",
+   "url": "https://www.city-kirishima.jp/kirikan/kanko/leisure/kokubu/sisetu.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, summer events and beach openings (2026)",
+   "url": "https://www.city-kirishima.jp/kirikan/kanko/matsuri/natsu.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, autumn events",
+   "url": "https://www.city-kirishima.jp/kirikan/kanko/matsuri/aki.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, Hatsuuma Festival 2027",
+   "url": "https://www.city-kirishima.jp/kirikan/hatsuumasai.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, mayor's diary for July 2023 (Obama beach)",
+   "url": "https://www.city-kirishima.jp/hisyokouhou/shise/shichonoheya/katsudohokoku/r5/r5_7.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, ash bags (2026)",
+   "url": "https://www.city-kirishima.jp/kankyo/kurashi/gomi/bunbetsu/shuhaibukuro.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, neighbourhood associations",
+   "url": "https://www.city-kirishima.jp/kyodo/kurashi/jichikai/kominkan/suisin.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, access",
+   "url": "https://www.city-kirishima.jp/hisyokouhou/shise/shinoshokai/access/kirishimashi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, Myoken bus (2026)",
+   "url": "https://www.city-kirishima.jp/kirikan/kanko/bus/myokenrosenbus.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kirishima City, relocation tours and comments (2026)",
+   "url": "https://www.city-kirishima.jp/kyodo/20240621.html",
+   "kind": "official"
+  },
+  {
+   "title": "Family who moved from Tokyo to Kokubu",
+   "url": "https://www.city-kirishima.jp/kyodo/shise/ijuteju/koe/koe-02.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Workers who moved to Kirishima",
+   "url": "https://www.city-kirishima.jp/kyodo/shise/ijuteju/koe/koe-09.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Resident who moved from Tokyo to Makizono",
+   "url": "https://www.city-kirishima.jp/kyodo/20241018.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Money Plus, moving to Kirishima (2021)",
+   "url": "https://media.moneyforward.com/articles/5984",
+   "kind": "resident"
+  },
+  {
+   "title": "Walkerplus, Kokubu Summer Festival 2026",
+   "url": "https://summer.walkerplus.com/odekake/detail_e/ar1046e72677/",
+   "kind": "travel"
+  },
+  {
+   "title": "Walkerplus, Kokubu Camp Beach (2026)",
+   "url": "https://summer.walkerplus.com/odekake/detail/ar1046s12130/data.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Kagoshima Prefecture, damage report on the August 2025 rain",
+   "url": "https://www.pref.kagoshima.jp/bosai/saigai/kinkyu/documents/122799_20250825165003-1.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima Prefecture, bay clean-ups 2026",
+   "url": "https://www.pref.kagoshima.jp/ac06/pr/kinkowan/clean/mirai.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima Prefecture, fishing rights",
+   "url": "https://www.pref.kagoshima.jp/af05/suisan/gyochou/gyogyoken.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima Prefecture, fishing rules for the public",
+   "url": "https://www.pref.kagoshima.jp/af05/suisan/gyochou/kisoku.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima Prefecture, international flights",
+   "url": "https://www.pref.kagoshima.jp/af09/kyoiku-bunka/kokusai/koryu/documents/31054_20260316212416-1.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima Prefecture, city medical centre",
+   "url": "https://www.pref.kagoshima.jp/suisuinavi/5815.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency, volcano report, August 2026",
+   "url": "https://www.data.jma.go.jp/kagoshima/inf/monthly_doc/pdf/mon_vol_20260825.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shinmoedake bulletin, 2 October 2026",
+   "url": "https://typhoon.yahoo.co.jp/weather/jp/volcano/551/20261002160000.html",
+   "kind": "news"
+  },
+  {
+   "title": "JR Kyushu, Hisatsu line reopening (June 2026)",
+   "url": "https://www.jrkyushu.co.jp/news/__icsFiles/afieldfile/2026/06/29/260629_hisatsu-line_2.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "MLIT, the inner bay and tagiri",
+   "url": "https://www.mlit.go.jp/tagengo-db/H30-01398.html",
+   "kind": "official"
+  },
+  {
+   "title": "Jalan, Wind and Waves paddle centre",
+   "url": "https://www.jalan.net/kankou/spt_guide000000209140",
+   "kind": "travel"
+  },
+  {
+   "title": "Asoview, diving in Kagoshima Bay",
+   "url": "https://www.asoview.com/item/activity/pln3000022510/",
+   "kind": "travel"
+  },
+  {
+   "title": "Ministry of Agriculture, jar black vinegar",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/tubozukurikurozu.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, gane",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/gane_kagoshima.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, getanha",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/getanha_kagoshima.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, torisashi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/torisashi_kagoshima.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, kibinago sashimi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kibinagonosashimi_kagoshima.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture, akumaki",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/akumaki_kagoshima.html",
+   "kind": "official"
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "slug": "suzuka-tsu",
+ "name": "Suzuka and Tsu",
+ "ja": "鈴鹿市・津市",
+ "prefecture": "Mie",
+ "group": "Ise and Mikawa bays",
+ "houses": [
+  "S32",
+  "B6"
+ ],
+ "climate": {
+  "station": "Tsu",
+  "km": 7,
+  "high": [
+   9.5,
+   10.0,
+   13.4,
+   18.6,
+   23.1,
+   26.2,
+   30.4,
+   31.6,
+   28.0,
+   22.6,
+   17.1,
+   12.0
+  ],
+  "low": [
+   2.4,
+   2.4,
+   5.2,
+   10.2,
+   15.4,
+   19.7,
+   24.0,
+   25.0,
+   21.4,
+   15.5,
+   9.5,
+   4.6
+  ],
+  "rain": [
+   49.0,
+   57.0,
+   105.0,
+   129.0,
+   167.0,
+   202.0,
+   174.0,
+   145.0,
+   277.0,
+   186.0,
+   76.0,
+   47.0
+  ],
+  "sun": [
+   163.0,
+   156.0,
+   186.0,
+   193.0,
+   198.0,
+   147.0,
+   180.0,
+   221.0,
+   165.0,
+   165.0,
+   164.0,
+   172.0
+  ]
+ },
+ "tagline": "Ordinary working cities on a calm bay: trains, hospitals, eel and motor racing. Easy to live in, but not a resort coast.",
+ "intro": [
+  "Suzuka (鈴鹿市) and Tsu (津市) are next to each other on the west side of Ise Bay, in Mie Prefecture. The land is flat, with rice fields, houses, factories and fishing harbours, and the Suzuka mountains stand behind. Tsu is the capital of the prefecture. Suzuka is known around the world for its Formula One circuit.",
+  "The houses in this guide are in two different places. Kita-Wakamatsu (北若松) in Suzuka is at the edge of an old fishing village by the sea wall. Fujikata (藤方) in Tsu is a suburb near Gotenba beach. In both places people live all year, go to work and shop at large supermarkets.",
+  "That is the honest reason to look here. Life is simple and Nagoya is close. The sea is good for walking, clam digging and easy swimming. There is no surf and no diving, and those trips take an hour and a half or more."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Suzuka 191,153 and Tsu 267,001 (October 2024, prefecture estimate)"
+  ],
+  [
+   "Nearest airport",
+   "Chubu Centrair, about 45 minutes by fast ferry from Tsu port"
+  ],
+  [
+   "Nearest station",
+   "Ise-Wakamatsu (Kintetsu) for the Suzuka house; Tsu city buses and stations for Fujikata"
+  ],
+  [
+   "Nearest city",
+   "You are in one; Nagoya is about an hour away"
+  ],
+  [
+   "Car",
+   "Very useful, but a life with train, bus and bicycle is possible"
+  ],
+  [
+   "Main work",
+   "Car and other factories in Suzuka; government, university and services in Tsu"
+  ]
+ ],
+ "good": [
+  "Everyday life works all year: supermarkets, home centres and large hospitals within a short drive.",
+  "Frequent trains to Nagoya, and a boat from Tsu directly to the international airport.",
+  "More foreign residents than in most areas of this guide: about 5.5 percent of the people in Suzuka and 4.4 percent in Tsu.",
+  "Long shallow beaches with little current for children, SUP and clam digging.",
+  "Less rain than on the Pacific coast of Mie."
+ ],
+ "hard": [
+  "No surf and no diving. The nearest of both is in Shima or Minami-Ise, 1 to 2 hours by car.",
+  "The coast is low and flat. In 1959 the Ise Bay typhoon sent a storm surge over sea walls around the bay and killed more than 5,000 people in Japan.",
+  "The prefecture's worst case puts 1,111 hectares of Suzuka under water in a tsunami. The sea would start to rise after about an hour.",
+  "The bay is not clear. In summer the deep water can lose its oxygen.",
+  "Few tourists look for beach houses here, so do not count on beach holiday guests."
+ ],
+ "weather": [
+  "January days reach 9.5 degrees and nights 2.4. A dry, cold wind called Suzuka-oroshi (鈴鹿おろし) blows down from the mountains in winter. The sky is usually blue and only about 50 mm of rain falls in January.",
+  "Summer is hot and heavy. August has an average high of 31.6 degrees, and nights stay at 25, so you will need air conditioning to sleep. June has about 200 mm of rain. September is wettest, with 277 mm, and it is the main month for typhoons.",
+  "There is no official sea temperature for this part of the bay. Outside, in the open sea, it runs from about 16.5 degrees in February to 28 in August (Japan Meteorological Agency, 2016 to 2025). Shallow bay water is colder in winter and warmer in summer. The swimming season is July and August."
+ ],
+ "nature": [
+  "The sea bed falls very slowly, so at low tide wide sand flats appear. Finless porpoises (sunameri, スナメリ) live in the bay. Fishermen here land conger eel, small sand lances and shellfish, and they farm nori seaweed on nets in winter, but the bay's catches of clams and sand lance have fallen in recent years.",
+  "The Suzuka mountains behind the plain have rivers, forest and summits near 1,000 metres. Plum trees flower in February and March, and the weeping plums at Yuki shrine (結城神社) in Fujikata are famous in the region."
+ ],
+ "sea": [
+  "Gotenba beach (御殿場海岸) in Tsu is the best known: shallow, calm, with pine trees and about 1.1 km of sand. Lifeguards were planned from 11 July to 23 August 2026. In the warm half of the year people dig for clams, and beach houses rent small grills where you cook shellfish yourself. It is also a beach volleyball place.",
+  "In Suzuka the beaches at Chiyozaki (千代崎) and Tsuzumigaura (鼓ヶ浦) are close to Wakamatsu. We could not confirm lifeguards or official swimming dates for them in 2026. Tsu has a large public yacht harbour, and sailing and windsurfing are the sports that fit this water."
+ ],
+ "culture": [
+  "Wakamatsu has a story that is known in Russia too. In the winter of 1782 to 1783 a ship captain from this village, Daikokuya Kodayu (大黒屋光太夫), left the port of Shiroko and was blown to the Aleutian islands. He crossed Russia, met Empress Catherine the Great and came home after about ten years. A small free museum near the station tells his story.",
+  "Shiroko (白子) next door is the home of Ise katagami (伊勢形紙), paper stencils cut by hand for dyeing kimono cloth. More than 90 percent of those sold today come from Suzuka. After the Second World War old navy land became factory land. Honda came, and the circuit opened in 1962.",
+  "Tsu grew as a castle town of the Todo lords. Senju-ji (専修寺) in Isshinden, a huge wooden temple with National Treasure halls, still has its own small town with a moat around it."
+ ],
+ "customs": [
+  "Brazilian, Peruvian and Vietnamese neighbours are normal. Suzuka belongs to a national group of cities that work together on life with foreign residents. That does not mean that English is common.",
+  "Clam digging is a spring and summer habit here. Use the known public beaches, such as Gotenba, and ask before you dig anywhere else, because shellfish in Mie are usually under fishing rights.",
+  "Autumn festivals belong to each harbour district. In Nago (長太), north of Wakamatsu, the preservation group openly invites people who want to take part, which is a good way to meet neighbours."
+ ],
+ "festivals": [
+  {
+   "when": "11 April 2027",
+   "name": "Formula One Japanese Grand Prix (F1日本グランプリ)",
+   "what": "Three days of racing from 9 April at Suzuka Circuit. Hotels in the whole area fill, and trains and roads are packed."
+  },
+  {
+   "when": "Saturday near 1 August",
+   "name": "Nago Tenno-sai (長太天王祭)",
+   "what": "Three floats with 108 lanterns each and lion dances. It was held on 1 August 2026."
+  },
+  {
+   "when": "July",
+   "name": "Tsu fireworks (津花火大会)",
+   "what": "Fireworks over the sea, visible from 3 km of beach. It was planned for 25 July 2026."
+  },
+  {
+   "when": "Second weekend of October",
+   "name": "Nago whale boat festival (長太の鯨船行事)",
+   "what": "Young men on a decorated boat on wheels act out an old whale hunt. It stopped in 1966 and came back in 1991."
+  },
+  {
+   "when": "October",
+   "name": "Tsu Matsuri (津まつり)",
+   "what": "The city's big festival since 1635, with old costume dances and modern dance teams. In 2026 it was on 10 and 11 October."
+  }
+ ],
+ "food": [
+  "Tsu loves eel. The city has more than 20 eel restaurants, and once people here ate more of it per person than anywhere else in Japan. It is grilled over charcoal until the skin is crisp, and the tourist office praises the fair prices. Suzuka is proud of conger eel and small dried fish."
+ ],
+ "dishes": [
+  {
+   "name": "Unagi (うなぎ)",
+   "what": "Charcoal-grilled eel with sweet soy sauce on rice."
+  },
+  {
+   "name": "Tsu gyoza (津ぎょうざ)",
+   "what": "One very big fried dumpling, 15 cm wide, first made for school lunches around 1985."
+  },
+  {
+   "name": "Anago (あなご)",
+   "what": "Conger eel from the bay, softer and lighter than unagi."
+  },
+  {
+   "name": "Asari gohan (あさりごはん)",
+   "what": "Rice cooked with small clams."
+  },
+  {
+   "name": "Yaki-gai (焼き貝)",
+   "what": "Shellfish that you grill yourself in the beach houses at Gotenba."
+  },
+  {
+   "name": "Oharagi (小原木)",
+   "what": "Thin folded cake with sweet beans, an old sweet from Shiroko."
+  }
+ ],
+ "transport": [
+  "The Kintetsu Nagoya line connects everything. At Ise-Wakamatsu three express trains an hour stop in the daytime. The fastest limited express trains do not stop there, so change at Shiroko or Tsu. South of here the same line goes to Ise and Osaka. JR rapid trains to Nagoya and Ise stop at Suzuka and Tsu.",
+  "The Tsu Airport Line boat takes about 45 minutes to Chubu Centrair airport and costs about 3,000 yen one way. Check the day's service in bad weather. Buses from Tsu station reach Gotenba beach in about 20 minutes.",
+  "National Route 23 runs along the coast and is busy with trucks. A man who moved back from Tokyo to work in Tsu said that he was surprised how many traffic jams there are in Mie."
+ ],
+ "daily": [
+  "This is the easiest daily life of the Mie areas here. In Wakamatsu a supermarket is under 1 km away. In Fujikata a home centre and several supermarkets are within 3 km. Suzuka has a general hospital about 8 km from the coast, and Tsu has Mie University Hospital with an advanced emergency centre.",
+  "We did not confirm fibre internet for the houses, so ask about the exact building. About 10,600 foreign residents live in Suzuka and 11,600 in Tsu (end of 2025). The largest groups are Brazilians, Vietnamese, Peruvians and Filipinos, and Suzuka has a Brazilian school.",
+  "These are not holiday towns, and tourism pressure is low except in race weeks."
+ ],
+ "residents": [
+  "Two men who came home to Mie from Tokyo and work in Tsu gave short interviews to the prefecture in December 2025. One likes a place that is 'not too city, not too country'. The other enjoys parks and lower prices with his children, but says that he drives much more than before and sits in traffic.",
+  "Both grew up in Mie, and a public website chose their words. We looked for an account by a foreign resident of Suzuka or Tsu and did not find one that we could use, although more than 20,000 foreign people live here."
+ ],
+ "see": [
+  {
+   "name": "Suzuka Circuit (鈴鹿サーキット)",
+   "what": "The race track, with a family amusement park and a hot spring."
+  },
+  {
+   "name": "Daikokuya Kodayu museum (大黒屋光太夫記念館)",
+   "what": "Free museum about the sailor who met Catherine the Great, 10 minutes from Ise-Wakamatsu station."
+  },
+  {
+   "name": "Gotenba beach (御殿場海岸)",
+   "what": "Clam digging in spring, swimming and grilled shellfish in summer."
+  },
+  {
+   "name": "Senju-ji and Isshinden (専修寺・一身田)",
+   "what": "Great temple and its old moated town, by Isshinden station."
+  },
+  {
+   "name": "Yuki shrine (結城神社)",
+   "what": "Weeping plum trees in February and March, in Fujikata."
+  },
+  {
+   "name": "Shiroko (白子)",
+   "what": "Old pilgrims' road, port and stencil museum."
+  }
+ ],
+ "photo": {
+  "file": "File:Praia De Shiroko (Suzuka) ao amanhecer 白子日の出 - panoramio.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Praia_De_Shiroko_%28Suzuka%29_ao_amanhecer_%E7%99%BD%E5%AD%90%E6%97%A5%E3%81%AE%E5%87%BA_-_panoramio.jpg/1280px-Praia_De_Shiroko_%28Suzuka%29_ao_amanhecer_%E7%99%BD%E5%AD%90%E6%97%A5%E3%81%AE%E5%87%BA_-_panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_De_Shiroko_(Suzuka)_ao_amanhecer_%E7%99%BD%E5%AD%90%E6%97%A5%E3%81%AE%E5%87%BA_-_panoramio.jpg",
+  "author": "carloshonda",
+  "license": "CC BY 3.0",
+  "alt": "Sunrise over the beach at Shiroko in Suzuka"
+ },
+ "sources": [
+  {
+   "title": "Mie Prefecture: total population by municipality",
+   "url": "https://www.pref.mie.lg.jp/common/content/001248097.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Prefecture: foreign residents by municipality, end of 2025",
+   "url": "https://www.pref.mie.lg.jp/common/content/001244211.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Prefecture: Nankai Trough damage estimate for Suzuka",
+   "url": "https://www.pref.mie.lg.jp/common/content/001259041.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: beaches 2026",
+   "url": "https://www.kankomie.or.jp/season/article/72",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Gotenba beach",
+   "url": "https://www.kankomie.or.jp/spot/3498",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: eel restaurants in Tsu",
+   "url": "https://www.kankomie.or.jp/spot/21537",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Tsu Matsuri 2026",
+   "url": "https://www.kankomie.or.jp/report/1249",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Nago whale boat festival",
+   "url": "https://www.kankomie.or.jp/event/5292",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Nago Tenno-sai",
+   "url": "https://www.kankomie.or.jp/event/20930",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: fireworks 2026",
+   "url": "https://www.kankomie.or.jp/season/detail_56.html",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Daikokuya Kodayu museum",
+   "url": "https://www.kankomie.or.jp/spot/3166",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Tsu Airport Line",
+   "url": "https://www.kankomie.or.jp/spot/13816",
+   "kind": "official"
+  },
+  {
+   "title": "Mie migration site: working in Tsu after Tokyo (1)",
+   "url": "https://www.ijyu.pref.mie.lg.jp/news/stories/12351/",
+   "kind": "resident"
+  },
+  {
+   "title": "Mie migration site: working in Tsu after Tokyo (2)",
+   "url": "https://www.ijyu.pref.mie.lg.jp/news/stories/12347/",
+   "kind": "resident"
+  },
+  {
+   "title": "Agriculture ministry: food of Mie",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/mie.html",
+   "kind": "official"
+  },
+  {
+   "title": "Wikivoyage: Tsu",
+   "url": "https://en.wikivoyage.org/wiki/Tsu",
+   "kind": "travel"
+  },
+  {
+   "title": "Wikivoyage: Suzuka",
+   "url": "https://en.wikivoyage.org/wiki/Suzuka",
+   "kind": "travel"
+  },
+  {
+   "title": "English Wikipedia: 2027 Formula One season",
+   "url": "https://en.wikipedia.org/wiki/2027_Formula_One_World_Championship",
+   "kind": "reference"
+  },
+  {
+   "title": "English Wikipedia: Typhoon Vera (Ise Bay typhoon)",
+   "url": "https://en.wikipedia.org/wiki/Typhoon_Vera",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Suzuka",
+   "url": "https://ja.wikipedia.org/wiki/鈴鹿市",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Daikokuya Kodayu",
+   "url": "https://ja.wikipedia.org/wiki/大黒屋光太夫",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Ise katagami",
+   "url": "https://ja.wikipedia.org/wiki/伊勢型紙",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Ise Bay",
+   "url": "https://ja.wikipedia.org/wiki/伊勢湾",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Tsu gyoza",
+   "url": "https://ja.wikipedia.org/wiki/津ぎょうざ",
+   "kind": "reference"
+  }
+ ]
+}

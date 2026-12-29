@@ -1,0 +1,395 @@
+{
+ "slug": "atami-ajiro",
+ "name": "Atami and Ajiro",
+ "ja": "熱海市・網代",
+ "prefecture": "Shizuoka",
+ "group": "Izu and Sagami",
+ "houses": [
+  "S34",
+  "S35",
+  "S45"
+ ],
+ "climate": {
+  "station": "Ajiro",
+  "km": 1,
+  "high": [
+   10.7,
+   11.3,
+   14.2,
+   18.8,
+   22.7,
+   25.0,
+   28.9,
+   30.2,
+   26.7,
+   21.8,
+   17.2,
+   12.9
+  ],
+  "low": [
+   3.9,
+   4.0,
+   6.6,
+   10.9,
+   15.3,
+   18.8,
+   22.6,
+   23.8,
+   20.9,
+   16.1,
+   11.3,
+   6.6
+  ],
+  "rain": [
+   76.0,
+   82.0,
+   158.0,
+   168.0,
+   173.0,
+   252.0,
+   243.0,
+   186.0,
+   264.0,
+   237.0,
+   108.0,
+   66.0
+  ],
+  "sun": [
+   147.0,
+   143.0,
+   158.0,
+   176.0,
+   184.0,
+   128.0,
+   162.0,
+   194.0,
+   137.0,
+   126.0,
+   129.0,
+   143.0
+  ]
+ },
+ "tagline": "The quiet southern half of Atami: a dried-fish port, calm beaches and hot springs, with trains by way of Atami to Tokyo.",
+ "intro": [
+  "Atami (熱海) is a hot-spring city on steep slopes at the north end of the Izu Peninsula. Most visitors stay in the centre, where tall hotels stand behind a man-made beach. This page is mainly about the south of the city, called Minami-Atami (南熱海). It has three parts: Kamitaga (上多賀), with Nagahama beach; Shimotaga (下多賀), with the schools and the big supermarket; and Ajiro (網代), an old fishing port.",
+  "The city has about 31,000 people and more than 10,000 holiday homes and resort flats. About 9,000 people use a home here without being registered as residents. Ajiro's own primary school closed in 2021."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 31,000 in the whole city, falling and old"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda: about 1 h 15 min by train and bullet train to Atami"
+  ],
+  [
+   "Nearest station",
+   "Izu-Taga and Ajiro (JR Ito line)"
+  ],
+  [
+   "Nearest city",
+   "Atami centre, about 10 minutes by car from Ajiro"
+  ],
+  [
+   "Car",
+   "Useful; needed for homes up on the hills"
+  ],
+  [
+   "Main work",
+   "Hotels and tourism, then fishing and dried fish"
+  ]
+ ],
+ "good": [
+  "Easy to reach from Tokyo, by bullet train to Atami.",
+  "Calm, sandy swimming beaches at Nagahama and Ajiro, near train stations.",
+  "Hot-spring water can be piped into many homes from a city system.",
+  "Mild winters, and a sea that is still about 24°C in October.",
+  "Used to part-time residents and people who work in Tokyo."
+ ],
+ "hard": [
+  "There is no surf. The nearest surf spot is Usami, the next bay to the south.",
+  "Landslides are a real danger. On 3 July 2021 a mudslide in the Izusan district, north of the centre, killed 27 people. It was made worse by a large pile of dumped soil.",
+  "The city taxes holiday homes: 650 yen per square metre of floor each year, extended to March 2031.",
+  "Most of the city is hills, with steep roads and one main coast road.",
+  "The 1923 earthquake brought a tsunami of up to 11 m to Atami.",
+  "Many restaurants close early, around 8 pm."
+ ],
+ "weather": [
+  "The official climate station is in Ajiro itself. January days average 10.7°C and nights 3.9°C. Winter is the dry season, with 76 to 82 mm of rain a month.",
+  "June is wet (252 mm). August is hot and humid, with a high of 30.2°C and nights near 24°C. September is the wettest month (264 mm) and October has 237 mm, mostly from typhoons and autumn rain. Ajiro gets about 1,830 hours of sun a year. Damp is a problem from June to October in a house that stands empty.",
+  "Sagami Bay is about 16°C in February, 22°C in June, 27°C in August and 24°C in October."
+ ],
+ "nature": [
+  "The city sits on the broken edge of an old volcano, half of it under the sea. Most of Atami is inside the Fuji-Hakone-Izu National Park.",
+  "Early flowers are the local pride. Ajiro has its own cherry tree, called Tairyo-zakura (大漁桜, 'big catch cherry'), which opens in late February."
+ ],
+ "sea": [
+  "In 2026 the three beaches, Atami Sun Beach, Nagahama and Ajiro, were open for swimming from 11 July to 30 August. Nagahama is a 400 m curved beach with showers, food stalls and small waves, 8 minutes on foot from Izu-Taga station. Ajiro's beach is shallow and quiet.",
+  "The main dive is the wreck of the Asahi No. 16 off Atami, an 81 m ship at 20 to 35 m. It is for divers with experience. Beginners can take the ferry to Hatsushima island for an easy beach dive. The water off Ajiro itself is used for fish farms and boat fishing."
+ ],
+ "culture": [
+  "Ajiro was a rich port in the Edo period (1603 to 1868). Later it became known for himono (干物), fish that is cut open, salted and dried in the sun. In the 1960s a huge catch of filefish turned this into a business, and the main road was named Himono Ginza (干物銀座), or 'dried-fish high street'.",
+  "Central Atami lived from company group trips and hotel parties, with geisha, who are trained singers and dancers. That business fell hard in the 1990s. Visitors have returned in recent years."
+ ],
+ "customs": [
+  "Neighbourhoods carry the summer festivals. In Ajiro five districts each pull their own float, so expect loud drums and closed roads for three nights in July. Ask the seller what the local association expects from you, because we could not confirm fees or duties.",
+  "Holiday homes are normal here. Their owners pay the villa tax, and guests in hotels and private rentals pay a city lodging tax of 200 yen a night, planned to start in April 2025. The public may not take abalone, nobody may take sea life with scuba tanks, and local cooperatives hold the fishing rights."
+ ],
+ "festivals": [
+  {
+   "when": "14 to 16 July",
+   "name": "Kogashi Festival (こがし祭り)",
+   "what": "The festival of Kinomiya shrine in central Atami, with about 20 tall floats on the closed coast road."
+  },
+  {
+   "when": "Around 20 July (19 to 21 in 2026)",
+   "name": "Ajiko Shrine Festival (阿治古神社例大祭)",
+   "what": "Ajiro people pull a boat-shaped shrine through the town and pray for good catches."
+  },
+  {
+   "when": "28 and 29 July",
+   "name": "Taga Shrine Festival (多賀神社例大祭)",
+   "what": "Old Kashima dance, floats and a sea ritual at Kamitaga."
+  },
+  {
+   "when": "12 and 16 August",
+   "name": "Taga and Ajiro fireworks",
+   "what": "Smaller local shows. Central Atami has more than ten firework nights spread over the year."
+  },
+  {
+   "when": "December to February",
+   "name": "Ajiro Dried Fish Festival (網代温泉ひもの祭り)",
+   "what": "A dried-fish market. Last confirmed in 2022, so check first."
+  }
+ ],
+ "food": [
+  "Buy dried fish from the small shops in Ajiro. Shimotaga has a large supermarket, and central Atami has several more. Ajiro also has a Sunday harbour market from time to time."
+ ],
+ "dishes": [
+  {
+   "name": "Aji no himono (鯵の干物)",
+   "what": "Open-dried horse mackerel, grilled. The classic local breakfast."
+  },
+  {
+   "name": "Aji no sugata-zukuri (アジの姿造り)",
+   "what": "Raw horse mackerel served in the shape of the whole fish; Ajiro says it began here."
+  },
+  {
+   "name": "Ika-menchi (イカメンチ)",
+   "what": "Fried cakes of minced squid, a home dish of Ajiro."
+  },
+  {
+   "name": "Shio-uzuwa (塩うづわ)",
+   "what": "Salted small tuna."
+  },
+  {
+   "name": "Kinmedai no himono (金目鯛の干物)",
+   "what": "Dried kinmedai, a red deep-sea fish."
+  }
+ ],
+ "transport": [
+  "The bullet train takes about 45 minutes from Tokyo to Atami, and the normal train just under two hours. There you change to the JR Ito line for Izu-Taga and Ajiro. Both stations have had no staff since 2015, but take IC travel cards. Buses run from Atami station to Taga and Ajiro.",
+  "Route 135 is the main road along the coast. After the 2021 mudslide it was closed at Izusan for 26 days. The part north of central Atami is now shut as a precaution in very heavy rain, for example after 100 mm in total.",
+  "Typhoons stop the trains too: the line between Atami and Ito was closed on the morning of 22 September 2026."
+ ],
+ "daily": [
+  "Atami has a university hospital in the centre. The Atami and Ito area has no top-level emergency centre, so the worst cases go over a mountain pass or by helicopter. Taga has a primary school, a junior high school and the city's high school.",
+  "In many districts, including much of the south, a house can be joined to the city hot-spring pipes. The joining fee is some hundred thousand yen, and use costs about 15,000 yen a month. Check internet for the exact address."
+ ],
+ "residents": [
+  "A man in his thirties who came back from Tokyo to his family home in 2020 said in a government interview that his income fell but he sleeps more. He remembers Ajiro's dried-fish street full of visitors when he was a child and says that energy has been lost as people grew old. He warns others not to move without savings.",
+  "A family from Kawasaki living in the hills near Ajiro told a magazine in 2018 that the husband had not wanted to come, but was now glad. Two people who moved from Tokyo to flats in Atami said in 2025 that they meet neighbours in the shared bath. A woman who moved to the centre in 2020 needs no car there, but finds that many places close by 8 pm."
+ ],
+ "see": [
+  {
+   "name": "Nagahama beach (長浜)",
+   "what": "The calm main beach of the south."
+  },
+  {
+   "name": "Himono Ginza (干物銀座)",
+   "what": "Ajiro's row of dried-fish shops."
+  },
+  {
+   "name": "Kinomiya shrine (來宮神社)",
+   "what": "Has a camphor tree about 24 m around, said to be over 2,000 years old."
+  },
+  {
+   "name": "Atami plum garden (熱海梅園)",
+   "what": "Early plum flowers from January, fireflies in June."
+  },
+  {
+   "name": "Hatsushima (初島)",
+   "what": "A small flat island 10 km out, with about 190 residents in 2018."
+  },
+  {
+   "name": "MOA Museum of Art",
+   "what": "A large art collection started by the founder of a new religion."
+  }
+ ],
+ "photo": {
+  "file": "File:Port of Ajiro ac (1).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Port_of_Ajiro_ac_%281%29.jpg/1280px-Port_of_Ajiro_ac_%281%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Ajiro_ac_(1).jpg",
+  "author": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "alt": "Fishing boats in Ajiro harbour with houses and green hills behind"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Atami City",
+   "url": "https://ja.wikipedia.org/wiki/熱海市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Atami",
+   "url": "https://en.wikipedia.org/wiki/Atami",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Ajiro",
+   "url": "https://ja.wikipedia.org/wiki/網代_(熱海市)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Taga Shrine",
+   "url": "https://ja.wikipedia.org/wiki/多賀神社_(熱海市)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Kinomiya Shrine",
+   "url": "https://ja.wikipedia.org/wiki/来宮神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Hatsushima",
+   "url": "https://ja.wikipedia.org/wiki/初島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Ajiro Station",
+   "url": "https://ja.wikipedia.org/wiki/網代駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Route 135",
+   "url": "https://ja.wikipedia.org/wiki/国道135号",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): 2021 Atami landslide",
+   "url": "https://en.wikipedia.org/wiki/2021_Atami_landslide",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Atami",
+   "url": "https://en.wikivoyage.org/wiki/Atami",
+   "kind": "travel"
+  },
+  {
+   "title": "Atami Tourism Bureau: south Atami in July 2026",
+   "url": "https://prtimes.jp/main/html/rd/p/000000021.000169670.html",
+   "kind": "official"
+  },
+  {
+   "title": "Nippon Tabi Magazine: Nagahama beach 2026",
+   "url": "https://tabi-mag.jp/nagahamabeach/",
+   "kind": "travel"
+  },
+  {
+   "title": "Jorudan: Atami, Taga and Ajiro fireworks 2026",
+   "url": "https://sp.jorudan.co.jp/hanabi/news/jrd_260625_1.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Iwafu: Ajiko Shrine festival 2026",
+   "url": "https://www.iwafu.com/en/events/1150261",
+   "kind": "travel"
+  },
+  {
+   "title": "Ekitan: Atami events 2026 and 2027",
+   "url": "https://ekitan.com/event/city-22205",
+   "kind": "travel"
+  },
+  {
+   "title": "Jorudan: Ajiro Dried Fish Festival",
+   "url": "https://sp.jorudan.co.jp/onsen/news/jrd_221101_1/",
+   "kind": "travel"
+  },
+  {
+   "title": "JR East media: Ajiro dried fish (2025)",
+   "url": "https://media.jreast.co.jp/articles/5001",
+   "kind": "travel"
+  },
+  {
+   "title": "All About News: Ajiro Onsen (2026)",
+   "url": "https://news.allabout.co.jp/articles/o/114334/",
+   "kind": "news"
+  },
+  {
+   "title": "Ministry of Internal Affairs: Atami villa tax renewed to 2031",
+   "url": "https://www.soumu.go.jp/main_content/001064065.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Internal Affairs: Atami lodging tax",
+   "url": "https://www.soumu.go.jp/main_content/000952048.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: rain closure rule for Route 135",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/003/525/r135kiseikizyun.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: health plan for the Atami and Ito area",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/054/250/130200atamiito.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: rules for recreational fishing at sea",
+   "url": "https://www.pref.shizuoka.jp/sangyoshigoto/suisan/suisanshigen/1047550/1028113.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: report on Typhoon No. 25, September 2026",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/085/493/0922saitai.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "PADI: Where to dive in East Izu (2025)",
+   "url": "https://www.padi.com/jp/en/blog/diving-in-east-izu-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf life: Izu surf spots, wind and swell directions",
+   "url": "https://www.surf-life.blue/surf/spots/静岡県/伊豆/",
+   "kind": "reference"
+  },
+  {
+   "title": "Cabinet Office migration site: returning to Ajiro (2021)",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle20.html",
+   "kind": "resident"
+  },
+  {
+   "title": "OCEANS: a family in the hills near Ajiro (2018)",
+   "url": "https://oceans.tokyo.jp/article/detail/22034",
+   "kind": "resident"
+  },
+  {
+   "title": "DIME: two people who moved to Atami (2025)",
+   "url": "https://dime.jp/genre/2054470/",
+   "kind": "resident"
+  },
+  {
+   "title": "Suumo Journal: living in central Atami (2021)",
+   "url": "https://www.excite.co.jp/news/article/Suumo_178171/",
+   "kind": "resident"
+  }
+ ]
+}

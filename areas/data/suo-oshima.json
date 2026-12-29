@@ -1,0 +1,336 @@
+{
+ "slug": "suo-oshima",
+ "name": "Suo-Oshima island",
+ "ja": "周防大島",
+ "prefecture": "Yamaguchi",
+ "group": "Chugoku",
+ "houses": [
+  "S31"
+ ],
+ "climate": {
+  "station": "Agenosho",
+  "km": 6,
+  "high": [
+   10.0,
+   10.6,
+   13.8,
+   18.6,
+   23.0,
+   25.6,
+   29.5,
+   31.2,
+   27.9,
+   22.9,
+   17.6,
+   12.4
+  ],
+  "low": [
+   1.8,
+   2.0,
+   4.8,
+   9.1,
+   13.6,
+   18.1,
+   22.3,
+   23.5,
+   20.8,
+   15.4,
+   9.6,
+   4.1
+  ],
+  "rain": [
+   58.0,
+   85.0,
+   136.0,
+   155.0,
+   180.0,
+   281.0,
+   275.0,
+   117.0,
+   160.0,
+   130.0,
+   88.0,
+   70.0
+  ],
+  "sun": [
+   161.0,
+   157.0,
+   187.0,
+   209.0,
+   226.0,
+   171.0,
+   207.0,
+   244.0,
+   180.0,
+   186.0,
+   166.0,
+   160.0
+  ]
+ },
+ "tagline": "A large, hilly, very aged orange-growing island in the calm Inland Sea, joined to Honshu by one bridge",
+ "intro": [
+  "Suo-Oshima (周防大島) is the third largest island in the Seto Inland Sea, the sheltered sea between Honshu and Shikoku. It lies one to two kilometres off Yamaguchi prefecture. One toll-free bridge, 1,020 metres long and opened in 1976, joins it to the mainland.",
+  "Mountains fill most of the island, and people live in villages on thin strips of coast. The town had 12,809 people in November 2026, down from 14,798 in 2020, and more than 55 percent are elderly. They grow mikan (みかん, an easy-peeling orange) and fish. In summer, visitors come from Iwakuni and Hiroshima, including American families from the Iwakuni base."
+ ],
+ "facts": [
+  [
+   "Population",
+   "12,809 (November 2026, whole town)"
+  ],
+  [
+   "Nearest airport",
+   "Iwakuni Kintaikyo, about 40 minutes by car to the bridge; flights from Tokyo Haneda"
+  ],
+  [
+   "Nearest station",
+   "JR Obatake (大畠), on the mainland beside the bridge"
+  ],
+  [
+   "Nearest city",
+   "Yanai, across the bridge; Hiroshima is about 1 hour 30 minutes by car"
+  ],
+  [
+   "Car",
+   "Needed; buses exist but are infrequent"
+  ],
+  [
+   "Main work",
+   "Mikan farming, fishing and tourism"
+  ]
+ ],
+ "good": [
+  "Winters are fairly mild, and spring and autumn have a good amount of sun.",
+  "The sea is sheltered, there are many beaches, and the main one has an official summer season.",
+  "The town has an office for newcomers, a list of empty houses and small repair grants.",
+  "The town says fibre internet reaches the main island."
+ ],
+ "hard": [
+  "The island depends on one bridge. A ship hit it in October 2018 and cut the water supply for weeks.",
+  "The population is very old and falls yearly.",
+  "Life without a car is not realistic in most places.",
+  "We found no surf spot, and scuba services are thin.",
+  "Evenings are dark and quiet. One resident says there are no shops open at night and few street lights."
+ ],
+ "weather": [
+  "January days reach about 10 degrees and nights fall to about 2. July and August days are around 30 to 31 degrees and nights stay above 22, so it is hot. The highest temperature measured here is 37.5 degrees, in August 2026.",
+  "June and July each bring about 280 millimetres of rain. August is much drier and the sunniest month. December and January are the driest. Japan Meteorological Agency figures for this part of the sea give about 12 degrees in February and 26.6 in August. July to September is comfortable for swimming."
+ ],
+ "nature": [
+  "The whole town is in the Seto Inland Sea National Park. The highest mountain is Kano-san (嘉納山), 685 metres.",
+  "The sea is home to finless porpoises (スナメリ, sunameri) and to a colony of a cool-water coral, Nihon-awasango (ニホンアワサンゴ), which is described as one of the largest in the world."
+ ],
+ "sea": [
+  "This is an island for swimming, paddle boards, canoes and fishing, not for waves. The best known beach is Katazoegahama (片添ヶ浜), with white sand and palm trees. Its official season in 2026 ran from late June to 31 August. We could not confirm lifeguard hours. For divers the coral is the main interest, but we could not confirm a scuba shop on the island."
+ ],
+ "culture": [
+  "The island is old in story: the myth of how Japan was born names it among the first islands. Later the Murakami sea lords controlled these waters, and one of their leaders is buried here.",
+  "The strongest modern story is emigration. In the late 1800s the island had too many people and too little food. Of about 29,000 people sent to Hawaii under a government scheme, 3,913 came from here. Many families still have relatives there, and Kauai has been a sister island since 1963. So the aloha shirts at the town hall come from real family history, although tourism uses them too.",
+  "People are also proud of Miyamoto Tsuneichi (宮本常一), a scholar of ordinary village life, who was born here."
+ ],
+ "customs": [
+  "The island has its own 88-stop Buddhist pilgrimage, started in the Meiji period (1868 to 1912).",
+  "Do not collect shellfish or seaweed. In Yamaguchi, turban shells, wakame and hijiki seaweed, octopus and sea urchin belong to fishing cooperatives, and taking them can bring a fine of up to 1 million yen. Taking abalone or sea cucumber is a serious crime. Nobody may collect sea life while scuba diving.",
+  "Residents say that greeting people, asking for advice and joining community work are what count. Neighbourhood cleaning is part of life."
+ ],
+ "festivals": [
+  {
+   "when": "Late April",
+   "name": "Daishi Hall Walk (お大師堂めぐり歩け歩け大会)",
+   "what": "A group walk around 14 small pilgrimage halls in the Yashiro area; it was held on 29 April in 2025."
+  },
+  {
+   "when": "Saturdays, mid July to end of August",
+   "name": "Sata-Hula (サタフラ)",
+   "what": "Hula shows every Saturday at several places on the island, held in 2025; check the dates for the current year."
+  },
+  {
+   "when": "15 August (2026)",
+   "name": "Kuga Summer Festival (くか夢夏まつり)",
+   "what": "Food stalls, a stage and about 1,500 fireworks seen from very close, in Kuga village."
+  },
+  {
+   "when": "16 August (2026)",
+   "name": "Suo-Oshima Fireworks and Bon Dance (周防大島花火大会・盆踊り)",
+   "what": "About 5,000 fireworks over the bay at Agenosho, with a bon dance (a summer dance for the ancestors) and floating lanterns."
+  }
+ ],
+ "food": [
+  "Eating here means fish from the strait and oranges from the hills. The island grows about 80 percent of the prefecture's mikan, and roadside stands sell them. The roadside station (道の駅サザンセトとうわ) sells local food and has small food stalls run by newcomers. Few restaurants open for dinner, so most evenings you cook at home."
+ ],
+ "dishes": [
+  {
+   "name": "Mikan nabe (みかん鍋)",
+   "what": "A hot pot of local fish cooked with mikan and a spicy mikan paste, sold from October to March."
+  },
+  {
+   "name": "Chagayu (茶がゆ)",
+   "what": "Thin rice porridge cooked in roasted tea, eaten hot in winter and cold in summer, sometimes with sweet potato."
+  },
+  {
+   "name": "Tachiuo no kagami-mori (太刀魚の鏡盛り)",
+   "what": "Raw slices of silver beltfish laid out so that the plate shines like a mirror."
+  },
+  {
+   "name": "Satsuma-jiru (サツマ汁)",
+   "what": "Rice covered with flaked fish, stock and miso."
+  },
+  {
+   "name": "Jinda (じんだ)",
+   "what": "A paste of leek miso and rockfish, eaten on rice with tea poured over it."
+  },
+  {
+   "name": "Okikamuro hijiki (沖家室ひじき)",
+   "what": "Young winter seaweed from the small bridge-linked island of Okikamuro, boiled in an iron pot and good in salads."
+  }
+ ],
+ "transport": [
+  "From Tokyo, fly from Haneda to Iwakuni Kintaikyo airport, then drive about 40 minutes to the bridge. By plane, train and bus the town gives about 3 hours 10 minutes from Haneda. From Hiroshima, train and bus take about 1 hour 30 minutes.",
+  "Bocho Kotsu (防長交通) buses run from Obatake station, but not often. A car ferry links Ihota port, in the east, with Matsuyama on Shikoku in a little over an hour.",
+  "After the 2018 accident the bridge was limited to small vehicles and closed in strong wind. We could not confirm the present wind limits."
+ ],
+ "daily": [
+  "The town lists three town hospitals and seven private clinics. For special treatment, expect to cross the bridge. One retired man from the Tokyo area has no trouble with hospitals or transport, while a cafe owner says the inconvenience cannot be denied.",
+  "English is limited, although an American resident was surprised that many younger people in shops spoke some. Empty houses are common and the town runs an official list; buyers must register first. Ask about the water supply: old wells and spring water kept some homes going in 2018."
+ ],
+ "residents": [
+  "An American from Hawaii and his Japanese wife moved here in 2022 and paid about 4 million yen for a sea-view house. In 2026 he told Business Insider Japan that he had feared being seen as an outsider, but had made more friends in four years than in 20 years in Hawaii.",
+  "Even in the friendly interviews on the town's own site, people mention inconvenience, dark nights and a hard search for a house. In a 2021 government interview, a man who moved from Chiba said shopping needs planning and he misses a bookshop, but he has few real worries. A company manager who lived through the 2018 water cut described weeks of carrying water, and neighbours in their sixties carrying it for the very old."
+ ],
+ "see": [
+  {
+   "name": "Katazoegahama (片添ヶ浜)",
+   "what": "The main beach, with white sand, palm trees, a camp site and a hot spring next door."
+  },
+  {
+   "name": "Museum of Japanese Emigration to Hawaii (日本ハワイ移民資料館)",
+   "what": "A small museum on the thousands of islanders who left for the sugar fields."
+  },
+  {
+   "name": "Dake-san viewing terrace (嵩山展望テラス)",
+   "what": "A viewpoint over the Inland Sea that you can reach by car."
+  },
+  {
+   "name": "Angel Road (真宮島)",
+   "what": "A small island you can walk to over sand for about three hours before and after low tide."
+  },
+  {
+   "name": "Nagisa Aquarium (なぎさ水族館)",
+   "what": "A small aquarium where you can stand in a pool with little sharks."
+  }
+ ],
+ "photo": {
+  "file": "File:Yamaguchi-Oshima-Bridge.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Yamaguchi-Oshima-Bridge.jpg/1280px-Yamaguchi-Oshima-Bridge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yamaguchi-Oshima-Bridge.jpg",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "alt": "The Oshima bridge over the Obatake strait, seen from Suo-Oshima"
+ },
+ "sources": [
+  {
+   "title": "Suo-Oshima town official site (population)",
+   "url": "https://www.town.suo-oshima.lg.jp/",
+   "kind": "official"
+  },
+  {
+   "title": "Suo-Oshima migration site: about the town",
+   "url": "https://teiju-suo-oshima.com/about",
+   "kind": "official"
+  },
+  {
+   "title": "Suo-Oshima migration site: interviews with residents",
+   "url": "https://teiju-suo-oshima.com/ui-turn",
+   "kind": "resident"
+  },
+  {
+   "title": "Hiroshima City: Suo-Oshima support for new residents",
+   "url": "https://www.city.hiroshima.lg.jp/kouiki/work/1027272/1012328.html",
+   "kind": "official"
+  },
+  {
+   "title": "Business Insider Japan: couple from Hawaii on Suo-Oshima (2026)",
+   "url": "https://www.businessinsider.jp/article/2607-moved-to-rural-japan-retire-bought-akiya-home-vacant-affordable/",
+   "kind": "resident"
+  },
+  {
+   "title": "Government migration site: interview with a resident (2021)",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle26.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Monosus: living through the 2018 water cut",
+   "url": "https://www.monosus.co.jp/en/magazine/subi085q85fody2jgcjbemfb",
+   "kind": "resident"
+  },
+  {
+   "title": "Norimono News: ship hits Oshima bridge (2018)",
+   "url": "https://trafficnews.jp/post/81827",
+   "kind": "news"
+  },
+  {
+   "title": "Yamaguchi tourism: Katazoegahama",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_13264.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: fireworks 2026",
+   "url": "https://yamaguchi-tourism.jp/event/detail_13188.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: Sata-Hula",
+   "url": "https://yamaguchi-tourism.jp/event/detail_16329.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: Kuga Summer Festival 2026",
+   "url": "https://yamaguchi-tourism.jp/event/detail_16494.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: Daishi Hall Walk",
+   "url": "https://yamaguchi-tourism.jp/event/detail_13335.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: island pilgrimage",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_13178.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: mikan hot pot",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_16115.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi tourism: Nagisa Aquarium report",
+   "url": "https://yamaguchi-tourism.jp/blog/detail_344.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Yamaguchi tourism: Angel Road",
+   "url": "https://yamaguchi-tourism.jp/spot/detail_18494.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: chagayu in Yamaguchi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_6_yamaguchi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yamaguchi prefecture: rules for leisure fishing",
+   "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/59747.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (Japanese): Yashiro-jima",
+   "url": "https://ja.wikipedia.org/wiki/屋代島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Suo-Oshima",
+   "url": "https://en.wikivoyage.org/wiki/Suo-Oshima",
+   "kind": "travel"
+  }
+ ]
+}

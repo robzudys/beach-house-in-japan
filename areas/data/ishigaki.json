@@ -1,0 +1,382 @@
+{
+ "slug": "ishigaki",
+ "name": "Ishigaki island",
+ "ja": "石垣島",
+ "prefecture": "Okinawa",
+ "group": "Okinawa",
+ "houses": [
+  "4"
+ ],
+ "climate": {
+  "station": "Ibaruma",
+  "km": 4,
+  "high": [
+   21.0,
+   21.5,
+   23.1,
+   25.5,
+   28.1,
+   30.8,
+   32.0,
+   31.7,
+   30.4,
+   28.1,
+   25.6,
+   22.5
+  ],
+  "low": [
+   16.5,
+   16.8,
+   18.2,
+   20.8,
+   23.3,
+   25.7,
+   26.8,
+   26.5,
+   25.5,
+   23.7,
+   21.4,
+   18.3
+  ],
+  "rain": [
+   163.0,
+   130.0,
+   153.0,
+   178.0,
+   212.0,
+   207.0,
+   128.0,
+   226.0,
+   258.0,
+   198.0,
+   162.0,
+   178.0
+  ],
+  "sun": [
+   73.0,
+   85.0,
+   107.0,
+   117.0,
+   145.0,
+   190.0,
+   250.0,
+   228.0,
+   183.0,
+   147.0,
+   105.0,
+   78.0
+  ]
+ },
+ "tagline": "A green island near Taiwan with manta rays, winter reef waves, a real town and an empty east coast.",
+ "intro": [
+  "Ishigaki (石垣島) is the main island of the Yaeyama group (八重山), more than 400 km south-west of Okinawa's main island and only about 270 km from Taiwan. About 47,000 people live here, most of them in the flat south. The rest is mostly hills, forest and farmland.",
+  "The house is in Tori (桃里), on the quiet east coast. The airport is only about 10 minutes away, but the town with its shops and hospitals is about 25 to 30 minutes by car. A small cooperative shop at Inoda (伊野田) is about 1 km from the house area."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 47,400 (November 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Ishigaki airport, about 10 min from Tori"
+  ],
+  [
+   "Nearest station",
+   "None"
+  ],
+  [
+   "Nearest city",
+   "Ishigaki town, about 25 to 30 min from Tori"
+  ],
+  [
+   "Car",
+   "Needed outside the town"
+  ],
+  [
+   "Main work",
+   "Tourism, shops and restaurants, farming, beef cattle"
+  ]
+ ],
+ "good": [
+  "One of Japan's best known dive areas, with manta rays and about 70 dive shops.",
+  "Warm winters: about 21°C by day in January.",
+  "Reef waves for surfing from October to March.",
+  "Direct flights to Tokyo, Osaka, Nagoya and Fukuoka, and ferries to nearby islands.",
+  "Newcomers are common. Local guides say that about one person in ten moved here."
+ ],
+ "hard": [
+  "Typhoons are strong. In October 2026 Typhoon No. 30 brought more than 40 hours of storm warnings. About 11,000 homes lost power, and parts of the city lost water.",
+  "Doctors are few. The public hospital limited its maternity care from October 2026 because three of five doctors were leaving.",
+  "The east coast faces the winter wind, and it has few neighbours, shops or buses.",
+  "Rents are high and wages are low.",
+  "An army base with missiles opened in the middle of the island in 2023, with about 570 soldiers.",
+  "In 1771 a huge tsunami wiped out the old village of Ibaruma, north of Tori. Check the height of the land."
+ ],
+ "weather": [
+  "The figures are from Ibaruma (伊原間), a village north of Tori. January has highs of 21°C and lows of 16.5°C, but only 73 hours of sun. Winter is mild, cloudy and windy on this coast. July has 250 hours of sun, highs of 32°C and nights of about 27°C.",
+  "It rains a lot in every season, from about 130 to 260 mm a month. September is the wettest month. Typhoons can come late: a severe one struck in October 2026. April and May are pleasant, with highs of 25 to 28°C.",
+  "The sea averages about 23°C in February and 29.4°C in August. It is 24°C or more from April to December. Humidity is about 75 percent, so mould is a constant problem."
+ ],
+ "nature": [
+  "Mount Omoto (於茂登岳, 526 m) is the highest mountain in Okinawa prefecture. Parts of the island are national park. There are mangroves on the Miyara river, palms at Yonehara and protected wetlands at Nagura. Crested eagles live in the north. The night sky is very dark.",
+  "The reef at Shiraho (白保), south of the airport, has the largest group of blue coral in the northern half of the world. On land, watch for the habu, Okinawa's poisonous snake, at night. In the sea, the habu jellyfish is the main danger from June to September."
+ ],
+ "sea": [
+  "Off Kabira (川平), in the north-west, manta rays come to be cleaned by small fish. The best months are August to October. We found no named dive site on the coast near the house. Surfing is best from October to March, on reef. Yarabu, on a north-west swell, suits intermediate surfers, and Yamabara also works in winter. Both are 30 to 40 minutes from Tori. Maezato beach, near the town, has small waves for longboards.",
+  "Maezato beach also has lifeguards. Swimming and snorkelling are not allowed in Kabira Bay. We could not confirm any lifeguard on the east coast, so do not swim there alone."
+ ],
+ "culture": [
+  "Yaeyama has its own language, different from that of Okinawa's main island. People under 60 mostly use it only in songs and rituals. The best known song is Tubarama (とぅばらーま). Songs are played with the sanshin (三線), an instrument with three strings.",
+  "Until 1961 malaria was common in most of the island outside the south. During the war many people died of it. A museum in town tells this story."
+ ],
+ "customs": [
+  "Staff who moved here explain two local words. Tege (テーゲー) is a relaxed \"good enough\" attitude, so do not expect strict times. Yuimaru (ゆいまーる) means helping each other. Villages in the north are losing people and getting older. In Ibaruma the head of the community hall said so at the harvest festival in July 2026. In Nosoko (野底), in the north, all residents run the school sports day together.",
+  "We found no published figure for community fees in Tori, so ask before you buy. Shellfish, octopus, lobster and some seaweeds belong to the fishing cooperatives, so do not collect them."
+ ],
+ "festivals": [
+  {
+   "when": "January",
+   "name": "Ishigakijima Marathon (石垣島マラソン)",
+   "what": "More than 5,000 runners took part on 18 January 2026."
+  },
+  {
+   "when": "May or June (4th day of the 5th old month)",
+   "name": "Hari boat races (ハーリー)",
+   "what": "Fishermen race and pray for safety. Held on 18 June 2026, also at Ibaruma and Shiraho."
+  },
+  {
+   "when": "July or August",
+   "name": "Harvest festivals (豊年祭)",
+   "what": "Villages give thanks for the harvest. Ibaruma held its own on 17 July 2026."
+  },
+  {
+   "when": "August or September (old calendar)",
+   "name": "Angama (アンガマ)",
+   "what": "A masked old man and woman from the world of the dead visit homes, joke and dance. It began on 25 August 2026."
+  },
+  {
+   "when": "September",
+   "name": "Tubarama contest (とぅばらーま大会)",
+   "what": "Singers compete with this one song. Held on 23 September 2026."
+  },
+  {
+   "when": "November",
+   "name": "Ishigaki Island Festival (石垣島まつり)",
+   "what": "The town's big festival. The 62nd was held in November 2026."
+  }
+ ],
+ "food": [
+  "The town has large supermarkets and most of the places to eat. Near Tori you have only the small shop at Inoda, so plan one big shopping trip a week."
+ ],
+ "dishes": [
+  {
+   "name": "Yaeyama soba (八重山そば)",
+   "what": "Thin, straight noodles in a slightly sweet pork broth, with thin strips of pork and fish cake."
+  },
+  {
+   "name": "Ishigaki beef (石垣牛)",
+   "what": "Local beef, served to world leaders at the G8 dinner in 2000."
+  },
+  {
+   "name": "Pipatsu (ピパーツ)",
+   "what": "A local pepper that you shake over noodles."
+  },
+  {
+   "name": "Brown cane sugar (黒糖)",
+   "what": "Dark sugar made from local cane."
+  },
+  {
+   "name": "Mango (マンゴー)",
+   "what": "Grown in the north of the island."
+  }
+ ],
+ "transport": [
+  "The airport has flights to Naha, about an hour away, and direct flights to several big cities. There is no passenger ship to mainland Japan or Okinawa. Fast boats go from the town to Taketomi in 15 minutes and to Iriomote in about 40. A planned ferry to Taiwan was in trouble in late 2026.",
+  "Buses link the airport and the town in about 45 minutes, but elsewhere they are few. The farthest point is about an hour and a half by car from town."
+ ],
+ "daily": [
+  "The public Yaeyama Hospital and a private hospital with day and night emergency service are both in town. People who moved here say that internet is available in many homes and that there are shared offices in town. We could not confirm the line at Tori.",
+  "Most homes cook with bottled gas, which is expensive here. Store water and food before a typhoon. Near the sea, salt gets on washing and metal. Builders are few, so repairs may be slow."
+ ],
+ "residents": [
+  "Staff of two tour companies who moved here have written about it. They like the relaxed life and the way people help each other. They warn about high rent, low pay, mould, typhoons and few things to do, with no cinema. Their firms also want to hire people and sell tours, so read them with care.",
+  "The small school in Nosoko says that more than 80 percent of its parents came from other parts of Japan. We found no account by a resident of Tori."
+ ],
+ "see": [
+  {
+   "name": "Kabira Bay (川平湾)",
+   "what": "A famous view. Look, but do not swim."
+  },
+  {
+   "name": "Cape Tamatori (玉取崎展望台)",
+   "what": "A viewpoint over the reef on the east side."
+  },
+  {
+   "name": "Cape Hirakubo (平久保崎)",
+   "what": "A lighthouse at the northern tip."
+  },
+  {
+   "name": "Shiraho reef (白保サンゴ礁)",
+   "what": "Blue coral near the airport; go with a local guide."
+  },
+  {
+   "name": "Yaeyama Peace Memorial Museum (八重山平和祈念館)",
+   "what": "A small museum about the war and malaria."
+  },
+  {
+   "name": "Taketomi island (竹富島)",
+   "what": "A small neighbour island, 15 minutes away by boat."
+  }
+ ],
+ "photo": {
+  "file": "File:Cape Tamatori Ishigaki.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cape_Tamatori_Ishigaki.jpg/1280px-Cape_Tamatori_Ishigaki.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cape_Tamatori_Ishigaki.jpg",
+  "author": "Kzaral",
+  "license": "CC BY 2.0",
+  "alt": "View over the coast and reef from Cape Tamatori, Ishigaki island"
+ },
+ "sources": [
+  {
+   "title": "石垣島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/石垣島",
+   "kind": "reference"
+  },
+  {
+   "title": "石垣市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/石垣市",
+   "kind": "reference"
+  },
+  {
+   "title": "平久保半島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/平久保半島",
+   "kind": "reference"
+  },
+  {
+   "title": "八重山諸島のマラリア (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/八重山諸島のマラリア",
+   "kind": "reference"
+  },
+  {
+   "title": "八重山地震 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/八重山地震",
+   "kind": "reference"
+  },
+  {
+   "title": "石垣駐屯地 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/石垣駐屯地",
+   "kind": "reference"
+  },
+  {
+   "title": "アンガマ (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/アンガマ",
+   "kind": "reference"
+  },
+  {
+   "title": "八重山そば (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/八重山そば",
+   "kind": "reference"
+  },
+  {
+   "title": "石垣牛 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/石垣牛",
+   "kind": "reference"
+  },
+  {
+   "title": "Yaeyama language (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yaeyama_language",
+   "kind": "reference"
+  },
+  {
+   "title": "Ishigaki (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Ishigaki",
+   "kind": "travel"
+  },
+  {
+   "title": "Ishigaki Island (Visit Okinawa Japan)",
+   "url": "https://visitokinawajapan.com/destinations/yaeyama-islands/ishigaki-island/",
+   "kind": "official"
+  },
+  {
+   "title": "Nosoko school and village (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/008/642/r5_nosoko.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Coastal sea temperatures, Okinawa (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan_OK.html",
+   "kind": "official"
+  },
+  {
+   "title": "About habu snakes (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005847.html",
+   "kind": "official"
+  },
+  {
+   "title": "Habu jellyfish warning (Okinawa Prefecture, 2026)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005068/1005048.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing rights (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1010995/1011045.html",
+   "kind": "official"
+  },
+  {
+   "title": "The reality of moving to Ishigaki (Ishigaki Island Tours, 2026)",
+   "url": "https://ishigaki-tours.com/en/column/ishigakijima-immigration",
+   "kind": "resident"
+  },
+  {
+   "title": "A guide explains moving to Ishigaki (ADVENTURE PiPi, 2026)",
+   "url": "https://ishigaki-pipi.com/en/archives/21569",
+   "kind": "resident"
+  },
+  {
+   "title": "Guide to surfing on Ishigaki (Ishigaki Island Tours, 2026)",
+   "url": "https://ishigaki-tours.com/en/column/ishigakijima-surfing",
+   "kind": "travel"
+  },
+  {
+   "title": "Typhoon No. 30: water cut and record rain (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5575150.html",
+   "kind": "news"
+  },
+  {
+   "title": "Public hospital limits maternity care (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5508833.html",
+   "kind": "news"
+  },
+  {
+   "title": "News from Yaeyama (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/yaeyama",
+   "kind": "news"
+  },
+  {
+   "title": "News from Ishigaki (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/ishigaki-city",
+   "kind": "news"
+  },
+  {
+   "title": "News on harvest festivals (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/豊年祭",
+   "kind": "news"
+  },
+  {
+   "title": "News on Angama (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/アンガマ",
+   "kind": "news"
+  },
+  {
+   "title": "News on boat races (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/ハーリー",
+   "kind": "news"
+  },
+  {
+   "title": "News on the Ishigaki marathon (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/石垣島マラソン",
+   "kind": "news"
+  }
+ ]
+}

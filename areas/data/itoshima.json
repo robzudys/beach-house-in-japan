@@ -1,0 +1,374 @@
+{
+ "slug": "itoshima",
+ "name": "Itoshima",
+ "ja": "糸島市",
+ "prefecture": "Fukuoka",
+ "group": "Kyushu",
+ "houses": [
+  "K10",
+  "X1",
+  "B10"
+ ],
+ "climate": {
+  "station": "Maebaru",
+  "km": 6,
+  "high": [
+   9.9,
+   11.2,
+   14.4,
+   19.4,
+   24.1,
+   26.9,
+   30.7,
+   31.8,
+   28.0,
+   23.2,
+   17.8,
+   12.4
+  ],
+  "low": [
+   2.2,
+   2.6,
+   5.2,
+   9.3,
+   14.2,
+   19.0,
+   23.6,
+   24.1,
+   20.1,
+   14.1,
+   8.5,
+   3.8
+  ],
+  "rain": [
+   79.0,
+   73.0,
+   109.0,
+   117.0,
+   123.0,
+   243.0,
+   294.0,
+   211.0,
+   188.0,
+   95.0,
+   97.0,
+   72.0
+  ],
+  "sun": [
+   103.0,
+   120.0,
+   159.0,
+   187.0,
+   198.0,
+   137.0,
+   175.0,
+   203.0,
+   162.0,
+   172.0,
+   132.0,
+   104.0
+  ]
+ },
+ "tagline": "A coastal city of about 101,000 people west of Fukuoka, with surf beaches, farms and a train line to the big city.",
+ "intro": [
+  "Itoshima (糸島) is a city on the coast just west of Fukuoka, the largest city of Kyushu. It has beaches and small fishing harbours in the north and west, rice fields and greenhouses in the middle, and mountains up to about 980 metres in the south. The city was formed in 2010 from three towns: Maebaru (前原) with the main station and shops, Shima (志摩) on the peninsula, and Nijo (二丈) along the bay to the west.",
+  "This is the busiest and best-known area in this part of the guide. It has about 101,000 people, many of whom go to work or study in Fukuoka. Farmers, fishers, craft makers, cafe owners and surfers live side by side with commuters. Monocle magazine once ranked it third among the best small cities in the world (reported in 2021).",
+  "The feeling changes from place to place. Around Maebaru it is a normal suburb. The beaches of Shima are full of visitors on fine weekends. Fukae (深江), a fishing and farming town on the train line in Nijo, is calmer, and some hamlets have mostly old people."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 101,000 (November 2026 estimate)"
+  ],
+  [
+   "Nearest airport",
+   "Fukuoka Airport, by direct subway and JR train"
+  ],
+  [
+   "Nearest station",
+   "Chikuzen-Maebaru for the city; Chikuzen-Fukae for Fukae in Nijo (JR Chikuhi Line)"
+  ],
+  [
+   "Nearest city",
+   "Fukuoka, about 42 minutes by train from Hakata to Chikuzen-Maebaru"
+  ],
+  [
+   "Car",
+   "Needed for the peninsula; useful in towns on the train line"
+  ],
+  [
+   "Main work",
+   "Commuting to Fukuoka, farming, fishing, oyster farming, tourism, crafts"
+  ]
+ ],
+ "good": [
+  "It is a surf coast with a direct train to an international airport and a large city, which is rare in rural Japan.",
+  "Food is a real strength. There are about 18 farmers' markets with local fish, vegetables, eggs, beef and pork, and prices can be lower than in city supermarkets.",
+  "Many people have moved here from Fukuoka and Tokyo, and a few long-term foreign residents have written about their life here.",
+  "There are four main surf spots within a short drive on the peninsula, and one more in Nijo, so you can choose by wind.",
+  "Winter has oyster huts, quiet beaches and good waves, so the area does not close after summer."
+ ],
+ "hard": [
+  "It is popular with buyers and visitors, so a very cheap house here needs a careful check of the reason.",
+  "The coast road and parking are under pressure from visitors. The city began to charge for parking at coast sights in about 2023 to keep traffic moving.",
+  "Surf is not steady. Summer is often flat, good days are short, and the water gets crowded on weekends.",
+  "Diving is weak. No dive shop in Itoshima was confirmed, so divers go to Fukuoka or Karatsu.",
+  "Parts of the west are within the 30 km planning zone of the Genkai nuclear power station, and an evacuation drill plan for October 2026 included residents of this zone.",
+  "Old houses here have the usual rural problems. One newcomer describes giant centipedes, crickets, many geckos and no wiring for air conditioners."
+ ],
+ "weather": [
+  "Winter is cool rather than cold. In January the average high is about 10 degrees and the average low about 2. The wind comes from the sea, which is good for waves and unpleasant for thin-walled houses. Spring warms quickly, to about 19 degrees in April and 24 in May. April and May are bright, and May has almost 200 hours of sun.",
+  "June and July are wet, with about 240 and 295 mm of rain. August is hot, near 32 degrees by day and 24 at night, with about 200 hours of sun. An unused house gets mould in this season unless somebody airs it. September still has about 190 mm of rain and typhoon risk. October and November are drier and mild, and they are good months to visit.",
+  "The normal sea surface temperature on this coast is about 14 degrees in February and March, 18 in May, 21 in June, 25 in July, 27 in August, 25.5 in September and 23 in October. A local surf guide suggests board shorts in summer, a 3 mm suit in autumn and a 5 mm suit in winter, often with boots and gloves from January to March."
+ ],
+ "nature": [
+  "The coast is the main attraction. Keya (芥屋) has a cove with calm, clear water and a famous sea cave, Keya-no-Oto (芥屋の大門), 64 metres high and made of six-sided basalt columns. Anegonohama (姉子の浜) in Nijo is called singing sand, because the quartz grains squeak under your feet when they are dry. Large parts of the shore belong to the Genkai Quasi-National Park (a nationally protected scenic area).",
+  "Inland, Mount Kaya (可也山, 365 m) stands alone over the fields, and the higher Sefuri mountains (脊振山地) in the south have hiking paths and the Shiraito waterfall (白糸の滝). Boar and snakes live in the woods, and a long-term resident says that seeing one is not so rare. Jellyfish are common at the end of summer. Driftwood and things from China and Korea also wash up on the beaches."
+ ],
+ "sea": [
+  "This is the surf coast of Fukuoka. The main season is autumn to spring, when wind over the sea brings fairly regular waves. Keya beach break is open and picks up the most swell, but it has strong currents on big days. Nogita (野北) is softer and good for beginners and longboards. Oguchi (大口) has a surf shop with lessons, and Futamigaura (二見ヶ浦) is better in strong wind but has a strong local crowd. Typhoons can bring the best days in late summer. This surf guide is from 2015, so check parking and shops again.",
+  "For swimming, the official beaches in 2026 were Keya (from 26 June to late August, 580 metres, calm because it lies deep in a bay) and Fukae (from 24 June to late August, 700 metres, shallow). Both have beach huts in summer. Neither listed a lifeguard or watch post. Snorkelling in calm rocky coves is possible in summer, but look at the wind first."
+ ],
+ "culture": [
+  "Itoshima was important very early. Old Chinese books describe a kingdom called Ito (伊都国) here about 1,800 years ago. In the Hirabaru grave (平原遺跡), thought to be the grave of a queen, people found the largest ancient bronze mirror in Japan, 46.5 cm wide. It is a National Treasure, and the city has a museum on this kingdom.",
+  "Sea and shrine belong together. At Futamigaura two rocks in the sea are joined as husband and wife by a straw rope 30 metres long that weighs a ton. They are holy to Sakurai Shrine (櫻井神社), and a white gate stands in the water. In the mountains, Raizan Sennyoji (雷山千如寺) is a temple known for its autumn leaves and a maple tree about 400 years old.",
+  "The newer culture is one of makers: pottery, wood, salt, ham, small organic farms, galleries and cafes. The campus of Kyushu University on the border with Fukuoka also lies partly in the city."
+ ],
+ "customs": [
+  "Joining a neighbourhood means work. A British resident of more than ten years writes about cleaning shrines, clearing the water channels of the rice fields and taking a turn as leader of the neighbourhood group. He also warns that people may slowly avoid you if you never learn basic Japanese. Private housing estates by the sea can have their own association with rules and fees, so read them before you buy.",
+  "The sea is shared with working fishers. In Fukuoka Prefecture you may be charged if you take shellfish such as clams or turban shell, seaweed, sea urchin or octopus from places where the cooperative holds the right. Abalone, sea cucumber and young eels are forbidden for everyone, with a fine of up to 30 million yen. Spear guns are illegal, and trolling from a private boat is not allowed.",
+  "In the surf, people often do not greet each other. This is normal here and not meant against foreigners. Do not drop in, share waves, and lift a hand to say sorry. Do not park on the narrow roads or make noise near houses."
+ ],
+ "festivals": [
+  {
+   "when": "Late April or early May (3 May in 2026)",
+   "name": "Great rope of Futamigaura (大注連縄掛祭)",
+   "what": "About 50 shrine members make a new one-ton rope and carry it through the sea to the two rocks."
+  },
+  {
+   "when": "Second Sunday of May",
+   "name": "Fukui Kagura (福井神楽), Nijo",
+   "what": "A village shrine dance with 23 parts and 14 old masks at Hakusan Shrine."
+  },
+  {
+   "when": "24 and 25 July",
+   "name": "Maebaru Yamakasa (前原山笠)",
+   "what": "Nine neighbourhoods run with floats through the town while people throw water, followed by night stalls."
+  },
+  {
+   "when": "Third Sunday of October",
+   "name": "Fukae Jinkosai (深江神幸祭)",
+   "what": "The autumn festival of Fukae, with a portable shrine carried by men aged 42, and a parade of fishing boats."
+  },
+  {
+   "when": "October to about April",
+   "name": "Oyster hut season (牡蠣小屋)",
+   "what": "More than 20 simple huts at the harbours open, and people grill oysters at their own table."
+  }
+ ],
+ "food": [
+  "Farmers' markets are a normal place to buy food here, next to the usual supermarkets. Shima no Shiki (志摩の四季) is strong in fish, Fukufuku no Sato (福ふくの里) in Nijo is close to a fishing port, and Ito Sai Sai (伊都菜彩) is run by the farm cooperative. Local specialities also include eggs, thick fried tofu and Amaou (あまおう) strawberries. From 2011 to 2015 the city landed more sea bream than any other place in Japan."
+ ],
+ "dishes": [
+  {
+   "name": "Itoshima oysters (糸島カキ)",
+   "what": "Farmed oysters grilled over charcoal in harbour huts in the cold months."
+  },
+  {
+   "name": "Somen chiri (そうめんちり)",
+   "what": "The traditional party dish of Itoshima: thin noodles with chicken, vegetables and tofu in a sweet soy broth."
+  },
+  {
+   "name": "Goma saba (胡麻鯖)",
+   "what": "Raw mackerel with sesame and soy sauce, a dish of the Fukuoka coast."
+  },
+  {
+   "name": "Mizutaki (水炊き)",
+   "what": "Chicken pieces and vegetables in a white chicken broth, eaten all over the Fukuoka area."
+  },
+  {
+   "name": "Itoshima beef and pork",
+   "what": "Meat from local farms, sold at the markets and served as steak or barbecue."
+  }
+ ],
+ "transport": [
+  "From abroad you land at Fukuoka Airport. The subway line from the airport runs on as the JR Chikuhi Line, so you reach Chikuzen-Maebaru without changing, in about 42 minutes from Hakata. Fukae is further west. Since 2021 fewer trains go there directly, and the city subway trains turn back at Maebaru, so you may have to change. From Tokyo and Osaka you can fly to Fukuoka or take the Shinkansen (fast train) to Hakata.",
+  "By car the trip from central Fukuoka takes about 35 to 40 minutes on the expressway without traffic. A highway bus goes from Hakata to Futamigaura in about 70 minutes.",
+  "On the peninsula itself, buses to Keya and Nogita exist but are infrequent, and sights are far apart. If you do not have a car, live near a station."
+ ],
+ "daily": [
+  "Most shops, clinics and offices are around Maebaru. Itoshima Medical Association Hospital (糸島医師会病院) is the local hospital, with internal medicine, surgery, neurology and rehabilitation. For other departments people can go to Fukuoka.",
+  "New housing for commuters has grown along the train line, but some hamlets are fading. A resident on the western side describes empty houses, shops without staff and long waits at the clinic for old people. He met almost no other foreigners apart from trainees and shop staff.",
+  "In March 2005 an earthquake off the west coast of Fukuoka reached 6 lower on the Japanese scale of 7 in Maebaru, and 5 upper in Shima and Nijo. Check the building year and the ground, and look at the flood and landslide map for the exact address. Internet speed must be checked by address."
+ ],
+ "residents": [
+  "The Englishman mentioned above bought his house near a station in 2014 for about 12 million yen (text shared on Reddit and republished in March 2026). He loves the solitude and the DIY life. He also says that friends from the city disappeared, that the warm interest of the neighbours lasted some months and then became neutral, and that some days he is tired of nature and takes the train to the city.",
+  "A Canadian publisher who has lived in the area since 2013 praises beach walks, fresh food and quiet, and names the drive to the city and fewer evenings out as the price (Fukuoka Now, 2021). A father from Tokyo likes the calm and the 30 to 40 minute drive (SoraNews24, 2023). A manga artist who came in 2022 had a house full of insects and wiring problems, but does not regret it. His advice is to choose the house with care."
+ ],
+ "see": [
+  {
+   "name": "Futamigaura (桜井二見ヶ浦)",
+   "what": "Two rocks and a white gate in the sea, famous at sunset around midsummer."
+  },
+  {
+   "name": "Keya-no-Oto (芥屋の大門)",
+   "what": "The large basalt sea cave, seen from a small boat between about spring and autumn."
+  },
+  {
+   "name": "Mount Tateishi (立石山)",
+   "what": "A 210 m hill behind Keya beach with a view over the coast."
+  },
+  {
+   "name": "Ito-koku History Museum (伊都国歴史博物館)",
+   "what": "Finds from the ancient kingdom of Ito."
+  },
+  {
+   "name": "Raizan Sennyoji (雷山千如寺)",
+   "what": "A mountain temple, best known for autumn colours."
+  },
+  {
+   "name": "Anegonohama (姉子の浜)",
+   "what": "The beach of singing sand in Nijo, also a surf spot."
+  }
+ ],
+ "photo": {
+  "file": "File:Futamigaura Beach and Meoto-iwa 2014-05-18 (14207420571).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Futamigaura_Beach_and_Meoto-iwa_2014-05-18_%2814207420571%29.jpg/1280px-Futamigaura_Beach_and_Meoto-iwa_2014-05-18_%2814207420571%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Futamigaura_Beach_and_Meoto-iwa_2014-05-18_(14207420571).jpg",
+  "author": "yuki5287 from Fukuoka city, Japan",
+  "license": "CC BY 2.0",
+  "alt": "The coast at Futamigaura in Itoshima with two joined rocks in the sea and a white shrine gate"
+ },
+ "sources": [
+  {
+   "title": "Itoshima, Fukuoka (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Itoshima,_Fukuoka",
+   "kind": "reference"
+  },
+  {
+   "title": "Itoshima City (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/糸島市",
+   "kind": "reference"
+  },
+  {
+   "title": "Futamigaura (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/桜井二見ヶ浦",
+   "kind": "reference"
+  },
+  {
+   "title": "Keya-no-Oto (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/芥屋の大門",
+   "kind": "reference"
+  },
+  {
+   "title": "Chikuzen-Fukae Station (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/筑前深江駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Somen chiri (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/そうめんちり",
+   "kind": "reference"
+  },
+  {
+   "title": "Living in Itoshima, by a British resident (Tokyo Calling, March 2026)",
+   "url": "https://giannisimone.substack.com/p/living-in-itoshima",
+   "kind": "resident"
+  },
+  {
+   "title": "Itoshima, one of the most liveable small cities (Fukuoka Now, 2021)",
+   "url": "https://www.fukuoka-now.com/en/itoshima-one-of-the-most-liveable-small-cities-in-the-world/",
+   "kind": "resident"
+  },
+  {
+   "title": "A family that moved to Itoshima (SoraNews24, 2023)",
+   "url": "https://soranews24.com/2023/01/18/why-are-people-moving-in-droves-to-fukuoka-prefecture-we-asked-someone-who-did-for-some-insight/",
+   "kind": "resident"
+  },
+  {
+   "title": "A manga artist who moved to Itoshima (Bunshun, 2023)",
+   "url": "https://bunshun.jp/articles/-/62731",
+   "kind": "resident"
+  },
+  {
+   "title": "Fukuoka surfing guide (Fukuoka Now, 2015)",
+   "url": "https://www.fukuoka-now.com/en/surfing-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf spots in Fukuoka (Surf Life)",
+   "url": "https://www.surf-life.blue/surf/spots/福岡県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukuoka beaches 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3318",
+   "kind": "travel"
+  },
+  {
+   "title": "Keya beach (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/spot/12425",
+   "kind": "official"
+  },
+  {
+   "title": "Great rope festival 2026 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/event/11217",
+   "kind": "official"
+  },
+  {
+   "title": "Maebaru Yamakasa 2026 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/event/11253",
+   "kind": "official"
+  },
+  {
+   "title": "Fukui Kagura (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/spot/13486",
+   "kind": "official"
+  },
+  {
+   "title": "Fukae Jinkosai 2026 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/event/11073",
+   "kind": "official"
+  },
+  {
+   "title": "Oyster huts 2026-2027 (Fukuoka tourism site)",
+   "url": "https://www.crossroadfukuoka.jp/feature/itoshima-kaki",
+   "kind": "official"
+  },
+  {
+   "title": "Local dishes of Fukuoka (Ministry of Agriculture)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/fukuoka.html",
+   "kind": "official"
+  },
+  {
+   "title": "From Hakata to Itoshima (Aumo, 2026)",
+   "url": "https://aumo.jp/articles/4202129",
+   "kind": "travel"
+  },
+  {
+   "title": "Paid parking in Itoshima (NetIB News, August 2026)",
+   "url": "https://data-max.co.jp/article/86269",
+   "kind": "news"
+  },
+  {
+   "title": "Itoshima Medical Association Hospital (Doctors File)",
+   "url": "https://doctorsfile.jp/h/46668/",
+   "kind": "reference"
+  },
+  {
+   "title": "Rules for fishing by the public (Fukuoka Prefecture)",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/yugyo-rule.html",
+   "kind": "official"
+  },
+  {
+   "title": "Genkai evacuation drill plan, October 2026 (Cabinet Office)",
+   "url": "https://www8.cao.go.jp/genshiryoku_bousai/kyougikai/pdf/05_genkai_shiryou38.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Sea temperature normals, Genkai Sea (Japan Meteorological Agency)",
+   "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area602-stat.txt",
+   "kind": "official"
+  }
+ ]
+}

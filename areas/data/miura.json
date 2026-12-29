@@ -1,0 +1,367 @@
+{
+ "slug": "miura",
+ "name": "Miura",
+ "ja": "三浦市",
+ "prefecture": "Kanagawa",
+ "group": "Izu and Sagami",
+ "houses": [
+  "B1"
+ ],
+ "climate": {
+  "station": "Miura",
+  "km": 2,
+  "high": [
+   10.6,
+   11.2,
+   14.0,
+   18.5,
+   22.4,
+   24.9,
+   28.5,
+   30.6,
+   27.4,
+   22.2,
+   17.4,
+   13.0
+  ],
+  "low": [
+   2.7,
+   3.0,
+   5.8,
+   10.4,
+   14.9,
+   18.5,
+   22.2,
+   23.8,
+   20.7,
+   15.4,
+   10.2,
+   5.3
+  ],
+  "rain": [
+   61.0,
+   68.0,
+   129.0,
+   132.0,
+   139.0,
+   180.0,
+   166.0,
+   103.0,
+   206.0,
+   211.0,
+   111.0,
+   68.0
+  ],
+  "sun": [
+   192.0,
+   173.0,
+   178.0,
+   194.0,
+   197.0,
+   144.0,
+   185.0,
+   234.0,
+   162.0,
+   149.0,
+   159.0,
+   180.0
+  ]
+ },
+ "tagline": "The flat tip of the Miura Peninsula: tuna port, vegetable fields and a long bay beach, about 65 minutes from Tokyo by train.",
+ "intro": [
+  "Miura (三浦) is a small city at the end of the peninsula south of Tokyo and Yokohama, with sea on three sides. The east side faces the mouth of Tokyo Bay and has the long sandy beach called Miura Kaigan (三浦海岸). Kikuna (菊名) is a village at the southern part of that beach. The south has the old tuna port of Misaki (三崎) and the island of Jogashima (城ヶ島). The west side is rocky, with small inlets.",
+  "Between the coasts lies a low plateau, 40 to 60 m high, covered with cabbage and radish fields. About 38,000 people live here, the smallest number of any city in Kanagawa Prefecture. The number has fallen since 1996, because many young people go to work and study in Yokosuka, Yokohama or Tokyo."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 38,000 (2026), falling"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda, a little over 1 hour"
+  ],
+  [
+   "Nearest station",
+   "Miura-Kaigan and Misakiguchi (Keikyu line)"
+  ],
+  [
+   "Nearest city",
+   "Yokosuka, directly to the north"
+  ],
+  [
+   "Car",
+   "Useful; not needed close to Miura-Kaigan station"
+  ],
+  [
+   "Main work",
+   "Farming, tuna trade and fishing, day visitors"
+  ]
+ ],
+ "good": [
+  "Close to Tokyo, with a direct train and no change.",
+  "About 2,150 hours of sun a year, more than Atami or Ito.",
+  "Diving for all levels at Jogashima and Moroiso.",
+  "Supermarkets, a home-improvement store and a city hospital inside the city.",
+  "Local vegetables and a famous tuna port."
+ ],
+ "hard": [
+  "It is not a surf town. The main beach faces Tokyo Bay and is better for windsurfing and paddle boards.",
+  "Traffic is very bad on sunny weekends and holidays, because there are few roads.",
+  "The worst expected tsunami is about 15 m on the main shores and 25 m at Jogashima. In some scenarios it arrives in 5 to 7 minutes. Active earthquake faults also cross the peninsula.",
+  "The south coast gets very strong wind in storms.",
+  "The railway stops before Misaki, so the port is a bus ride away."
+ ],
+ "weather": [
+  "The climate station is only about 2 km from the beach. January is 10.6°C by day and 2.7°C at night, a little colder at night than on the Izu coast. Winter is dry and very bright, with about 190 hours of sun in January.",
+  "June is grey and wet. August is the best beach month: 30.6°C, 234 hours of sun and only about 100 mm of rain. September and October are the wettest months, with more than 200 mm each, mostly from typhoons and autumn rain. November days still reach 17.4°C.",
+  "The sea in Sagami Bay is about 16°C in February, 22°C in June, 27°C in August and 24°C in October."
+ ],
+ "nature": [
+  "The land here has been pushed up by earthquakes again and again. You see it in the striped, bent rock layers of Jogashima and in old beaches high in the cliffs. From November to March cormorants, large black sea birds, stay on the Jogashima cliffs.",
+  "Koajiro Forest (小網代の森) is a small valley of about 70 hectares where wood, stream, marsh and tidal flat are still joined. It is known for its crabs. You must stay on the path."
+ ],
+ "sea": [
+  "Miura Kaigan beach once had about 100 beach huts and a million visitors a year. After 2020 the private operators gave up, and there was no official swimming season in 2024. The city took over in 2025. In 2026 the season was 18 July to 30 August. Wada beach on the west side was open from 3 July to 31 August. Surf forecast lists do not include a spot in the city.",
+  "Jogashima has boat dives with rock walls and cracks down to 30 m, many sea slugs, and small sharks that rest in holes. Moroiso (諸磯) is a sheltered beach dive of about 6 m with a training pool."
+ ],
+ "culture": [
+  "Misaki grew rich on boats that caught tuna far out in the ocean. Rich boat owners built large houses, and sailors rented rooms in them between trips. That time has passed: the port now mostly handles tuna landed by others. The narrow shopping streets are full of old shop houses, and in recent years newcomers have turned some into cafes, guest houses and a bookshop.",
+  "The city keeps some unusual folk arts. In Chakkirako (チャッキラコ) girls aged about 5 to 12 dance for good fishing while older women sing. It is on the UNESCO heritage list. Kikuna has its own old street theatre, Ameya-odori (飴屋踊り), the dance of the candy sellers."
+ ],
+ "customs": [
+  "This is working land, with farm trucks on the small roads and boat engines early in the morning. One foreign resident just north of the city line says it took years of greeting people before nearly everyone waved back.",
+  "At the summer festival in Misaki two lions go from house to house, right into the entrance, to drive out bad luck. Seven neighbourhoods take turns to run it. If your house is in such an area, ask what is expected from you; we could not confirm fees.",
+  "Taking abalone or sea cucumber is a crime with heavy punishment. Shells, seaweed, lobster and octopus belong to the fishing cooperatives along most of the coast."
+ ],
+ "festivals": [
+  {
+   "when": "15 January",
+   "name": "Chakkirako (チャッキラコ)",
+   "what": "Girls dance at Kainan shrine and around Misaki."
+  },
+  {
+   "when": "5 February to 3 March (2026)",
+   "name": "Miura Kaigan Cherry Blossom Festival (三浦海岸桜まつり)",
+   "what": "About 1,000 early cherry trees along the railway; the roads are jammed."
+  },
+  {
+   "when": "Mid July (18 and 19 July in 2026)",
+   "name": "Kainan Shrine Summer Festival (海南神社 夏例大祭)",
+   "what": "Lions and portable shrines in the streets of Misaki."
+  },
+  {
+   "when": "Early August (7 August in 2026)",
+   "name": "Miura Kaigan fireworks",
+   "what": "About 2,000 fireworks over the beach; 65,000 people came the year before."
+  },
+  {
+   "when": "October",
+   "name": "Kikuna Ameya-odori (菊名の飴屋踊り)",
+   "what": "Evening of comic dance and theatre by local people and children. Last confirmed in 2023, so check first."
+  }
+ ],
+ "food": [
+  "Misaki has many tuna restaurants, with queues at weekends, and a Sunday morning market. The fields give radish and cabbage in the cold months and watermelon in summer. Keikyu Store is the supermarket near Miura-Kaigan station; larger shops are on the road to Misaki."
+ ],
+ "dishes": [
+  {
+   "name": "Maguro-don (まぐろ丼)",
+   "what": "Raw tuna on rice, often with several cuts in one bowl."
+  },
+  {
+   "name": "Maguro no kabuto-yaki (まぐろのかぶと焼き)",
+   "what": "A whole roasted tuna head, the speciality of an old Misaki inn."
+  },
+  {
+   "name": "Matsuwa saba (松輪サバ)",
+   "what": "Mackerel caught one by one with a line; expensive."
+  },
+  {
+   "name": "Miura daikon (三浦大根)",
+   "what": "A large, thick white radish sold around New Year, good for stews."
+  },
+  {
+   "name": "Cabbage uni (キャベツウニ)",
+   "what": "Sea urchins raised on cabbage that could not be sold."
+  }
+ ],
+ "transport": [
+  "The Keikyu line runs from Shinagawa in Tokyo. The fastest train takes about 65 minutes to Misakiguchi, the last stop, and Miura-Kaigan is one stop before it. From Misakiguchi a bus takes 16 to 20 minutes to Misaki port. Other buses go from Miura-Kaigan along the coast to Tsurugizaki.",
+  "By car it is about 1 h 30 min from Tokyo, using the toll road to Kinugasa and then the Miura Jukan road. The resident north of the city wrote of jams of up to six hours on the worst holidays."
+ ],
+ "daily": [
+  "Miura City Hospital (三浦市立病院) covers most departments and has an emergency section. There are seven primary schools and three junior high schools.",
+  "The area around Miura-Kaigan station has a supermarket, a post office, a police box and housing estates. Ask about internet and rebuilding rules for the exact plot."
+ ],
+ "residents": [
+  "A textile artist who moved to Misaki with three children in 2018 had visited for ten years first. She likes that everybody seems to know everybody, and that many young people run their own business. Her advice is to check schools and hospitals as a resident would, not as a tourist.",
+  "An American who works at home lives in a village just across the city line in Yokosuka. He first wrote about it in 2012 and said much the same in 2024. He describes slow days, cabbage and radish fields, old neighbours, boat engines in the early morning and terrible beach traffic. We found no foreign resident's account from inside Miura city."
+ ],
+ "see": [
+  {
+   "name": "Jogashima (城ヶ島)",
+   "what": "Island with cliffs, a lighthouse and views of Mount Fuji, reached by a bridge."
+  },
+  {
+   "name": "Misaki port (三崎港)",
+   "what": "Old shopping streets, a fish market building and boats."
+  },
+  {
+   "name": "Miura Kaigan (三浦海岸)",
+   "what": "The long bay beach, 5 minutes from the station."
+  },
+  {
+   "name": "Koajiro Forest (小網代の森)",
+   "what": "A walk from the woods to a tidal flat with crabs, and fireflies in season."
+  },
+  {
+   "name": "Tsurugizaki (剱崎)",
+   "what": "The eastern cape, with a lighthouse."
+  },
+  {
+   "name": "Kainan Shrine (海南神社)",
+   "what": "The main shrine of Misaki."
+  }
+ ],
+ "photo": {
+  "file": "File:250429 Misaki Harbor 02.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/250429_Misaki_Harbor_02.jpg/1280px-250429_Misaki_Harbor_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:250429_Misaki_Harbor_02.jpg",
+  "author": "Aspere",
+  "license": "CC0",
+  "alt": "Calm water and small houses below a wooded hill at Misaki harbour"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Miura City",
+   "url": "https://ja.wikipedia.org/wiki/三浦市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Miura, Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/Miura,_Kanagawa",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Miura Kaigan",
+   "url": "https://ja.wikipedia.org/wiki/三浦海岸",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Miura-Kaigan Station",
+   "url": "https://ja.wikipedia.org/wiki/三浦海岸駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Jogashima",
+   "url": "https://ja.wikipedia.org/wiki/城ヶ島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Koajiro Forest",
+   "url": "https://ja.wikipedia.org/wiki/小網代の森",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Chakkirako",
+   "url": "https://ja.wikipedia.org/wiki/チャッキラコ",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Miura daikon",
+   "url": "https://ja.wikipedia.org/wiki/三浦大根",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Miura City Hospital",
+   "url": "https://ja.wikipedia.org/wiki/三浦市立病院",
+   "kind": "reference"
+  },
+  {
+   "title": "Kanagawa Prefecture: swimming beaches in 2026",
+   "url": "https://www.pref.kanagawa.jp/docs/e8z/cnt/f6464/r8kaisuiyokujyou.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kanagawa Prefecture: expected tsunami heights by town (2015)",
+   "url": "https://www.pref.kanagawa.jp/uploaded/attachment/774580.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kanagawa Prefecture: rules for taking shellfish and seaweed",
+   "url": "https://www.pref.kanagawa.jp/docs/kb2/docs/yugyo/isoasobi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "PADI: diving in Miura and Shonan (2025)",
+   "url": "https://www.padi.com/jp/ja/blog/diving-in-miura-and-shonan",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa tourism: Jogashima Diving Center",
+   "url": "https://www.kanagawa-kankou.or.jp/spot/7425",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa Sea Project: windsurfing at Miura Kaigan",
+   "url": "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/marine/1925/",
+   "kind": "official"
+  },
+  {
+   "title": "Surf life: Kanagawa surf spots",
+   "url": "https://www.surf-life.blue/surf/spots/神奈川県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Rurubu: day trip to Misaki by Keikyu",
+   "url": "https://rurubu.jp/andmore/article/22729",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Kainan Shrine Summer Festival 2026",
+   "url": "https://rurubu.jp/andmore/spot/20006060",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Miura Kaigan fireworks 2026",
+   "url": "https://rurubu.jp/andmore/spot/20004259",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa tourism: Miura Kaigan Cherry Blossom Festival",
+   "url": "https://www.kanagawa-kankou.or.jp/spot/7369",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa Shimbun: Kikuna Ameya-odori (2023)",
+   "url": "https://www.kanaloco.jp/news/life/article-1029713.html",
+   "kind": "news"
+  },
+  {
+   "title": "Kanagawa Shimbun: tuna boat owner's house becomes a share house (2023)",
+   "url": "https://www.kanaloco.jp/news/life/article-1001009.html",
+   "kind": "news"
+  },
+  {
+   "title": "OnTrip JAL: Misaki (2020)",
+   "url": "https://www.jal.co.jp/ja-jp/ontrip/kanto/17405910.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa Prefecture: a textile artist who moved to Miura",
+   "url": "https://www.pref.kanagawa.jp/docs/y2w/related_population/content/miura1.html",
+   "kind": "resident"
+  },
+  {
+   "title": "The Jaded Cynic: life on a smaller scale (2012, 2024)",
+   "url": "https://thejadedcynic.substack.com/p/life-on-a-smaller-scale-lived-at",
+   "kind": "resident"
+  }
+ ]
+}

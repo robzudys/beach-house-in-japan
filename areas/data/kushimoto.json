@@ -1,0 +1,378 @@
+{
+ "slug": "kushimoto",
+ "name": "Kushimoto and Kii Oshima",
+ "ja": "串本町・紀伊大島",
+ "prefecture": "Wakayama",
+ "group": "Kansai",
+ "houses": [
+  "M6"
+ ],
+ "climate": {
+  "station": "Shionomisaki",
+  "km": 7,
+  "high": [
+   11.4,
+   12.4,
+   15.2,
+   18.8,
+   22.5,
+   24.7,
+   28.2,
+   29.8,
+   27.6,
+   23.2,
+   18.7,
+   13.8
+  ],
+  "low": [
+   5.2,
+   5.3,
+   8.2,
+   12.3,
+   16.6,
+   19.9,
+   23.8,
+   24.8,
+   22.1,
+   17.7,
+   12.4,
+   7.5
+  ],
+  "rain": [
+   98.0,
+   118.0,
+   186.0,
+   212.0,
+   237.0,
+   365.0,
+   298.0,
+   260.0,
+   339.0,
+   287.0,
+   152.0,
+   103.0
+  ],
+  "sun": [
+   193.0,
+   188.0,
+   199.0,
+   202.0,
+   193.0,
+   132.0,
+   193.0,
+   235.0,
+   177.0,
+   170.0,
+   178.0,
+   194.0
+  ]
+ },
+ "tagline": "Southernmost town of Honshu: coral, tuna and diving, with a shrinking population and very little time to escape a tsunami.",
+ "intro": [
+  "Kushimoto (串本) is the last town at the bottom of the Kii Peninsula and the southernmost point of Honshu, Japan's main island. The town centre stands on a low strip of sand that joins Cape Shionomisaki (潮岬) to the mainland. Kii Oshima (紀伊大島) is the big island on the east side, joined to the town by a road bridge since 1999.",
+  "The island is about 8 km long and 2.5 km wide, with cliffs around most of it. Around 1,000 people live there, in small villages called Oshima, Sue (須江) and Kashino (樫野). The wider town lives from bonito, spiny lobster, farmed tuna, strawberries and citrus fruit, visitors, and now a private rocket launch site.",
+  "This is a quiet place that is getting emptier. The prefecture counted 480 fewer people in the year to April 2026, a fall of 3.7 percent, one of the fastest in Wakayama. Divers, anglers and summer families bring busy weekends."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 12,500 in the town (April 2026, worked out from prefecture figures); about 1,000 on Kii Oshima"
+  ],
+  [
+   "Nearest airport",
+   "Nanki-Shirahama, about 55 km from town, about 1 hour by car; flights to Tokyo Haneda"
+  ],
+  [
+   "Nearest station",
+   "Kushimoto (JR Kisei Line, also called Kinokuni Line)"
+  ],
+  [
+   "Nearest city",
+   "Shingu, on the same railway line to the north-east"
+  ],
+  [
+   "Car",
+   "Needed. The island bus runs only about six times a day"
+  ],
+  [
+   "Main work",
+   "Fishing and fish farming, fruit farming, tourism, public services"
+  ]
+ ],
+ "good": [
+  "Diving close to home all year. Table corals grow here because of the warm Kuroshio current.",
+  "A mild winter: average January days reach 11 degrees and nights stay near 5.",
+  "A real story of kindness to foreigners. The island's rescue of Turkish sailors in 1890 is still remembered every year."
+ ],
+ "hard": [
+  "Tsunami danger is as serious as it gets in Japan. The prefecture's March 2026 estimate gives a first arrival of one minute at one point in the town. The mayor stressed that this is not the time for the whole town, but he called the result very severe.",
+  "Typhoons hit directly. Japanese people call this kind of coast 'Typhoon Ginza', after a busy shopping street.",
+  "The railway between Shirahama and Shingu has too few passengers, and local governments and JR are working to raise use of it. In April to September 2026 limited express trains had about half of the target number of riders.",
+  "Few people, few shops and few young families mean that a house may be hard to sell again.",
+  "Rain is heavy. Around 2,650 mm falls in an average year at the Shionomisaki station."
+ ],
+ "weather": [
+  "Winter is short and bright. December to February are the driest months, with about 100 to 120 mm of rain and more than 185 hours of sunshine each. A strong north wind can make a winter day feel colder and the sea rough.",
+  "The wet months are June, with 365 mm, and September, with 339 mm. July and August are warm and sunny, but nights stay near 24 or 25 degrees, so a closed house will be damp and needs air and a dehumidifier. From August to October typhoons can close roads and stop trains and boats.",
+  "The sea just west of the town averages 17.4 degrees in February and 28.6 in August, and stays above 24 from July to October (Japan Meteorological Agency, 2016 to 2025). September and October water is warm, but that is also typhoon time."
+ ],
+ "nature": [
+  "Much of this coast is in Yoshino-Kumano National Park. The most famous sight is Hashigui-iwa (橋杭岩), about 40 rock towers standing in a line for 850 metres. They are hard volcanic rock left behind after softer mudstone wore away.",
+  "Under the water, tropical and cooler-water animals live together. The town says the coral groups here are the northernmost of their kind in the world. Green turtles can be seen in summer. Inland, steep forest hills feed clear rivers such as the Koza (古座川), where people canoe.",
+  "We found no reliable local source on wild boar, snakes or jellyfish on the island, so ask the neighbours."
+ ],
+ "sea": [
+  "Diving is the main reason to choose this place. Most dives in Kushimoto are from boats. Inner sites are under ten minutes from the port, and the open-sea site Asaji (浅地) is about 20 minutes away and is known for schools of amberjack. Local divers call September to November the best season, if no typhoon comes. Sue on Kii Oshima has its own dive centre, calm bays between islands, small creatures and Japanese horned sharks. Its opening months were not confirmed.",
+  "For swimming, Hashigui beach near the town is shallow and calm, and was open from 27 June to 31 August in 2026. There is also a small beach at Shirano (白野) in Sue. Surfing is a weaker point: wave guides say the southern Wakayama coast reacts to south and west swell but is not constant, and the main surf beach of the prefecture is Isonoura, far to the north near Wakayama city. We could not confirm a good surf spot on the island, or lifeguard cover."
+ ],
+ "culture": [
+  "The event people are proudest of happened on 16 September 1890. The Turkish navy ship Ertugrul was wrecked in a typhoon off Kashino, and more than 500 men died. Villagers rescued and nursed the survivors. The island has a memorial, a cemetery and the Turkish Memorial Museum, and the town still holds a memorial ceremony.",
+  "From the late 1800s many men from this area worked as pearl-shell divers near Australia. The work was deadly, and a local group is still tracing those who never came home."
+ ],
+ "customs": [
+  "In the Oshima harbour festival the whole district takes part in the rites. A newcomer who owns a house in a village should expect to be asked about the neighbourhood association, cleaning days and disaster drills. Ask the seller or the district head what the duties and fees are, because we found no written list for Sue.",
+  "Lobster, shellfish and other sea animals belong to a fishing economy here. One famous dive site opens only when lobster nets are not in use, and dive prices include a payment to the fishing cooperative. Do not collect anything from the rocks without asking the cooperative.",
+  "The tourist association itself says that people may seem a little reserved at first, and that the distance goes away as they learn your face."
+ ],
+ "festivals": [
+  {
+   "when": "January",
+   "name": "Southernmost Fire Festival (本州最南端の火祭り)",
+   "what": "Held on 17 January in 2026. The large grass field at Cape Shionomisaki is burned after dark, started with fire arrows shot by the school archery club."
+  },
+  {
+   "when": "February",
+   "name": "Minato Matsuri (水門祭)",
+   "what": "The harbour shrine festival of Oshima village, with a race between two rowing boats. It was held on 14 February 2026 and is protected by the prefecture."
+  },
+  {
+   "when": "July",
+   "name": "Kochi Matsuri (河内祭)",
+   "what": "Three decorated boats go up the Koza river to a sacred island. It is a national folk culture treasure and was planned for 25 and 26 July 2026."
+  },
+  {
+   "when": "Late July to early August",
+   "name": "Kushimoto Matsuri (串本まつり)",
+   "what": "The town's summer festival, with beach games, a street dance to the local folk song and harbour fireworks."
+  },
+  {
+   "when": "First Sunday of December",
+   "name": "Nenneko Matsuri (ねんねこ祭)",
+   "what": "A shrine festival in Tawara with an old rite of baby-minding, visited by parents of small children."
+  }
+ ],
+ "food": [
+  "People eat a lot of fish. Bonito is caught with a trolling method called kenken (ケンケン漁), which the town says began here, and is sold as Shorasan-gatsuo; shorasan is a dialect word for a kind person. Bluefin tuna is farmed near Oshima. The supermarket is in Kushimoto town, about 10 minutes by car from Sue. The island has only a small shop and a few places to eat."
+ ],
+ "dishes": [
+  {
+   "name": "Katsuo chazuke (かつお茶漬け)",
+   "what": "Bonito slices in sesame sauce on rice, finished with hot tea."
+  },
+  {
+   "name": "Tuna shabu-shabu (マグロしゃぶしゃぶ)",
+   "what": "Thin slices of local farmed tuna, eaten raw or dipped for a moment in hot broth."
+  },
+  {
+   "name": "Utsubo ageni (うつぼ揚煮)",
+   "what": "Moray eel, fried and then cooked in a sweet sauce as a snack."
+  },
+  {
+   "name": "Okaisan (おかいさん)",
+   "what": "Thin rice porridge cooked in roasted tea, an everyday dish in Wakayama."
+  },
+  {
+   "name": "Mehari-zushi (めはりずし)",
+   "what": "A big rice ball wrapped in pickled mustard leaf, once a lunch for forest and fishing work."
+  },
+  {
+   "name": "Ise-ebi (伊勢海老)",
+   "what": "Spiny lobster, landed here in large amounts for Wakayama and served raw or grilled."
+  }
+ ],
+ "transport": [
+  "From Osaka, the Kuroshio limited express takes about 3 hours 30 minutes or more from Shin-Osaka. From Nagoya it is about 4 hours 30 minutes with one change. From Tokyo, fly from Haneda to Nanki-Shirahama in about 80 minutes, then take a direct bus, or a hired car for about one hour.",
+  "By car, the motorway now ends at Susami-Minami. After that you use National Route 42 along the coast, which can be closed by waves in a typhoon. The 19 km motorway section to Kushimoto should open in August 2027. It is built high above the sea, so it will also be an emergency road. The Osaka route is busy on summer weekends.",
+  "Town buses cost 200 yen a ride and run every day, but the service is thin. The Oshima line links the island villages with Kushimoto station and the hospital. Buses and trains stop in severe weather, and on launch days there are road limits near the rocket site at Tawara, on the mainland side."
+ ],
+ "daily": [
+  "Kushimoto town has a supermarket, convenience stores, restaurants and the public hospital, which has 114 beds and is closed for normal visits at weekends. The new motorway is meant to shorten the trip to a large emergency hospital outside the town. The town moved its offices from 3 metres to about 50 metres above sea level in 2021 because of the tsunami risk, and the hospital is on the same high ground.",
+  "Internet speed on the island was not confirmed. Ask which fibre company serves the exact address. The town runs a satellite office in Koza. Expect little English.",
+  "Keep water, food and light for several days in typhoon season. The tsunami hazard map was due to be redrawn in the year to March 2027, so ask for the newest one and walk the route to high ground before you buy."
+ ],
+ "residents": [
+  "A woman in her twenties who moved alone from Tokyo in April 2020 to work at the marine park told a government migration site that her commute went from over an hour by train to 15 minutes by bicycle. Her company flat cost only 5,000 yen a month. The hard part was shops: the nearest supermarket was 15 minutes by car or 30 by bicycle. She said online shopping and video calls filled most of the gap.",
+  "A family that moved after the 2011 earthquake told the prefecture's magazine that streams and rice fields became the children's playground and that neighbours are close. That magazine promotes the area and mentions no problems. We found no independent account from a resident of Kii Oshima itself."
+ ],
+ "see": [
+  {
+   "name": "Hashigui-iwa (橋杭岩)",
+   "what": "The line of rock towers by Route 42, best at sunrise."
+  },
+  {
+   "name": "Kashinozaki Lighthouse (樫野埼灯台)",
+   "what": "Stone lighthouse of 1870 at the east end of the island."
+  },
+  {
+   "name": "Turkish Memorial Museum (トルコ記念館)",
+   "what": "The story of the 1890 shipwreck, near the sailors' graves."
+  },
+  {
+   "name": "Umikongo (海金剛)",
+   "what": "Sharp rocks and cliffs on the island, seen from a viewpoint."
+  },
+  {
+   "name": "Marine Park (串本海中公園)",
+   "what": "Aquarium and an underwater viewing tower 140 metres from the shore."
+  },
+  {
+   "name": "Cape Shionomisaki (潮岬)",
+   "what": "The southernmost cape of Honshu, with a wide grass field."
+  }
+ ],
+ "photo": {
+  "file": "File:Kii oshima zenkei.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kii_oshima_zenkei.JPG/1280px-Kii_oshima_zenkei.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Kii_oshima_zenkei.JPG",
+  "author": "Opqr",
+  "license": "CC BY-SA 3.0",
+  "alt": "Kii Oshima island seen across the water from Kushimoto harbour"
+ },
+ "sources": [
+  {
+   "title": "Town of Kushimoto: access",
+   "url": "https://www.town.kushimoto.wakayama.jp/kanko/access/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: message on the 2026 tsunami estimate",
+   "url": "https://www.town.kushimoto.wakayama.jp/bousai/nankai-torafu_sotei-minaoshi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: community bus",
+   "url": "https://www.town.kushimoto.wakayama.jp/kurashi/community-bus/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: opening date of the Susami-Kushimoto road",
+   "url": "https://www.town.kushimoto.wakayama.jp/sangyo/kensetsu/kaitsuyotei_comment_20261209.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: Minato Matsuri",
+   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/minatomaturi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: Nenneko Matsuri",
+   "url": "https://www.town.kushimoto.wakayama.jp/kanko/event/nennneko.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: seafood",
+   "url": "https://www.town.kushimoto.wakayama.jp/kanko/tokusan/kaisanbutsu.html",
+   "kind": "official"
+  },
+  {
+   "title": "Town of Kushimoto: hospital",
+   "url": "https://www.town.kushimoto.wakayama.jp/fukushi/hospital/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Nanki Kushimoto Tourism Association: about the town",
+   "url": "https://kankou-kushimoto.jp/about",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: population estimate, April 2026",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/020300/suikei/d00222628_d/fil/r0804.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kisei Line council: Shingu-Shirahama section, December 2026",
+   "url": "https://www.westjr.co.jp/press/article/2026/12/17/items/261217_00_press_shingu_shirahama.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: local food of Wakayama",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/wakayama.html",
+   "kind": "official"
+  },
+  {
+   "title": "Wakayama Prefecture: Kushimoto leaflet (food)",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/022200/anabawakayama/index_d/fil/kushimoto.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Government migration site: aquarium keeper in Kushimoto",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle15.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Wakayama magazine Nagomi: family who moved to Kushimoto",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/p49/p18_19.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Marine Diving web: Kushimoto",
+   "url": "https://en.marinediving.com/area/kushimoto/",
+   "kind": "travel"
+  },
+  {
+   "title": "Asoview: boat diving at Sue",
+   "url": "https://www.asoview.com/item/activity/pln3000047797/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf life: Wakayama surf spots",
+   "url": "https://www.surf-life.blue/surf/spots/和歌山県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Hashigui beach opening 2026",
+   "url": "https://resemom.jp/release/prtimes/20260622/190893.html",
+   "kind": "news"
+  },
+  {
+   "title": "Norimono News: motorway to Kushimoto",
+   "url": "https://trafficnews.jp/post/541940",
+   "kind": "news"
+  },
+  {
+   "title": "FRaU: Susami and Kushimoto (sponsored article)",
+   "url": "https://gendai.media/articles/-/140037",
+   "kind": "travel"
+  },
+  {
+   "title": "Kushimoto Matsuri 2026",
+   "url": "https://prtimes.jp/main/html/rd/p/000000048.000182609.html",
+   "kind": "official"
+  },
+  {
+   "title": "Iko-yo: Southernmost Fire Festival 2026",
+   "url": "https://iko-yo.net/events/546237",
+   "kind": "travel"
+  },
+  {
+   "title": "Nippon Tabi Magazine: Kochi Matsuri 2026",
+   "url": "https://tabi-mag.jp/koza-kouchimatsuri/",
+   "kind": "travel"
+  },
+  {
+   "title": "Japanese Wikipedia: Kii Oshima",
+   "url": "https://ja.wikipedia.org/wiki/紀伊大島",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Kushimoto",
+   "url": "https://ja.wikipedia.org/wiki/串本町",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Hashigui-iwa",
+   "url": "https://ja.wikipedia.org/wiki/橋杭岩",
+   "kind": "reference"
+  }
+ ]
+}

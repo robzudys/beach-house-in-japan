@@ -1,0 +1,328 @@
+{
+ "slug": "akashi",
+ "name": "Akashi",
+ "ja": "明石市",
+ "prefecture": "Hyogo",
+ "group": "Kansai",
+ "houses": [
+  "W1"
+ ],
+ "climate": {
+  "station": "Akashi",
+  "km": 7,
+  "high": [
+   9.1,
+   9.5,
+   12.5,
+   17.4,
+   22.2,
+   25.6,
+   29.4,
+   31.5,
+   28.3,
+   23.0,
+   17.2,
+   11.7
+  ],
+  "low": [
+   1.5,
+   1.7,
+   4.4,
+   9.3,
+   14.6,
+   19.0,
+   23.4,
+   24.9,
+   20.8,
+   14.6,
+   8.7,
+   3.7
+  ],
+  "rain": [
+   35.0,
+   51.0,
+   84.0,
+   90.0,
+   115.0,
+   151.0,
+   152.0,
+   86.0,
+   163.0,
+   118.0,
+   59.0,
+   49.0
+  ],
+  "sun": [
+   168.0,
+   154.0,
+   186.0,
+   197.0,
+   205.0,
+   154.0,
+   186.0,
+   240.0,
+   169.0,
+   177.0,
+   162.0,
+   165.0
+  ]
+ },
+ "tagline": "A busy fishing and commuter city beside Kobe, with trains, calm beaches and very good seafood",
+ "intro": [
+  "Akashi (明石市) is a long, narrow city on the Seto Inland Sea, just west of Kobe. About 300,000 people live here, many of them commuters to Kobe and Osaka, and unlike most coastal towns in Japan it is still growing.",
+  "Fujie (藤江) is an old fishing quarter in the middle of the city's coast, with narrow lanes, its own small station and a sandy shore. From the beach you look over a busy sea lane to Awaji Island. The famous Akashi Kaikyo bridge is in view to the east, although it really starts in Kobe."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 306,000 (February 2024)"
+  ],
+  [
+   "Nearest airport",
+   "Kobe; Osaka Itami and Kansai are also within reach"
+  ],
+  [
+   "Nearest station",
+   "Fujie, on the private Sanyo railway; bullet trains stop at Nishi-Akashi"
+  ],
+  [
+   "Nearest city",
+   "Akashi itself; central Kobe is 15 minutes by train from Akashi station"
+  ],
+  [
+   "Car",
+   "Not needed for daily life"
+  ],
+  [
+   "Main work",
+   "Factories, commuting to Kobe and Osaka, fishing, seaweed and sake"
+  ]
+ ],
+ "good": [
+  "You can live without a car. Trains, supermarkets, clinics and a general hospital are all close.",
+  "Osaka is only about 40 minutes by fast train from Akashi station.",
+  "The climate is mild, with little rain in winter and almost no snow.",
+  "The seafood is some of the best known in western Japan.",
+  "The city is used to new people, many of them young families."
+ ],
+ "hard": [
+  "There is no surf, and the water is not clear enough to make diving a reason to come.",
+  "The sea is only a summer sea. It falls to about 10 degrees in February.",
+  "This is a dense city with large factories, not a quiet beach village.",
+  "In 2026 the city found PFAS, long-lasting industrial chemicals, above the national guideline in well and spring water at five of seven places tested.",
+  "The 1995 Kobe earthquake destroyed or damaged thousands of houses here. Low land by the shore also has flood, storm-surge and tsunami maps that you must check."
+ ],
+ "weather": [
+  "Akashi has the dry, sunny weather of the Inland Sea. January days reach about 9 degrees and nights fall to 1 or 2. December and January are the driest months, and it snows very little.",
+  "The rainy season brings about 150 millimetres in both June and July. August is the hottest and sunniest month, with days near 32 degrees and nights near 25. September is the wettest month, at about 163 millimetres.",
+  "In Japan Meteorological Agency averages for this part of the Inland Sea, the water is above 24 degrees only from July to September."
+ ],
+ "nature": [
+  "Akashi is flat and almost fully built up. Nature here means the sea, the sky and many farm ponds. A walking and cycling path called Hama no Sanpomichi follows the shore for about 8 kilometres, and the Harima cycling road goes on to Himeji, about 35 kilometres in all, with few hills.",
+  "The strait in front of the city is only 3.6 kilometres wide. The beaches in the west look towards the sunset. A fossil elephant was dug out of the coast there in the 1960s."
+ ],
+ "sea": [
+  "There are no waves for surfing. People come for stand-up paddle boards, kayaks, beach volleyball and fishing. The main swimming beach is Hayashizaki (林崎), near Fujie. In 2026 it was planned to be open from 4 July to 30 August, with a watch from 8:00 to 17:00. We could not confirm a guarded swimming season at Fujie itself.",
+  "The water is calm but not tropical: an older travel guide calls the sand coarse and the water a little dirty, while the city guide calls Hayashizaki clear and shallow. Stay well away from the strait, where the tide is dangerous."
+ ],
+ "culture": [
+  "Akashi grew in the 1600s as a castle town on the main road from Osaka to the west. Two towers and the great stone walls of the castle still stand beside the station. The swordsman Miyamoto Musashi is said to have planned the streets.",
+  "The city calls itself the town of time. The line of 135 degrees east, which sets the time for all of Japan, runs through it, and a planetarium with a large clock stands on the line. Akashi has also made sake for more than 300 years, and six makers were working in 2019.",
+  "In recent years the city became known in all Japan for its help to families, such as free medical care for children."
+ ],
+ "customs": [
+  "The old districts still keep their shrine festivals. In autumn they carry futon-daiko (布団太鼓), heavy drum floats with a roof of stacked cushions. There are about 40 in the city, and each belongs to a neighbourhood.",
+  "In Fujie the residents run a small free meeting space inside the station building, opened in 2021. It is a good first place to say hello.",
+  "The sea is a workplace. In most coastal parts of Hyogo prefecture, octopus, turban shells, clams, sea cucumber and wakame seaweed are covered by fishing rights, and taking them can be punished."
+ ],
+ "festivals": [
+  {
+   "when": "July",
+   "name": "Oshataka boat ritual (おしゃたか舟神事)",
+   "what": "Men of Iwaya Shrine jump into the harbour, swim and throw small wooden boats forward to pray for safety and good fishing. Held in July 2026."
+  },
+  {
+   "when": "Late August",
+   "name": "Noryo Festival (納涼フェスティバル)",
+   "what": "Food stalls, music and summer dancing in Akashi Park; planned for 29 and 30 August in 2026."
+  },
+  {
+   "when": "October",
+   "name": "Autumn shrine festivals (秋祭り)",
+   "what": "Drum floats, lion dances and rituals in many districts, mostly around the second weekend of the month."
+  }
+ ],
+ "food": [
+  "Life in Akashi is built around fish. Boats land it during the day and it is sold the same afternoon in Uontana (魚の棚), a covered market street of more than 100 shops near Akashi station. The strong tide is said to make the sea bream and octopus firm and tasty. Octopus has become scarcer: the summer catch of 2021 was only about 15 percent of that of 2017, so it is not cheap."
+ ],
+ "dishes": [
+  {
+   "name": "Akashiyaki (明石焼き)",
+   "what": "Soft egg balls with octopus, dipped in clear warm soup. Local people also call them tamagoyaki."
+  },
+  {
+   "name": "Akashi octopus (明石ダコ)",
+   "what": "Eaten raw, boiled, fried or cooked with rice."
+  },
+  {
+   "name": "Akashi sea bream (明石鯛)",
+   "what": "A firm white fish, most often eaten raw or grilled with salt."
+  },
+  {
+   "name": "Ikanago no kugini (いかなごのくぎ煮)",
+   "what": "Tiny spring fish cooked slowly with soy sauce, sugar and ginger."
+  },
+  {
+   "name": "Akashi nori (明石のり)",
+   "what": "Dried seaweed sheets, grown in the sea in front of the city."
+  }
+ ],
+ "transport": [
+  "From Tokyo you take the Shinkansen to Nishi-Akashi, sometimes with a change to a slower bullet train. JR rapid trains link Akashi with central Kobe in about 15 minutes and Osaka in about 40. The Sanyo line, which has stations every kilometre or two along the shore, runs through Fujie between Kobe and Himeji.",
+  "Buses cover most of the city, and the flat land suits a bicycle. From Akashi harbour a small passenger ferry, without cars, crosses to Awaji Island in 13 minutes, from about 5:00 to 23:00. In the lanes of old Fujie a car often cannot reach the house, so check parking before anything else."
+ ],
+ "daily": [
+  "Supermarkets, a 24-hour shop and a drugstore are within about 2 kilometres of Fujie, and Akashi Medical Center, a general hospital, is less than 3 kilometres away.",
+  "There are many schools, and new nurseries have been built because so many families arrived. English is not common in shops."
+ ],
+ "residents": [
+  "A young teacher from Trinidad and Tobago, who worked in a high school in Okubo, wrote in 2019 that apartment blocks and rice fields stand side by side there. After a day in Kobe she noticed how quiet Akashi is.",
+  "A Japanese writer who moved here after getting married praised the free medical care for children, the school lunches and the short train ride to work in a 2021 article. Most published stories come from families like his. We found no account by a foreign owner of a house in Fujie."
+ ],
+ "see": [
+  {
+   "name": "Uontana market (魚の棚商店街)",
+   "what": "The city's fish market street, and the best place to try akashiyaki."
+  },
+  {
+   "name": "Akashi Castle and park (明石城)",
+   "what": "Two old towers, stone walls and a large free park, popular when the cherry trees flower."
+  },
+  {
+   "name": "Akashi Planetarium (明石市立天文科学館)",
+   "what": "A planetarium and museum of time, exactly on the line of Japan's standard time."
+  },
+  {
+   "name": "Hayashizaki beach (林崎海岸)",
+   "what": "The main summer beach, with palm trees and a view of the great bridge."
+  },
+  {
+   "name": "Okura beach (大蔵海岸)",
+   "what": "A beach with space for barbecues and fishing, close to the bridge."
+  },
+  {
+   "name": "Old Akashi lighthouse (旧灯台)",
+   "what": "A stone lighthouse from 1657 at the harbour, one of the oldest in Japan."
+  }
+ ],
+ "photo": {
+  "file": "File:Port of Akashi,明石港と漁船 DSCF1882.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Port_of_Akashi%2C%E6%98%8E%E7%9F%B3%E6%B8%AF%E3%81%A8%E6%BC%81%E8%88%B9_DSCF1882.jpg/1280px-Port_of_Akashi%2C%E6%98%8E%E7%9F%B3%E6%B8%AF%E3%81%A8%E6%BC%81%E8%88%B9_DSCF1882.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Akashi,明石港と漁船_DSCF1882.jpg",
+  "author": "松岡明芳",
+  "license": "CC BY-SA 3.0",
+  "alt": "Fishing boats in Akashi harbour"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Akashi",
+   "url": "https://ja.wikipedia.org/wiki/明石市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Akashi",
+   "url": "https://en.wikipedia.org/wiki/Akashi,_Hyōgo",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Akashi",
+   "url": "https://en.wikivoyage.org/wiki/Akashi",
+   "kind": "travel"
+  },
+  {
+   "title": "Wikipedia (Japanese): Uontana market",
+   "url": "https://ja.wikipedia.org/wiki/魚の棚",
+   "kind": "reference"
+  },
+  {
+   "title": "Akashi Tourism Association: photo and coast guide (2024)",
+   "url": "https://www.yokoso-akashi.jp/sites/default/files/pdf_guide_2024-6-7.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Rurubu: Hyogo beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3307?page=1",
+   "kind": "travel"
+  },
+  {
+   "title": "Kobe Shimbun: Hayashizaki beach opens (July 2026)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202607/0020555184.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: Oshataka boat ritual (July 2026)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202607/0020616884.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: summer festival in Akashi Park (August 2026)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202608/0020710067.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: autumn festivals (October 2025)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202510/0019548737.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: the oldest drum float (2021)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202101/0014041905.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: octopus catch at a record low (2022)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202204/0015249669.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: PFAS in well water (November 2026)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202611/0021048713.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: residents' space in Fujie station (2021)",
+   "url": "https://www.kobe-np.co.jp/news/akashi/202107/0014464617.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Embassy of Japan in Trinidad and Tobago: a teacher in Akashi (2019)",
+   "url": "https://www.tt.emb-japan.go.jp/itpr_ja/11_000001_00715.html",
+   "kind": "resident"
+  },
+  {
+   "title": "BCN+R: a writer who moved to Akashi (2021)",
+   "url": "https://www.bcnretail.com/market/detail/20210612_230243.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Hyogo Prefecture: fishing rules",
+   "url": "https://web.pref.hyogo.lg.jp/nk16/documents/yugyosenwookonauniatatte.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Hyogo Prefecture: Nankai Trough tsunami flood maps (2026)",
+   "url": "https://web.pref.hyogo.lg.jp/kk41/nantorashinsuisouteizu.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: food of Hyogo",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/hyogo.html",
+   "kind": "official"
+  },
+  {
+   "title": "Nippon Tabi Magazine: ferry from Akashi to Awaji",
+   "url": "https://tabi-mag.jp/hg0325/",
+   "kind": "travel"
+  }
+ ]
+}

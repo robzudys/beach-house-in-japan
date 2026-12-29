@@ -1,0 +1,329 @@
+{
+ "slug": "nagasaki-nomozaki",
+ "name": "Nomozaki, south of Nagasaki city",
+ "ja": "長崎市野母崎",
+ "prefecture": "Nagasaki",
+ "group": "Kyushu",
+ "houses": [
+  "B3"
+ ],
+ "climate": {
+  "station": "Nomozaki",
+  "km": 4,
+  "high": [
+   9.8,
+   11.0,
+   14.0,
+   18.2,
+   21.8,
+   24.3,
+   28.1,
+   30.4,
+   27.4,
+   22.7,
+   17.4,
+   12.3
+  ],
+  "low": [
+   4.7,
+   5.0,
+   7.4,
+   11.4,
+   15.4,
+   19.0,
+   23.0,
+   24.0,
+   21.1,
+   16.6,
+   11.8,
+   6.8
+  ],
+  "rain": [
+   61.0,
+   69.0,
+   108.0,
+   131.0,
+   133.0,
+   286.0,
+   221.0,
+   163.0,
+   167.0,
+   93.0,
+   100.0,
+   67.0
+  ],
+  "sun": [
+   103.0,
+   132.0,
+   173.0,
+   199.0,
+   204.0,
+   138.0,
+   215.0,
+   248.0,
+   196.0,
+   201.0,
+   149.0,
+   117.0
+  ]
+ },
+ "tagline": "Quiet fishing villages at the southern tip of a long peninsula, inside Nagasaki city but 45 minutes from its centre.",
+ "intro": [
+  "Nomozaki (野母崎) is the southern end of the Nagasaki Peninsula in Kyushu. It was a separate town until January 2005 and is now a district of Nagasaki city, so the city office far away decides on roads, buses and schools. The main villages are Takahama (高浜) on the west side, Nomo (野母), Wakimisaki (脇岬), and Kabashima (樺島), a small island joined by a bridge in 1986.",
+  "The land is hilly and narrow, and the villages sit on small flat strips by the sea. People live from coastal fishing, small farming and some tourism. The district had 5,262 people in February 2018, and it has been getting smaller and older. Wakimisaki has a fishing port and one of the longer beaches. Visitors come for the beaches in summer, the dinosaur museum and the winter daffodils, but this is a working village area, not a resort.",
+  "From the west side you can see Hashima (端島), known as Gunkanjima or Battleship Island, an empty coal mining island about 4.5 km from the peninsula. It is part of a UNESCO World Heritage site."
+ ],
+ "facts": [
+  [
+   "Population",
+   "5,262 in the Nomozaki district (February 2018)"
+  ],
+  [
+   "Nearest airport",
+   "Nagasaki Airport in Omura (the motorway exit there is about 54 km away)"
+  ],
+  [
+   "Nearest station",
+   "Nagasaki, then a bus; there is no railway on the peninsula"
+  ],
+  [
+   "Nearest city",
+   "Nagasaki, about 45 minutes by car to the centre"
+  ],
+  [
+   "Car",
+   "Needed for normal life; buses exist but some trips need a change"
+  ],
+  [
+   "Main work",
+   "Coastal fishing and small farming, some tourism"
+  ]
+ ],
+ "good": [
+  "There are two beaches on two sides. A newcomer says that when one side is rough, the other is often calm.",
+  "A big city with a university hospital, trains and an airport is on the same land, with no ferry.",
+  "Winters are mild: January days reach 9.8°C and nights 4.7°C, and frost is rare.",
+  "Fast fibre internet reached the whole district in February 2022, according to the city.",
+  "The sea here is a little warmer in winter than on the Fukuoka and Iki side."
+ ],
+ "hard": [
+  "The district is ageing and shrinking. Four primary schools became one in 2010, and the high school has closed.",
+  "One main road, Route 499, carries almost everything. In strong wind, beach sand blows onto it near Wakimisaki.",
+  "Steep slopes slide. The big botanical garden in Wakimisaki closed in 2017 because landslides became too costly to stop.",
+  "Buses from central Nagasaki need a change at Sanwa in the middle of the day. Residents complained to the mayor about the long wait in 2022.",
+  "Few houses reach the open market. In 2022 only five from Nomozaki were in the city's vacant house bank."
+ ],
+ "weather": [
+  "The sea keeps this place mild. In January and February the average day is 10 to 11°C and the night about 5°C. Winter is grey, with only 103 hours of sun in January, and the west side takes the north-west wind. April and May are pleasant, 18 to 22°C and sunny.",
+  "June (286 mm) and July (221 mm) bring the rainy season, when old houses get damp and mould grows fast. August averages 30.4°C by day, which is cooler than inland Kyushu, but nights stay at 24°C. Typhoons come in summer and autumn; the end of a peninsula has little shelter. October and November are dry and sunny.",
+  "The Japan Meteorological Agency's long-term averages for the sea south of here are about 16.7°C in February, 22.9°C in June, 28.1°C in August and 24.6°C in October. July to early October is best for the beach."
+ ],
+ "nature": [
+  "The coast has cliffs, small rocky islands and a few sand beaches. The Couple Rocks (夫婦岩) are about 480 million years old, some of the oldest rock in Kyushu, and dinosaur bones have been found on this shore. At Wakimisaki, a natural shelf of hardened beach sand, called beach rock, is protected by the prefecture. The warm Tsushima Current lets some subtropical plants grow.",
+  "Bottlenose dolphins live around Tachibana Bay, on the east side. Loggerhead turtles have nested on local beaches, and Kabashima has a well with giant eels. Wild boar and deer live in the hills and their numbers have grown, so gardens need a fence."
+ ],
+ "sea": [
+  "Wakimisaki is on a national list of surf points, but Nagasaki is a hard place for surfers. The points are few and small, and they work with strong west winds in winter, low pressure in the East China Sea, or typhoon swell. Wakimisaki needs south or south-west swell and north wind. When the waves are good, local surfers come at once and visitors should wait their turn and not arrive as a group. Dive shops work from further up the peninsula; details of dive sites were not confirmed.",
+  "In 2026 Takahama beach was open for swimming from 17 July to 31 August, with a watch post from 10:00 to 17:00. It does not allow marine sports. Wakimisaki did not appear in that beach list, so do not count on a lifeguard there."
+ ],
+ "culture": [
+  "The villages were ports where ships waited for wind and tide. Kabashima grew rich that way and still looks like a tight fishing town, with wells and small stone Buddhist figures along the lanes. The temple Kannon-ji (観音寺) in Wakimisaki has a ceiling of 150 flower paintings, finished in 1846 by a family of Nagasaki painters. The artist Kawahara Keiga worked on it a few years after he was banished from the city.",
+  "Nagasaki city, one bus ride away, has a history unlike the rest of Japan. For more than 200 years it was the one port open to Dutch and Chinese traders. In August 1945 it became the second city hit by an atomic bomb, and it was rebuilt. In Nomozaki itself people are proud of the sea, the fish and the daffodils, which local farmers have grown for sale since before the Second World War."
+ ],
+ "customs": [
+  "Each village is divided into many small neighbourhood associations (自治会, jichikai); Wakimisaki has seven. Across Nagasaki city about 65 percent of homes belonged to one in 2022, but in small villages it is wise to join. Through them residents speak to the city about buses, faded road lines and empty houses. A migrant in another rural part of Nagasaki city became a group leader and warns that selfish behaviour causes trouble.",
+  "Under Nagasaki Prefecture's rules, people who are not fishers may use only simple tools: rod, hand line, small nets, hands, or a spear without rubber or spring. A spear gun is not allowed. Taking abalone and sea cucumber is banned nationally for anyone without a licence, and shellfish and seaweed usually belong to the local fishing cooperative. Ask before you take anything."
+ ],
+ "festivals": [
+  {
+   "when": "January to February",
+   "name": "Nomozaki Daffodil Festival (のもざき水仙まつり)",
+   "what": "About 10 million daffodils flower on a slope facing Battleship Island; the next dates are 17 January to 7 February 2027."
+  },
+  {
+   "when": "September",
+   "name": "Nomozaki Spiny Lobster Festival (のもざき伊勢エビまつり)",
+   "what": "Restaurants and inns serve lobster all month and the live fish centre in Wakimisaki sells it. The main day was 13 September in 2026."
+  },
+  {
+   "when": "Date not confirmed",
+   "name": "Peron boat races in Kabashima (ペーロン)",
+   "what": "Long rowing boats race to a drum, a custom that came to Nagasaki from China. A resident describes families watching from the harbour wall."
+  }
+ ],
+ "food": [
+  "People eat what the boats bring in, and fish and vegetables also move between neighbours as gifts. Wakimisaki has a small supermarket and a live fish centre (活魚流通センター), and Kabashima has dried fish makers. For a big weekly shop you drive towards Nagasaki city."
+ ],
+ "dishes": [
+  {
+   "name": "Karasumi (からすみ)",
+   "what": "Salted and sun-dried mullet roe, a costly speciality of Nagasaki that is also made in Kabashima."
+  },
+  {
+   "name": "Spiny lobster miso soup (伊勢海老の味噌汁)",
+   "what": "Sold by the bowl at the September festival."
+  },
+  {
+   "name": "Dried ribbonfish (太刀魚の味醂干し)",
+   "what": "Fish dried with sweet rice wine, the favourite of one Nomozaki resident."
+  },
+  {
+   "name": "Buta no kakuni (豚の角煮)",
+   "what": "Thick belly pork stewed sweet, a Nagasaki dish with Chinese roots."
+  },
+  {
+   "name": "Hikado (ヒカド)",
+   "what": "A Nagasaki stew that grew out of European cooking."
+  }
+ ],
+ "transport": [
+  "From abroad or Tokyo, fly to Nagasaki Airport, or go to Fukuoka and continue by train. From Nagasaki it is about 45 minutes by car, on Route 499 along the coast. It is the main road for the whole peninsula, so allow extra time.",
+  "Nagasaki Bus runs from Nagasaki Station to Kabashima and Misaki-koba through the villages. Since April 2021 many midday trips mean a change at Sanwa (三和). Inside the district a small community bus runs only on weekdays, with 11 trips a day and fares of 180 to 510 yen in 2026. It does not take transport cards.",
+  "There is no railway, and no regular ferry from the village harbours was found. With one main coast road, plan to stay at home in a typhoon and keep food and water ready."
+ ],
+ "daily": [
+  "Daily goods can be bought locally and there is a clinic in Nomo. For an emergency or a specialist you go to the hospitals in Nagasaki. The old high school and several primary schools have closed; one joined primary and junior high school remains.",
+  "The city says internet is fast. Do not expect English in shops or at the clinic; the city's migration office in Nagasaki helps newcomers, mainly in Japanese.",
+  "Empty houses are a visible problem. Residents asked the city in 2022 to deal with dangerous ones in Wakimisaki, and the city said that unsettled inheritance and old belongings keep houses off the market. Parts of the district are in landslide warning zones, so check the hazard map for the exact plot. Tourism is light outside summer weekends and festival days, which is good for peace but weak for renting out a house."
+ ],
+ "residents": [
+  "A man from northern Japan who moved here from Tokyo to work in a community support job stayed on and opened a coffee roastery. On the city's migration site he says that people here accept outsiders and helped him both when he came and when he decided to stay. His income fell, but rent and food are cheap, and once you fit in, neighbours give you fish and vegetables. Before he opened, there was no café to sit in. He tells others to visit many times before they move.",
+  "This is an official site, so it shows the good side. The harder side comes from residents at a meeting with the mayor in August 2022: long waits for buses, faded road lines, dangerous empty houses and slopes that need work. No account by a foreign resident was found."
+ ],
+ "see": [
+  {
+   "name": "Wakimisaki beach (脇岬海水浴場)",
+   "what": "About 1.3 km of sand, with the protected beach rock at its south end."
+  },
+  {
+   "name": "Takahama beach (高浜海水浴場)",
+   "what": "White sand and clear water with a view of Battleship Island."
+  },
+  {
+   "name": "Nagasaki City Dinosaur Museum (長崎市恐竜博物館)",
+   "what": "Opened in October 2021 with about 180 exhibits, some found on this coast."
+  },
+  {
+   "name": "Kabashima (樺島)",
+   "what": "A small island town with a lighthouse park and the giant eel well."
+  },
+  {
+   "name": "Mount Gongen (権現山)",
+   "what": "A hill park with a view point near Nomo."
+  },
+  {
+   "name": "Kannon-ji (観音寺)",
+   "what": "The temple with the painted ceiling; ask first if it is open."
+  }
+ ],
+ "photo": {
+  "file": "File:Nomozaki Kabashima.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nomozaki_Kabashima.jpg/1280px-Nomozaki_Kabashima.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nomozaki_Kabashima.jpg",
+  "author": "Marine-Blue",
+  "license": "CC BY-SA 4.0",
+  "alt": "Kabashima island seen across calm water from the Nomozaki shore"
+ },
+ "sources": [
+  {
+   "title": "野母崎町 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/野母崎町",
+   "kind": "reference"
+  },
+  {
+   "title": "長崎半島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/長崎半島",
+   "kind": "reference"
+  },
+  {
+   "title": "端島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/端島_(長崎県)",
+   "kind": "reference"
+  },
+  {
+   "title": "長崎県亜熱帯植物園 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/長崎県亜熱帯植物園",
+   "kind": "reference"
+  },
+  {
+   "title": "長崎市恐竜博物館 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/長崎市恐竜博物館",
+   "kind": "reference"
+  },
+  {
+   "title": "Nagasaki (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nagasaki",
+   "kind": "reference"
+  },
+  {
+   "title": "Interview with a newcomer in Nomozaki (Nagasaki City)",
+   "url": "https://www.city.nagasaki.lg.jp/site/nagasakijin/6535.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview with a newcomer in Sotome (Nagasaki City)",
+   "url": "https://www.city.nagasaki.lg.jp/site/nagasakijin/6536.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents' meeting with the mayor in Nomozaki, 2022 (Nagasaki City, PDF)",
+   "url": "https://www.city.nagasaki.lg.jp/uploaded/attachment/16258.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Community bus, Nomozaki line (Nagasaki City)",
+   "url": "https://www.city.nagasaki.lg.jp/page/3267.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ceiling paintings of Kannon-ji (Nagasaki City)",
+   "url": "https://www.city.nagasaki.lg.jp/page/1169.html",
+   "kind": "official"
+  },
+  {
+   "title": "Lobster festival leaflet 2026 (Nagasaki City, PDF)",
+   "url": "https://www.city.nagasaki.lg.jp/uploaded/life/88776_613742_misc.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Lobster festival 2026 (Nippon Travel Agency)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10637262.htm",
+   "kind": "travel"
+  },
+  {
+   "title": "Daffodil festival 2027 (Nippon Tabi Magazine)",
+   "url": "https://tabi-mag.jp/nomozaki-suisen/",
+   "kind": "travel"
+  },
+  {
+   "title": "Beaches of Nagasaki 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3320",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf points of Nagasaki (Surf life)",
+   "url": "https://www.surf-life.blue/surf/spots/長崎県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Fishery regulation (Nagasaki Prefecture, PDF)",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2025/05/1747874936.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Rules for hobby fishing, with national bans (Kumamoto Prefecture)",
+   "url": "https://www.pref.kumamoto.jp/soshiki/94/122478.html",
+   "kind": "official"
+  },
+  {
+   "title": "Sea temperature averages, Amakusa-nada (Japan Meteorological Agency)",
+   "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area609-stat.txt",
+   "kind": "official"
+  },
+  {
+   "title": "Food of Nagasaki (Ministry of Agriculture)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/nagasaki.html",
+   "kind": "official"
+  }
+ ]
+}

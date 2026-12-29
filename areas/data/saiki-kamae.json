@@ -1,0 +1,346 @@
+{
+ "slug": "saiki-kamae",
+ "name": "Kamae, Saiki",
+ "ja": "佐伯市蒲江",
+ "prefecture": "Oita",
+ "group": "Kyushu",
+ "houses": [
+  "K13",
+  "K15"
+ ],
+ "climate": {
+  "station": "Kamae",
+  "km": 1,
+  "high": [
+   11.8,
+   12.8,
+   15.7,
+   20.1,
+   23.8,
+   25.8,
+   29.3,
+   30.9,
+   28.5,
+   24.1,
+   19.0,
+   14.0
+  ],
+  "low": [
+   4.3,
+   4.9,
+   7.6,
+   11.9,
+   16.0,
+   19.6,
+   23.2,
+   24.5,
+   21.9,
+   17.1,
+   11.7,
+   6.4
+  ],
+  "rain": [
+   68.0,
+   75.0,
+   144.0,
+   188.0,
+   244.0,
+   399.0,
+   256.0,
+   231.0,
+   337.0,
+   190.0,
+   127.0,
+   75.0
+  ],
+  "sun": [
+   183.0,
+   171.0,
+   186.0,
+   192.0,
+   182.0,
+   117.0,
+   172.0,
+   199.0,
+   168.0,
+   183.0,
+   167.0,
+   180.0
+  ]
+ },
+ "tagline": "A string of fishing villages on deep bays at the southern tip of Oita, with two sandy surf beaches and coral islands offshore.",
+ "intro": [
+  "Kamae (蒲江) is the southern end of Saiki city in Oita prefecture, on the east side of Kyushu, beside the Miyazaki border. It was a separate town until 2005. The mountains come down almost to the water, so people live in small villages, each at the head of its own inlet.",
+  "This is a working fishing district. People catch horse mackerel and spiny lobster, and farm yellowtail, flounder and colourful scallops. Two small islands still have residents: Yakatajima, 10 minutes by boat, and Fukashima, about 30 minutes, where 11 people live with about 60 cats."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Kamae: about 8,600 (2003, last figure found, now lower); Saiki city: about 65,900 (2023)"
+  ],
+  [
+   "Nearest airport",
+   "Oita, about 1.5 to 2 hours by car; Miyazaki is about 2 hours"
+  ],
+  [
+   "Nearest station",
+   "JR Saiki, about 50 minutes by community bus or 30 minutes by taxi from Kamae port"
+  ],
+  [
+   "Nearest city",
+   "Saiki (centre); Oita city is about 1 hour by car"
+  ],
+  [
+   "Car",
+   "Needed; no railway runs through Kamae and buses are few"
+  ],
+  [
+   "Main work",
+   "Fishing and fish farming"
+  ]
+ ],
+ "good": [
+  "Winters are mild and sunny: a normal year has only about 4 nights below freezing.",
+  "There is a beach choice: Motozaru for surf and bodyboarding, Hatozu for calm, shallow water.",
+  "Table coral and tropical fish are close, around Yakatajima and Fukashima.",
+  "Festivals and sacred dance are alive, and the city publishes a list of events open to all."
+ ],
+ "hard": [
+  "The tsunami risk is serious. In 2023, local TV showed an official estimate of 11.1 m at one point on the Kamae shore after a great Nankai Trough earthquake.",
+  "Rain is heavy: about 2,300 mm a year, with about 400 mm in June alone.",
+  "Shops are few and close early, and the main hospitals are in Saiki city.",
+  "Life without a car is very hard, and buses may not run on Sundays and holidays.",
+  "Surf is not daily. Motozaru needs swell from the south."
+ ],
+ "weather": [
+  "The climate is warm and wet. January has an average high of about 12°C, a low of about 4°C and about 180 hours of sun. June brings the rainy season and the least sun of the year.",
+  "July and August have highs of 29 to 31°C and nights of 23 to 25°C, so a closed house will get damp and mouldy. September is still hot but has about 340 mm of rain and typhoons.",
+  "July to early October is best for the beach, with care for typhoon swell. Japan Meteorological Agency averages put the sea here at about 17.5°C in March and 28°C in August, and at 20°C or more from May to December."
+ ],
+ "nature": [
+  "The coast is made of steep green hills, deep bays and short beaches, and much of it lies in the Nippo Kaigan Quasi-National Park. Coral grows between the two islands. Sea turtles lay eggs on Motozaru beach, and the community releases young turtles there.",
+  "Fukashima has protected wood pigeons and purple land hermit crabs."
+ ],
+ "sea": [
+  "Motozaru (元猿海岸) is about 1 km long and faces south. A surf guide describes a sandy beach break that works with south swell and north wind, often near low tide. Hatozu (波当津海岸) is shallow and protected; surfers go there when the breaks at Hyuga in Miyazaki are too big. Both have parking, showers and toilets. July and August are the swimming season. We could not confirm lifeguards.",
+  "Diving is around the two islands, over table coral. A dive shop is listed in Kamae, but we could not confirm that it is open now."
+ ],
+ "culture": [
+  "In the Edo period (1603 to 1868), people said that the lord of Saiki lived from his fishing villages. The marine museum in Takenoura-gochi keeps the tools of that life.",
+  "The living pride of the area is kagura (神楽), sacred dance and drum music for the gods. A local blogger counted 11 preservation groups in Kamae. A new stage was finished in Kuzuhara in 2023, and at the first joint show in 2024 four of the five dancers in one piece were junior high school girls."
+ ],
+ "customs": [
+  "Fishing rights matter here more than any other rule. Oita prefecture says you may not freely take the seaweed, shellfish and other animals listed for the local cooperative. The list can include turban shell, abalone, spiny lobster, octopus, sea urchin and the hiogi scallop, even on the rocks near your house.",
+  "Each inlet is its own small community with its own shrine and festival. A Fukashima resident says nobody can live there alone: people borrow from a neighbour and give something back later. We found no written list of duties or fees for Kamae's neighbourhood associations, so ask the district head before you buy."
+ ],
+ "festivals": [
+  {
+   "when": "Mid-August",
+   "name": "Nishinoura Bon dance and fireworks (西野浦盆踊り・花火大会)",
+   "what": "Summer dance for the ancestors at the fishing port, with fireworks. It was listed for 14 August in 2026."
+  },
+  {
+   "when": "September to November",
+   "name": "East Kyushu Spiny Lobster Road (東九州伊勢えび海道)",
+   "what": "Restaurants from Saiki to Nobeoka serve lobster menus after the season opens. In 2026, 28 places took part."
+  },
+  {
+   "when": "Early November",
+   "name": "Kamae kagura joint performance (かまえ神楽共演大会)",
+   "what": "Local dance groups perform from the morning on the Kuzuhara stage. The third one was held in 2026."
+  },
+  {
+   "when": "March",
+   "name": "Kamae food fair (まるかじりフェア)",
+   "what": "Local seafood and stalls at the roadside station."
+  }
+ ],
+ "food": [
+  "People eat what the bays produce: more than 350 kinds of sea life are landed in Saiki. The roadside station Kamae (道の駅かまえ) sells and cooks local fish."
+ ],
+ "dishes": [
+  {
+   "name": "Atsumeshi (あつめし)",
+   "what": "Raw fish such as yellowtail marinated in soy sauce, sake and sugar, then mixed into very hot rice; it began as a fishermen's meal in old Kamae and Yonozu."
+  },
+  {
+   "name": "Gomadashi (ごまだし)",
+   "what": "A Saiki paste of grilled lizardfish, sesame and soy sauce that turns hot water and udon noodles into a meal."
+  },
+  {
+   "name": "Hiogi scallop (緋扇貝)",
+   "what": "A sweet scallop farmed around Yakatajima, with shells in red, orange, yellow and purple, eaten raw, grilled or in rice."
+  },
+  {
+   "name": "Fukashima miso (深島みそ)",
+   "what": "A mild, pale miso made on Fukashima with barley malt, because rice did not grow there."
+  },
+  {
+   "name": "Spiny lobster (伊勢えび)",
+   "what": "Served raw, grilled or in miso soup from September, usually by reservation."
+  }
+ ],
+ "transport": [
+  "From abroad, people fly to Fukuoka (about 3 hours by car), or change in Tokyo or Osaka for Oita or Miyazaki airport.",
+  "From Saiki station the community bus to Kamae takes about 50 minutes; a taxi costs roughly 8,000 to 9,000 yen (2026). The expressway south of Saiki is free, with an exit at Kamae. The city boat to the islands makes about three trips a day, and the return fare to Fukashima was 1,350 yen in 2024. When it does not run, a charter boat is the alternative."
+ ],
+ "daily": [
+  "For large supermarkets, hospitals and city offices, people drive to Saiki. We could not confirm fibre internet for each inlet, so check the exact address before you buy. We found no sign of English services.",
+  "Tourism is small in scale: summer beaches, autumn lobster and the cat island. The city runs a vacant-house bank. If you would use a house only part of the year, ask first whether you can register."
+ ],
+ "residents": [
+  "A man who came from Yamagata at 21 to run the hilltop camp site said in a 2025 interview that he never felt like an outsider. He adds that his boss had already introduced him to the neighbours. On the city's migration site, a man who moved from Kanagawa in 2019 praises the fish and the seasons, but says shops are shut when he finishes work.",
+  "A woman from Oita city who married a Kamae fisherman told a fisheries website in 2021 that everything was new to her, and that they learned fish farming by asking other fishermen. We found no account by a foreign resident or a part-time owner."
+ ],
+ "see": [
+  {
+   "name": "Motozaru beach (元猿海岸)",
+   "what": "One kilometre of sand on the list of Japan's 100 best shores, with surf on south swell and turtle nests."
+  },
+  {
+   "name": "Hatozu beach (波当津海岸)",
+   "what": "White sand and pine trees at the southern end of Oita, with very shallow water at low tide."
+  },
+  {
+   "name": "Fukashima (深島)",
+   "what": "A tiny island with clear water, coral, one cafe, one inn and about 60 named cats."
+  },
+  {
+   "name": "Yakatajima (屋形島)",
+   "what": "A scallop-farming island 10 minutes from port, with stone walls against the wind."
+  },
+  {
+   "name": "Kamae marine museum (蒲江海の資料館)",
+   "what": "Fishing tools and boats of the old villages; it was closed Monday to Wednesday when checked."
+  },
+  {
+   "name": "Takahira hill (高平山)",
+   "what": "A 346 m hill with a view, a camp site and a cafe."
+  }
+ ],
+ "photo": {
+  "file": "File:日本の渚百選 元猿海岸.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B8%9A%E7%99%BE%E9%81%B8_%E5%85%83%E7%8C%BF%E6%B5%B7%E5%B2%B8.jpg/1280px-%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B8%9A%E7%99%BE%E9%81%B8_%E5%85%83%E7%8C%BF%E6%B5%B7%E5%B2%B8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:日本の渚百選_元猿海岸.jpg",
+  "author": "Ubuhouse",
+  "license": "CC BY-SA 4.0",
+  "alt": "Motozaru beach in Kamae, Saiki"
+ },
+ "sources": [
+  {
+   "title": "Kamae town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/蒲江町",
+   "kind": "reference"
+  },
+  {
+   "title": "Saiki city (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/佐伯市",
+   "kind": "reference"
+  },
+  {
+   "title": "Saiki, Oita (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Saiki,_%C5%8Cita",
+   "kind": "reference"
+  },
+  {
+   "title": "Fukashima (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/深島",
+   "kind": "reference"
+  },
+  {
+   "title": "Yakatajima (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/屋形島",
+   "kind": "reference"
+  },
+  {
+   "title": "Atsumeshi (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/あつめし",
+   "kind": "reference"
+  },
+  {
+   "title": "Saiki city: Kamae event list 2026",
+   "url": "https://www.city.saiki.oita.jp/kiji00311826/index.html",
+   "kind": "official"
+  },
+  {
+   "title": "Oita prefecture: fishing rights",
+   "url": "https://www.pref.oita.jp/soshiki/16350/02.html",
+   "kind": "official"
+  },
+  {
+   "title": "Saiki tourism: Hatozu beach",
+   "url": "https://www.visit-saiki.jp/spots/detail/7263831d-59b1-4b08-a1dd-eac4554d139e",
+   "kind": "official"
+  },
+  {
+   "title": "Oita tourism: Spiny Lobster Road 2026",
+   "url": "https://www.visit-oita.jp/events/detail/14110",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: Gomadashi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/gomadashi_oita.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kamae marine museum",
+   "url": "http://www.saiki.tv/~uminoyougu/",
+   "kind": "official"
+  },
+  {
+   "title": "Kamae Sousei Kyokai: about Kamae",
+   "url": "https://kamae-sousei.com/kamae.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Rakuten Travel: Fukashima guide (2024)",
+   "url": "https://travel.rakuten.co.jp/mytrip/howto/fukashima-guide",
+   "kind": "travel"
+  },
+  {
+   "title": "Oita outdoor guide: Motozaru and Takayama beach",
+   "url": "https://oita-osoto.jp/spot/1144/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf guide to Motozaru (2026)",
+   "url": "https://www.christysurf.net/motosaru-kaigan-surf/",
+   "kind": "travel"
+  },
+  {
+   "title": "Fukashima resident: how to reach the island (2026)",
+   "url": "https://note.com/fukashima/n/na2d5d42de9c2",
+   "kind": "resident"
+  },
+  {
+   "title": "Saiki migration site: from Kanagawa to Kamae",
+   "url": "https://saiki-iju.com/people/2186/",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: from Yamagata to Kamae (2025)",
+   "url": "https://www.fukuoka-navi.jp/356184",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: married to a Kamae fisherman (2021)",
+   "url": "https://gyoson.suisan-shinkou.or.jp/interview/vol27.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Saiki illustrator's blog: Kamae kagura (2024)",
+   "url": "https://note.com/ha_mcoks2023/n/n3bfb356d43fe",
+   "kind": "resident"
+  },
+  {
+   "title": "TOS news: tsunami zone heights (2023)",
+   "url": "https://tosonline.jp/news/20231020/00000010.html",
+   "kind": "news"
+  },
+  {
+   "title": "Oita Marine Culture Center (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/大分県マリンカルチャーセンター",
+   "kind": "reference"
+  }
+ ]
+}

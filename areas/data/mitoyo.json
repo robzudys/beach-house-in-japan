@@ -1,0 +1,366 @@
+{
+ "slug": "mitoyo",
+ "name": "Mitoyo and the Shonai peninsula",
+ "ja": "三豊市・荘内半島",
+ "prefecture": "Kagawa",
+ "group": "Shikoku",
+ "houses": [
+  "S12"
+ ],
+ "climate": {
+  "station": "Tadotsu",
+  "km": 16,
+  "high": [
+   9.6,
+   10.2,
+   13.6,
+   19.0,
+   23.8,
+   26.6,
+   30.9,
+   32.7,
+   28.7,
+   23.1,
+   17.3,
+   12.1
+  ],
+  "low": [
+   2.7,
+   2.6,
+   5.2,
+   10.0,
+   15.0,
+   19.5,
+   23.9,
+   25.1,
+   21.2,
+   15.2,
+   9.4,
+   4.8
+  ],
+  "rain": [
+   38.0,
+   46.0,
+   81.0,
+   80.0,
+   106.0,
+   161.0,
+   161.0,
+   89.0,
+   149.0,
+   106.0,
+   54.0,
+   46.0
+  ],
+  "sun": [
+   142.0,
+   151.0,
+   181.0,
+   199.0,
+   214.0,
+   163.0,
+   205.0,
+   234.0,
+   166.0,
+   172.0,
+   150.0,
+   139.0
+  ]
+ },
+ "tagline": "A quiet farming and fishing peninsula in dry, sunny Kagawa, near a beach famous for mirror-like sunset photos.",
+ "intro": [
+  "Mitoyo (三豊市) is a city of about 60,000 people in the west of Kagawa prefecture, on Shikoku island. It was made in 2006 from seven small towns. It looks north and west over the calm Seto Inland Sea.",
+  "This guide is mainly about the Shonai peninsula (荘内半島), about 15 km long, and the old towns of Takuma (詫間) and Nio (仁尾) beside it. The hamlet of Namari (生里) is far out on the peninsula and had 199 people in October 2025. Nio has Chichibugahama, a beach that draws about a million visitors a year."
+ ],
+ "facts": [
+  [
+   "Population",
+   "59,876 in Mitoyo (2022); 199 in Namari (October 2025)"
+  ],
+  [
+   "Nearest airport",
+   "Takamatsu, about 1 hour by car"
+  ],
+  [
+   "Nearest station",
+   "JR Takuma"
+  ],
+  [
+   "Nearest city",
+   "Mitoyo itself; Takamatsu, the prefecture capital, is about 40 to 60 minutes by train from Takuma"
+  ],
+  [
+   "Car",
+   "Needed on the peninsula"
+  ],
+  [
+   "Main work",
+   "Fruit, tea and vegetable farming, port industry"
+  ]
+ ],
+ "good": [
+  "It is dry and sunny, with only about 1,100 mm of rain a year.",
+  "The sea is calm, and there is a choice of sandy beaches.",
+  "The views from Mount Shiude over the islands are famous.",
+  "Migrants describe community events and neighbours who share vegetables.",
+  "Local fruit, vegetables and winter oysters are easy to enjoy."
+ ],
+ "hard": [
+  "There is no surf, and we found little sign of diving.",
+  "From the peninsula, the nearest shops are about 20 minutes away by car.",
+  "Namari lost about 21 percent of its people in five years, and about 60 percent are 65 or older.",
+  "Wild boar are found all over the city. An 87-year-old person was injured in November 2026.",
+  "Cherry blossom season brings traffic controls on the peninsula.",
+  "Summer is very hot. The city recorded 40.0°C on 3 August 2026."
+ ],
+ "weather": [
+  "The climate is typical of the Inland Sea: mild, dry and sunny. At nearby Tadotsu, January has an average high of 9.6°C, a low of 2.7°C and only 38 mm of rain. June and July are the main rainy months, with about 160 mm each.",
+  "August is the hottest month, with an average high of 32.7°C, nights near 25°C and about 234 hours of sun. September has about 150 mm of rain.",
+  "The beach season is July and August, and early September is still warm. Japan Meteorological Agency averages show a sea of about 11°C in February and 28°C in August, and 24°C or more from July to October."
+ ],
+ "nature": [
+  "The peninsula is hilly and green, with small coves and orchards. Its highest point is Mount Shiude (紫雲出山), 352 m, inside the Seto Inland Sea National Park. People lived on its top about 2,000 years ago, and remains of their settlement were found there.",
+  "Wild boar are the animal to know about. The city asks people to take care, and monkeys have been seen too."
+ ],
+ "sea": [
+  "Chichibugahama (父母ヶ浜) is 1 km of flat sand. At low tide near sunset, shallow pools reflect the sky. In 2026 official swimming was only from 25 July to 16 August, 10:30 to 15:00, closed on Tuesdays and Wednesdays, with no lifeguards at other times. Nabuto beach (名部戸), on the peninsula at Ohama, was open from 5 July to 31 August with showers and a shop. Kusuhama beach was closed, with no entry.",
+  "Tsutajima (蔦島) is a small beach island seven minutes from Nio by boat, 600 yen return in 2026. For surf or clear-water diving, you must travel to the Pacific side of Shikoku."
+ ],
+ "culture": [
+  "The peninsula calls itself the home of Urashima Taro (浦島太郎), a fairy-tale fisherman who saves a turtle, visits a palace under the sea and comes back to find that many years have passed. Place names tell the story: Namari is said to be his birthplace, and Hako is where he opened the forbidden box. The purple smoke from the box gave Mount Shiude its name.",
+  "Nio was a rich merchant town. Its castle fell on 3 March 1579, the date of the doll festival, so families there do not celebrate it in March. They show their dolls in late summer instead, at Hassaku (八朔). Takuma was known for making salt.",
+  "Three of the 88 pilgrimage temples of Shikoku are in the city: Iyadaniji, Motoyamaji and Daikoji. Kagawa's other tradition is udon, the thick wheat noodle."
+ ],
+ "customs": [
+  "Community events are part of life. A family who moved from Tokyo to Ohama in 2017 said there were many, and that neighbours gave them vegetables.",
+  "We could not confirm the fees and duties of the neighbourhood associations, or the local rules on taking shellfish. Ask the district head and the fishing cooperative before you buy."
+ ],
+ "festivals": [
+  {
+   "when": "First Saturday of August",
+   "name": "Nio Dragon Festival (仁尾竜まつり)",
+   "what": "About 200 people carry a 35 m straw dragon while others throw water on it, as a prayer for rain. It was held on 1 August in 2026."
+  },
+  {
+   "when": "4 and 5 August",
+   "name": "Tsushima Shrine Summer Festival (津嶋神社夏季例大祭)",
+   "what": "The bridge to a tiny shrine island opens to visitors only for this festival."
+  },
+  {
+   "when": "August",
+   "name": "Takuma Port Festival (たくま港まつり)",
+   "what": "Fireworks over the port, listed for 8 August in 2026."
+  },
+  {
+   "when": "September",
+   "name": "Nio Hassaku Doll Festival (仁尾八朔人形まつり)",
+   "what": "Homes and shops in the old town show dolls and scenes; check the dates each year."
+  },
+  {
+   "when": "September to October",
+   "name": "Autumn festivals (秋祭り)",
+   "what": "Districts bring out lion dances and heavy drum floats called chosa."
+  }
+ ],
+ "food": [
+  "The area has good fish, fruit, vegetables and tea. Restaurants close early in the evening. On the outer peninsula only vending machines are within walking distance, so people shop by car in Takuma and beyond."
+ ],
+ "dishes": [
+  {
+   "name": "Sanuki udon (讃岐うどん)",
+   "what": "The firm wheat noodles that Kagawa is known for."
+  },
+  {
+   "name": "Shippoku udon (しっぽくうどん)",
+   "what": "Udon with a warm topping of vegetables, eaten in the cold months."
+  },
+  {
+   "name": "Tako-ban (たこ判)",
+   "what": "A local grilled snack with octopus."
+  },
+  {
+   "name": "Iriko-meshi (いりこ飯)",
+   "what": "Rice cooked with small dried sardines."
+  },
+  {
+   "name": "Anmochi zoni (あん餅雑煮)",
+   "what": "New Year soup with white miso and a rice cake filled with sweet bean paste."
+  },
+  {
+   "name": "Manba no kenchan (まんばのけんちゃん)",
+   "what": "A winter dish of local leaf greens and tofu."
+  },
+  {
+   "name": "Mitoyo eggplant (三豊ナス)",
+   "what": "A large local eggplant with soft flesh."
+  },
+  {
+   "name": "Oysters (牡蠣)",
+   "what": "Local oysters, in season from November to March."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Tokyo and then to Takamatsu, or to Osaka and continue by train or car. JR Takuma station is on the main line along the north coast of Shikoku, but only a few early and late limited express trains stop there. The expressway exits are about 20 to 30 minutes from the beaches.",
+  "City community buses serve the peninsula, including Namari, and link Takuma station with Chichibugahama. Services are limited, and the beach line does not run on holidays, so check the 2026 timetable on the city website.",
+  "In the cherry season, private cars can go up Mount Shiude only with an advance booking. For 26 March to 11 April 2027 the price is 2,300 to 4,500 yen. A boat from Suda port reaches Awashima island in about 15 minutes."
+ ],
+ "daily": [
+  "Shops, trains and city services are on the mainland side, around Takuma, Nio and Takase. The outer peninsula has almost no shops. One migrant family there had no gas supply and heated the bath with wood. We could not confirm internet speed for the peninsula, or English services.",
+  "Chichibugahama is busy, but Namari is far from it. The family in Ohama had to clear a house full of old things before they could move in."
+ ],
+ "residents": [
+  "A couple from Gifu moved to Hako in 2017 and loved living by the sea. After the very heavy rain of 2018 they thought again about the risk, and they bought a house inland, in Toyonaka. They told this story on the prefecture's migration site.",
+  "The Tokyo family in Ohama told a local blog in 2018 about busy community life and kind neighbours. Another couple wrote that they would move to Nabuto in November 2026 to open a guesthouse. We found no account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Chichibugahama (父母ヶ浜)",
+   "what": "The long beach with sunset reflections at low tide."
+  },
+  {
+   "name": "Mount Shiude (紫雲出山)",
+   "what": "Views over the Inland Sea, cherry blossom in spring and hydrangeas in June and July."
+  },
+  {
+   "name": "Tsutajima (蔦島)",
+   "what": "A small island beach, seven minutes by boat from Nio."
+  },
+  {
+   "name": "Awashima (粟島)",
+   "what": "A quiet island with the Drifting Post Office, an artwork that keeps letters to people who cannot be reached."
+  },
+  {
+   "name": "Iyadaniji temple (弥谷寺)",
+   "what": "A pilgrimage temple in the hills."
+  },
+  {
+   "name": "Nio old town (仁尾)",
+   "what": "Streets of an old merchant port."
+  }
+ ],
+ "photo": {
+  "file": "File:Titibugahama 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Titibugahama_01.jpg/1280px-Titibugahama_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Titibugahama_01.jpg",
+  "author": "Dokudami",
+  "license": "CC BY-SA 4.0",
+  "alt": "The long sand beach of Chichibugahama with Nio town and mountains behind"
+ },
+ "sources": [
+  {
+   "title": "Mitoyo city (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/三豊市",
+   "kind": "reference"
+  },
+  {
+   "title": "Mitoyo, Kagawa (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mitoyo,_Kagawa",
+   "kind": "reference"
+  },
+  {
+   "title": "Shonai peninsula (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/荘内半島",
+   "kind": "reference"
+  },
+  {
+   "title": "Chichibugahama (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/父母ヶ浜",
+   "kind": "reference"
+  },
+  {
+   "title": "Mount Shiude (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/紫雲出山",
+   "kind": "reference"
+  },
+  {
+   "title": "Former Nio town (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/仁尾町",
+   "kind": "reference"
+  },
+  {
+   "title": "Takuma station (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/詫間駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Awashima (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/粟島_(香川県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Namari population figures",
+   "url": "https://machi.ks-product.com/kagawa/mitoyo/t0330/",
+   "kind": "reference"
+  },
+  {
+   "title": "Mitoyo tourism: swimming beaches 2026",
+   "url": "https://www.mitoyo-kanko.com/swimming-spots/",
+   "kind": "official"
+  },
+  {
+   "title": "Mitoyo city: beaches",
+   "url": "https://www.city.mitoyo.lg.jp/kakuka/seisaku/sangyo/14_1/3/2488.html",
+   "kind": "official"
+  },
+  {
+   "title": "Mitoyo city: wild boar warning",
+   "url": "https://www.city.mitoyo.lg.jp/kakuka/nousei/norin/exe/7340.html",
+   "kind": "official"
+  },
+  {
+   "title": "Mitoyo city: community bus timetables 2026",
+   "url": "https://www.city.mitoyo.lg.jp/kakuka/seisaku/koutsuu/1_1/11655.html",
+   "kind": "official"
+  },
+  {
+   "title": "Shonai bus line stops",
+   "url": "https://www.navitime.co.jp/bus/company/00002216/route/00094112/",
+   "kind": "travel"
+  },
+  {
+   "title": "Mitoyo tourism: summer festivals",
+   "url": "https://www.mitoyo-kanko.com/photo-info/summerfestivals/",
+   "kind": "official"
+  },
+  {
+   "title": "Mitoyo tourism: Mount Shiude access 2027",
+   "url": "https://www.mitoyo-kanko.com/shiude-access/",
+   "kind": "official"
+  },
+  {
+   "title": "Autumn festivals in Mitoyo",
+   "url": "https://mitoyo.mypl.net/article/matsuri_mitoyo",
+   "kind": "travel"
+  },
+  {
+   "title": "Local food in Mitoyo",
+   "url": "https://www.villagepremiere.jp/blog/blog/202633",
+   "kind": "travel"
+  },
+  {
+   "title": "Ministry of Agriculture: Kagawa dishes",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/kagawa.html",
+   "kind": "official"
+  },
+  {
+   "title": "Life on the Shonai peninsula (2025)",
+   "url": "https://lab.smout.jp/case/202512-kagawa-mitoyo",
+   "kind": "travel"
+  },
+  {
+   "title": "Kagawa migration site: a couple from Gifu",
+   "url": "https://www.kagawalife.jp/immigration/?exec=detail&id=55",
+   "kind": "resident"
+  },
+  {
+   "title": "Local blog: a Tokyo family in Ohama (2018)",
+   "url": "https://mitoyo-honmamon.seesaa.net/article/456540176.html",
+   "kind": "resident"
+  },
+  {
+   "title": "A couple moving to Nabuto (2026)",
+   "url": "https://note.com/setouchi_memo/n/n57b48256348f",
+   "kind": "resident"
+  }
+ ]
+}

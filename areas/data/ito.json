@@ -1,0 +1,348 @@
+{
+ "slug": "ito",
+ "name": "Ito",
+ "ja": "伊東市",
+ "prefecture": "Shizuoka",
+ "group": "Izu and Sagami",
+ "houses": [
+  "S33",
+  "S38",
+  "S40"
+ ],
+ "climate": {
+  "station": "Ajiro",
+  "km": 6,
+  "high": [
+   10.7,
+   11.3,
+   14.2,
+   18.8,
+   22.7,
+   25.0,
+   28.9,
+   30.2,
+   26.7,
+   21.8,
+   17.2,
+   12.9
+  ],
+  "low": [
+   3.9,
+   4.0,
+   6.6,
+   10.9,
+   15.3,
+   18.8,
+   22.6,
+   23.8,
+   20.9,
+   16.1,
+   11.3,
+   6.6
+  ],
+  "rain": [
+   76.0,
+   82.0,
+   158.0,
+   168.0,
+   173.0,
+   252.0,
+   243.0,
+   186.0,
+   264.0,
+   237.0,
+   108.0,
+   66.0
+  ],
+  "sun": [
+   147.0,
+   143.0,
+   158.0,
+   176.0,
+   184.0,
+   128.0,
+   162.0,
+   194.0,
+   137.0,
+   126.0,
+   129.0,
+   143.0
+  ]
+ },
+ "tagline": "A working hot-spring city on the east Izu coast, with holiday estates on old lava land and some of Japan's busiest shore dives.",
+ "intro": [
+  "Ito (伊東) is a city on the east side of the Izu Peninsula, south of Atami. It is several places in one. Usami (宇佐美), in the north, is a former village around a sandy bay. The centre has the harbour, the shops and an old hot-spring quarter. South of it are the fishing ports of Kawana and Futo. In the far south, Izu-Kogen (伊豆高原) is a plateau of old lava with museums, guest houses and holiday estates.",
+  "About 63,000 people lived here in 2023, down from a peak around 2000. In the Atami and Ito area together, 46 percent of people are 65 or older. Several big hotels closed around and after 2000, and some stood empty for years."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 63,300 (August 2023), falling"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda is the practical choice, then train by way of Tokyo or Shinagawa and Atami"
+  ],
+  [
+   "Nearest station",
+   "Usami and Ito (JR Ito line); Kawana, Futo and Izu-Kogen (Izu Kyuko line)"
+  ],
+  [
+   "Nearest city",
+   "Ito itself; Atami is the change for the bullet train"
+  ],
+  [
+   "Car",
+   "Useful in Usami and the centre, which have trains; hard to do without in the hill estates"
+  ],
+  [
+   "Main work",
+   "Tourism and hot springs, fishing and dried fish, building"
+  ]
+ ],
+ "good": [
+  "A full-size town with shops, a city hospital and trains, not only a resort.",
+  "Very good diving at several places, much of it from the shore.",
+  "More hot-spring water comes out here than anywhere else on Japan's main island, and there are ten public bath houses.",
+  "Usami has a sandy beach about 15 minutes on foot from the station."
+ ],
+ "hard": [
+  "Usami is a calm bay, so surf is not reliable. Surfing is banned there from 8:00 to 17:00 in the swimming season.",
+  "There is no top-level emergency hospital in the area. Severe cases go over the mountains or by helicopter.",
+  "Small earthquakes come in groups from time to time, because this is a volcanic zone. In 1989 there was an undersea eruption 3 km from the city.",
+  "In 1703 and 1923 large earthquakes sent tsunamis here; the 1923 wave was about 5 m high.",
+  "Summer is crowded. There were 15 firework nights in 2026."
+ ],
+ "weather": [
+  "The climate station is at Ajiro, just north of the city. Winters are mild and fairly dry, with January days around 10.7°C and nights around 3.9°C.",
+  "June and July are wet and humid. August is hot, with an average high of 30.2°C and nights near 24°C, and is the best month for the beach. September is still 26.7°C by day but is the wettest month (264 mm), and October is almost as wet. From June to October a closed house needs airing.",
+  "The sea in Sagami Bay averages about 16°C in February, 22°C in June, 27°C in August, 24°C in October and 19°C in December (2016 to 2025)."
+ ],
+ "nature": [
+  "Fire made this land. Mount Omuro (大室山), a smooth green cone 580 m high, erupted about 4,000 years ago. Its lava ran into the sea and built the Jogasaki coast (城ヶ崎海岸), a line of black cliffs with a 9 km walking path. The coast is in the Fuji-Hakone-Izu National Park.",
+  "The cliffs are dangerous. A newspaper study counted 17 deaths in the water along Jogasaki between 2013 and 2022, a high number even for Japan. Do not go down on the rocks in swell."
+ ],
+ "sea": [
+  "The beaches at Usami and Kawana were open from 18 July to 23 August in 2026, with a watch station from 9:00 to 16:00. Usami is shallow and calm, good for swimming. People surf and bodyboard on the coast next to it, when swell comes from the east or south-east and wind from the west or north-west.",
+  "Diving is the strong point. Usami has beach and boat dives with bullhead sharks, and guide ropes for beginners. Kawana has a calm, shallow bay with turtles. At Futo squid come to lay eggs in early summer. Around Teishi island, near the city, there are deep walls and strong current for experienced divers."
+ ],
+ "culture": [
+  "Around 1604 the shogun, Japan's military ruler, ordered an English sailor called William Adams to build the country's first Western-style ships here. The Japanese name for him is Miura Anjin (三浦按針). The city still holds its main festival for him.",
+  "Hot-spring bathing shapes the centre. Eight of the ten public bath houses carry statues of the Seven Lucky Gods, and people from outside may use them. Ito is also known for dried fish and for a green tea called guricha (ぐり茶), whose leaves are curled instead of straight."
+ ],
+ "customs": [
+  "The city is divided into 15 districts with a head for each, more than 150 neighbourhood associations (町内会) and about 20 associations in holiday estates. This matters when you buy, because an association can ask for fees and help. Ask for the rules and the yearly amount in writing; we could not confirm typical sums.",
+  "Fishing rights cover the coast. The public may not take abalone, and nobody may take sea life with scuba tanks."
+ ],
+ "festivals": [
+  {
+   "when": "Early spring",
+   "name": "Mount Omuro burning (大室山山焼き)",
+   "what": "The whole grass mountain is set on fire to keep trees away, a custom about 700 years old; the date depends on the weather."
+  },
+  {
+   "when": "Early July (5 July in 2026)",
+   "name": "Tub race (松川タライ乗り競走)",
+   "what": "People race 400 m down the river in round wooden tubs, with a class for foreigners. Held since 1956."
+  },
+  {
+   "when": "2 August (2026)",
+   "name": "Usami Summer Festival fireworks (宇佐美夏まつり)",
+   "what": "The local festival of Usami, with 20 minutes of fireworks over the bay."
+  },
+  {
+   "when": "8 to 10 August",
+   "name": "Anjin Festival (按針祭)",
+   "what": "Lanterns on the river, drums, a ceremony for William Adams and about 20,000 fireworks on the last night."
+  }
+ ],
+ "food": [
+  "Small bars and fish shops serve the local catch chopped, fried or over rice with hot stock. Citrus fruit grows on the hills of Usami."
+ ],
+ "dishes": [
+  {
+   "name": "Uzuwa no tataki (うずわのたたき)",
+   "what": "Chopped raw bullet tuna, a small dark fish."
+  },
+  {
+   "name": "Aji no mago-chazuke (あじの孫茶漬け)",
+   "what": "Chopped horse mackerel on rice with hot stock poured over."
+  },
+  {
+   "name": "Ika-menchi (イカメンチ)",
+   "what": "Minced squid and vegetables, fried."
+  },
+  {
+   "name": "Himono (干物)",
+   "what": "Open-dried fish, grilled for breakfast."
+  },
+  {
+   "name": "Onsen manju (温泉まんじゅう)",
+   "what": "Steamed buns with sweet bean paste, sold in hot-spring towns."
+  }
+ ],
+ "transport": [
+  "From Tokyo take the bullet train to Atami (about 40 to 50 minutes) and change to the JR Ito line. Usami is one stop before Ito. South of Ito the private Izu Kyuko line goes on to Kawana, Futo and Izu-Kogen. Usami station has no staff.",
+  "Route 135 along the coast is the main road. Tokai Bus runs the local buses, and there is a shared taxi you book in advance. Boats go from Ito port to Hatsushima island in about 25 to 30 minutes.",
+  "Typhoons stop the trains: in September 2026 the line between Atami and Ito was still closed the morning after, when the line south of Ito was already open again."
+ ],
+ "daily": [
+  "Ito City Hospital is one of only two larger hospitals in the Atami and Ito area. About 13 percent of ambulance cases go outside the area. The city has seven primary schools, five junior high schools and one high school.",
+  "We could not confirm fibre internet for each hill road, so ask for the exact address."
+ ],
+ "residents": [
+  "Two community workers hired by the city describe why they came. One, a former customs officer who moved in 2022 in his fifties, chose Ito because it has sea, mountains and good transport, and because he surfs. The other, a former cook from Tokyo aged 34, moved after a first dive at Izu-Kogen and praises the clear water and kind people. Both wrote for a government site while working for the city, so they mention no problems.",
+  "A guest-house manager in Izu-Kogen told The Japan Times in 2013 that he enjoyed the warm climate and trying a different hot spring each day. We found no independent account that explains the bad side."
+ ],
+ "see": [
+  {
+   "name": "Mount Omuro (大室山)",
+   "what": "A chairlift takes you up to walk around the crater rim, with views to Mount Fuji on clear days."
+  },
+  {
+   "name": "Jogasaki coast (城ヶ崎海岸)",
+   "what": "Lava cliffs, a lighthouse and a 48 m hanging bridge 23 m above the sea."
+  },
+  {
+   "name": "Usami beach (宇佐美)",
+   "what": "A sandy bay with citrus groves on the hills behind."
+  },
+  {
+   "name": "Lake Ippeki (一碧湖)",
+   "what": "A lake in an old volcanic crater."
+  },
+  {
+   "name": "Tokaikan (東海館)",
+   "what": "A wooden hot-spring inn from 1928, now open to visitors as a museum."
+  },
+  {
+   "name": "Izu Ocean Park (伊豆海洋公園)",
+   "what": "A shore-diving centre on the lava coast, with an underwater post box."
+  }
+ ],
+ "photo": {
+  "file": "File:Ito Jogasaki-Küste 22.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ito_Jogasaki-K%C3%BCste_22.jpg/1280px-Ito_Jogasaki-K%C3%BCste_22.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ito_Jogasaki-K%C3%BCste_22.jpg",
+  "author": "Zairon",
+  "license": "CC BY-SA 4.0",
+  "alt": "Dark lava rocks and white waves on the Jogasaki coast in Ito"
+ },
+ "sources": [
+  {
+   "title": "Shizuoka Prefecture: health plan for the Atami and Ito area",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/054/250/130200atamiito.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: rules for recreational fishing at sea",
+   "url": "https://www.pref.shizuoka.jp/sangyoshigoto/suisan/suisanshigen/1047550/1028113.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Shizuoka Prefecture: report on Typhoon No. 25, September 2026",
+   "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/085/493/0922saitai.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (Japanese): Ito City",
+   "url": "https://ja.wikipedia.org/wiki/伊東市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Ito, Shizuoka",
+   "url": "https://en.wikipedia.org/wiki/It%C5%8D,_Shizuoka",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Ito Onsen",
+   "url": "https://ja.wikipedia.org/wiki/伊東温泉",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Jogasaki coast",
+   "url": "https://ja.wikipedia.org/wiki/城ヶ崎海岸",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Mount Omuro",
+   "url": "https://ja.wikipedia.org/wiki/大室山_(静岡県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): East Izu volcanoes",
+   "url": "https://ja.wikipedia.org/wiki/伊豆東部火山群",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Usami Station",
+   "url": "https://ja.wikipedia.org/wiki/宇佐美駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Rurubu: Shizuoka beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3301?page=1",
+   "kind": "travel"
+  },
+  {
+   "title": "PADI: Where to dive in East Izu (2025)",
+   "url": "https://www.padi.com/jp/en/blog/diving-in-east-izu-peninsula",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf life: Izu surf spots, wind and swell directions",
+   "url": "https://www.surf-life.blue/surf/spots/静岡県/伊豆/",
+   "kind": "reference"
+  },
+  {
+   "title": "Shizuoka Shimbun: Usami beach (2026)",
+   "url": "https://www.at-s.com/spot/article/138359",
+   "kind": "news"
+  },
+  {
+   "title": "Jorudan: Ito fireworks in summer 2026",
+   "url": "https://sp.jorudan.co.jp/hanabi/news/jrd_260708_1.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Ito City press release: tub race 2026",
+   "url": "https://www.zaikei.co.jp/releases/3467703/",
+   "kind": "official"
+  },
+  {
+   "title": "Nap Camp: food in Ito",
+   "url": "https://www.nap-camp.com/mag/3641",
+   "kind": "travel"
+  },
+  {
+   "title": "Ministry of Internal Affairs: community worker in Ito, former customs officer",
+   "url": "https://www.soumu.go.jp/kyouryokutai-network/performance/pdf/case_01_053.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Ministry of Internal Affairs: community worker in Ito, former cook",
+   "url": "https://www.soumu.go.jp/kyouryokutai-network/performance/pdf/case_03_119.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "The Japan Times: A fortunate life among hot springs (2013)",
+   "url": "https://www.japantimes.co.jp/life/2013/05/22/people/a-fortunate-life-among-hot-springs/",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia (Japanese): Lake Ippeki",
+   "url": "https://ja.wikipedia.org/wiki/一碧湖",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tokaikan",
+   "url": "https://ja.wikipedia.org/wiki/東海館",
+   "kind": "reference"
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "slug": "manazuru",
+ "name": "Manazuru",
+ "ja": "真鶴町",
+ "prefecture": "Kanagawa",
+ "group": "Izu and Sagami",
+ "houses": [
+  "S46",
+  "W10"
+ ],
+ "climate": {
+  "station": "Ajiro",
+  "km": 13,
+  "high": [
+   10.7,
+   11.3,
+   14.2,
+   18.8,
+   22.7,
+   25.0,
+   28.9,
+   30.2,
+   26.7,
+   21.8,
+   17.2,
+   12.9
+  ],
+  "low": [
+   3.9,
+   4.0,
+   6.6,
+   10.9,
+   15.3,
+   18.8,
+   22.6,
+   23.8,
+   20.9,
+   16.1,
+   11.3,
+   6.6
+  ],
+  "rain": [
+   76.0,
+   82.0,
+   158.0,
+   168.0,
+   173.0,
+   252.0,
+   243.0,
+   186.0,
+   264.0,
+   237.0,
+   108.0,
+   66.0
+  ],
+  "sun": [
+   147.0,
+   143.0,
+   158.0,
+   176.0,
+   184.0,
+   128.0,
+   162.0,
+   194.0,
+   137.0,
+   126.0,
+   129.0,
+   143.0
+  ]
+ },
+ "tagline": "A small stone and fishing town on a steep peninsula, about 90 minutes from Tokyo by train, with its own rules on beauty.",
+ "intro": [
+  "Manazuru (真鶴) is one of the smallest towns in Kanagawa Prefecture, squeezed between Odawara and Yugawara. It has two parts. Manazuru itself climbs in steps from the harbour to the station. Iwa (岩), on the north side, has the only sandy beach. Beyond the houses a small peninsula of old lava runs out to sea and is covered by a tall forest.",
+  "The town grew from two trades, fishing and stone cutting. It has lost people since about 1970, and in 2017 it became the first place in Kanagawa to be officially listed as depopulated. Many shops on the old shopping street are shut. But no tall blocks were built, and people who like that have been moving in since about 2015."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 6,900 (June 2022), falling"
+  ],
+  [
+   "Nearest airport",
+   "Tokyo Haneda, then train by way of Yokohama"
+  ],
+  [
+   "Nearest station",
+   "Manazuru (JR Tokaido line)"
+  ],
+  [
+   "Nearest city",
+   "Odawara to the north; Atami to the south"
+  ],
+  [
+   "Car",
+   "Useful, not needed near the station; the town is all slopes and steps"
+  ],
+  [
+   "Main work",
+   "Shops, food and services, some tourism, stone cutting, a little fishing"
+  ]
+ ],
+ "good": [
+  "A direct train to Tokyo in about 90 minutes.",
+  "Deep water for diving a few minutes by boat from the harbour, and shore diving at Iwa and Kotogahama.",
+  "A quiet, low town, protected by its own building rules.",
+  "People talk to newcomers; several say it was easy to get to know others."
+ ],
+ "hard": [
+  "It is not a surf town. The nearest waves are at Yoshihama beach in Yugawara, the next town.",
+  "No general hospital; the town has a small clinic. One former resident said they had to go to Atami or Odawara.",
+  "A very large earthquake close by could bring a tsunami in 3 to 5 minutes. The worst case is about 16 m on the main shore, and more at the cliffs.",
+  "Most streets are steep, and many homes are reached only by narrow paths and steps, not by car.",
+  "Building work must follow local design rules."
+ ],
+ "weather": [
+  "The nearest climate station is at Ajiro, 13 km south, so these numbers are only close. Winter days are around 10.7°C in January and nights around 3.9°C, with little rain. The hills above are cooler. Spring is mild, with rain rising to about 170 mm a month by April and May.",
+  "June and July are wet. August is hot and humid, with highs near 30°C. September is the wettest month, with about 264 mm, and October is still wet because of typhoons and autumn rain. The best beach months are July and August. Damp needs care from June to October in an empty house.",
+  "Sagami Bay is about 16°C in February, 22°C in June, 27°C in August and 24°C in October."
+ ],
+ "nature": [
+  "The peninsula is lava from about 150,000 years ago, with cliffs around 20 m high. Its forest, called Ohayashi (お林), has pines and camphor trees more than 300 years old. Fishermen and townspeople look after it because the forest is thought to help the fish.",
+  "At the tip stands Mitsuishi (三ツ石), three rocks which you can walk to at low tide. There is little flat land and no rice fields; mandarin oranges grow on the slopes."
+ ],
+ "sea": [
+  "Iwa beach was open for swimming from 18 July to 30 August in 2026. It is 15 minutes on foot from the station and the water is usually calm, which suits children. The beach is sand mixed with round stones, which makes walking uncomfortable.",
+  "The sea floor drops quickly, so deep water is near. A free-diving champion who lives here says that she knows no other place in Japan where such a sea is in walking distance of a station. There are diving centres at Iwa, at Kotogahama (琴ヶ浜) and at Fukuura, just over the border in Yugawara. Ask them about levels and conditions."
+ ],
+ "culture": [
+  "The local stone, hon-komatsu-ishi (本小松石), is a hard grey-green lava. It is one of the most respected gravestones in Japan and was used for shoguns, the old military rulers. You see it in walls all over the town.",
+  "Manazuru is known among architects for one document. In 1993 the town made a building law, with a design guide called the Standards of Beauty (美の基準). It was a reaction to plans for tall holiday flats. It lists 69 ideas, such as quiet back lanes and trees with fruit, instead of only numbers. A developer who wanted a 22 m building in a 10 m zone finally gave up. When a newcomer wanted a pink house, the town talked it over until the owner chose another colour."
+ ],
+ "customs": [
+  "The narrow lanes between houses are called setomichi (背戸道). They are public paths, but they pass right by kitchens and doors, and people greet each other there, strangers too. Say hello.",
+  "If you want to change the outside of a house, talk to the town office before you plan anything. We could not confirm neighbourhood fees.",
+  "Taking abalone or sea cucumber is a serious crime, with up to three years in prison or a very large fine. Along most of the Kanagawa coast, shells, seaweed, lobster and octopus also belong to the local fishing cooperatives. Do not collect them."
+ ],
+ "festivals": [
+  {
+   "when": "Late July (24 and 25 July in 2026)",
+   "name": "Kibune Festival (貴船まつり)",
+   "what": "Decorated wooden boats, a portable shrine, dances and fireworks at the harbour. More than 300 years old and a national cultural property; about 10,000 people come."
+  },
+  {
+   "when": "1 January",
+   "name": "First sunrise at Mitsuishi (三ツ石)",
+   "what": "Many people drive to the cape to see the first sun of the year, so the road is full."
+  }
+ ],
+ "food": [
+  "Eat fish near the harbour. The town has a supermarket and two drugstores near the station, a dried-fish shop from the 1870s, and some new cafes and small restaurants. A couple opened a bookshop in 2022 because the town had none left."
+ ],
+ "dishes": [
+  {
+   "name": "Aji (アジ)",
+   "what": "Horse mackerel from Sagami Bay, eaten raw, fried or dried."
+  },
+  {
+   "name": "Himono (干物)",
+   "what": "Fish cut open, salted and dried. One local restaurant even puts it on pizza."
+  },
+  {
+   "name": "Ko-aji oshizushi (小鯵押寿司)",
+   "what": "Small horse mackerel pressed on rice, long sold as a train lunch here."
+  },
+  {
+   "name": "Mikan (みかん)",
+   "what": "Mandarin oranges from the hills behind the coast."
+  }
+ ],
+ "transport": [
+  "Trains on the JR Tokaido line run straight to Yokohama and Tokyo, some of them further north. For the bullet train change at Odawara or Atami. A small town bus goes from the station to Iwa beach in 9 minutes, and another bus goes to the harbour in about 5.",
+  "By car, Route 135 passes through the town. The Manazuru Blue Line (真鶴ブルーライン) is a short toll road that avoids the old road. A woman who drove to work in Tokyo left at 4:45 in the morning to miss the traffic there, and gave up after some months."
+ ],
+ "daily": [
+  "There is one primary school and one junior high school. The clinic is for everyday illness.",
+  "Before you buy, check if a car can reach the door, whether building work is allowed, and the state of the stone walls. Ask about internet for the exact address."
+ ],
+ "residents": [
+  "A couple who moved in 2015 and run a small guest house and publishing company decided after a two-week trial stay offered by the town. After ten years they say there is still much to discover, and that more people are opening small businesses. A couple from Tokyo with a young child moved in 2020; they were surprised how close people are, with strangers talking to them. A man who came back in 2022 is worried by the closed shops and says a skill or steady income matters before you move.",
+  "One woman tells the other side. She moved full time to a family house in 2021 and decided to sell it within a year. She still had to be in Tokyo almost every day, the old house kept needing expensive repairs, and her mother worried because there was no good hospital near."
+ ],
+ "see": [
+  {
+   "name": "Mitsuishi (三ツ石)",
+   "what": "Three rocks off the cape, in a place protected for its scenery."
+  },
+  {
+   "name": "Ohayashi forest (お林)",
+   "what": "Walking paths under very old pines and camphor trees."
+  },
+  {
+   "name": "Iwa beach (岩海岸)",
+   "what": "The small beach below a high road bridge."
+  },
+  {
+   "name": "The back lanes (背戸道)",
+   "what": "Stone walls, steps and sudden views of the harbour."
+  },
+  {
+   "name": "Manazuru harbour (真鶴港)",
+   "what": "Houses rise around it like seats in a theatre."
+  }
+ ],
+ "photo": {
+  "file": "File:真鶴漁港1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E7%9C%9F%E9%B6%B4%E6%BC%81%E6%B8%AF1.jpg/1280px-%E7%9C%9F%E9%B6%B4%E6%BC%81%E6%B8%AF1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E9%B6%B4%E6%BC%81%E6%B8%AF1.jpg",
+  "author": "GuchuanYanyi",
+  "license": "CC BY-SA 4.0",
+  "alt": "Manazuru fishing harbour with houses on a green hillside"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Manazuru Town",
+   "url": "https://ja.wikipedia.org/wiki/真鶴町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Manazuru, Kanagawa",
+   "url": "https://en.wikipedia.org/wiki/Manazuru,_Kanagawa",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Manazuru Peninsula",
+   "url": "https://ja.wikipedia.org/wiki/真鶴半島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Hon-komatsu stone",
+   "url": "https://ja.wikipedia.org/wiki/本小松石",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Iwa beach",
+   "url": "https://ja.wikipedia.org/wiki/岩海水浴場",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Manazuru Station",
+   "url": "https://ja.wikipedia.org/wiki/真鶴駅",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Manazuru toll road",
+   "url": "https://ja.wikipedia.org/wiki/真鶴道路",
+   "kind": "reference"
+  },
+  {
+   "title": "Kanagawa Prefecture: swimming beaches in 2026",
+   "url": "https://www.pref.kanagawa.jp/docs/e8z/cnt/f6464/r8kaisuiyokujyou.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kanagawa Prefecture: expected tsunami heights by town (2015)",
+   "url": "https://www.pref.kanagawa.jp/uploaded/attachment/774580.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Kanagawa Prefecture: rules for taking shellfish and seaweed",
+   "url": "https://www.pref.kanagawa.jp/docs/kb2/docs/yugyo/isoasobi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japan Meteorological Agency: coastal sea temperature data",
+   "url": "https://ds.data.jma.go.jp/gmd/kaiyou/data/db/kaikyo/series/engan/engandata_TK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Rurubu: Kibune Festival 2026",
+   "url": "https://rurubu.jp/andmore/spot/20002675",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa Shimbun: Kibune Festival (2024)",
+   "url": "https://www.kanaloco.jp/news/life/article-1097320.html",
+   "kind": "news"
+  },
+  {
+   "title": "Bunshun: Manazuru and the Standards of Beauty (2017)",
+   "url": "https://bunshun.jp/articles/-/4469?page=2",
+   "kind": "news"
+  },
+  {
+   "title": "Santatsu: a walk through Manazuru (2025)",
+   "url": "https://san-tatsu.jp/articles/589132/",
+   "kind": "travel"
+  },
+  {
+   "title": "Kanagawa Sea Project: a free diver who lives in Manazuru",
+   "url": "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/feature/feature45/index.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Nikkei Book Plus: ten years of a small publisher in Manazuru (2025)",
+   "url": "https://bookplus.nikkei.com/atcl/column/051500508/112700010/",
+   "kind": "resident"
+  },
+  {
+   "title": "FRaU: guest house and shops in Manazuru (2023)",
+   "url": "https://gendai.media/articles/-/116781",
+   "kind": "resident"
+  },
+  {
+   "title": "FRaU: a couple who opened a bookshop (2023)",
+   "url": "https://gendai.media/articles/-/117922",
+   "kind": "resident"
+  },
+  {
+   "title": "Kanagawa Prefecture: a man who came back to Manazuru",
+   "url": "https://www.pref.kanagawa.jp/docs/y2w/related_population/content/manazuru1.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Bunshun: why one woman sold her Manazuru house (2022)",
+   "url": "https://bunshun.jp/articles/-/56949",
+   "kind": "resident"
+  }
+ ]
+}

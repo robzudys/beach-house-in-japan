@@ -1,0 +1,411 @@
+{
+ "slug": "karatsu-hizen",
+ "name": "Karatsu and Hizen",
+ "ja": "唐津市・肥前町",
+ "prefecture": "Saga",
+ "group": "Kyushu",
+ "houses": [
+  "K11"
+ ],
+ "climate": {
+  "station": "Karatsu",
+  "km": 9,
+  "high": [
+   10.0,
+   11.2,
+   14.8,
+   19.1,
+   24.0,
+   26.0,
+   30.2,
+   31.7,
+   27.4,
+   22.8,
+   17.8,
+   12.0
+  ],
+  "low": [
+   2.7,
+   3.3,
+   6.3,
+   10.2,
+   14.7,
+   19.3,
+   23.6,
+   24.4,
+   20.7,
+   15.5,
+   9.5,
+   4.5
+  ],
+  "rain": [
+   75.0,
+   85.0,
+   117.0,
+   146.0,
+   126.0,
+   280.0,
+   349.0,
+   314.0,
+   191.0,
+   127.0,
+   86.0,
+   95.0
+  ],
+  "sun": [
+   111.0,
+   118.0,
+   172.0,
+   187.0,
+   213.0,
+   124.0,
+   175.0,
+   220.0,
+   151.0,
+   167.0,
+   141.0,
+   102.0
+  ]
+ },
+ "tagline": "A quiet farming and fishing plateau on a peninsula west of Karatsu, with island views and a nuclear plant nearby.",
+ "intro": [
+  "Karatsu (唐津) is a port and castle city of about 111,000 people in the north of Saga Prefecture, facing the sea called Genkai-nada. Hizen-cho (肥前町) is its far western district, about half an hour or more by car from the centre. It was a separate town until 2005. This page covers both, because people in Hizen use Karatsu for hospitals, big shops and trains.",
+  "The two places feel different. Central Karatsu has old streets, a castle on a hill by the bay, pottery shops, restaurants and an easy train to Fukuoka. Hizen has about 7,700 people (in an undated guide by foreign teachers) in small villages between a high, flat farm plateau and deep, calm bays. In front of it lie the many small islands of Imari Bay.",
+  "People in Hizen grow vegetables and rice, keep pigs, and fish. It is a place for silence and views, not for nightlife. The Genkai nuclear power station, on the same peninsula, is about 10 km north of the Teraura (寺浦) area, and this must be part of any decision."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Karatsu City about 111,400 (September 2026); Hizen district about 7,700 (undated guide)"
+  ],
+  [
+   "Nearest airport",
+   "Fukuoka Airport, with a direct subway and JR train line to Karatsu"
+  ],
+  [
+   "Nearest station",
+   "Karatsu or Nishi-Karatsu for Fukuoka trains; there is no station in Hizen"
+  ],
+  [
+   "Nearest city",
+   "Karatsu; Fukuoka is about 1 to 1.5 hours from central Karatsu"
+  ],
+  [
+   "Car",
+   "Needed in Hizen; useful in central Karatsu"
+  ],
+  [
+   "Main work",
+   "Farming, fishing, livestock, the power station, pottery and tourism in Karatsu"
+  ]
+ ],
+ "good": [
+  "The bays by Hizen are sheltered, with dozens of small green islands. They suit kayaking, fishing and calm swimming.",
+  "The north coast of Karatsu is one of the oldest surfing areas of Kyushu, with nine or more listed surf spots and a surf school.",
+  "Central Karatsu has real city services: several general hospitals, shops, a small cinema and direct trains to Fukuoka.",
+  "Karatsu has a support group for newcomers with a trial share house, run by people who moved there themselves.",
+  "Culture is strong for a city of this size: tea pottery, a castle, and one of the big autumn festivals of Japan."
+ ],
+ "hard": [
+  "The Genkai nuclear power station is only about 10 km from the Teraura area. Reactors 3 and 4 were restarted in 2018, and reactors 1 and 2 are closed for good. Karatsu takes part in evacuation drills, most recently on 3 October 2026.",
+  "Hizen has very few buses. Most run once on weekday mornings for school and work, and in the middle of the day there is only a shared on-demand service.",
+  "Winters are cool. January highs are about 10 degrees, and the coast is open to the wind from the north.",
+  "The rainy season is very wet. June, July and August together bring about 940 mm of rain.",
+  "The official beaches of Karatsu had no watch post in 2026, so nobody guards swimmers.",
+  "No dive operator or named surf spot was confirmed in Hizen itself. You drive to the north coast for waves."
+ ],
+ "weather": [
+  "Winter is cool and changeable, with highs of about 10 to 11 and lows near 3 degrees in January and February. Frost happens: Karatsu has about 11 days a year with a low below zero. Spring is mild, with about 19 degrees in April and 24 in May, and May is one of the sunniest months.",
+  "June and July are hot, grey and very wet, with about 280 and 350 mm of rain. August highs are near 32 and nights stay above 24. A closed house will get mould in these months, so somebody must air it or run a dehumidifier. September is still hot and has about 190 mm of rain, with typhoon risk. October and November are drier and comfortable.",
+  "The normal sea surface temperature on this coast is about 14 degrees in February and March, 18 in May, 21 in June, 25 in July, 27 in August, 25.5 in September and 23 in October. In recent years August was warmer, about 28. Beach months are July, August and September."
+ ],
+ "nature": [
+  "The peninsula is a table of old volcanic rock called Uwaba (上場). On the north side the rock ends in cliffs and columns, and the sea has cut caves such as Nanatsugama (七ツ釜). On the west side, drowned valleys form long, quiet bays. In the bay near Hizen are the Iroha Islands (いろは島), a group of about 48 mostly uninhabited islands with pearl farms and natural oysters around them. Much of the coast is in the Genkai Quasi-National Park (a nationally protected scenic area).",
+  "Rice terraces run down to the sea at Oura (大浦) in Hizen and at Hamanoura (浜野浦) in the next town, Genkai. They are flooded in spring, and people come to see the light on the water in April and early May. East of central Karatsu is Niji-no-Matsubara (虹の松原), a pine forest about 4.5 km long with about one million trees. It was planted in the 17th century against wind and sand."
+ ],
+ "sea": [
+  "Surf comes from the north and northwest, mostly with wind. The listed spots are on the north and east side: Kushizaki, Higashinohama, Ouka (相賀), Kitahama, Tachigami (立神), Otomo and Hato Cape. For Hizen this means a drive, and the calm western bays have no surf of their own. An English site for teachers says the waves suit surfers with some experience. A school in Karatsu gives beginner lessons all year for about 6,600 yen with board and wetsuit.",
+  "For swimming, the season in 2026 ran from July to mid or late August. Ouka and Kitahama share one kilometre of clear water, and Hamasaki has showers and beach houses. None of the listed Karatsu beaches had a watch post. There is a small beach at the Iroha Islands. Diving is not confirmed for Hizen. Ask shops in Karatsu or Fukuoka before you count on it."
+ ],
+ "culture": [
+  "The name Karatsu means a port towards China and Korea, and trade with them made the place. In 1591 the ruler Toyotomi Hideyoshi built a huge castle at Nagoya (名護屋), on the north of the peninsula, as a base for his war against Korea. About 120 camps of samurai lords stood around it. Today only stone walls are left, and it is a special historic site with a museum.",
+  "Karatsu ware (唐津焼) is a simple, earthy pottery that has been made since about the 1580s and is loved for the tea ceremony. Korean potters, many of them taken to Japan by force during that war, shaped its later history.",
+  "In old stories the monk Kukai passed through Hizen on his way to China in the 9th century, and the name of the Iroha Islands comes from the old Japanese alphabet of 48 letters. There is a local dialect, Karatsu-ben, but standard Japanese is now more common."
+ ],
+ "customs": [
+  "Festival life is the heart of the community. In central Karatsu, 14 neighbourhoods each have a giant festival float, and music practice starts weeks before. In the country, village heads called kucho (区長) are important. The newcomers' support group in Karatsu arranges a talk with the village head before people move, and this is a wise step before buying.",
+  "One man who moved from Tokyo to central Karatsu says that local people first look at whether you are serious about living there. Greeting people, going to drinks when invited and staying friendly for a whole year opened doors for him.",
+  "The sea has owners. Shellfish, seaweed, sea urchin and octopus usually belong to the fishing cooperative, and taking abalone or sea cucumber is a crime all over Japan. The exact rules of Saga Prefecture were not checked, so ask before you use a spear or collect anything. Keep away from oyster and pearl rafts when you kayak."
+ ],
+ "festivals": [
+  {
+   "when": "First weekend of June (6 to 7 June in 2026)",
+   "name": "Yobuko Giant Tug of War (呼子大綱引)",
+   "what": "Fishers and farmers of Yobuko pull a giant rope, a custom that is said to come from Hideyoshi's soldiers."
+  },
+  {
+   "when": "Late July (25 to 26 July in 2026)",
+   "name": "Hamasaki Gion (浜崎祇園祭)",
+   "what": "Three floats, 15 metres high and 5 tons each, are pulled and spun around by about 150 men."
+  },
+  {
+   "when": "July, not confirmed for 2026",
+   "name": "Masuda Shrine Festival (増田神社), Hizen",
+   "what": "Fireworks and floats in honour of a policeman who worked to stop a cholera outbreak in the village."
+  },
+  {
+   "when": "Summer, once in three years, not confirmed for 2026",
+   "name": "Nousa Kunchi (納所くんち), Hizen",
+   "what": "The small country version of Karatsu Kunchi, with two floats and dances."
+  },
+  {
+   "when": "2 to 4 November",
+   "name": "Karatsu Kunchi (唐津くんち)",
+   "what": "Fourteen huge lacquer floats, such as a red lion and a sea bream, are pulled through the old town. It is on the UNESCO heritage list and drew about 640,000 visits in 2024."
+  }
+ ],
+ "food": [
+  "The sea gives squid, sea bream, horse mackerel, mackerel, yellowtail and pufferfish. Hizen is known for burdock (a long root vegetable), pork and fish cutlets, sold at the farmers' market Hizen Yumemisaki. Yobuko, on the north coast, has a morning market from about 7:30 and long queues for squid at weekends."
+ ],
+ "dishes": [
+  {
+   "name": "Yobuko squid (呼子のイカ)",
+   "what": "Very fresh squid eaten raw, sometimes still moving."
+  },
+  {
+   "name": "Ara no sugatani (あらの姿煮)",
+   "what": "A whole large grouper cooked in sweet soy sauce, the main dish of the Kunchi festival."
+  },
+  {
+   "name": "Sazae tsuboyaki (サザエのつぼ焼き)",
+   "what": "Turban shell grilled in its own shell, listed among the tastes of the walking trail at the north cape."
+  },
+  {
+   "name": "Hamaten",
+   "what": "A breaded cutlet made of fish paste, a local product of Hizen."
+  },
+  {
+   "name": "Hizen pork",
+   "what": "Pork from farms in the district, sold under a local brand name."
+  }
+ ],
+ "transport": [
+  "From abroad, fly to Fukuoka. The subway from the airport continues as a JR train on the Chikuhi Line along the coast to Karatsu and Nishi-Karatsu. Highway buses also link Hakata and Tenjin in Fukuoka with Karatsu, in a little over one hour. From Tokyo or Osaka the simple way is a flight to Fukuoka.",
+  "From Karatsu to Hizen you need a car. Showa Bus lines exist, but most trips are on weekday mornings only, and one line does not run on Sundays and holidays. During the day a shared service called Choisoko Karatsu (チョイソコからつ) works inside the district. From Hizen a bridge opened in 2009 leads to Takashima (鷹島) in Nagasaki Prefecture.",
+  "A car ferry goes from Karatsu East Port to Iki island in about 1 hour 45 minutes, so Iki is within reach for a trip. A small boat from Hoshika (星賀) port in Hizen reaches Mukushima island (向島) in about ten minutes."
+ ],
+ "daily": [
+  "Hizen has a farmers' market, a small cooperative shop and a city branch office. For a bigger choice you drive to Karatsu or Imari. The main hospital is Karatsu Red Cross Hospital (唐津赤十字病院), with intensive care, and there are several other general hospitals in the city.",
+  "The country schools are being joined together: the elementary school of Hizen was formed from a merger in 2024. Ask the city about help for vacant houses and about the state of the septic tank and water line, because these differ from house to house.",
+  "Because of the power station, the prefecture measures radiation all the time within 30 km, and there are evacuation drills. Read the evacuation map of Karatsu City for the exact address, and ask an insurer what is covered. Internet speed at a given address and English support in Hizen are not confirmed."
+ ],
+ "residents": [
+  "No account by a person who moved to Hizen itself was found, so the voices here are from central Karatsu. A writer who moved from Tokyo said after one year (2021) that he enjoyed every day because people were kind to him, but that heating and power cost more than he expected, and that a shy person may find it harder.",
+  "Two staff members of the local support group, who moved from Aomori and Saitama, say that a port town is used to outsiders, and that most people who come are in their thirties and forties and want to open a business (government interview, 2025). Foreign teachers write that Karatsu is lively and easy for Fukuoka, and that in the next town, Genkai, buses are scarce and driving is the best option."
+ ],
+ "see": [
+  {
+   "name": "Iroha Islands viewpoint (いろは島展望台)",
+   "what": "The best view over the small islands, close to a public hotel with a hot spring bath in Hizen."
+  },
+  {
+   "name": "Oura rice terraces (大浦の棚田)",
+   "what": "Steps of rice fields above the islands in Hizen, on the list of 100 best terraces in Japan."
+  },
+  {
+   "name": "Nagoya Castle ruins (名護屋城跡)",
+   "what": "Great stone walls on a hill above the sea, with a museum."
+  },
+  {
+   "name": "Karatsu Castle (唐津城)",
+   "what": "A castle tower on a hill beside the bay."
+  },
+  {
+   "name": "Niji-no-Matsubara (虹の松原)",
+   "what": "A 4.5 km pine forest along the beach."
+  },
+  {
+   "name": "Hikiyama floats museum",
+   "what": "The place to see the festival floats outside the festival days."
+  },
+  {
+   "name": "Nanatsugama caves (七ツ釜)",
+   "what": "Sea caves in dark rock columns, visited by boat from Yobuko."
+  }
+ ],
+ "photo": {
+  "file": "File:Irohajima and Hizen town from Shiratake peak 2009.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Irohajima_and_Hizen_town_from_Shiratake_peak_2009.jpg/1280px-Irohajima_and_Hizen_town_from_Shiratake_peak_2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Irohajima_and_Hizen_town_from_Shiratake_peak_2009.jpg",
+  "author": "mahlervv",
+  "license": "CC BY 3.0",
+  "alt": "Small green islands in Imari Bay with the hills of Hizen behind"
+ },
+ "sources": [
+  {
+   "title": "Karatsu, Saga (English Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Karatsu,_Saga",
+   "kind": "reference"
+  },
+  {
+   "title": "Karatsu City (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/唐津市",
+   "kind": "reference"
+  },
+  {
+   "title": "Hizen town and its buses (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/肥前町",
+   "kind": "reference"
+  },
+  {
+   "title": "Higashimatsuura Peninsula (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/東松浦半島",
+   "kind": "reference"
+  },
+  {
+   "title": "Iroha Islands (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/いろは島",
+   "kind": "reference"
+  },
+  {
+   "title": "Mukushima (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/向島_(佐賀県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Karatsu Kunchi (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/唐津くんち",
+   "kind": "reference"
+  },
+  {
+   "title": "Karatsu ware (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/唐津焼",
+   "kind": "reference"
+  },
+  {
+   "title": "Nagoya Castle (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/名護屋城",
+   "kind": "reference"
+  },
+  {
+   "title": "Niji-no-Matsubara (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/虹の松原",
+   "kind": "reference"
+  },
+  {
+   "title": "Genkai nuclear power station (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/玄海原子力発電所",
+   "kind": "reference"
+  },
+  {
+   "title": "Genkai evacuation drill plan, October 2026 (Cabinet Office)",
+   "url": "https://www8.cao.go.jp/genshiryoku_bousai/kyougikai/pdf/05_genkai_shiryou38.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Radiation monitoring around Genkai (Saga Prefecture, March 2026)",
+   "url": "https://www.pref.saga.lg.jp/kiji003118689/3_118689_385164_up_vixheu7u.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Karatsu Red Cross Hospital (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/唐津赤十字病院",
+   "kind": "reference"
+  },
+  {
+   "title": "Hizen, guide by foreign teachers (Saga JET)",
+   "url": "https://sagajet.com/welcome/districts/karamatsu/hizen/",
+   "kind": "resident"
+  },
+  {
+   "title": "Central Karatsu, guide by foreign teachers (Saga JET)",
+   "url": "https://sagajet.com/welcome/districts/karamatsu/central-karatsu/",
+   "kind": "resident"
+  },
+  {
+   "title": "Yobuko, guide by foreign teachers (Saga JET)",
+   "url": "https://sagajet.com/welcome/districts/karamatsu/yobuko/",
+   "kind": "resident"
+  },
+  {
+   "title": "Genkai town, guide by foreign teachers (Saga JET)",
+   "url": "https://sagajet.com/welcome/districts/karamatsu/genkai/",
+   "kind": "resident"
+  },
+  {
+   "title": "One year after moving to Karatsu (Money Post, 2021)",
+   "url": "https://www.moneypost.jp/844743",
+   "kind": "resident"
+  },
+  {
+   "title": "Advisers for newcomers in Karatsu (government site, 2025)",
+   "url": "https://www.chisou.go.jp/iikamo/lifestyle/lifestyle72.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Living in Saga, for teachers (Interac, 2024)",
+   "url": "https://interacnetwork.com/living-in-saga-prefecture/",
+   "kind": "travel"
+  },
+  {
+   "title": "Karatsu beaches 2026 (Rurubu)",
+   "url": "https://rurubu.jp/andmore/article/3319",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf spots in Saga (Surf Life)",
+   "url": "https://www.surf-life.blue/surf/spots/佐賀県/",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf school in Karatsu (Activity Japan)",
+   "url": "https://activityjapan.com/publish/plan/19361",
+   "kind": "travel"
+  },
+  {
+   "title": "Yobuko Giant Tug of War (Rurubu)",
+   "url": "https://rurubu.jp/andmore/spot/20002025",
+   "kind": "travel"
+  },
+  {
+   "title": "Hamasaki Gion festival 2026 (Tabi-mag)",
+   "url": "https://tabi-mag.jp/hamasakigion/",
+   "kind": "travel"
+  },
+  {
+   "title": "Iroha Islands viewpoint (Tabi-mag)",
+   "url": "https://tabi-mag.jp/sx0054/",
+   "kind": "travel"
+  },
+  {
+   "title": "Local dishes of Saga (Ministry of Agriculture)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/saga.html",
+   "kind": "official"
+  },
+  {
+   "title": "Karatsu and Uwaba tourist map (Karatsu Tourism)",
+   "url": "https://www.karatsu-kankou.jp/files/Book/0/Book_26_file.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Fukuoka to Karatsu highway bus stops (Jorudan)",
+   "url": "https://mb.jorudan.co.jp/os/bexp/line/0673/",
+   "kind": "reference"
+  },
+  {
+   "title": "Ferry terminal for Karatsu (Tabi-mag)",
+   "url": "https://tabi-mag.jp/ns0330/",
+   "kind": "travel"
+  },
+  {
+   "title": "Rules for fishing by the public (Fukuoka Prefecture)",
+   "url": "https://www.pref.fukuoka.lg.jp/contents/yugyo-rule.html",
+   "kind": "official"
+  },
+  {
+   "title": "Sea temperature normals, Genkai Sea (Japan Meteorological Agency)",
+   "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area602-stat.txt",
+   "kind": "official"
+  }
+ ]
+}

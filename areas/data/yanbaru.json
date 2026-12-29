@@ -1,0 +1,373 @@
+{
+ "slug": "yanbaru",
+ "name": "Northern Okinawa (Nakijin, Motobu, Nago, Higashi)",
+ "ja": "沖縄本島北部・やんばる",
+ "prefecture": "Okinawa",
+ "group": "Okinawa",
+ "houses": [
+  "1",
+  "6",
+  "7",
+  "B11",
+  "B12",
+  "S37"
+ ],
+ "climate": {
+  "station": "Nago",
+  "km": 7,
+  "high": [
+   19.4,
+   19.8,
+   21.5,
+   24.0,
+   26.7,
+   29.5,
+   31.9,
+   31.9,
+   30.8,
+   28.0,
+   24.8,
+   21.1
+  ],
+  "low": [
+   13.7,
+   13.9,
+   15.6,
+   18.2,
+   21.2,
+   24.9,
+   26.7,
+   26.4,
+   25.1,
+   22.5,
+   19.3,
+   15.6
+  ],
+  "rain": [
+   97.0,
+   110.0,
+   141.0,
+   161.0,
+   220.0,
+   292.0,
+   183.0,
+   266.0,
+   238.0,
+   185.0,
+   119.0,
+   110.0
+  ],
+  "sun": [
+   95.0,
+   91.0,
+   113.0,
+   121.0,
+   137.0,
+   152.0,
+   236.0,
+   212.0,
+   183.0,
+   166.0,
+   125.0,
+   108.0
+  ]
+ },
+ "tagline": "The green, hilly north of Okinawa's main island: one small city, farming villages, quiet beaches and forest.",
+ "intro": [
+  "Yanbaru (やんばる) is the local name for the north of Okinawa's main island. The houses here are in four places. Nago (名護市) is a city of about 64,000 people with coast on both sides of the island. Motobu (本部町) and Nakijin (今帰仁村) share a peninsula on the west. Higashi (東村) is six small settlements on the Pacific side, and it has the fewest people of any municipality on the main island.",
+  "The west coast has the big aquarium, hotels, shops and tourist traffic. The east coast, with Kayo (嘉陽), Abu (安部) and Gesashi (慶佐次), is quiet, with forest behind the villages and very few shops. People work in tourism and services, and in farming (sugar cane, pineapple, citrus, flowers, cattle) and fishing."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Nago about 64,000 (2024); Motobu 13,441 (2016); Higashi 1,683 (2016)"
+  ],
+  [
+   "Nearest airport",
+   "Naha, about 1 h 15 to 2 h by car"
+  ],
+  [
+   "Nearest station",
+   "None in the north"
+  ],
+  [
+   "Nearest city",
+   "Nago"
+  ],
+  [
+   "Car",
+   "Needed: buses are few"
+  ],
+  [
+   "Main work",
+   "Tourism and services, farming, fishing"
+  ]
+ ],
+ "good": [
+  "Forest, rivers and sea are minutes apart. Part of the area is a national park and UNESCO World Heritage.",
+  "The sea stays above 21°C on average all year.",
+  "Nago has big shops, two hospitals and a university.",
+  "Village festivals are alive, and some came back in 2026 after breaks of seven or eight years."
+ ],
+ "hard": [
+  "The governor at the time spoke in January 2026 of a chronic lack of doctors in the north. One new hospital is due to replace the two in Nago in the 2028 financial year.",
+  "Typhoons cut the power. In June 2026 parts of the north had none for about two days.",
+  "The new US base at Henoko (辺野古) is still being built in Oura Bay. This matters for houses in Henoko, Abu and Kayo.",
+  "The Pacific side is remote. Higashi has no private bus line.",
+  "Salt air damages concrete, cars and air conditioners.",
+  "Land prices are rising: Nakijin was up 11.2 percent in 2025, the joint highest rise in Okinawa."
+ ],
+ "weather": [
+  "Winter is mild but grey. In January Nago has a normal high of 19°C, a low of 14°C and only about 95 hours of sun. May and June are the wet months, and June is the wettest (about 290 mm). July and August have highs near 32°C and nights of about 26°C. July is the sunniest month.",
+  "Typhoons come mainly from summer to autumn, but Typhoon No. 6 of 2026 struck on 1 June. October and November have milder highs of 28°C and 25°C.",
+  "May to October is warm enough for the beach. The sea north of the island averages about 21.5°C in February and 29°C in August. A closed house can grow mould."
+ ],
+ "nature": [
+  "The hills are low (503 m at most) but covered in evergreen forest, home to rare animals such as the Okinawa rail (ヤンバルクイナ), a bird that cannot fly. Gesashi Bay has the island's largest mangrove forest. Off the west coast, Sesoko (瀬底島) and Kouri (古宇利島) islands are reached by bridge, and tiny Minna (水納島) by a 15 minute boat.",
+  "The habu (ハブ) is a poisonous snake, active at night all year. Okinawa has about 40 to 60 bites a year, many of them around houses, but deaths are now very rare. Keep grass short and carry a light. In the sea, the habu jellyfish (ハブクラゲ) is the main danger from June to September."
+ ],
+ "sea": [
+  "This area is better for diving and swimming than for surfing. Motobu has the popular coral dive site Gorilla Chop, and winter water is the clearest. For surfers, Hedo Point at the northern tip works on summer typhoon swell and has a very steep take-off. Aha, on the east coast, is a shallow reef for very advanced surfers only. We found no beginner wave near these houses.",
+  "Nago's city beach has a lifeguard and a net against jellyfish. We could not confirm any lifeguard at Kayo or Abu. In 2022 about eight in ten swimming and snorkelling accidents in Okinawa were on natural beaches without lifeguards. Water rushes out through gaps in the reef."
+ ],
+ "culture": [
+  "In the late 1300s the north was a kingdom of its own, called Hokuzan (北山). Its seat was Nakijin Castle, a long stone fortress above the sea and now part of a World Heritage site. The old language of the north, Kunigami, is a separate Ryukyuan language.",
+  "Crafts include indigo dyeing in Motobu and, in nearby Ogimi, bashofu (芭蕉布), a cloth made from banana plant fibre. US bases are a painful subject: they cover about ten percent of Nago."
+ ],
+ "customs": [
+  "Village life runs through the ku (区), the local district, which has an elected head and a community hall (公民館). Whole districts prepare the festivals together. We found no published fee for these villages, so ask the district head about fees, grass cutting and duties before you buy.",
+  "In some northern villages priestesses still lead prayers at sea and harvest festivals. Treat groves and springs with prayer stones as holy, and ask before taking photos. Do not collect food from the sea: sea urchins, lobster, octopus, giant clams and mozuku seaweed belong to the fishing cooperatives."
+ ],
+ "festivals": [
+  {
+   "when": "January",
+   "name": "Cherry blossom festivals (名護さくらまつり・今帰仁グスク桜まつり)",
+   "what": "Nago, Motobu and Nakijin hold them in turn, with the first cherry blossom in Japan."
+  },
+  {
+   "when": "March",
+   "name": "Higashi azalea festival (東村つつじ祭り)",
+   "what": "Azaleas cover a hillside park in Higashi."
+  },
+  {
+   "when": "August",
+   "name": "Nago dragon boat races (全島ハーリー大会)",
+   "what": "Teams race wooden boats for the Nago mayor's cup."
+  },
+  {
+   "when": "Around September",
+   "name": "Harvest festivals (豊年祭)",
+   "what": "Districts perform dances and old plays. Genka and Wakugawa held theirs in September 2026; some districts do it only every few years."
+  },
+  {
+   "when": "Second weekend of November",
+   "name": "Tour de Okinawa (ツール・ド・おきなわ)",
+   "what": "A large cycling race around the north, held since 1989."
+  }
+ ],
+ "food": [
+  "Motobu is known for its many Okinawa noodle shops. In the villages people use small cooperative shops and farm stands, and drive to Nago for a large supermarket. From Kayo or Abu that takes about 35 to 40 minutes each way."
+ ],
+ "dishes": [
+  {
+   "name": "Okinawa soba (沖縄そば)",
+   "what": "Thick wheat noodles in a seaweed, bonito and pork broth; there is no buckwheat in it."
+  },
+  {
+   "name": "Agu pork (アグー)",
+   "what": "Meat from a small, fatty black native pig that almost died out in the war."
+  },
+  {
+   "name": "Shikuwasa (シークヮーサー)",
+   "what": "A small sour green citrus fruit used as seasoning and juice; Ogimi grows most of Japan's crop."
+  },
+  {
+   "name": "Pineapple (パイナップル)",
+   "what": "Higashi is Japan's largest producer."
+  }
+ ],
+ "transport": [
+  "Fly to Naha, then drive or take a bus. From the last expressway exit at Kyoda (許田), Sesoko is about 30 minutes away and the aquarium about 45. Direct buses run from Naha airport to Nago, Motobu and Nakijin.",
+  "Local buses circle the Motobu peninsula from Nago. Higashi lost its normal buses in 2018 and has a free community bus. People near the Junglia theme park (ジャングリア), opened in July 2025, worried about traffic jams, but visitor numbers have been below plan. Heavy rain is a risk too: Higashi had 637 mm in 48 hours in November 2024, and houses were flooded."
+ ],
+ "daily": [
+  "Emergencies go to Nago. Small clinics exist elsewhere, but some patients are sent out of the north because it lacks doctors. Internet lines on the east coast are not confirmed, so have the exact address checked.",
+  "Keep water, food and a lamp for storms. After a typhoon in 2023 it took about seven days to restore the main lines in the prefecture."
+ ],
+ "residents": [
+  "A man from Osaka with a café in Nago told the housing magazine Suumo in 2024 that you can reach clean sea, hills and rivers in ten minutes and that rent is far lower than in a big city. He also warned that Nago is small and the choice of jobs is limited, so it is better to bring your own work.",
+  "A woman who moved to Nakijin in 2013 told the newspaper Ryukyu Shimpo in 2025 that the whole village helped to raise her children. We found no resident's account from Kayo, Abu or Gesashi."
+ ],
+ "see": [
+  {
+   "name": "Nakijin Castle (今帰仁城跡)",
+   "what": "Stone walls of the northern kings, with a wide sea view and early cherry blossom."
+  },
+  {
+   "name": "Okinawa Churaumi Aquarium (沖縄美ら海水族館)",
+   "what": "Whale sharks and manta rays in a very large tank."
+  },
+  {
+   "name": "Gesashi Bay mangroves (慶佐次湾のヒルギ林)",
+   "what": "The island's largest mangrove forest, a natural monument since 1972."
+  },
+  {
+   "name": "Sesoko Beach (瀬底ビーチ)",
+   "what": "White sand on the west side of the island, with a view of Minna and Ie."
+  },
+  {
+   "name": "Kayo rock folds (嘉陽層の褶曲)",
+   "what": "Bent rock layers on the coast near Kayo, a national natural monument."
+  }
+ ],
+ "photo": {
+  "file": "File:瀬底ビーチ.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%E7%80%AC%E5%BA%95%E3%83%93%E3%83%BC%E3%83%81.jpg/1280px-%E7%80%AC%E5%BA%95%E3%83%93%E3%83%BC%E3%83%81.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:瀬底ビーチ.jpg",
+  "author": "へいへ",
+  "license": "CC BY-SA 4.0",
+  "alt": "Sesoko Beach on Sesoko island, Motobu, Okinawa"
+ },
+ "sources": [
+  {
+   "title": "Nago, Okinawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nago,_Okinawa",
+   "kind": "reference"
+  },
+  {
+   "title": "東村 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/東村",
+   "kind": "reference"
+  },
+  {
+   "title": "本部町 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/本部町",
+   "kind": "reference"
+  },
+  {
+   "title": "今帰仁村 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/今帰仁村",
+   "kind": "reference"
+  },
+  {
+   "title": "瀬底島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/瀬底島",
+   "kind": "reference"
+  },
+  {
+   "title": "ジャングリア沖縄 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/ジャングリア沖縄",
+   "kind": "reference"
+  },
+  {
+   "title": "Northern Okinawa (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Northern_Okinawa",
+   "kind": "travel"
+  },
+  {
+   "title": "The Three Villages of Yambaru (Japan Tourism Agency)",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R6-00247.html",
+   "kind": "official"
+  },
+  {
+   "title": "Yanbaru events by month (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/machizukuri/doboku/1013979/1022560/1014020.html",
+   "kind": "official"
+  },
+  {
+   "title": "About habu snakes (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005847.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing rights (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1010995/1011045.html",
+   "kind": "official"
+  },
+  {
+   "title": "Coastal sea temperatures, Okinawa (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan_OK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Why people move to Nago, with interviews (Suumo, 2024)",
+   "url": "https://www.excite.co.jp/news/article/Suumo_204793/",
+   "kind": "resident"
+  },
+  {
+   "title": "A family who moved to Nakijin (Ryukyu Shimpo, 2025)",
+   "url": "https://ryukyushimpo.jp/region/entry-4425838.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Northern hospital construction begins (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-4955662.html",
+   "kind": "news"
+  },
+  {
+   "title": "Two-day power cut after Typhoon No. 6 (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5290481.html",
+   "kind": "news"
+  },
+  {
+   "title": "New landfill at Henoko (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/news/entry-5317540.html",
+   "kind": "news"
+  },
+  {
+   "title": "Sea animal injuries in 2025 (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5227053.html",
+   "kind": "news"
+  },
+  {
+   "title": "Accidents on natural beaches (Ryukyu Shimpo, 2022)",
+   "url": "https://ryukyushimpo.jp/news/entry-1607754.html",
+   "kind": "news"
+  },
+  {
+   "title": "Power lines restored after seven days (Ryukyu Shimpo, 2023)",
+   "url": "https://ryukyushimpo.jp/news/entry-1762639.html",
+   "kind": "news"
+  },
+  {
+   "title": "Rip currents on reef beaches (Ryukyu Shimpo, 2024)",
+   "url": "https://ryukyushimpo.jp/living/entry-3255332.html",
+   "kind": "news"
+  },
+  {
+   "title": "Kunigami language (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kunigami_language",
+   "kind": "reference"
+  },
+  {
+   "title": "Nakijin Castle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Nakijin_Castle",
+   "kind": "reference"
+  },
+  {
+   "title": "Land prices in 2025 (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/economics/entry-4622251.html",
+   "kind": "news"
+  },
+  {
+   "title": "A village accepts newcomers on Kume island (Ryukyu Shimpo, 2022)",
+   "url": "https://ryukyushimpo.jp/news/entry-1480364.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Guide to Okinawa surf (Surf Atlas)",
+   "url": "https://thesurfatlas.com/surfing-in-japan/okinawa-surf/",
+   "kind": "travel"
+  },
+  {
+   "title": "Drive to Sesoko island (Gazoo, 2019)",
+   "url": "https://gazoo.com/drive/mura/19/06/27/",
+   "kind": "travel"
+  },
+  {
+   "title": "February diving in Okinawa (Activity Japan)",
+   "url": "https://en.activityjapan.com/feature/february-okinawa-diving/",
+   "kind": "travel"
+  }
+ ]
+}

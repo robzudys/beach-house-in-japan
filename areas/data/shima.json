@@ -1,0 +1,372 @@
+{
+ "slug": "shima",
+ "name": "Shima (Ago Bay and the Pacific side)",
+ "ja": "志摩市",
+ "prefecture": "Mie",
+ "group": "Ise and Mikawa bays",
+ "houses": [
+  "B9",
+  "S2",
+  "S4",
+  "S7"
+ ],
+ "climate": {
+  "station": "Minami-Ise",
+  "km": 18,
+  "high": [
+   10.2,
+   11.1,
+   14.3,
+   19.1,
+   23.0,
+   25.7,
+   29.4,
+   30.8,
+   27.9,
+   23.0,
+   17.8,
+   12.8
+  ],
+  "low": [
+   1.6,
+   1.8,
+   4.5,
+   8.9,
+   13.5,
+   18.0,
+   22.3,
+   23.3,
+   20.3,
+   14.8,
+   8.7,
+   3.5
+  ],
+  "rain": [
+   77.0,
+   87.0,
+   161.0,
+   193.0,
+   223.0,
+   257.0,
+   229.0,
+   186.0,
+   379.0,
+   286.0,
+   122.0,
+   75.0
+  ],
+  "sun": [
+   182.0,
+   173.0,
+   190.0,
+   194.0,
+   193.0,
+   138.0,
+   169.0,
+   203.0,
+   147.0,
+   157.0,
+   163.0,
+   186.0
+  ]
+ },
+ "tagline": "Quiet peninsula of fishing villages with the best surf beach in the region, pearl bays, women divers and an ageing population.",
+ "intro": [
+  "Shima (志摩市) is the southern half of the Shima Peninsula in Mie Prefecture. It has two very different seas. On the outside, the Pacific breaks on cliffs and long beaches. On the inside, Ago Bay (英虞湾) is calm and full of small inlets, wooded islands and pearl rafts. The villages in this guide, Nakiri (波切), Funakoshi (船越), Katada (片田) and Fuseda (布施田), stand on the thin strip of land between the two.",
+  "The city was made in 2004 from five towns, so it has no real centre. Most shops are around Ugata (鵜方) station. People work in fishing, pearl and seaweed farming, hotels, care and small factories. Many commute to Ise or Toba.",
+  "Summer weekends bring surfers and families from Nagoya and Osaka. On a winter weekday the villages are very quiet, and there are many old people and few children."
+ ],
+ "facts": [
+  [
+   "Population",
+   "41,862 (October 2024, prefecture estimate)"
+  ],
+  [
+   "Nearest airport",
+   "Chubu Centrair near Nagoya; no airport in the area"
+  ],
+  [
+   "Nearest station",
+   "Ugata (Kintetsu Shima Line), about 11 to 16 km from the villages"
+  ],
+  [
+   "Nearest city",
+   "Ise, 40 to 60 minutes by road"
+  ],
+  [
+   "Car",
+   "Needed. Buses exist, but residents say they are too few and the stops too far"
+  ],
+  [
+   "Main work",
+   "Fishing, pearl and seaweed farming, tourism, care work"
+  ]
+ ],
+ "good": [
+  "Kokufunohama is a 3 km sandy surf beach with waves for beginners and good surfers, all year.",
+  "You can choose your sea. When the Pacific is rough, divers and snorkellers use Ago Bay instead.",
+  "Direct limited express trains run from Nagoya, Osaka and Kyoto, which is rare for a coast this rural.",
+  "Fresh seafood is ordinary food. The city lands more spiny lobster than any other in Japan, by the agriculture ministry's account.",
+  "Surfers have moved here for years, and the city actively helps people who want to come for the waves."
+ ],
+ "hard": [
+  "Tsunami time is very short. The city plan gives about 6 minutes for a 1 metre wave to reach Nakiri, and names 26 metres as the highest figure, at Koshika (越賀).",
+  "The population may halve between 2020 and 2045, to about 26,000. Shops, schools and buses are likely to become fewer.",
+  "The city's hospitals are small. Serious cases often go to Ise, 40 to 60 minutes away.",
+  "Without a car life is hard. The bus from Ugata to the tip at Goza takes about an hour.",
+  "Salt wind, typhoons and very wet autumns are hard on old wooden houses."
+ ],
+ "weather": [
+  "Winter is dry and sunny. January and February have only about 80 mm of rain and more than 170 hours of sun each. Days reach 10 or 11 degrees, but nights fall below 2, so an old house needs real heating. Snow is rare. The numbers are from Minami-Ise, 18 km away.",
+  "May, June and July are wet, with 220 to 260 mm a month. August is the main beach month, with highs near 31 degrees and the most sun of the year. September is the hard month: about 380 mm of rain and typhoons. October is still wet, but the sea is warm. Air a closed house often from June to October, or mould will grow.",
+  "The open sea averages about 17 degrees in February and 28 in August, and stays above 24 from July to October (Japan Meteorological Agency, 2016 to 2025). Swimming is best from July to September. Surfing works in every month with the right wetsuit."
+ ],
+ "nature": [
+  "The whole city is inside Ise-Shima National Park. Yokoyama viewpoint shows Ago Bay and its many islands. Outside, Cape Daio (大王崎) has cliffs, reefs and a white lighthouse. Sailors feared this cape long before the lighthouse was lit in 1927.",
+  "The sea is changing. A woman diver from Goza told the prefecture's tourism site that seaweed has died back over wide areas, leaving the seabed white like a desert, and that shellfish catches had dropped to less than a tenth of good years. Warm water and a long bend in the Kuroshio current are blamed. A local dive shop saw spotted jellyfish in Ago Bay in August 2023."
+ ],
+ "sea": [
+  "Surfing means Kokufunohama (国府の浜), also called Kokufu Shirahama. The south end is gentle and good for beginners, and better surfers go to the middle. The strongest months are August to October, when typhoon swell arrives. Surf shops there rent boards, and one teaches in English. Ichigohama, just to the south, is steeper and more powerful.",
+  "For swimming, Goza Shirahama (御座白浜) is shallow, white and calm. It was open from 1 July to 31 August in 2026 and has a watch station. Ago no Matsubara is next to the surf beach, and lifeguards have worked there in the season; ask about this year. Diving is done from the beach and by boat around Funakoshi, Wagu and Koka. A dive shop at Funakoshi logged 16 to 18 degree water and 10 to 15 metres of visibility in winter, with many sea slugs."
+ ],
+ "culture": [
+  "Shima is one of the homes of the ama (海女), women who dive for shellfish and seaweed on one breath. A museum survey counted about 514 of them in Toba and Shima in 2022, and most are not young. They limit themselves: short diving times, set days, and small abalone go back. Long ago this area sent sea food to the emperor.",
+  "Cultured pearls are the other pride. Mikimoto Kokichi made them work in these waters from 1893, and rafts still fill Ago Bay, although pollution and red tides hurt the business badly in the 1990s. The village of Anori keeps a puppet theatre more than 400 years old, played by local volunteers."
+ ],
+ "customs": [
+  "The sea belongs to working people. Spiny lobster, abalone and turban shells are protected by fishing rights. Mie Prefecture warns that even a lobster caught by accident on a rod must go back, and that breaking fishing rights can bring a fine of up to one million yen. Never collect shells or seaweed for dinner without asking the cooperative.",
+  "Life in a small village is close. A man who moved to Koka district in 2011 wrote that good relations with neighbours matter more than anything else. School sports days are for the whole village, from babies to grandparents. Expect the neighbourhood association (自治会) to ask for a fee, cleaning work and tsunami drills. We found no public list of fees, so ask before you buy.",
+  "The village streets are narrow. At festivals some are closed, and the organisers ask people not to park on the road."
+ ],
+ "festivals": [
+  {
+   "when": "First Saturday or so of June",
+   "name": "Ise-ebi Matsuri (伊勢えび祭)",
+   "what": "Hamajima thanks the sea for spiny lobster with a street dance and a giant lobster float. It was planned for 6 June 2026."
+  },
+  {
+   "when": "July",
+   "name": "Shiokake Matsuri (潮かけ祭り)",
+   "what": "Boats from Wagu, next to Fuseda, take a goddess to a small island and then everybody throws sea water. It was planned for 14 July 2026."
+  },
+  {
+   "when": "September",
+   "name": "Waraji Matsuri (わらじ祭り)",
+   "what": "In Nakiri children pull a straw sandal the size of a floor mat to the sea, to scare away a one-eyed giant. It was planned for 12 September 2026."
+  },
+  {
+   "when": "September",
+   "name": "Anori puppet plays (安乗の人形芝居)",
+   "what": "Evening puppet theatre on an outdoor shrine stage, a national folk treasure. It was planned for 12 and 13 September 2026."
+  }
+ ],
+ "food": [
+  "Families eat what the boats bring: bonito, spiny lobster in the cold months, pufferfish from Anori, oysters from Matoya and a lot of seaweed. The big supermarkets and drugstores are in Ugata. The Daio and Shima-cho villages also have supermarkets of their own a few minutes away by car."
+ ],
+ "dishes": [
+  {
+   "name": "Tekone-zushi (手こね寿司)",
+   "what": "Slices of bonito in soy sauce mixed by hand into vinegared rice, first made by fishermen on their boats."
+  },
+  {
+   "name": "Kinko (きんこ)",
+   "what": "Soft dried sweet potato, a home-made winter snack."
+  },
+  {
+   "name": "Aosa (あおさ)",
+   "what": "Thin green seaweed for miso soup; Shima grows about 30 percent of Japan's crop."
+  },
+  {
+   "name": "Anori fugu (あのりふぐ)",
+   "what": "Local tiger pufferfish sold under the name of Anori village."
+  },
+  {
+   "name": "Matoya oysters (的矢かき)",
+   "what": "Oysters farmed in the bay on the north side."
+  },
+  {
+   "name": "Ise udon (伊勢うどん)",
+   "what": "Very soft, thick noodles with a little dark sauce, eaten all over the Ise and Shima area."
+  }
+ ],
+ "transport": [
+  "The Kintetsu railway is the main link. A sightseeing express from Nagoya reaches Ugata in about 2 hours 25 minutes, and the Shimakaze express runs from Osaka, Kyoto and Nagoya to Kashikojima in a little over two hours. From Tokyo, take the bullet train to Nagoya first. From abroad, Chubu Centrair airport near Nagoya is nearest.",
+  "From Ugata, Mie Kotsu buses go down the peninsula: about 20 minutes to Nakiri and 60 minutes to Goza. Use of the buses is well below 2019, and residents describe a circle of fewer riders and fewer buses. A small passenger boat links Kashikojima with villages across Ago Bay, but it loses money.",
+  "By car, Osaka to the surf beach takes about three hours, and Nagoya about two and a half. High waves stop boats and close the ocean dive sites; a big typhoon can stop trains and buses too."
+ ],
+ "daily": [
+  "Daily life is possible without leaving the city. There is a prefectural hospital near Ugata, a small city hospital in Daio, clinics, supermarkets and schools.",
+  "The city says internet service is good, and data centres were built here because a sea cable lands nearby. That does not prove that fibre reaches every village house, so check the address. English is rare outside hotels, surf shops and a few guides.",
+  "There are many empty houses. The city runs a vacant house list and gives help with repairs to some buyers; check whether a second home qualifies."
+ ],
+ "residents": [
+  "A man from Tokyo who moved to Koka in 2011 to become a diver-fisherman told Mie's migration site that every friend and relative had been against it. He was surprised by the clear sea and by the loud, strong women divers. Older neighbours fed him so often that he almost never cooked. His advice was that the setting is excellent but people come first. This is an old account on an official site.",
+  "In a city brochure, a surfing family says that locals were friendly and that they bought and repaired a cheap old house, while one migrant admits to money worries. In the city's transport survey, older residents complain of distant bus stops, long waits at Ugata and few trains to reach a hospital. We did not find an independent long account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Yokoyama Viewpoint (横山展望台)",
+   "what": "The classic view over the islands of Ago Bay."
+  },
+  {
+   "name": "Daiozaki Lighthouse (大王埼灯台)",
+   "what": "White lighthouse above the fishing port of Nakiri."
+  },
+  {
+   "name": "Kokufunohama (国府の浜)",
+   "what": "The long surf beach on the Pacific side."
+  },
+  {
+   "name": "Goza Shirahama (御座白浜)",
+   "what": "Shallow white swimming beach at the tip of the peninsula."
+  },
+  {
+   "name": "Kashikojima (賢島)",
+   "what": "End of the railway, with bay boats and a small G7 summit museum."
+  },
+  {
+   "name": "Toba Sea-Folk Museum (海の博物館)",
+   "what": "In next-door Toba, the best place to learn about the women divers."
+  }
+ ],
+ "photo": {
+  "file": "File:波切漁港 Nakiri Fishing port (35105986701).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%E6%B3%A2%E5%88%87%E6%BC%81%E6%B8%AF_Nakiri_Fishing_port_%2835105986701%29.jpg/1280px-%E6%B3%A2%E5%88%87%E6%BC%81%E6%B8%AF_Nakiri_Fishing_port_%2835105986701%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B3%A2%E5%88%87%E6%BC%81%E6%B8%AF_Nakiri_Fishing_port_(35105986701).jpg",
+  "author": "nobu3withfoxy from Iga,Mie, Japan",
+  "license": "CC BY 2.0",
+  "alt": "Nakiri fishing port in Shima"
+ },
+ "sources": [
+  {
+   "title": "Mie Prefecture: total population by municipality",
+   "url": "https://www.pref.mie.lg.jp/common/content/001248097.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shima City: public transport plan 2026",
+   "url": "https://www.city.shima.mie.jp/material/files/group/16/shimakoutukeikaku2026.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shima City: tsunami evacuation plan",
+   "url": "https://www.city.shima.mie.jp/material/files/group/2/shimashi_tsunami_keikaku_P1-P13.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shima City: migration guide",
+   "url": "https://www.city.shima.mie.jp/material/files/group/76/ijyuguide_kata_R7_4.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Shima City: migration brochure with residents' comments",
+   "url": "https://www.city.shima.mie.jp/material/files/group/76/B4.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Shima City: supporters' newsletter, February 2024",
+   "url": "https://www.city.shima.mie.jp/material/files/group/17/Vol26.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Mie migration site: a diver-fisherman in Shima",
+   "url": "https://www.ijyu.pref.mie.lg.jp/news/stories/1911/",
+   "kind": "resident"
+  },
+  {
+   "title": "Mie Prefecture: rules on spiny lobster",
+   "url": "https://www.pref.mie.lg.jp/SUISAN/HP/87342000001.htm",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: ama divers of Toba and Shima",
+   "url": "https://www.kankomie.or.jp/report/1719",
+   "kind": "resident"
+  },
+  {
+   "title": "Mie Tourism: Waraji Matsuri 2026",
+   "url": "https://www.kankomie.or.jp/event/35099",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Waraji Matsuri article",
+   "url": "https://www.kankomie.or.jp/topic/1019",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Anori puppet plays 2026",
+   "url": "https://www.kankomie.or.jp/event/43765",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Shiokake Matsuri 2026",
+   "url": "https://www.kankomie.or.jp/event/5111",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Ise-ebi Matsuri 2026",
+   "url": "https://www.kankomie.or.jp/event/39933.html",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: Goza Shirahama beach",
+   "url": "https://www.kankomie.or.jp/spot/3493",
+   "kind": "official"
+  },
+  {
+   "title": "Mie Tourism: tekone-zushi",
+   "url": "https://www.kankomie.or.jp/season/article/178",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: local food of Mie",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/mie.html",
+   "kind": "official"
+  },
+  {
+   "title": "Time Out Osaka: where to surf near Osaka",
+   "url": "https://www.timeout.com/osaka/things-to-do/where-to-surf-near-osaka",
+   "kind": "travel"
+  },
+  {
+   "title": "Dive Station 35 blog",
+   "url": "https://plaza.rakuten.co.jp/div35/diaryall/",
+   "kind": "resident"
+  },
+  {
+   "title": "Kintetsu: Les Saveurs Shima train",
+   "url": "https://www.kintetsu.co.jp/senden/les-saveurs-shima/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Nikkan Gendai: Shimakaze express",
+   "url": "https://www.nikkan-gendai.com/articles/view/life/389102",
+   "kind": "news"
+  },
+  {
+   "title": "Japanese Wikipedia: Shima",
+   "url": "https://ja.wikipedia.org/wiki/志摩市",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Kokufu Shirahama",
+   "url": "https://ja.wikipedia.org/wiki/国府白浜",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Daiozaki Lighthouse",
+   "url": "https://ja.wikipedia.org/wiki/大王埼灯台",
+   "kind": "reference"
+  },
+  {
+   "title": "English Wikipedia: Shima, Mie",
+   "url": "https://en.wikipedia.org/wiki/Shima,_Mie",
+   "kind": "reference"
+  },
+  {
+   "title": "English Wikipedia: Ago Bay",
+   "url": "https://en.wikipedia.org/wiki/Ago_Bay",
+   "kind": "reference"
+  }
+ ]
+}

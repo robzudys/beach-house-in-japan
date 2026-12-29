@@ -1,0 +1,348 @@
+{
+ "slug": "osumi",
+ "name": "Shibushi Bay and the Osumi peninsula",
+ "ja": "志布志湾・大隅半島",
+ "prefecture": "Kagoshima",
+ "group": "Kyushu",
+ "houses": [
+  "K5",
+  "K6"
+ ],
+ "climate": {
+  "station": "Kimotsuki-Maeda",
+  "km": 10,
+  "high": [
+   13.1,
+   14.5,
+   17.4,
+   21.8,
+   25.3,
+   27.0,
+   31.4,
+   31.9,
+   29.4,
+   25.1,
+   20.1,
+   15.2
+  ],
+  "low": [
+   2.4,
+   3.4,
+   6.5,
+   10.9,
+   15.4,
+   19.7,
+   23.5,
+   23.8,
+   20.8,
+   15.1,
+   9.4,
+   4.0
+  ],
+  "rain": [
+   82.0,
+   116.0,
+   167.0,
+   194.0,
+   214.0,
+   580.0,
+   385.0,
+   294.0,
+   353.0,
+   170.0,
+   112.0,
+   83.0
+  ],
+  "sun": [
+   138.0,
+   141.0,
+   161.0,
+   169.0,
+   162.0,
+   97.0,
+   177.0,
+   191.0,
+   155.0,
+   170.0,
+   151.0,
+   141.0
+  ]
+ },
+ "tagline": "A wide, sandy bay with farms, a working port and few tourists, on the quiet eastern side of Kagoshima.",
+ "intro": [
+  "Osumi (大隅) is the eastern of the two peninsulas at the south end of Kyushu. The houses here are near Shibushi Bay (志布志湾), a large bay that opens to the Pacific, with long sand beaches and pine trees. One is in Anraku (安楽), a part of the port town of Shibushi (志布志市). The other is in Shintomi (新富), a farming community in the town of Kimotsuki (肝付町).",
+  "This is farm country, not a holiday area. Pigs, cattle, eels, tea and sweet potatoes are its business. There is no train to Kagoshima city except a long way round through Miyazaki. In return you get space, local food and long beaches."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Shibushi about 28,900 (2024); Kimotsuki about 12,500 (2026)"
+  ],
+  [
+   "Nearest airport",
+   "Kagoshima Airport, a little over 1 hour by car from Shibushi"
+  ],
+  [
+   "Nearest station",
+   "Shibushi, the end of the JR Nichinan Line, without staff"
+  ],
+  [
+   "Nearest city",
+   "Kanoya, about 30 minutes by car from Anraku"
+  ],
+  [
+   "Car",
+   "Needed for almost everything"
+  ],
+  [
+   "Main work",
+   "Farm animals, farming, fish farming, animal feed and the port"
+  ]
+ ],
+ "good": [
+  "Three beach surf points lie within about 3 km of each other near Shibushi and Osaki.",
+  "An overnight car ferry sails between Shibushi and Osaka every day.",
+  "Shibushi has supermarkets, a hospital, convenience stores and an electronics shop."
+ ],
+ "hard": [
+  "A great Nankai Trough earthquake could bring a tsunami of up to 6 m to Shibushi and 7 m to Osaki, next door.",
+  "June brings about 580 mm of rain and only 97 hours of sun.",
+  "Trains are rare: in the daytime there can be 3 to 4 hours between them.",
+  "The surf points have river currents and are not good for beginners alone.",
+  "We could not confirm any dive shop on the bay. Nango in Miyazaki is about 1 hour away.",
+  "Ash from the volcano Sakurajima can sometimes fall in Kimotsuki in winter."
+ ],
+ "weather": [
+  "Numbers are from the weather station in Kimotsuki. January days reach about 13°C, but nights fall to 2.4°C, so a house needs heating. By April days are 22°C. Winter is the dry season, with 82 mm of rain in January.",
+  "The rainy season is very strong: 580 mm in June and 385 mm in July. July and August are hot, with days near 32°C and nights near 24°C. Heat can last long: on 12 October 2025 Kimotsuki reached 35°C, the latest such day in the year ever measured in Japan. September is wet again (353 mm), and typhoons are a risk in late summer.",
+  "October (25°C) and November (20°C) are mild and sunnier. The sea is about 18°C in February, 28°C in August, and 24°C or more from about July to October. An empty house needs airing or a dehumidifier in June and July."
+ ],
+ "nature": [
+  "The bay has about 80 km of shore. The inner part is sand, backed by Kuni no Matsubara (くにの松原), a pine forest about 10 km long in Osaki and Higashikushira. Loggerhead turtles come to lay eggs, and a group of dolphins has lived in the bay in recent years. In parts the beach is slowly being washed away.",
+  "In the middle of the bay is Birojima (枇榔島), a small island covered with wild fan palms and other warm-climate plants. It has the highest level of nature protection in Japan. South of Shintomi the land rises to green mountains, and the coast at Uchinoura (内之浦) and Kishira (岸良) is steep and wild."
+ ],
+ "sea": [
+  "The surf points Anrakugawa (安楽川), Oshikiri (押切) and Hishidagawa (菱田川) have sand bottoms and can work all year. They need swell from the southeast, and the winter wind from the northwest makes clean but small waves. A surf guide gives no information on toilets or parking there. It also says that Kagoshima does not have waves all the time. No surf school was found on this coast.",
+  "For swimming, use the beach at Cape Dagri (ダグリ岬) in Shibushi. In 2026 it was open from 18 July to 31 August, and swimming is stopped in bad weather. Kishira beach looks beautiful, but the bottom drops suddenly and the waves are high, so swimming is not recommended there. Diving means a drive to Nango in Miyazaki."
+ ],
+ "culture": [
+  "Shibushi grew as the port of a huge old estate. In the Edo period (1603 to 1868) its streets were so full that people spoke of \"a thousand houses of Shibushi\". Some of the trade with China, through the islands of Ryukyu (now Okinawa), was secret. You can still see the quarter where the samurai, the ruling warriors, lived, and the hills of a castle that was closed in 1615.",
+  "Kimotsuki holds a very different pair of records. It has the southernmost keyhole-shaped burial mounds in Japan, from the 4th and 5th centuries. It also has the Uchinoura Space Center, which launched Japan's first satellite, Ohsumi, in 1970. Rockets are still a local pride.",
+  "The town is also the home of Ittan-momen (一反木綿), a ghost in the shape of a long flying cloth. Around 1970 people here fought a plan to fill much of the bay for oil and heavy industry, and most of it was stopped."
+ ],
+ "customs": [
+  "Each October a boy of 13 or 14 from Koyama (高山) rides a running horse and shoots nine arrows at targets. This is yabusame (流鏑馬), about 900 years old here. Two days before, he is purified in the sea at Kashiwabaru beach (柏原海岸). It is a prayer for good harvests and health, and the broken targets are lucky charms.",
+  "Neighbourhood groups matter. In Osaki a newcomer explains that you must join one to put your rubbish out, and that sorting is very detailed. In small villages people cut grass together often. The local word tege-tege (てげてげ) means \"not too strict\", and it describes how people treat time and small mistakes."
+ ],
+ "festivals": [
+  {
+   "when": "7 January",
+   "name": "Doyadoyasa (ドヤドヤサー)",
+   "what": "In Uchinoura people burn a tower of 13 bamboo poles about 15 m high to drive away bad luck. Check the date locally."
+  },
+  {
+   "when": "28 and 29 April",
+   "name": "Shibushi Oshaka Festival (志布志お釈迦まつり)",
+   "what": "A big festival for the birthday of Buddha: sweet tea, brides riding on horses and a long dance parade. It was on these dates in 2026."
+  },
+  {
+   "when": "Late August",
+   "name": "Dagri Summer Festival (ダグリサマーフェス)",
+   "what": "Music, food and beach games at Cape Dagri; planned for 29 August in 2026."
+  },
+  {
+   "when": "Third Sunday of October",
+   "name": "Koyama Yabusame (高山流鏑馬)",
+   "what": "Horse archery by a schoolboy at Shijukusho Shrine (四十九所神社) in Shintomi; the 2026 date was 18 October."
+  }
+ ],
+ "food": [
+  "Osumi produces a lot of what Japan eats. It is the country's largest producer of farmed eel, and it also raises amberjack in sea cages, black pigs, cattle and chickens. Shibushi is known for strawberries, melons and tea. The evening drink is shochu (焼酎), a strong alcohol made here from sweet potato."
+ ],
+ "dishes": [
+  {
+   "name": "Unagi (うなぎ)",
+   "what": "Farmed eel, usually grilled; the local speciality."
+  },
+  {
+   "name": "Kampachi (カンパチ)",
+   "what": "Amberjack, a firm white fish farmed on this peninsula and eaten raw or cooked."
+  },
+  {
+   "name": "Kurobuta (黒豚)",
+   "what": "Black pork, the famous meat of Kagoshima."
+  },
+  {
+   "name": "Hamo (ハモ)",
+   "what": "Pike conger, a long sea fish landed at Shibushi."
+  },
+  {
+   "name": "Ekkane (えっがね)",
+   "what": "The local name for spiny lobster; at the yabusame festival it goes into free miso soup."
+  }
+ ],
+ "transport": [
+  "By air, Kagoshima Airport is about 2 hours from Tokyo Haneda and 1 h 10 min from Osaka Itami. A few airport buses a day run to Shibushi, or you drive a little over an hour. Miyazaki Airport is about 2 hours away. The ferry Sunflower leaves Osaka in the early evening and arrives in Shibushi the next morning, about 15 hours later. You can bring a car.",
+  "To reach Kagoshima city, drive to Tarumizu (垂水) and take a 40-minute car ferry across the inner bay, or go by road. Buses between Tarumizu, Kanoya and Shibushi run about once an hour. Another small ferry crosses from Nejime (根占) to Yamagawa near Ibusuki, about 50 minutes, four times a day.",
+  "The JR Nichinan Line goes from Shibushi up the coast to Miyazaki. It is slow, has few trains and stops in heavy rain. Shintomi has had no railway since 1987."
+ ],
+ "daily": [
+  "From Anraku a supermarket is about 1.3 km away and a hospital 1.8 km. The large hospital with emergency care is in Kanoya, about 27 km or 30 minutes. From Shintomi a small supermarket is about 1.7 km away and the Kanoya hospital 15 km.",
+  "Part of Anraku is a zone where small industry is allowed, and Shibushi is a big port for animal feed, so look at the street on a working day. In farm areas ask about smells from animal houses and check where water goes in heavy rain. We could not confirm help in English."
+ ],
+ "residents": [
+  "An IT worker from Tokyo who moved to Shibushi was shocked by how dark the streets are at night. He enjoys the slower pace and says people forgive small mistakes. He joined his neighbourhood association and its sports day. A burger shop owner who came back to Shibushi says that there are fewer people than before, which feels lonely. Outsiders stand out at first, but people help those who work hard.",
+  "A woman who moved to Kishira, a remote beach village in Kimotsuki, likes the relaxed mood and the shared food. But shops are 20 minutes away over a mountain, the grass must be cut often, and the community leaders are in their 60s and 70s. These interviews (2019 to 2023) are on the prefecture's migration site, so they are likely to be positive."
+ ],
+ "see": [
+  {
+   "name": "Cape Dagri (ダグリ岬)",
+   "what": "A swimming beach, a small amusement park and a hotel with a view of the bay."
+  },
+  {
+   "name": "Uchinoura Space Center (内之浦宇宙空間観測所)",
+   "what": "The rocket base of the Japanese space agency, in the hills above the sea."
+  },
+  {
+   "name": "Tsukazaki Tombs (塚崎古墳群)",
+   "what": "Old burial mounds, with a giant camphor tree said to be about 1,300 years old."
+  },
+  {
+   "name": "Shibushi Castle Ruins (志布志城跡)",
+   "what": "Hills and deep dry ditches of a castle from the Middle Ages. Large parts are hard to enter."
+  },
+  {
+   "name": "Kuni no Matsubara (くにの松原)",
+   "what": "A long pine forest behind the beach, with a campsite."
+  },
+  {
+   "name": "Kishira Beach (岸良海岸)",
+   "what": "A wide beach under green mountains, for looking and walking."
+  }
+ ],
+ "photo": {
+  "file": "File:Shibushi Bay from Jin-gaku 2015 01.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Shibushi_Bay_from_Jin-gaku_2015_01.JPG/1280px-Shibushi_Bay_from_Jin-gaku_2015_01.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Shibushi_Bay_from_Jin-gaku_2015_01.JPG",
+  "author": "ja:User:Sanjo",
+  "license": "CC BY-SA 3.0",
+  "alt": "Shibushi Bay and its port seen from a hill, with fields in front"
+ },
+ "sources": [
+  {
+   "title": "Osumi tourism: getting here",
+   "url": "https://oosumi-kankou.com/access/",
+   "kind": "official"
+  },
+  {
+   "title": "Osumi tourism: eel",
+   "url": "https://oosumi-kankou.com/osumi-unagikaido/",
+   "kind": "official"
+  },
+  {
+   "title": "Osumi tourism: amberjack",
+   "url": "https://oosumi-kankou.com/osumi-kanpachikaido/",
+   "kind": "official"
+  },
+  {
+   "title": "Osumi tourism: Oshaka Festival",
+   "url": "https://oosumi-kankou.com/event/12296/",
+   "kind": "official"
+  },
+  {
+   "title": "Kagoshima tourism: Cape Dagri beach",
+   "url": "https://www.kagoshima-kankou.com/guide/10989",
+   "kind": "official"
+  },
+  {
+   "title": "Tabi-mag: Koyama Yabusame",
+   "url": "https://tabi-mag.jp/kouyama-yabusame/",
+   "kind": "travel"
+  },
+  {
+   "title": "Canon Matsurito: Koyama Yabusame",
+   "url": "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/koyamayabusame",
+   "kind": "reference"
+  },
+  {
+   "title": "Kagoshima tourism: Dagri Summer Festival 2026",
+   "url": "https://www.kagoshima-kankou.com/event/70863",
+   "kind": "official"
+  },
+  {
+   "title": "Citywave: surf points in Kagoshima, 2026",
+   "url": "https://citywave-tokyo.jp/surf/spot/kagoshima-surfing-spot-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Interview: an IT worker from Tokyo in Shibushi",
+   "url": "https://www.kagoshima-iju.jp/interview/612",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a migrant in Kishira, Kimotsuki",
+   "url": "https://www.kagoshima-iju.jp/interview/654",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a burger shop owner in Shibushi",
+   "url": "https://www.kagoshima-iju.jp/interview/3152",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a glove maker in Osaki",
+   "url": "https://www.kagoshima-iju.jp/interview/4465",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia: Shibushi",
+   "url": "https://en.wikipedia.org/wiki/Shibushi,_Kagoshima",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Shibushi city (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/志布志市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kimotsuki (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/肝付町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Osaki (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/大崎町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Shibushi Bay (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/志布志湾",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Birojima (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/枇榔島_(鹿児島県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Nichinan Line (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/日南線",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Doyadoyasa (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/ドヤドヤサー",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Shibushi Castle (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/志布志城",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Shijukusho Shrine (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/四十九所神社",
+   "kind": "reference"
+  }
+ ]
+}

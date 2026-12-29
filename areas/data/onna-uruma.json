@@ -1,0 +1,374 @@
+{
+ "slug": "onna-uruma",
+ "name": "Onna and Uruma, central Okinawa",
+ "ja": "恩納村・うるま市",
+ "prefecture": "Okinawa",
+ "group": "Okinawa",
+ "houses": [
+  "5",
+  "10",
+  "S28"
+ ],
+ "climate": {
+  "station": "Nago",
+  "km": 14,
+  "high": [
+   19.4,
+   19.8,
+   21.5,
+   24.0,
+   26.7,
+   29.5,
+   31.9,
+   31.9,
+   30.8,
+   28.0,
+   24.8,
+   21.1
+  ],
+  "low": [
+   13.7,
+   13.9,
+   15.6,
+   18.2,
+   21.2,
+   24.9,
+   26.7,
+   26.4,
+   25.1,
+   22.5,
+   19.3,
+   15.6
+  ],
+  "rain": [
+   97.0,
+   110.0,
+   141.0,
+   161.0,
+   220.0,
+   292.0,
+   183.0,
+   266.0,
+   238.0,
+   185.0,
+   119.0,
+   110.0
+  ],
+  "sun": [
+   95.0,
+   91.0,
+   113.0,
+   121.0,
+   137.0,
+   152.0,
+   236.0,
+   212.0,
+   183.0,
+   166.0,
+   125.0,
+   108.0
+  ]
+ },
+ "tagline": "Okinawa's resort coast on one side, an ordinary working town on the other, with the island's best-known dive cave.",
+ "intro": [
+  "This area is the narrow middle of Okinawa's main island. Onna (恩納村) is a village on the west coast, stretched along 27 km of shore and only about 4 km deep. Large resort hotels stand along its main road, Route 58, and steep green hills rise behind. Two of the houses are in Nakama (名嘉真), the last settlement in the north, next to the border with Nago.",
+  "The third house is in Ishikawa (石川), part of the city of Uruma (うるま市) on the east side. Here the island is only about 4 km wide, so the dive coast is a short drive away. Ishikawa is a normal town with supermarkets, schools and a fishing port. Uruma is the third largest city in Okinawa and was made in 2005 from four towns."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Onna 10,869 and Uruma 125,303 (both 2020)"
+  ],
+  [
+   "Nearest airport",
+   "Naha; about 1 h by car to Onna"
+  ],
+  [
+   "Nearest station",
+   "None in the area"
+  ],
+  [
+   "Nearest city",
+   "Nago for Nakama; Ishikawa is in Uruma city"
+  ],
+  [
+   "Car",
+   "Needed in Onna; useful in Ishikawa, where shops are close"
+  ],
+  [
+   "Main work",
+   "Hotels and tourism in Onna, services in Uruma, fishing, farming"
+  ]
+ ],
+ "good": [
+  "Cape Maeda, the most popular dive and snorkel place in Okinawa, is in Onna.",
+  "The sea on both coasts stays above 21°C on average, even in February.",
+  "Uruma has the large public hospital for central Okinawa, with a 24-hour emergency department.",
+  "Onna takes its reef seriously. The fishing cooperative has replanted coral since the 1990s, and in 2018 the village declared itself a \"Coral Village\"."
+ ],
+ "hard": [
+  "Prices are pushed up by tourism. Onna land rose 10.7 percent in 2025, among the highest rises in Okinawa.",
+  "US bases cover about 29 percent of Onna and 13 percent of Uruma. Marines fire live rounds in the hills around Mount Onna, and a wildfire started there in April 2025.",
+  "Traffic. There is no railway, and everybody uses the same roads.",
+  "Typhoons. In August 2023 Uruma had more homes without power than any other place on one day, 2,910.",
+  "Holiday rentals with absent owners have caused anger in Onna over noise, rubbish and parking."
+ ],
+ "weather": [
+  "The figures are from Nago, 14 km away. January has normal highs of 19°C and lows of 14°C, with only 95 hours of sun. Rain peaks in June at about 290 mm. July has 236 hours of sun and highs of 32°C.",
+  "The sea off the east coast averages 21.7°C in February and 29.1°C in August. October and November have highs of 28°C and 25°C.",
+  "Typhoons come mostly from summer to autumn, but one struck on 1 June 2026 and left some Okinawan homes without power for up to 51 hours. Mould grows in dark, damp rooms, and salt rusts cars, air conditioners and the steel inside concrete."
+ ],
+ "nature": [
+  "Eighty percent of Onna is hills, with Mount Onna (恩納岳) at 363 m. You cannot climb it, because it is inside the US firing range. The coast is part of a protected park, with small patches of mangrove at the river mouths.",
+  "On the Uruma side a 4.7 km road crosses shallow sea to a group of islands: Henza, Miyagi, Ikei and Hamahiga. Two animals need care. The habu (ハブ) is a poisonous snake, active at night, and people in Okinawa are often bitten close to houses. The habu jellyfish (ハブクラゲ) stings near the shore from June to September."
+ ],
+ "sea": [
+  "This is a diving coast first. The Blue Cave (青の洞窟) at Cape Maeda is about 100 m from the entry point, and it is crowded and often closed when the sea is rough. The cape's website shows the state each day. Thirteen people died at the cape between 2013 and 2022, so respect a closed sign. In July 2022 a rip current killed a swimmer in Onna.",
+  "Surfing is possible but not easy. Maeda Point is an exposed reef that works best in autumn and winter on a north swell, with coral and strong currents. Tengan, in Uruma, is a reef that needs a north-east swell and does not work often. The east side of Ikei island suits intermediate surfers. We found no beginner wave here."
+ ],
+ "culture": [
+  "The line between the northern and central Okinawan languages runs through Onna village itself. Onna is also the home of Onna Nabe, a woman poet of the Ryukyu Kingdom, the old state that ruled these islands. In Uruma, Katsuren Castle (勝連城) belonged to the lord Amawari, who attacked the king and was beaten in 1458.",
+  "Ishikawa was a refugee camp in 1945, and Okinawa's first post-war government worked there. In 1959 a US jet crashed on Miyamori primary school in Ishikawa. Seventeen people died and more than 200 were hurt.",
+  "Bullfighting (闘牛) is the local passion. The main arena is in Ishikawa."
+ ],
+ "customs": [
+  "Onna has 15 districts, each with a head and its own events. In Yamada district the head told a newspaper in 2019 that absent owners of holiday rentals should join the life of the community. If you plan to rent your house out, visit the district head first and agree rules on noise, parking and rubbish.",
+  "Older rules in Fuchaku, another Onna district, kept people out of the hills when trees were budding and out of the sea when coral was spawning. Today sea grapes, mozuku seaweed, sea urchins, octopus and giant clams belong to the fishing cooperatives, so do not collect them. We found no published figure for district fees."
+ ],
+ "festivals": [
+  {
+   "when": "February",
+   "name": "Onna industry festival (恩納村産業まつり)",
+   "what": "Farm and sea products from the village. On the prefecture's yearly list."
+  },
+  {
+   "when": "July",
+   "name": "Unna Matsuri (うんなまつり)",
+   "what": "The village summer festival, on the prefecture's yearly list."
+  },
+  {
+   "when": "July or August (old calendar)",
+   "name": "Eisa (エイサー)",
+   "what": "Young people drum and dance through the streets when the spirits of ancestors visit."
+  },
+  {
+   "when": "September",
+   "name": "Fifteenth night in Yamada (十五夜あしび)",
+   "what": "A district evening of dance at the full moon, held on 25 September 2026."
+  },
+  {
+   "when": "November",
+   "name": "All-Okinawa autumn bullfights (秋の全島闘牛大会)",
+   "what": "The 125th was held in Ishikawa on 8 November 2026; smaller events run all year."
+  }
+ ],
+ "food": [
+  "Onna's fishing cooperative grows seaweed, and farm stands sell passion fruit and atemoya. Ishikawa has two large supermarkets and a fish market at the port."
+ ],
+ "dishes": [
+  {
+   "name": "Sea grapes (海ぶどう)",
+   "what": "Green seaweed with tiny round beads that burst in the mouth, farmed in Onna."
+  },
+  {
+   "name": "Mozuku (もずく)",
+   "what": "Thin, slippery brown seaweed, another product of Onna."
+  },
+  {
+   "name": "Aasa (アーサ)",
+   "what": "A green seaweed, also an Onna product."
+  },
+  {
+   "name": "Atemoya (アテモヤ)",
+   "what": "A sweet, creamy fruit; Onna grows the most in Okinawa."
+  },
+  {
+   "name": "Awamori (泡盛)",
+   "what": "Okinawa's strong rice spirit; it is also made in Onna."
+  }
+ ],
+ "transport": [
+  "Naha airport is about an hour from Onna by the expressway. Cape Maeda is about 10 minutes from the Ishikawa exit. From Nakama to the airport, allow up to an hour and a half.",
+  "Buses 20 and 120 run along Route 58 between Naha and Nago, airport buses stop at the hotels, and bus 48 crosses the island between Yomitan and Ishikawa."
+ ],
+ "daily": [
+  "The graduate university in Onna, OIST, wrote a guide in English for its new staff in 2015. It says that most errands need a car, that many doctors at the public hospital in Uruma speak English, and that a clinic in Onna had an English-speaking doctor. These facts are old, so check them.",
+  "For emergencies, Nakama uses the hospitals in Nago, about 20 to 25 minutes away, and Ishikawa uses Chubu Hospital in Uruma, about 16 minutes away. Internet speed at the houses was not confirmed. Tap water may be cloudy after a typhoon."
+ ],
+ "residents": [
+  "Not everyone in Onna is happy with the boom. In 2019 the head of Fuchaku district said that rents had risen so much that hotel workers lived outside the village and drove in. A woman who had moved to a quiet part of Onna went to court in 2018 over a hotel planned opposite her home.",
+  "A lawyer from Ibaraki, near Tokyo, who has settled in central Okinawa describes Uruma as fairly urban and fairly rural at once. We found no account from a resident of Nakama."
+ ],
+ "see": [
+  {
+   "name": "Cape Manzamo (万座毛)",
+   "what": "A flat, grassy cliff top above the sea, close to the middle of Onna."
+  },
+  {
+   "name": "Cape Maeda (真栄田岬)",
+   "what": "A lookout and the stairs down to the Blue Cave; go early."
+  },
+  {
+   "name": "Katsuren Castle (勝連城跡)",
+   "what": "Curved stone walls on a hill with sea on two sides, part of a World Heritage site."
+  },
+  {
+   "name": "Mid-Sea Road (海中道路)",
+   "what": "A 4.7 km drive across the shallows to four small islands."
+  },
+  {
+   "name": "Ishikawa bullfighting dome (石川多目的ドーム)",
+   "what": "The largest bullfighting arena in Okinawa; check the dates."
+  }
+ ],
+ "photo": {
+  "file": "File:Nabi Beach in Onna Seaside Park and Mount Onnadake from Cape Manzamo 2.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nabi_Beach_in_Onna_Seaside_Park_and_Mount_Onnadake_from_Cape_Manzamo_2.JPG/1280px-Nabi_Beach_in_Onna_Seaside_Park_and_Mount_Onnadake_from_Cape_Manzamo_2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Nabi_Beach_in_Onna_Seaside_Park_and_Mount_Onnadake_from_Cape_Manzamo_2.JPG",
+  "author": "そらみみ (Soramimi)",
+  "license": "CC BY-SA 4.0",
+  "alt": "Nabi Beach in Onna with Mount Onna behind it, seen from Cape Manzamo"
+ },
+ "sources": [
+  {
+   "title": "恩納村 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/恩納村",
+   "kind": "reference"
+  },
+  {
+   "title": "うるま市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/うるま市",
+   "kind": "reference"
+  },
+  {
+   "title": "石川市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/石川市",
+   "kind": "reference"
+  },
+  {
+   "title": "真栄田岬 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/真栄田岬",
+   "kind": "reference"
+  },
+  {
+   "title": "エイサー (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/エイサー",
+   "kind": "reference"
+  },
+  {
+   "title": "Katsuren Castle (ANA Japan Travel Planner)",
+   "url": "https://www.ana.co.jp/en/in/japan-travel-planner/okinawa/0000026.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Events by month in the north (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/machizukuri/doboku/1013979/1022560/1014020.html",
+   "kind": "official"
+  },
+  {
+   "title": "About habu snakes (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005847.html",
+   "kind": "official"
+  },
+  {
+   "title": "Habu jellyfish warning (Okinawa Prefecture, 2026)",
+   "url": "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005068/1005048.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing rights (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1010995/1011045.html",
+   "kind": "official"
+  },
+  {
+   "title": "Coastal sea temperatures, Okinawa (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan_OK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Living guide for new staff and students (OIST, 2015)",
+   "url": "https://groups.oist.jp/sites/default/files/imce/u356/livingguide/guidebook20150730.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Hotel boom and the people of Onna (Ryukyu Shimpo, 2019)",
+   "url": "https://ryukyushimpo.jp/news/entry-1035330.html",
+   "kind": "resident"
+  },
+  {
+   "title": "A lawyer on life in Uruma (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/hae/prentry-227966.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Trouble over holiday rentals (Ryukyu Shimpo, 2019)",
+   "url": "https://ryukyushimpo.jp/news/entry-986982.html",
+   "kind": "news"
+  },
+  {
+   "title": "News from Onna (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/恩納村",
+   "kind": "news"
+  },
+  {
+   "title": "News on Camp Hansen (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/tag/キャンプ・ハンセン/",
+   "kind": "news"
+  },
+  {
+   "title": "News from the Ishikawa dome (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/うるま市石川多目的ドーム/",
+   "kind": "news"
+  },
+  {
+   "title": "Land prices in 2025 (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/economics/entry-4622251.html",
+   "kind": "news"
+  },
+  {
+   "title": "Accidents on natural beaches (Ryukyu Shimpo, 2022)",
+   "url": "https://ryukyushimpo.jp/news/entry-1607754.html",
+   "kind": "news"
+  },
+  {
+   "title": "Homes without power in Typhoon No. 6 (Ryukyu Shimpo, 2023)",
+   "url": "https://ryukyushimpo.jp/news/entry-1757763.html",
+   "kind": "news"
+  },
+  {
+   "title": "Two-day power cut after Typhoon No. 6 (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5290481.html",
+   "kind": "news"
+  },
+  {
+   "title": "Salt damage to houses near the sea (Financial Field, 2026)",
+   "url": "https://financial-field.com/living/entry-508850",
+   "kind": "news"
+  },
+  {
+   "title": "Crowds at the Blue Cave (Activity Japan)",
+   "url": "https://en.activityjapan.com/feature/okinawa-bluegrotto-disappoint/",
+   "kind": "travel"
+  },
+  {
+   "title": "Where the Blue Cave is (Activity Japan)",
+   "url": "https://en.activityjapan.com/feature/blue-cave-okinawa-location/",
+   "kind": "travel"
+  },
+  {
+   "title": "Maeda Point (Surf-Forecast)",
+   "url": "https://www.surf-forecast.com/breaks/Maeda-Point",
+   "kind": "travel"
+  },
+  {
+   "title": "Tengan (Surf-Forecast)",
+   "url": "https://www.surf-forecast.com/breaks/Tengan",
+   "kind": "travel"
+  },
+  {
+   "title": "Guide to Okinawa surf (Surf Atlas)",
+   "url": "https://thesurfatlas.com/surfing-in-japan/okinawa-surf/",
+   "kind": "travel"
+  }
+ ]
+}

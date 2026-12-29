@@ -1,0 +1,347 @@
+{
+ "slug": "miyazaki-coast",
+ "name": "Miyazaki city south coast (Kaeda, Uchiumi, Aoshima)",
+ "ja": "宮崎市南部・青島",
+ "prefecture": "Miyazaki",
+ "group": "Kyushu",
+ "houses": [
+  "K1",
+  "K2",
+  "K3"
+ ],
+ "climate": {
+  "station": "Akae (Miyazaki Airport)",
+  "km": 11,
+  "high": [
+   13.0,
+   14.4,
+   17.2,
+   21.3,
+   24.4,
+   26.5,
+   30.8,
+   31.4,
+   28.6,
+   24.6,
+   20.0,
+   15.0
+  ],
+  "low": [
+   3.4,
+   4.9,
+   7.6,
+   12.1,
+   16.8,
+   20.4,
+   24.3,
+   25.0,
+   22.1,
+   16.6,
+   10.9,
+   5.2
+  ],
+  "rain": [
+   68.0,
+   112.0,
+   144.0,
+   167.0,
+   225.0,
+   506.0,
+   321.0,
+   262.0,
+   391.0,
+   241.0,
+   127.0,
+   84.0
+  ],
+  "sun": null
+ },
+ "tagline": "The surf coast at the south edge of Miyazaki city: beaches, a shrine island and small fishing villages near an airport.",
+ "intro": [
+  "This is the southern end of Miyazaki city (宮崎市), a prefecture capital with about 397,000 people. The city lies on a flat plain, but here the hills come down to the Pacific. From north to south you pass the surf beach of Kisakihama (木崎浜), the Kaeda valley (加江田), the resort village of Aoshima (青島) and the small fishing port of Uchiumi (内海).",
+  "The houses here are in Kaeda and Uchiumi. Kaeda is a green river valley with farms just behind the beaches. Uchiumi is steep and mostly mountain, with a few houses squeezed between the hills and the sea. Aoshima in the middle is the lively part: honeymoon couples filled it in the 1960s and 70s, it then declined, and since 2015 a new beach park has brought visitors back."
+ ],
+ "facts": [
+  [
+   "Population",
+   "about 397,000 in the whole city (2023); Uchiumi and Kaeda are small districts of it"
+  ],
+  [
+   "Nearest airport",
+   "Miyazaki Airport, about 15 minutes by car from Aoshima"
+  ],
+  [
+   "Nearest station",
+   "Sosanji and Kodomonokuni (Kaeda), Uchiumi (Uchiumi), all on the JR Nichinan Line"
+  ],
+  [
+   "Nearest city",
+   "Miyazaki city centre, about 30 minutes by car from Aoshima"
+  ],
+  [
+   "Car",
+   "Needed; residents say even small shopping is hard without one"
+  ],
+  [
+   "Main work",
+   "City shops and services, tourism, farming, fishing"
+  ]
+ ],
+ "good": [
+  "Waves all year. Kisakihama is a beach known across Japan and held the world surfing championship in 2019.",
+  "An airport with direct flights to Tokyo and Osaka is very close.",
+  "Mild, sunny winters. Snow almost never falls in the city.",
+  "Many surfers have moved here, so newcomers are normal, and local surfers are described as calm.",
+  "Aoshima beach has lifeguards and showers."
+ ],
+ "hard": [
+  "The rain is heavy: June alone brings about 506 mm.",
+  "Route 220, the coast road south of Uchiumi, is closed when there is danger of landslides. It closed again in September 2026.",
+  "A big Nankai Trough earthquake could send a tsunami of up to 9 m to this city. Roads by the sea close when a warning is given.",
+  "The best surf beaches have become crowded since about 2020.",
+  "Wages are among the lowest in Japan, so most happy newcomers bring their own work.",
+  "Diving is weak. The nearest boat diving we know of is about 50 minutes south."
+ ],
+ "weather": [
+  "Winter is dry and mild: 13 to 14°C by day in January and February, but only 3 to 5°C at night, so a wooden house needs heating. Spring warms quickly, to 21°C in April and 24°C in May.",
+  "June is the difficult month, with 506 mm of rain and high humidity. July and August are hot (31°C, with nights of 24 to 25°C). September brings the second peak, 391 mm, mainly from autumn rain and typhoons. October is still warm at 25°C, and November and December are dry and pleasant.",
+  "The best beach time is late July and August. The sea is about 18°C in February and 28°C in August. One surfer from Tokyo wears a thick winter wetsuit in January, but no boots or hood."
+ ],
+ "nature": [
+  "Around Aoshima the sea has cut the rock into long, even lines, like a giant washing board. People call it the Devil's Washboard, Oni no Sentakuita (鬼の洗濯板). You can walk on it at low tide, and the same rock runs south for about 8 km, past Uchiumi. Aoshima island itself is covered with about 4,300 old fan palms, one of the northernmost wild palm forests in the world.",
+  "Behind Kaeda, the Kaeda Gorge (加江田渓谷) runs for about 9 km between forested mountains, with clear blue pools and strange rocks. It is about 20 minutes from the airport. Sea turtles lay their eggs on beaches of this coast."
+ ],
+ "sea": [
+  "Kisakihama is a 2 km sand beach. The southern end, near the Kaeda river, has softer waves for longboards, and the middle and north are stronger. The surf centre there has hot showers and is open 24 hours. Swell is most frequent from spring to autumn. Aoshima is smaller and easier.",
+  "Swimming at Aoshima is officially open from early July to the end of August, with lifeguards on watch. Surfing inside the swimming area is not allowed in that time. The beach centre keeps lifeguards all year. Shirahama (白浜), the next bay, is calmer."
+ ],
+ "culture": [
+  "This coast is tied to Japan's oldest stories. In the myth of the two brothers Umisachi (海幸, luck of the sea) and Yamasachi (山幸, luck of the mountain), Yamasachi visits the palace of the sea god, marries his daughter and lands on Aoshima when he returns. Aoshima Shrine (青島神社) is dedicated to the couple. Until 1737 ordinary people could not step on the island at all.",
+  "For centuries the lords of Obi, to the south, ruled this coast. Miyazaki grew only after 1873, when the new government put the prefecture office in a village here.",
+  "People are proud of being relaxed. There is even a phrase, \"Miyazaki time\". The local evening drink of shochu (焼酎, a strong spirit made from sweet potato or grain) is called dareyame (だれやめ), which means \"stop being tired\"."
+ ],
+ "customs": [
+  "More than 700 neighbourhood associations, jichikai (自治会), work in the city. They clean the area, look after street lights, run disaster drills and festivals, and pass around news. Joining is a free choice, but the city asks everyone to join. We could not confirm the fee in Kaeda or Uchiumi; ask the head of the association.",
+  "Do not take lobsters or shellfish. Most of this coast is under fishing rights, and taking a spiny lobster can cost up to 1 million yen. If one is caught on your line by accident, you must put it back at once. Night patrols take place around Aoshima from September."
+ ],
+ "festivals": [
+  {
+   "when": "Last weekend of July",
+   "name": "Aoshima Festival of Crossing the Sea (海を渡る祭礼)",
+   "what": "A portable shrine is carried through the village, then sails round the island with decorated fishing boats. It was held on 25 and 26 July 2026."
+  },
+  {
+   "when": "January (Coming of Age Day)",
+   "name": "Winter Festival, or Naked Pilgrimage (裸参り)",
+   "what": "Believers wash themselves in the winter sea at Aoshima and pray. We did not confirm the 2027 plan."
+  },
+  {
+   "when": "August",
+   "name": "Miyazaki Fireworks (みやざき納涼花火大会)",
+   "what": "The big city fireworks, held on 1 August 2026 with a show of 500 drones."
+  },
+  {
+   "when": "Late October",
+   "name": "Miyazaki Shrine Grand Festival (宮崎神宮大祭)",
+   "what": "A long parade in old costume through the city; 31 October and 1 November in 2026."
+  },
+  {
+   "when": "December",
+   "name": "Aoshima Taiheiyo Marathon (青島太平洋マラソン)",
+   "what": "A large marathon between the city and Aoshima, held on 13 December 2026."
+  }
+ ],
+ "food": [
+  "Miyazaki is meat country, with chicken first and beef second, but Aoshima and Uchiumi also land fresh fish. Eating out is easy in the city and in Aoshima. For daily shopping people from Kaeda and Uchiumi drive to supermarkets in Kibana (木花) or Aoshima."
+ ],
+ "dishes": [
+  {
+   "name": "Jidori no sumibiyaki (地鶏の炭火焼き)",
+   "what": "Local chicken grilled over high flames until smoky and black outside, eaten with a citrus and chilli paste."
+  },
+  {
+   "name": "Chicken nanban (チキン南蛮)",
+   "what": "Fried chicken dipped in sweet vinegar, with tartar sauce. It was invented in this prefecture."
+  },
+  {
+   "name": "Hiyajiru (冷や汁)",
+   "what": "A cold summer soup of fish, grilled miso, tofu and cucumber, poured over rice."
+  },
+  {
+   "name": "Karamen (辛麺)",
+   "what": "Hot noodles with garlic, chilli, minced meat and egg."
+  },
+  {
+   "name": "Kama-age udon (釜揚げうどん)",
+   "what": "Soft wheat noodles served in their hot water with a dipping soup, often after drinking."
+  },
+  {
+   "name": "Mango (マンゴー)",
+   "what": "The famous local fruit, ripened on the tree and expensive."
+  }
+ ],
+ "transport": [
+  "Fly to Miyazaki Airport: about 90 minutes from Tokyo Haneda, 60 from Osaka Itami and 45 from Fukuoka. A night car ferry from Kobe takes about 12 hours, which is useful for bringing a car and boards.",
+  "The JR Nichinan Line (日南線) runs along the coast. Since March 2026 there has been about one train an hour between Miyazaki and Aoshima. South of Aoshima, at Uchiumi, trains come only every one to two hours. The line often stops in heavy rain, and rain damaged it four years in a row from 2020.",
+  "City roads are busy in the morning and evening rush. From Kouchiumi (小内海), just south of Uchiumi, 15.7 km of Route 220 closes in heavy rain, and villages there can be cut off. A new tunnel was broken through in May 2026 but was not open yet in July."
+ ],
+ "daily": [
+  "The University of Miyazaki Hospital, with an emergency centre, is about 10 to 15 km from these houses. Uchiumi itself has little beyond a port and a roadside station, so plan to drive for almost everything.",
+  "Rents near Aoshima are not very cheap, because surfers want to live there and there are few flats. We found no firm information on English help in clinics or shops."
+ ],
+ "residents": [
+  "A surfer who moved from Yokohama in about 2015 says after 11 years that the waves are excellent and the traffic is light. He also says that many people go home after about three years, because work, money and daily life were not planned. He lives five minutes from the sea and prepares carefully for a tsunami.",
+  "A man who came alone from Osaka in 2022 calls it the best choice of his life. He used to surf before starting online work at nine. But he had noise trouble in one home, and knows people who left because of low pay. Another surfer from Tokyo loves the food and slow pace, but wrote in 2023 that the main beaches were getting crowded."
+ ],
+ "see": [
+  {
+   "name": "Aoshima Shrine (青島神社)",
+   "what": "A red shrine in a palm forest on a small island reached by a bridge."
+  },
+  {
+   "name": "Horikiri Pass (堀切峠)",
+   "what": "The point where the road suddenly opens to a wide view of the sea and the rock lines."
+  },
+  {
+   "name": "Nojima Shrine (野島神社)",
+   "what": "A small shrine under old trees, where surfers have their boards blessed."
+  },
+  {
+   "name": "Kaeda Gorge (加江田渓谷)",
+   "what": "A long river walk with clear water, rocks and forest."
+  },
+  {
+   "name": "Miyako Botanic Garden Aoshima (宮交ボタニックガーデン青島)",
+   "what": "A garden of palms and tropical fruit next to the beach."
+  },
+  {
+   "name": "Udo Shrine (鵜戸神宮)",
+   "what": "A shrine inside a sea cave in Nichinan city, further south."
+  }
+ ],
+ "photo": {
+  "file": "File:NichinanKaigan.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/NichinanKaigan.JPG/1280px-NichinanKaigan.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:NichinanKaigan.JPG",
+  "author": "Ippukucho",
+  "license": "CC BY 3.0",
+  "alt": "Steep green coast and lines of rock in the sea near Horikiri Pass, just north of Uchiumi"
+ },
+ "sources": [
+  {
+   "title": "Miyazaki City Tourism Association: Aoshima area",
+   "url": "https://www.miyazaki-city.tourism.or.jp/feature/miyazaki-aoshima",
+   "kind": "official"
+  },
+  {
+   "title": "Miyazaki City Tourism Association: food",
+   "url": "https://www.miyazaki-city.tourism.or.jp/feature/gourmet_top",
+   "kind": "official"
+  },
+  {
+   "title": "Miyazaki City Tourism Association: events",
+   "url": "https://www.miyazaki-city.tourism.or.jp/event",
+   "kind": "official"
+  },
+  {
+   "title": "Miyazaki City Tourism Association: access",
+   "url": "https://www.miyazaki-city.tourism.or.jp/access",
+   "kind": "official"
+  },
+  {
+   "title": "Miyazaki City: neighbourhood associations",
+   "url": "https://www.city.miyazaki.miyazaki.jp/life/activities/association/52447.html",
+   "kind": "official"
+  },
+  {
+   "title": "MLIT Miyazaki office: closures on Route 220",
+   "url": "https://www.qsr.mlit.go.jp/miyazaki/douro/douro_220/kisei.html",
+   "kind": "official"
+  },
+  {
+   "title": "Kuruma News: new tunnel on Route 220, July 2026",
+   "url": "https://news.infoseek.co.jp/article/kurumanews_1082991/",
+   "kind": "news"
+  },
+  {
+   "title": "UMK Television: lobster season and poaching, September 2026",
+   "url": "https://www.umk.co.jp/news/selection/2026/09/100-2.html",
+   "kind": "news"
+  },
+  {
+   "title": "Local blog: Aoshima sea festival 2026",
+   "url": "https://dareyami.pmiyazaki.com/log/eid2297.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Nest Room: 11 years in Miyazaki as a surfer",
+   "url": "https://hellodailydub.com/miyazaki-surfing-iju/",
+   "kind": "resident"
+  },
+  {
+   "title": "Start House: does moving to Miyazaki for surfing fail?",
+   "url": "https://iju-starthouse.com/surfing-iju-miyazaki/",
+   "kind": "resident"
+  },
+  {
+   "title": "Mypace Outdoor: a surfer from Tokyo on life in Miyazaki, 2023",
+   "url": "https://mypace-outdoor.com/column/miyazaki-immigration/",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia: Miyazaki (city)",
+   "url": "https://en.wikipedia.org/wiki/Miyazaki_(city)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Miyazaki city (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/宮崎市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Aoshima (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/青島_(宮崎県)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Aoshima Shrine (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/青島神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Aoshima Beach (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/青島海水浴場",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kisakihama (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/木崎浜",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Uchiumi (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/内海_(宮崎市)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kaeda (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/加江田_(宮崎市)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Kaeda Gorge (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/加江田渓谷",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Nichinan Line (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/日南線",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Nichinan Coast Park (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/日南海岸国定公園",
+   "kind": "reference"
+  }
+ ]
+}

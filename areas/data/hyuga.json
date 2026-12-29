@@ -1,0 +1,352 @@
+{
+ "slug": "hyuga",
+ "name": "Hyuga",
+ "ja": "日向市",
+ "prefecture": "Miyazaki",
+ "group": "Kyushu",
+ "houses": [
+  "K4"
+ ],
+ "climate": {
+  "station": "Hyuga",
+  "km": 6,
+  "high": [
+   13.0,
+   14.0,
+   17.0,
+   21.4,
+   24.8,
+   26.7,
+   30.9,
+   31.8,
+   29.1,
+   24.8,
+   19.9,
+   14.8
+  ],
+  "low": [
+   1.8,
+   2.7,
+   5.8,
+   10.5,
+   15.1,
+   19.2,
+   22.9,
+   23.7,
+   20.7,
+   15.0,
+   9.4,
+   3.8
+  ],
+  "rain": [
+   68.0,
+   96.0,
+   157.0,
+   205.0,
+   270.0,
+   474.0,
+   282.0,
+   273.0,
+   392.0,
+   227.0,
+   114.0,
+   74.0
+  ],
+  "sun": [
+   197.0,
+   181.0,
+   187.0,
+   194.0,
+   184.0,
+   122.0,
+   194.0,
+   203.0,
+   159.0,
+   178.0,
+   173.0,
+   188.0
+  ]
+ },
+ "tagline": "A small port and surf city in north Miyazaki, with long beaches, an old harbour village and quiet countryside to the south.",
+ "intro": [
+  "Hyuga (日向市) is a city of about 58,000 people on the Pacific side of Kyushu. The name means \"facing the sun\". The centre is compact and practical, with a station, supermarkets and hospitals close together. A large working port with factories lies in the north, at Hososhima (細島).",
+  "South of the centre the coast becomes long sand beaches, Okuragahama (お倉ヶ浜) and Kanegahama (金ヶ浜), which bring surfers from all over Japan. The house here is further south, in Sachiwaki (幸脇), about 10 km from the centre. It is a rural place beside the river mouth and the old harbour village of Mimitsu (美々津)."
+ ],
+ "facts": [
+  [
+   "Population",
+   "about 57,700 (October 2023)"
+  ],
+  [
+   "Nearest airport",
+   "Miyazaki Airport, about 1 hour by express train from Hyugashi station"
+  ],
+  [
+   "Nearest station",
+   "Mimitsu and Minami-Hyuga on the JR Nippo Line, both without staff"
+  ],
+  [
+   "Nearest city",
+   "Hyuga centre, about 10 km from Sachiwaki"
+  ],
+  [
+   "Car",
+   "Needed; public transport in the south is thin"
+  ],
+  [
+   "Main work",
+   "Port industry, factories, farming, fishing, services"
+  ]
+ ],
+ "good": [
+  "Two famous surf beaches, and one of them, Okuragahama, is about 4 km long.",
+  "A sunny place, with 160 to 200 hours of sun in most months.",
+  "The town centre has what you need for daily life within a short drive.",
+  "Newcomers often say that people greet strangers and help more than expected.",
+  "Four beaches have guards in the summer season."
+ ],
+ "hard": [
+  "A great Nankai Trough earthquake is expected to send a tsunami of up to 10 m to the city's coast.",
+  "June brings about 474 mm of rain and September 392 mm, and typhoons do damage here.",
+  "The south side is quiet: few restaurants, few shops, and few trains and buses.",
+  "No dive shop was found in Hyuga. The nearest are in Nobeoka, about 30 km north.",
+  "Local pay is low. The city itself gives about 140,000 to 200,000 yen a month as typical."
+ ],
+ "weather": [
+  "Winter is dry, bright and mild by day (13 to 14°C in January and February), but nights fall to about 2 to 3°C, so old houses need real heating. From April, days are 21°C or more.",
+  "The rainy season is short but heavy: June has 474 mm of rain and only 122 hours of sun. July and August are hot and sunny, with highs of 31 to 32°C. Typhoons can come in late summer, and September is again very wet. October is warm at 25°C, and November and December are dry and clear.",
+  "Late July and August are best for swimming. The sea off this part of Kyushu is about 18°C in February and 28°C in August. Air the house and use a dehumidifier from June to September."
+ ],
+ "nature": [
+  "North of the beaches, at Cape Hyuga (日向岬), old volcanic rock has cooled into tall columns, and cliffs at Umagase (馬ヶ背) drop about 50 m into the sea. This coast is part of the Nippo Kaigan park. Okuragahama and Isegahama (伊勢ヶ浜) are listed among Japan's best beaches with white sand and pine trees.",
+  "Behind Mimitsu the land rises to the Osuzu mountains (尾鈴山). The Ishinami river (石並川) near Mimitsu has a campsite and is a favourite place of one migrant family. We found no special report about dangerous animals here."
+ ],
+ "sea": [
+  "Surfing is the main thing. Okuragahama has waves all year, warm showers, lockers and large car parks, and has held world competitions. Kanegahama has high waves and draws surfers and bodyboarders from all over Japan. It also has warm showers. A surfer who knows the prefecture says Hyuga suits middle and advanced levels more than beginners.",
+  "In 2025 the four official swimming beaches were open from 19 July to 17 August, with guards from 9:00 to 17:00. Outside this time nobody watches the water. For diving, plan day trips to Nobeoka or further."
+ ],
+ "culture": [
+  "Mimitsu grew in the Edo period (1603 to 1868) and later by sending wood and other goods from the mountains to Osaka by ship. Its old merchant houses still stand along three streets, and the state protects the village. In the legend of Japan's first emperor, Jinmu, his fleet set out from Mimitsu. The old chronicles do not say this, but the village lives with the story.",
+  "Hyuga is also proud of three things. The first is the hyottoko dance (ひょっとこ踊り), a funny dance in red clothes and a mask with a twisted mouth. The second is white stones for the board game go, made from clam shells. The third is the poet Wakayama Bokusui (若山牧水), who loved travel and sake and was born in the hills of Togo (東郷)."
+ ],
+ "customs": [
+  "The city's own list of local habits is useful. After a toast people always clap. At events they throw rice cakes to the crowd. They give directions by \"mountain side\" (west) and \"sea side\" (east). Time is relaxed, and the locals call it Hyuga time. One detail is good for surfers to know: people born here often do not surf.",
+  "Join the neighbourhood association, jichikai (自治会). A migrant who went to his first meeting was welcomed warmly and later took part in the local festival. Another family says that work here puts agreement before speed. Along most of the Miyazaki coast only fishing cooperatives may take spiny lobster and shellfish; taking lobster can cost up to 1 million yen."
+ ],
+ "festivals": [
+  {
+   "when": "About March (old calendar)",
+   "name": "Hiraiwa Jizo Festival (平岩地蔵尊大祭)",
+   "what": "A temple fair near the surf beaches with rice pounding and shows; held on 11 to 13 March 2026."
+  },
+  {
+   "when": "July",
+   "name": "Hososhima Port Festival (細島みなと祭り)",
+   "what": "Men carry two drum floats of about 2 tons each through the port. In 2026 (17 to 19 July) it was held without the usual clash of the floats."
+  },
+  {
+   "when": "First Saturday of August",
+   "name": "Hyuga Hyottoko Summer Festival (日向ひょっとこ夏祭り)",
+   "what": "About 2,000 masked dancers from all Japan parade through the centre; held on 1 August 2026."
+  },
+  {
+   "when": "About September (1st day of the 8th old month)",
+   "name": "Mimitsu Okiyo Festival (美々津おきよ祭り)",
+   "what": "At night children knock on doors with decorated bamboo and call \"wake up\". The last date we found was 22 September 2025."
+  },
+  {
+   "when": "October",
+   "name": "Hyuga Jugoya Festival (日向十五夜まつり)",
+   "what": "A harvest moon festival with flower floats and dancing; held on 10 and 11 October 2026."
+  },
+  {
+   "when": "November",
+   "name": "Tateiwa Shrine Festival (立磐神社例大祭)",
+   "what": "Mimitsu's own shrine festival for safety at sea; planned for 14 and 15 November 2026."
+  }
+ ],
+ "food": [
+  "People here eat a lot of raw food: fish, but also raw chicken and deer, which visitors should be careful with. Hososhima is the fishing port. Mimitsu has very few places to eat; one is a dining room that a couple opened in a 160-year-old house. The large shops are in the centre."
+ ],
+ "dishes": [
+  {
+   "name": "Iwagaki (岩牡蠣)",
+   "what": "Large, creamy rock oysters; restaurants on this coast served them from May to August 2026."
+  },
+  {
+   "name": "Hebesu (へべす)",
+   "what": "A small green citrus fruit first grown in Hyuga, thin-skinned and juicy, squeezed over fish and noodles."
+  },
+  {
+   "name": "Ofunade dango (お船出だんご)",
+   "what": "Mimitsu's rice cake with red beans mixed in, from the legend of the emperor's hurried departure."
+  },
+  {
+   "name": "Torisashi (鳥刺し)",
+   "what": "Slices of raw chicken; a local habit, but raw chicken can make you ill."
+  },
+  {
+   "name": "Udon (うどん)",
+   "what": "Thick wheat noodles, which some people here eat at the end of a night of drinking."
+  }
+ ],
+ "transport": [
+  "Fly to Miyazaki Airport: about 1 h 45 min from Tokyo Haneda or 1 h 10 min from Osaka. From the airport, the express trains Nichirin and Hyuga reach Hyugashi station in about one hour. A car ferry from Kobe to Miyazaki takes about 13 h 50 min.",
+  "The motorway passes Hyuga. By car Oita is about two hours away and Fukuoka about three and a half. Mimitsu and Minami-Hyuga are small unstaffed stations, so expect a drive to Hyugashi station for the express.",
+  "A small bus, the Nanbu Platto Bus (南部ぷらっとバス), links the centre with Mimitsu, and there is a shared bus that you must book. No long-distance buses serve the city now. The railway and roads can stop in typhoons."
+ ],
+ "daily": [
+  "From Sachiwaki the supermarkets and two general hospitals are about 10 to 14 km away. The city has built tsunami towers and hills for escape. Ask where the nearest one is, and walk the way once.",
+  "In Mimitsu old houses are being turned into shops. We could not confirm fibre internet in Sachiwaki or English help, so check both."
+ ],
+ "residents": [
+  "A family from Hyogo who moved next to the sea in 2020 says it was the right choice, and that their sons became more open because adults here talk to them. Their difficulty was at work, where agreement matters more than efficiency. A man from Aichi, nine years in Hyuga, earns much less than before, and it took him over two years to find a job, but he surfs before dinner. These interviews are on the city's own site, so they are likely to be positive.",
+  "A couple in Mimitsu were told that their restaurant would never succeed. Neighbours now come every week and helped with their twins, although there are few children of the same age. On his own blog, a surfer who left Tokyo in 2020 says that he surfs almost every day and that older people always say a few words to him."
+ ],
+ "see": [
+  {
+   "name": "Mimitsu Old Town (美々津の町並み)",
+   "what": "Streets of old merchant houses at the river mouth, still lived in."
+  },
+  {
+   "name": "Umagase (馬ヶ背)",
+   "what": "High cliffs of rock columns with a path to the end of the cape."
+  },
+  {
+   "name": "Okuragahama Beach (お倉ヶ浜)",
+   "what": "A 4 km beach for surfing and walking."
+  },
+  {
+   "name": "Omi Shrine (大御神社)",
+   "what": "A shrine on the rocks by the sea, with a cave that is linked to a dragon."
+  },
+  {
+   "name": "Cross Sea (願いが叶うクルスの海)",
+   "what": "Rocks split in the shape of a cross, where people make a wish."
+  },
+  {
+   "name": "Hyugashi Station (日向市駅)",
+   "what": "A station built with local cedar wood, which won an international design prize in 2008."
+  }
+ ],
+ "photo": {
+  "file": "File:Mimitsu Hyuga 2008.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mimitsu_Hyuga_2008.JPG/1280px-Mimitsu_Hyuga_2008.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mimitsu_Hyuga_2008.JPG",
+  "author": "ja:User:Sanjo",
+  "license": "Public domain",
+  "alt": "A street of old wooden merchant houses in Mimitsu, Hyuga"
+ },
+ "sources": [
+  {
+   "title": "Hyuga Tourism Association: access",
+   "url": "https://hyuga.or.jp/access.html",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga Tourism Association: events",
+   "url": "https://hyuga.or.jp/app/events",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga Tourism Association: swimming beaches",
+   "url": "https://hyuga.or.jp/app/events/view/8",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga Tourism Association: Hososhima Port Festival",
+   "url": "https://hyuga.or.jp/app/events/view/9",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga Tourism Association: Hyottoko Festival",
+   "url": "https://hyuga.or.jp/app/events/view/11",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga Tourism Association: Okiyo Festival",
+   "url": "https://hyuga.or.jp/app/events/view/14",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga migration site: questions and answers",
+   "url": "https://phew-hyuga-iju.jp/information/faq",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga migration site: local habits",
+   "url": "https://phew-hyuga-iju.jp/about/column",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga migration site: sights and products",
+   "url": "https://phew-hyuga-iju.jp/about/sightseeing",
+   "kind": "official"
+  },
+  {
+   "title": "Hyuga migration site: areas",
+   "url": "https://phew-hyuga-iju.jp/house/",
+   "kind": "official"
+  },
+  {
+   "title": "Interview: a family from Hyogo in Hiraiwa",
+   "url": "https://phew-hyuga-iju.jp/interview/archives/19",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a couple in Mimitsu",
+   "url": "https://phew-hyuga-iju.jp/interview/archives/17",
+   "kind": "resident"
+  },
+  {
+   "title": "Interview: a surfer from Aichi",
+   "url": "https://phew-hyuga-iju.jp/interview/archives/14",
+   "kind": "resident"
+  },
+  {
+   "title": "Slow Surf Style: why I moved to Hyuga",
+   "url": "https://naminorihack.com/archives/8314",
+   "kind": "resident"
+  },
+  {
+   "title": "Mypace Outdoor: a surfer on Miyazaki's towns, 2023",
+   "url": "https://mypace-outdoor.com/column/miyazaki-immigration/",
+   "kind": "resident"
+  },
+  {
+   "title": "UMK Television: lobster poaching rules, 2026",
+   "url": "https://www.umk.co.jp/news/selection/2026/09/100-2.html",
+   "kind": "news"
+  },
+  {
+   "title": "Wikipedia: Hyuga, Miyazaki",
+   "url": "https://en.wikipedia.org/wiki/Hyūga,_Miyazaki",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Hyuga city (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/日向市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Mimitsu (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/美々津",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Cape Hyuga (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/日向岬",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Hebesu (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/ヘベズ",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Omi Shrine (Japanese)",
+   "url": "https://ja.wikipedia.org/wiki/大御神社",
+   "kind": "reference"
+  }
+ ]
+}

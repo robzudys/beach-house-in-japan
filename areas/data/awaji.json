@@ -1,0 +1,335 @@
+{
+ "slug": "awaji",
+ "name": "Awaji island",
+ "ja": "淡路島",
+ "prefecture": "Hyogo",
+ "group": "Kansai",
+ "houses": [
+  "S23",
+  "S29",
+  "S41",
+  "S43",
+  "W6",
+  "W9",
+  "S51"
+ ],
+ "climate": {
+  "station": "Gunge",
+  "km": 3,
+  "high": [
+   9.5,
+   10.0,
+   13.3,
+   18.8,
+   23.6,
+   26.7,
+   30.7,
+   32.4,
+   28.5,
+   23.1,
+   17.5,
+   12.1
+  ],
+  "low": [
+   1.6,
+   1.4,
+   3.8,
+   8.5,
+   13.7,
+   18.8,
+   23.2,
+   24.1,
+   20.4,
+   14.3,
+   8.6,
+   4.1
+  ],
+  "rain": [
+   35.0,
+   47.0,
+   79.0,
+   86.0,
+   115.0,
+   155.0,
+   145.0,
+   94.0,
+   183.0,
+   140.0,
+   66.0,
+   53.0
+  ],
+  "sun": [
+   157.0,
+   156.0,
+   192.0,
+   205.0,
+   213.0,
+   161.0,
+   200.0,
+   245.0,
+   172.0,
+   176.0,
+   152.0,
+   145.0
+  ]
+ },
+ "tagline": "A large farming and fishing island between Kobe and Shikoku, joined to both by toll bridges",
+ "intro": [
+  "Awaji (淡路島) is the largest island in the Seto Inland Sea, about 53 kilometres long. One of the world's longest suspension bridges joins its north end to Kobe, and another bridge joins its south end to Shikoku. It has three cities, which are really groups of small towns: Awaji in the north, Sumoto in the middle and Minamiawaji in the south. About 120,000 people live here, down from more than 200,000 in the 1950s.",
+  "The coasts differ. The east side faces Osaka Bay and has the main towns and buses. The west side, with Iwaya at the top, then the incense port of Ei (江井) and the beaches of Goshiki (五色), faces the sunset and is quieter."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 120,000 on the whole island"
+  ],
+  [
+   "Nearest airport",
+   "Kobe; Osaka Itami and Kansai are also usable, with a bus or car journey"
+  ],
+  [
+   "Nearest station",
+   "None on the island; JR Maiko, at the Kobe end of the bridge"
+  ],
+  [
+   "Nearest city",
+   "Kobe; Sumoto is the main town on the island"
+  ],
+  [
+   "Car",
+   "Needed, except perhaps in central Iwaya"
+  ],
+  [
+   "Main work",
+   "Onions, lettuce, rice, beef and dairy, fishing, roof tiles, incense and tourism"
+  ]
+ ],
+ "good": [
+  "You get real countryside about 40 minutes from central Kobe and about an hour from Osaka, from the north of the island.",
+  "Winters are mild and rather dry, and the island has long sunny periods.",
+  "The west coast has calm summer beaches and sunset views.",
+  "Food is very good: fish, octopus, onions, beef and milk are all local.",
+  "Puppet theatre and village festivals are still alive."
+ ],
+ "hard": [
+  "You pay a toll each time you cross the bridge, and strong wind or snow can close it.",
+  "This is active fault country. The 1995 Kobe earthquake began here and badly damaged the north of the island, and another strong earthquake came in 2013.",
+  "There are no trains, and local buses are few.",
+  "There is no useful surf on the Goshiki, Ei, Iwaya or Sano coasts.",
+  "Good houses near the sea go quickly, and running costs such as gas and cars surprise newcomers."
+ ],
+ "weather": [
+  "The climate is one of the easier ones in western Japan. January days reach about 9 or 10 degrees and nights fall to 1 or 2. Winter is the driest season, with only 35 millimetres of rain in January. Snow is not common, but the Kobe Shimbun newspaper reported that it closed the island's expressway for about 12 hours in late December 2026.",
+  "June and July are wet and humid. August is hot, sunny and drier, with days around 32 degrees and nights around 24. September is the wettest month, with about 183 millimetres, and typhoons can bring floods.",
+  "Japan Meteorological Agency figures give a sea temperature of about 10 degrees in February and nearly 28 in August. July to September is comfortable for swimming."
+ ],
+ "nature": [
+  "Most of the island is low hills. The highest mountain, Yuzuruha (諭鶴羽山), 608 metres, is in the south, where the land drops steeply to the sea. The long pine beach of Keino-Matsubara (慶野松原) and the coloured pebbles of Goshiki beach (五色浜) are on the west coast, inside the national park.",
+  "The straits at both ends have violent tides. At Naruto, in the south, the current makes the famous whirlpools. Do not swim outside marked areas near either strait."
+ ],
+ "sea": [
+  "Awaji opened 12 swimming beaches in summer 2026. Keino-Matsubara, 1.2 kilometres long, was planned for 11 July to 23 August. Ozaki (尾崎) and Hokudan (北淡) on the west coast, and Ura (浦) on the east, were planned for 18 July to 31 August, with a watch from 9:00 to 17:00. Not every beach has guards.",
+  "The water on the west side is good for paddle boards, kayaks and fishing. We could not confirm surf spots on the southern coast, which faces the open sea."
+ ],
+ "culture": [
+  "In Japan's oldest books, Awaji is the first island that the gods Izanagi and Izanami made. Izanagi Shrine (伊弉諾神宮) in the west is said to stand where Izanagi ended his life.",
+  "The great local art is Awaji Ningyo Joruri (淡路人形浄瑠璃), puppet plays with chanting and shamisen, a three-string instrument. It is about 500 years old and influenced the famous Bunraku theatre of Osaka. A theatre in Fukura still performs, and school clubs learn it.",
+  "Ei and nearby villages make incense: Awaji produces about 70 percent of Japan's incense, a trade that started here in 1850."
+ ],
+ "customs": [
+  "Village life turns around the shrine. Many districts own a danjiri (だんじり), a heavy festival cart topped with thick red cushions. Ask the neighbourhood association what an owner who is often away should do.",
+  "Trust comes before houses. One man who moved here to farm says there are many empty homes, but people do not lend them easily to strangers. Later, neighbours share vegetables and fish.",
+  "Taking turban shells or abalone is poaching. Prefecture rules also ban octopus of 100 grams or less and spear guns, and allow hobby fishing only with simple gear such as a rod or a hand net."
+ ],
+ "festivals": [
+  {
+   "when": "March to May",
+   "name": "Awaji Flower Festival (淡路花祭)",
+   "what": "Flower displays in parks across the island; in 2026 from 20 March to 24 May."
+  },
+  {
+   "when": "Late July or early August",
+   "name": "Awaji Island Festival dances (淡路島まつり おどり大会)",
+   "what": "Two evenings of group dancing in Sumoto; 31 July and 1 August in 2026."
+  },
+  {
+   "when": "October",
+   "name": "Torikai Hachiman Shrine autumn festival (鳥飼八幡宮 秋祭り)",
+   "what": "Boat-shaped carts are pulled into the shrine near Goshiki; reported in October 2026."
+  },
+  {
+   "when": "November",
+   "name": "Awaji Island Festival fireworks (淡路島まつり 花火大会)",
+   "what": "Fireworks over the sea at Sumoto; 8 November in 2026."
+  }
+ ],
+ "food": [
+  "Local supermarkets have a corner with vegetables straight from farmers, and small ports sell fish. A journalist who lives in Awaji city says that there are few places to eat out in the evening and everybody drives, so most meals are cooked at home."
+ ],
+ "dishes": [
+  {
+   "name": "Awaji onions (淡路島たまねぎ)",
+   "what": "Sweet, soft onions, the island's best known crop."
+  },
+  {
+   "name": "Hamo-suki (ハモすき)",
+   "what": "An early summer hot pot of pike conger, a long white fish, with new onions."
+  },
+  {
+   "name": "Takomeshi (たこめし)",
+   "what": "Rice cooked with octopus, best from June to August."
+  },
+  {
+   "name": "Chobo-jiru (ちょぼ汁)",
+   "what": "A soup of beans and sticky rice balls, made for mothers after a birth and shared with guests."
+  },
+  {
+   "name": "Ibitsu-mochi (いびつ餅)",
+   "what": "Rice cake with sweet bean paste, wrapped in a wild vine leaf, made around 5 May."
+  }
+ ],
+ "transport": [
+  "From Tokyo, take the Shinkansen to Shin-Kobe and then a highway bus or rented car. Buses run from Kobe Sannomiya and Osaka to Sumoto, the east coast and the west coast. From Osaka to the north of the island takes about 1 to 1.5 hours with train and bus.",
+  "Iwaya has a small passenger ferry, the Jenova Line, to Akashi. It takes 13 minutes and runs from about 5:00 to after 23:00, so people use it to commute. It carries no cars.",
+  "In strong wind the main bridge can close, as it did in January 2023."
+ ],
+ "daily": [
+  "Sumoto has the prefectural hospital, a large shopping centre and most offices. Iwaya and Gunge have small shops, clinics and a supermarket. Elsewhere you drive for almost everything. We could not confirm fibre internet for the villa estates.",
+  "Many homes use bottled propane gas, which costs much more than city gas, and water prices differ between towns. English is limited outside hotels and tourist sites."
+ ],
+ "residents": [
+  "A journalist from Tokyo who moved to a fishing village in Awaji city in 2020 wrote about it in Business Insider Japan and in a book. He said that two cars, gas and taxes ate most of what he saved in rent. He warns people not to move only to live cheaply.",
+  "A woman who came from Tokyo in 2018 with two small children told the magazine Gendai that at first she thought there was nothing here, and later found the island interesting. We found no detailed account by a foreign resident."
+ ],
+ "see": [
+  {
+   "name": "Izanagi Shrine (伊弉諾神宮)",
+   "what": "The island's most important shrine, linked with the story of how Japan was made."
+  },
+  {
+   "name": "Awaji Puppet Theatre (淡路人形座)",
+   "what": "Short performances of the island's puppet plays in Fukura port."
+  },
+  {
+   "name": "Nojima Fault Museum (北淡震災記念公園)",
+   "what": "A piece of the ground broken by the 1995 earthquake, kept under a roof."
+  },
+  {
+   "name": "Water Temple (本福寺水御堂)",
+   "what": "A modern temple by the architect Ando Tadao, built under a lotus pond."
+  },
+  {
+   "name": "Keino-Matsubara (慶野松原)",
+   "what": "The longest beach on the west coast, with thousands of pine trees."
+  },
+  {
+   "name": "Sumoto Castle (洲本城)",
+   "what": "Castle walls on a hill with a wide view of the town and bay."
+  }
+ ],
+ "photo": {
+  "file": "File:Keino matsubara 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Keino_matsubara_01.jpg/1280px-Keino_matsubara_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Keino_matsubara_01.jpg",
+  "author": "Pinqui",
+  "license": "CC BY-SA 3.0",
+  "alt": "Pine trees and the sandy beach of Keino-Matsubara on the west coast of Awaji"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Awaji Island",
+   "url": "https://ja.wikipedia.org/wiki/淡路島",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Awaji Island",
+   "url": "https://en.wikipedia.org/wiki/Awaji_Island",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Awaji Island",
+   "url": "https://en.wikivoyage.org/wiki/Awaji_Island",
+   "kind": "travel"
+  },
+  {
+   "title": "Awaji Island Tourism Guide: history and myth",
+   "url": "https://www.awajishima-kanko.jp/en/history/",
+   "kind": "official"
+  },
+  {
+   "title": "Business Insider Japan: moving to Awaji (2020)",
+   "url": "https://www.businessinsider.jp/article/220244/",
+   "kind": "resident"
+  },
+  {
+   "title": "Bunshun: the real cost of moving to Awaji (2021)",
+   "url": "https://bunshun.jp/articles/-/45964?page=2",
+   "kind": "resident"
+  },
+  {
+   "title": "Gendai: from Tokyo to Awaji with two children (2022)",
+   "url": "https://gendai.media/articles/-/92540",
+   "kind": "resident"
+  },
+  {
+   "title": "Kobe Shimbun: 12 beaches open (July 2026)",
+   "url": "https://www.kobe-np.co.jp/news/awaji/202607/0020570955.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Rurubu: Hyogo beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3307?page=3",
+   "kind": "travel"
+  },
+  {
+   "title": "Kobe Shimbun: boat carts at Torikai (October 2026)",
+   "url": "https://www.kobe-np.co.jp/news/awaji/202610/0020946620.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: bridge closed by wind (2023)",
+   "url": "https://www.kobe-np.co.jp/news/sougou/202301/0015990069.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Kobe Shimbun: poaching by bathers in Hyogo (2021)",
+   "url": "https://www.kobe-np.co.jp/news/sougou/202108/0014581604.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Good Luck Trip: Awaji Island Festival",
+   "url": "https://www.gltjp.com/ja/directory/item/19053/",
+   "kind": "travel"
+  },
+  {
+   "title": "Awaji hotel blog: Flower Festival 2026",
+   "url": "https://plaza.rakuten.co.jp/awajihamarikyu/diary/202603160000/",
+   "kind": "travel"
+  },
+  {
+   "title": "Government of Japan: incense of Awaji (2012)",
+   "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201202/201202_13j.html",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of Agriculture: food of Hyogo",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/hyogo.html",
+   "kind": "official"
+  },
+  {
+   "title": "Osaka Kyoto Kobe guide: how to get to Awaji (2025)",
+   "url": "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/awaji-island-access/",
+   "kind": "travel"
+  },
+  {
+   "title": "Nippon Tabi Magazine: Awaji Jenova Line",
+   "url": "https://tabi-mag.jp/hg0325/",
+   "kind": "travel"
+  },
+  {
+   "title": "Hyogo Prefecture: fishing rules",
+   "url": "https://web.pref.hyogo.lg.jp/nk16/documents/yugyosenwookonauniatatte.pdf",
+   "kind": "official"
+  }
+ ]
+}

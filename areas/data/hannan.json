@@ -1,0 +1,309 @@
+{
+ "slug": "hannan",
+ "name": "Hannan and Misaki, south Osaka",
+ "ja": "阪南市・泉南",
+ "prefecture": "Osaka",
+ "group": "Kansai",
+ "houses": [
+  "S44"
+ ],
+ "climate": {
+  "station": "Kansai Airport",
+  "km": 11,
+  "high": [
+   9.3,
+   9.9,
+   13.2,
+   18.4,
+   23.4,
+   26.7,
+   30.3,
+   32.4,
+   28.6,
+   23.0,
+   17.5,
+   12.0
+  ],
+  "low": [
+   4.0,
+   3.9,
+   6.2,
+   10.7,
+   15.6,
+   20.0,
+   24.1,
+   25.6,
+   22.5,
+   17.1,
+   11.9,
+   6.7
+  ],
+  "rain": [
+   40.0,
+   58.0,
+   90.0,
+   83.0,
+   122.0,
+   148.0,
+   168.0,
+   93.0,
+   131.0,
+   153.0,
+   74.0,
+   60.0
+  ],
+  "sun": null
+ },
+ "tagline": "The quiet far south of Osaka: cheap commuter estates by the bay, close to Kansai Airport",
+ "intro": [
+  "Hannan (阪南市) and Misaki (岬町) are the last two towns in Osaka prefecture before Wakayama. They lie on a narrow strip between low mountains and Osaka Bay. Big-city Osaka is about 45 kilometres away. Hannan has about 50,000 people and many hillside estates built when Osaka was growing fast. Misaki, with about 14,000, is more rural, with small fishing harbours.",
+  "Hakonoura (箱の浦) is one of these estates, above a long seaside park that joins the two towns. Prices are low because young people leave and the first owners are growing old."
+ ],
+ "facts": [
+  [
+   "Population",
+   "51,943 in Hannan (March 2022); 14,331 in Misaki (November 2024)"
+  ],
+  [
+   "Nearest airport",
+   "Kansai International, about 20 minutes from Hannan"
+  ],
+  [
+   "Nearest station",
+   "Hakotsukuri, on the Nankai main line"
+  ],
+  [
+   "Nearest city",
+   "Wakayama city, about 10 kilometres; Osaka is about 45"
+  ],
+  [
+   "Car",
+   "Useful on the hillside estates, not essential near a station"
+  ],
+  [
+   "Main work",
+   "Commuting to Osaka, textiles, small factories, vegetables, fishing"
+  ]
+ ],
+ "good": [
+  "An international airport is about 20 to 30 minutes away, which is rare for a cheap seaside house in Japan.",
+  "The main Nankai trains take about 40 minutes from Ozaki, the main station in Hannan, to Namba in central Osaka.",
+  "Large shops, clinics and a city hospital are close, so daily life is simple.",
+  "The coast keeps some natural beaches and sea-grass beds, which have almost vanished from the rest of Osaka Bay.",
+  "Local food is good: oysters in winter and water eggplants in summer."
+ ],
+ "hard": [
+  "The two official swimming beaches next to Hakonoura did not open in 2026. The park stayed open, but without a swimming season or beach service.",
+  "There is no surf and no real diving here. Both need a trip into Wakayama.",
+  "The estates are ageing. In 2022 about one person in three in Hannan was over 65.",
+  "The Osaka government expects a tsunami of up to 3.4 metres in the worst Nankai Trough earthquake, about an hour after the shaking. Houses on slopes also need a landslide check.",
+  "Kansai Airport is close, so listen for aircraft when you visit. We could not confirm noise levels."
+ ],
+ "weather": [
+  "The bay keeps the weather mild. January days are about 9 degrees and nights about 4, and snow is rare. Winter is the dry season, with about 40 millimetres of rain in January.",
+  "The rainy season brings about 148 millimetres in June and 168 in July. August days reach 32 degrees and nights stay near 26, so the nights are hot and sticky. Rain comes again in September and October, when typhoons can also pass.",
+  "No official monthly sea temperatures for this part of the bay were found. In neighbouring sea areas the water is about 27 to 28 degrees in August, so expect good swimming from July to September."
+ ],
+ "nature": [
+  "Behind the towns rise the Izumi mountains, green and low. About 60 percent of Hannan is forest.",
+  "The sea in front of Hannan is a protected area of about 40 hectares, where volunteers plant amamo, a sea grass in which young fish live. Misaki has Nagamatsu beach (長松海岸), one of the last natural shores in Osaka prefecture. Rising sea temperature, red tides and floating rubbish are real problems in the bay."
+ ],
+ "sea": [
+  "The seaside park Sennan Satoumi Koen (せんなん里海公園) has two sandy beaches, Hakotsukuri (箱作) and Tannowa (淡輪). Visitor numbers fell after 2020 and neither opened for swimming in 2026. The nearest beaches with guards that year were Tarui in Sennan (18 July to 16 August) and Kada in Wakayama (27 June to 23 August).",
+  "For surf, people go to Isonoura (磯の浦) in Wakayama city, one of the best known surf beaches in Kansai. It has separate areas for swimmers and surfers in summer and is used all year. Divers usually go further south to Shirahama and Kushimoto."
+ ],
+ "culture": [
+  "This is the southern end of Senshu (泉州), a district proud to be different from the big city. Its dialect differs from Osaka speech and has features of Wakayama. The great event of the year is the autumn festival, when each neighbourhood pulls its own yagura (やぐら), a carved wooden float with drums.",
+  "The area is very old. In Tannowa there are huge burial mounds from the time of the first emperors, and pilgrims to the shrines of Kumano once passed through. Hata Shrine (波太神社) was burned down three times in wars; its present main hall is from 1638.",
+  "There is also a sad side. The spinning towns of the south produced much of Japan's asbestos cloth, and sick workers later took the state to court. The industry is gone, but in any old house it is worth asking about asbestos."
+ ],
+ "customs": [
+  "The neighbourhood float is the heart of social life in the old villages. Ask what your district expects, and ask about the neighbourhood association (jichikai, 自治会).",
+  "The harbours belong to working fishing groups, which grow oysters, seaweed and clams. Do not collect shellfish without asking the harbour office."
+ ],
+ "festivals": [
+  {
+   "when": "Early October",
+   "name": "Yagura Parade (やぐらパレード)",
+   "what": "About 20 floats from all over Hannan pull through the streets by the city hall; 4 October in 2026, from 16:00."
+  },
+  {
+   "when": "October, the Sunday before Sports Day",
+   "name": "Miyairi at Hata Shrine (波太神社 宮入り)",
+   "what": "Teams rush their floats up the steps of the shrine. The next day a portable shrine is carried into the sea at Ozaki. Dates described in 2024."
+  },
+  {
+   "when": "Mid-December to late February",
+   "name": "Oyster huts (牡蠣小屋)",
+   "what": "The fishing group at Nishi-Tottori harbour lets you grill its oysters, mostly at weekends; it was open in early 2026."
+  }
+ ],
+ "food": [
+  "The food here is that of Osaka with better vegetables. The soil and water suit onions and the famous water eggplant. The three harbours of Hannan land conger eel, mantis shrimp, Spanish mackerel and octopus. Local fishermen were the first to grow oysters successfully in Osaka Bay."
+ ],
+ "dishes": [
+  {
+   "name": "Senshu mizunasu (泉州水なす)",
+   "what": "A juicy eggplant that can be eaten raw, most often lightly pickled."
+  },
+  {
+   "name": "Jako-goko (じゃこごうこ)",
+   "what": "Old eggplant pickles cooked with small shrimps, sweet and salty."
+  },
+  {
+   "name": "Bode oysters (波有手の牡蠣)",
+   "what": "Oysters grown at Nishi-Tottori and grilled in huts by the harbour."
+  },
+  {
+   "name": "Barazushi (ばらずし)",
+   "what": "Sushi rice mixed with chopped conger eel and mushrooms."
+  },
+  {
+   "name": "Senshu onions (泉州たまねぎ)",
+   "what": "Thick, sweet onions from one of the first onion districts in Japan."
+  }
+ ],
+ "transport": [
+  "From Tokyo you can fly to Kansai Airport or take the Shinkansen to Shin-Osaka and then trains south. The Nankai line links Namba, Ozaki, Hakotsukuri, Tannowa and Wakayama. Expresses do not stop everywhere, so check the time for your own station.",
+  "Hakonoura is on a hill about 25 minutes on foot from Hakotsukuri station. Misaki runs its own small loop bus. In the warm season a passenger boat, the Fuke-Sumoto Liner, crosses from Misaki to Awaji Island in 40 minutes and takes bicycles; the 2026 season began on 25 April."
+ ],
+ "daily": [
+  "Hakonoura has a convenience store, a clinic and a very large supermarket within about a kilometre. Hannan's city hospital is about 6 kilometres away, and the regional emergency hospital is near the airport.",
+  "Many estate houses are used by one or two elderly people, and some are empty. Misaki was the first town in Osaka prefecture to be listed officially as depopulated, and in 2026 it was still looking for a person to work on empty houses."
+ ],
+ "residents": [
+  "We found no long account by a newcomer in Hakonoura or by a foreign resident of either town. The nearest is a former actor who moved from Tokyo to Misaki in 2021 to make videos for the town, and told his story on a government website.",
+  "He had worried about fitting in, but found that country life suited him better than expected. A temple priest greeted him because he had seen his fishing videos, and pupils of the local high school invited him to clean the beach and go paddle boarding. He calls it a luxury to see the sea every day. Remember that he was paid by the town to promote it."
+ ],
+ "see": [
+  {
+   "name": "Sennan Satoumi Park (せんなん里海公園)",
+   "what": "Beaches, rock pools and a sunset view a short walk from Hakonoura."
+  },
+  {
+   "name": "Hata Shrine (波太神社)",
+   "what": "An old shrine with a main hall from 1638, and the goal of the autumn floats."
+  },
+  {
+   "name": "Yamanakadani (山中渓)",
+   "what": "A quiet valley village on the old road to Kumano."
+  },
+  {
+   "name": "Totto Park Kojima (とっとパーク小島)",
+   "what": "A sea fishing pier and rest stop in Misaki."
+  },
+  {
+   "name": "Tannowa burial mounds (淡輪古墳群)",
+   "what": "Large grassy tombs with moats, about 1,500 years old."
+  },
+  {
+   "name": "Tomogashima (友ヶ島)",
+   "what": "Uninhabited islands with old brick army forts, reached by boat from Kada in Wakayama."
+  }
+ ],
+ "photo": {
+  "file": "File:Tannowa beach 202402-1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tannowa_beach_202402-1.jpg/1280px-Tannowa_beach_202402-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tannowa_beach_202402-1.jpg",
+  "author": "運動会プロテインパワー",
+  "license": "CC BY-SA 4.0",
+  "alt": "The sand beach and promenade at Tannowa in Misaki, Osaka"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia (Japanese): Hannan",
+   "url": "https://ja.wikipedia.org/wiki/阪南市",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Misaki",
+   "url": "https://ja.wikipedia.org/wiki/岬町",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Sennan Satoumi Park",
+   "url": "https://ja.wikipedia.org/wiki/せんなん里海公園",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Hata Shrine",
+   "url": "https://ja.wikipedia.org/wiki/波太神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Senshu dialect",
+   "url": "https://ja.wikipedia.org/wiki/泉州弁",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Japanese): Tomogashima",
+   "url": "https://ja.wikipedia.org/wiki/友ヶ島",
+   "kind": "reference"
+  },
+  {
+   "title": "Cabinet Office: Hannan regional plan (2022)",
+   "url": "https://www.chisou.go.jp/tiiki/tiikisaisei/portal/pdf/dai23/06hannanshi.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Cabinet Office: Misaki town project (2025)",
+   "url": "https://www.chisou.go.jp/tiiki/tiikisaisei/portal/pdf/matching_event/20250122/04_misakicho.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Ministry of the Environment: the sea and tourism of Hannan (2026)",
+   "url": "https://policies.env.go.jp/water/good-environment-tourism/assets/pdf/hannan_report02.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Osaka Prefecture: tsunami forecast",
+   "url": "https://www.pref.osaka.lg.jp/documents/128321/kaisetu.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Osaka Prefecture: Yagura Parade 2026",
+   "url": "https://www.pref.osaka.lg.jp/o070080/toshimiryoku/osakathemuseum/present/pure279.html",
+   "kind": "official"
+  },
+  {
+   "title": "Osaka Prefecture: oyster huts in Hannan (2026)",
+   "url": "https://www.pref.osaka.lg.jp/o070080/toshimiryoku/osakathemuseum/present/pure271.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fun! Japan: the Yagura festival (2024, Chinese)",
+   "url": "https://www.fun-japan.jp/tw/articles/13858",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Osaka beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3306",
+   "kind": "travel"
+  },
+  {
+   "title": "Rurubu: Wakayama beaches in 2026",
+   "url": "https://rurubu.jp/andmore/article/3308",
+   "kind": "travel"
+  },
+  {
+   "title": "Kobe Shimbun: the Fuke-Sumoto boat (April 2026)",
+   "url": "https://www.kobe-np.co.jp/news/awaji/202604/0020233003.shtml",
+   "kind": "news"
+  },
+  {
+   "title": "Ministry of Internal Affairs: an actor who moved to Misaki",
+   "url": "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/chiikiokoshitai/article/osaka.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Travel Voice: Misaki seeks help with empty houses (2026)",
+   "url": "https://www.travelvoice.jp/workation/20260304-19334/",
+   "kind": "news"
+  },
+  {
+   "title": "Ministry of Agriculture: food of Osaka",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/osaka.html",
+   "kind": "official"
+  }
+ ]
+}

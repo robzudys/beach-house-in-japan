@@ -1,0 +1,424 @@
+{
+ "slug": "miyako",
+ "name": "Miyako and Irabu islands",
+ "ja": "宮古島・伊良部島",
+ "prefecture": "Okinawa",
+ "group": "Okinawa",
+ "houses": [
+  "2",
+  "8"
+ ],
+ "climate": {
+  "station": "Miyakojima",
+  "km": 8,
+  "high": [
+   20.6,
+   21.1,
+   22.8,
+   25.1,
+   27.7,
+   30.3,
+   31.7,
+   31.3,
+   30.1,
+   27.8,
+   25.3,
+   22.2
+  ],
+  "low": [
+   16.3,
+   16.6,
+   17.9,
+   20.4,
+   23.0,
+   25.7,
+   26.8,
+   26.5,
+   25.6,
+   23.8,
+   21.3,
+   18.2
+  ],
+  "rain": [
+   139.0,
+   120.0,
+   139.0,
+   149.0,
+   222.0,
+   195.0,
+   152.0,
+   257.0,
+   259.0,
+   158.0,
+   140.0,
+   147.0
+  ],
+  "sun": [
+   86.0,
+   90.0,
+   116.0,
+   123.0,
+   149.0,
+   192.0,
+   241.0,
+   211.0,
+   179.0,
+   152.0,
+   112.0,
+   93.0
+  ]
+ },
+ "tagline": "Flat coral islands with very clear water, warm winters, strong typhoons and a fast tourism boom.",
+ "intro": [
+  "Miyako (宮古島) lies about 300 km south-west of Okinawa's main island, halfway to Taiwan. It is low and has no real rivers, so no mud runs into the sea and the water is very clear. Five of the islands are joined by free bridges, and together they form the city of Miyakojima (宮古島市).",
+  "One house is in Sarahama (佐良浜), a fishing village on a hillside on Irabu island (伊良部島). The 3.5 km bridge to Miyako opened in 2015. The other is in Shimajiri (島尻), a small farming village in the north of Miyako, near the bridge to Ikema island.",
+  "Most people live in Hirara (平良), the only real town."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Miyakojima city 53,035 (2025); Irabu 5,054 (2019)"
+  ],
+  [
+   "Nearest airport",
+   "Shimojishima for Sarahama, Miyako for Shimajiri"
+  ],
+  [
+   "Nearest station",
+   "None"
+  ],
+  [
+   "Nearest city",
+   "Hirara, the town centre of Miyakojima"
+  ],
+  [
+   "Car",
+   "Needed: buses are few"
+  ],
+  [
+   "Main work",
+   "Farming (sugar cane, tobacco, mango), tourism, fishing"
+  ]
+ ],
+ "good": [
+  "Very clear sea, warm for most of the year.",
+  "Cave and arch diving that is famous in Japan, with about 80 dive shops.",
+  "Two airports with direct flights to big cities in Japan.",
+  "Miyako island has no habu, the poisonous snake found on other large Okinawan islands.",
+  "Hirara has a public hospital and big supermarkets."
+ ],
+ "hard": [
+  "Typhoons. In July 2026, 8,760 homes were still without power on 12 July after Typhoon No. 9.",
+  "There are too few homes, and rents are high. In 2024 the mayor of the time said that young people could not settle. Land prices rose 11.2 percent in 2025.",
+  "Water may run short. In December 2026 a newspaper warned that new hotels are pushing up demand on an island that lives from groundwater.",
+  "Goods often cost more than on Okinawa's main island, and special medical treatment can mean a flight there.",
+  "The army has had a base with missiles on Miyako since 2019 and 2020, and it is growing. Residents are divided."
+ ],
+ "weather": [
+  "Winter is mild. In January the normal high is 20.6°C and the low 16.3°C, with only 86 hours of sun and a north wind. From June to August highs are 30 to 32°C and nights stay near 26°C. July is the sunniest month, with 241 hours.",
+  "Rain falls all year, between about 120 and 260 mm a month. August and September are the wettest, because of typhoons. The strongest gust ever measured on Miyako was 85 metres per second, in 1966. October to December is a gentler time, with highs from 28 to 22°C.",
+  "The sea south of Miyako averages 23°C in February and 29.3°C in July and August. It is 24°C or more from April to December."
+ ],
+ "nature": [
+  "The land is coral limestone, with caves below and cliffs on some coasts. Rain sinks into the rock, and underground dams hold it for the farms. In October thousands of grey-faced buzzards (サシバ, sashiba) rest on Irabu on their way south: 12,637 were counted in 2026.",
+  "North of Ikema lies Yabiji (八重干瀬), a group of more than 100 reefs about 17 km long. It is a national natural monument."
+ ],
+ "sea": [
+  "Diving is the main reason to come. Most well-known sites are off Irabu and Shimoji: the Devil's Palace, where light falls into a cave, and Tori-ike (通り池), a pond on land that is joined to the sea underground. Cave sites suit divers with some experience. Surfing is possible only over reef, about two hours each side of high tide. A surf school in Hirara runs lessons all year. We found no reliable wave guide, so do not buy here mainly for surf.",
+  "Maehama, on the south-west coast of Miyako, is a sand beach about 7 km long. On Irabu, Toguchi beach (渡口の浜) is calm and good for swimming. Beaches on Ikema have no lifeguards and no facilities, and we could not confirm lifeguards on Irabu. The habu jellyfish is a danger near the shore from June to September: 56 people were hurt by sea animals in the Miyako district in 2025."
+ ],
+ "culture": [
+  "Miyako has its own language. UNESCO lists it as endangered, and people born after 1970 mostly use it only in songs and rituals. Sarahama speaks a different kind from the rest of Irabu, because its people came from Ikema.",
+  "Under the Ryukyu Kingdom, the old state based in Shuri, the islands paid a hard tax counted by head. In 1771 a huge tsunami struck. Village life also gave the island its circle dance, kuicha (クイチャー).",
+  "Sarahama lives from bonito, a small kind of tuna. About 70 to 80 percent of Okinawa's catch is landed there."
+ ],
+ "customs": [
+  "The islands have about 900 utaki (御嶽), holy groves for the village gods. Unlike a shrine in mainland Japan, an utaki is not for visitors: do not go in and do not cut plants there. In Shimajiri, village life is built around such rites. The gods called Paantu also visit new houses, so expect mud on your walls. It is a blessing, so do not complain.",
+  "The rites need people. In 2018 the young men of Shimajiri said that they had barely enough members to go on. We found no published figure for community fees. Fishing cooperatives own the rights to sea grapes, shellfish, octopus and lobster, so do not collect them."
+ ],
+ "festivals": [
+  {
+   "when": "April",
+   "name": "All Japan Triathlon Miyakojima (全日本トライアスロン宮古島大会)",
+   "what": "A long race across the island. The next is on 25 April 2027."
+  },
+  {
+   "when": "May or June (4th day of the 5th old month)",
+   "name": "Sea god festival in Sarahama (海神祭)",
+   "what": "Boat races, then fishermen throw cut bonito to the crowd. Reported in June 2024."
+  },
+  {
+   "when": "September or October",
+   "name": "Myakuzutsu (ミャークヅツ)",
+   "what": "Families from Ikema, Sarahama and Nishihara thank the gods for fish and children. Reported in 2024."
+  },
+  {
+   "when": "October, date announced late",
+   "name": "Paantu Punaha in Shimajiri (パーントゥ・プナハ)",
+   "what": "Three masked gods covered in smelly mud chase people and rub mud on them for luck. Held on 28 and 29 October 2025."
+  },
+  {
+   "when": "November or December",
+   "name": "Kuicha Festival (クイチャーフェスティバル)",
+   "what": "Groups from all the islands show their circle dances in Hirara. The 24th was held on 7 December 2025."
+  }
+ ],
+ "food": [
+  "Sarahama has a farm cooperative shop about 500 m from the house area and a fish market at the port. Shimajiri has only small shops nearby, so you shop in Hirara, about 15 to 20 minutes away."
+ ],
+ "dishes": [
+  {
+   "name": "Miyako soba (宮古そば)",
+   "what": "Flat, straight wheat noodles in a light bonito broth."
+  },
+  {
+   "name": "Bonito (カツオ)",
+   "what": "Eaten raw, or cooked in soy sauce at home."
+  },
+  {
+   "name": "Miyako beef (宮古牛)",
+   "what": "Soft, fatty beef from cattle raised on the islands."
+  },
+  {
+   "name": "Mango (マンゴー)",
+   "what": "In season from June to August."
+  },
+  {
+   "name": "Nkyafu (ンキャフ)",
+   "what": "The local name for sea grapes, a green seaweed that pops in the mouth."
+  },
+  {
+   "name": "Awamori (泡盛)",
+   "what": "Okinawan rice spirit. The city has six distilleries."
+  }
+ ],
+ "transport": [
+  "You must fly; there are no passenger ships from outside. Naha is about 45 to 50 minutes away. Miyako Airport also has flights to Tokyo and other cities. Shimojishima Airport, about 5 minutes from Sarahama, has low-cost flights to big cities and to Korea. In a typhoon all the airports close, as on 23 October 2026.",
+  "Buses run only every hour or two, and one line links Hirara with Irabu. Taxis and buses run short when a cruise ship is in port."
+ ],
+ "daily": [
+  "The house in Sarahama stands on a lane about 2 m wide, so a car may not reach the door. Hirara is about 20 to 25 minutes away.",
+  "The city has worked to attract people who work online, but we could not confirm the internet speed at either house. Parcels took three or four days in 2017. In typhoon season keep water, food and a lamp for several days."
+ ],
+ "residents": [
+  "A Frenchman who moved after a holiday in 2014 and runs a hotel bar told the magazine Papersky that people welcomed him warmly. A man from Nagano found his weekends calmer than in Tokyo. A property company supported these interviews.",
+  "A candidate for mayor said in 2025 that families would soon be unable to live in the city because of housing costs. We found no account by a migrant living in Sarahama or Shimajiri."
+ ],
+ "see": [
+  {
+   "name": "Cape Higashi-Hennazaki (東平安名岬)",
+   "what": "A narrow cape 2 km long with a lighthouse."
+  },
+  {
+   "name": "Irabu Bridge (伊良部大橋)",
+   "what": "Japan's longest bridge without a toll, 3,540 m over blue shallows."
+  },
+  {
+   "name": "Tori-ike ponds (通り池)",
+   "what": "Two deep round pools on Shimoji, joined to the sea."
+  },
+  {
+   "name": "Sawada beach (佐和田の浜)",
+   "what": "Shallow water on Irabu full of rocks thrown there by a tsunami."
+  },
+  {
+   "name": "Ikema island (池間島)",
+   "what": "A quiet island with a marsh for birds, reached by bridge from the north."
+  }
+ ],
+ "photo": {
+  "file": "File:佐和田の浜.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%E4%BD%90%E5%92%8C%E7%94%B0%E3%81%AE%E6%B5%9C.jpg/1280px-%E4%BD%90%E5%92%8C%E7%94%B0%E3%81%AE%E6%B5%9C.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BD%90%E5%92%8C%E7%94%B0%E3%81%AE%E6%B5%9C.jpg",
+  "author": "sota",
+  "license": "CC BY-SA 2.0",
+  "alt": "Sawada beach on Irabu island, with rocks standing in shallow sea"
+ },
+ "sources": [
+  {
+   "title": "Miyakojima, Okinawa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Miyakojima,_Okinawa",
+   "kind": "reference"
+  },
+  {
+   "title": "宮古島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/宮古島",
+   "kind": "reference"
+  },
+  {
+   "title": "宮古島市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/宮古島市",
+   "kind": "reference"
+  },
+  {
+   "title": "伊良部島 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/伊良部島",
+   "kind": "reference"
+  },
+  {
+   "title": "Irabu Island (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Irabu_Island",
+   "kind": "reference"
+  },
+  {
+   "title": "パーントゥ (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/パーントゥ",
+   "kind": "reference"
+  },
+  {
+   "title": "八重干瀬 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/八重干瀬",
+   "kind": "reference"
+  },
+  {
+   "title": "通り池 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/通り池",
+   "kind": "reference"
+  },
+  {
+   "title": "八重山地震 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/八重山地震",
+   "kind": "reference"
+  },
+  {
+   "title": "宮古そば (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/宮古そば",
+   "kind": "reference"
+  },
+  {
+   "title": "クビレズタ (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/クビレズタ",
+   "kind": "reference"
+  },
+  {
+   "title": "Miyakoan language (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Miyakoan_language",
+   "kind": "reference"
+  },
+  {
+   "title": "Miyako Islands (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Miyako_Islands",
+   "kind": "travel"
+  },
+  {
+   "title": "Miyako (Wikivoyage)",
+   "url": "https://en.wikivoyage.org/wiki/Miyako_(Okinawa)",
+   "kind": "travel"
+  },
+  {
+   "title": "Irabu Island (Visit Okinawa Japan)",
+   "url": "https://visitokinawajapan.com/destinations/miyako-islands/irabu-island/",
+   "kind": "official"
+  },
+  {
+   "title": "Miyako Island (Visit Okinawa Japan)",
+   "url": "https://visitokinawajapan.com/destinations/miyako-islands/miyako-island/",
+   "kind": "official"
+  },
+  {
+   "title": "Ikema Island (Visit Okinawa Japan)",
+   "url": "https://visitokinawajapan.com/destinations/miyako-islands/ikema-island/",
+   "kind": "official"
+  },
+  {
+   "title": "Coastal sea temperatures, Okinawa (Japan Meteorological Agency)",
+   "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan_OK.html",
+   "kind": "official"
+  },
+  {
+   "title": "Fishing rights (Okinawa Prefecture)",
+   "url": "https://www.pref.okinawa.jp/shigoto/suisangyo/1010995/1011045.html",
+   "kind": "official"
+  },
+  {
+   "title": "A French barman on Miyako (Papersky)",
+   "url": "https://papersky.jp/en/paradise-calling-livin-and-working-in-miyakojima-02/",
+   "kind": "resident"
+  },
+  {
+   "title": "A hotel worker who moved from Tokyo (Papersky)",
+   "url": "https://papersky.jp/en/paradise-calling-livin-and-working-in-miyakojima-03/",
+   "kind": "resident"
+  },
+  {
+   "title": "High rents keep young people away (Ryukyu Shimpo, 2024)",
+   "url": "https://ryukyushimpo.jp/politics/entry-3779206.html",
+   "kind": "news"
+  },
+  {
+   "title": "Housing in the race for mayor (Ryukyu Shimpo, 2025)",
+   "url": "https://ryukyushimpo.jp/politics/entry-3855214.html",
+   "kind": "news"
+  },
+  {
+   "title": "Editorial on the new mayor (Ryukyu Shimpo, 2025)",
+   "url": "https://ryukyushimpo.jp/editorial/entry-3878010.html",
+   "kind": "news"
+  },
+  {
+   "title": "Hotels and the island's water (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/economics/entry-5645262.html",
+   "kind": "news"
+  },
+  {
+   "title": "News from Miyako (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/宮古島",
+   "kind": "news"
+  },
+  {
+   "title": "Bonito thrown to the crowd at Sarahama (Ryukyu Shimpo, 2024)",
+   "url": "https://ryukyushimpo.jp/news/entry-3192230.html",
+   "kind": "news"
+  },
+  {
+   "title": "Paantu in Shimajiri (Ryukyu Shimpo, 2025)",
+   "url": "https://ryukyushimpo.jp/region/entry-4728150.html",
+   "kind": "news"
+  },
+  {
+   "title": "Problems behind Paantu (Ryukyu Shimpo, 2018)",
+   "url": "https://ryukyushimpo.jp/news/entry-841784.html",
+   "kind": "news"
+  },
+  {
+   "title": "News on kuicha dances (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/tag/クイチャー",
+   "kind": "news"
+  },
+  {
+   "title": "News on triathlons (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/tag/トライアスロン",
+   "kind": "news"
+  },
+  {
+   "title": "Land prices in 2025 (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/economics/entry-4622251.html",
+   "kind": "news"
+  },
+  {
+   "title": "Too many tourists? A survey (Ryukyu Shimpo)",
+   "url": "https://ryukyushimpo.jp/news/entry-977843.html",
+   "kind": "news"
+  },
+  {
+   "title": "Sea animal injuries in 2025 (Ryukyu Shimpo, 2026)",
+   "url": "https://ryukyushimpo.jp/national/entry-5227053.html",
+   "kind": "news"
+  },
+  {
+   "title": "Cost of living on Miyako (Financial Field, 2026)",
+   "url": "https://financial-field.com/oldage/entry-510489",
+   "kind": "news"
+  },
+  {
+   "title": "Working online from Miyako (ITmedia, 2017)",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/1702/24/news008_2.html",
+   "kind": "news"
+  },
+  {
+   "title": "Learning to surf on Miyako (Activity Japan, 2019)",
+   "url": "https://activityjapan.com/blog/activityjapanblog_20190601_surf_miyakojima/",
+   "kind": "travel"
+  }
+ ]
+}

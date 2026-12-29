@@ -1,0 +1,355 @@
+{
+ "slug": "minamichita",
+ "name": "Minamichita, Chita peninsula",
+ "ja": "南知多町",
+ "prefecture": "Aichi",
+ "group": "Ise and Mikawa bays",
+ "houses": [
+  "S9"
+ ],
+ "climate": {
+  "station": "Minamichita",
+  "km": 4,
+  "high": [
+   9.1,
+   10.0,
+   13.5,
+   18.8,
+   23.2,
+   26.1,
+   30.0,
+   31.7,
+   28.0,
+   22.6,
+   16.9,
+   11.6
+  ],
+  "low": [
+   1.3,
+   1.4,
+   4.1,
+   8.9,
+   13.9,
+   18.5,
+   22.7,
+   23.8,
+   20.5,
+   14.6,
+   8.5,
+   3.6
+  ],
+  "rain": [
+   54.0,
+   59.0,
+   108.0,
+   122.0,
+   160.0,
+   188.0,
+   168.0,
+   107.0,
+   249.0,
+   201.0,
+   77.0,
+   57.0
+  ],
+  "sun": [
+   182.0,
+   177.0,
+   200.0,
+   205.0,
+   207.0,
+   156.0,
+   194.0,
+   242.0,
+   175.0,
+   171.0,
+   167.0,
+   175.0
+  ]
+ },
+ "tagline": "Nagoya's own beach coast: long sand, sunsets, hot springs and fishing islands, an hour from the city and near the airport.",
+ "intro": [
+  "Minamichita (南知多町) is the southern tip of the Chita peninsula in Aichi Prefecture. It looks west over Ise Bay and east over Mikawa Bay, and two islands, Himakajima (日間賀島) and Shinojima (篠島), belong to it. People from Nagoya come here to swim, eat fish and sleep one night in a hot spring inn.",
+  "The house in this guide is in Yamami (山海), on the coast road between Utsumi (内海) and the fishing port of Toyohama (豊浜). Utsumi beach is one of the biggest in the Tokai region, about 2 km long. Yamami beach next to it is smaller and calmer.",
+  "It is a good area for a person who wants short trips, simple beaches and a big city nearby. It is not a place for clear water, coral or strong waves. Behind the beaches the town is ageing, and it lost 13 percent of its people between 2020 and 2025."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 14,500 in October 2025 (our calculation: 16,617 in 2020, minus 13.0 percent)"
+  ],
+  [
+   "Nearest airport",
+   "Chubu Centrair, about 35 minutes by car from Yamami"
+  ],
+  [
+   "Nearest station",
+   "Utsumi (Meitetsu), about 10 minutes by town bus from Yamami beach"
+  ],
+  [
+   "Nearest city",
+   "Nagoya, about 1 hour by car"
+  ],
+  [
+   "Car",
+   "Needed for shopping, although buses and a train exist"
+  ],
+  [
+   "Main work",
+   "Fishing, fish processing, tourism, flowers"
+  ]
+ ],
+ "good": [
+  "Very easy to reach from abroad: airport 35 minutes, Nagoya one hour.",
+  "Wide sandy beaches facing west, with sunsets over the bay.",
+  "Fresh fish at Toyohama, the port with the largest catch in Aichi.",
+  "Two lively islands 10 minutes away by fast boat.",
+  "Holiday guests already know this coast, in summer for the beach and in winter for pufferfish."
+ ],
+ "hard": [
+  "A house on the coast road is close to sea level. The prefecture's model for the largest past earthquakes shows a tsunami of up to 4.9 metres, with the first rise after about 21 minutes. Storm surge is a second danger.",
+  "There is only small and unreliable surf, and it is not a diving area.",
+  "July and August weekends are crowded and noisy, and the coast road is busy.",
+  "The cold west wind of winter hits this side of the peninsula directly and brings salt.",
+  "The town is shrinking quickly. Four junior high schools were joined into one in 2023, and buses are kept alive with subsidies."
+ ],
+ "weather": [
+  "Winter is dry, bright and windy. January days reach about 9 degrees, and nights fall close to 1. There is little rain, about 54 mm. The wind makes the beach feel colder than the numbers say.",
+  "August is the hottest and sunniest month, with highs near 32 degrees, nights near 24 and about 240 hours of sun. June brings about 190 mm of rain, but the wettest months are September and October, with 249 and 201 mm. This is also typhoon season. May and early November are very pleasant.",
+  "There is no official sea temperature for the inside of the bay. The open sea outside runs from about 16.5 degrees in February to 28 in August (Japan Meteorological Agency, 2016 to 2025). The bay is colder in winter and warmer in summer. For swimming, plan on late June to September."
+ ],
+ "nature": [
+  "The land is low hills with farms, forest and small harbours between them. For a long time there was not enough water here, until a long canal, the Aichi Yosui, brought it from the mountains. Now the town is Japan's largest grower of one kind of flowering cactus, and it has fields of sunflowers for visitors. At Cape Hazu (羽豆岬) a wind-shaped oak forest covers the last hill, with a view over the islands.",
+  "Finless porpoises (sunameri, スナメリ) live in Ise and Mikawa Bays. The water is rich but cloudy. In summer, a lack of oxygen in the deep water and red tides are real problems."
+ ],
+ "sea": [
+  "Utsumi and Yamami beaches were open for swimming from 1 July to 31 August 2026. A beach site that uses the environment ministry's 2026 survey gives both beaches water grade B, not the top grade. Utsumi had lifeguards from 9:00 to 17:00. On Yamami beach the western part is kept for surfers, and swimmers use the rest.",
+  "Those waves come from wind, not from ocean swell, so they are short and not reliable. A shop in Utsumi teaches surfing and SUP, and it takes surf customers to the Atsumi peninsula or to Shizuoka too. For diving, people travel to Mie or Izu."
+ ],
+ "culture": [
+  "In the 1800s this was a rich shipping coast. Utsumi's captains bought goods in one port and sold them in another, and in 1857 their shipping group had 250 ships. The large house of one owner, the Uchida family (内田家), is a nationally protected building and is open to visitors.",
+  "The Chita pilgrimage (知多四国霊場) goes around the peninsula with 88 main temples and 194 km of road. It copies the famous route on Shikoku island and was completed in 1824. Some of its temples are on the two islands.",
+  "Shinojima has sent dried sea bream to Ise shrine since old times. When Ise is rebuilt every 20 years, the island's shrines are renewed with old wood from it."
+ ],
+ "customs": [
+  "This is a fishing town as much as a resort. If you rent out a house, tell guests about noise, barbecue and fireworks rules at night.",
+  "Ports are workplaces. Do not block ropes, nets or loading places. Shellfish may belong to the fishing cooperative, so ask before you collect any.",
+  "On Shinojima's festival night at New Year the whole island turns its lights off while the god passes, because people say that seeing it brings blindness. If you stay there, follow what your inn tells you."
+ ],
+ "festivals": [
+  {
+   "when": "Early January",
+   "name": "Shinojima Daimyo Gyoretsu (篠島大名行列)",
+   "what": "Island New Year festival with a procession, dances on the beach and men who struggle for sacred wood. Planned for 4 January 2027."
+  },
+  {
+   "when": "July",
+   "name": "Toyohama Tai Matsuri (豊浜鯛まつり)",
+   "what": "Young men carry sea bream more than 10 metres long, made of bamboo and cloth, through the port. It was on 18 and 19 July 2026."
+  },
+  {
+   "when": "August",
+   "name": "Octopus festival (たこ祭り)",
+   "what": "Himakajima thanks its octopuses, with an octopus shrine carried by schoolchildren, drums and fireworks. It was on 12 August 2026."
+  },
+  {
+   "when": "October",
+   "name": "Morozaki Hazu shrine festival (羽豆神社祭礼)",
+   "what": "Decorated wooden floats and rice-cake throwing at the southern port. It was on 11 October 2026."
+  }
+ ],
+ "food": [
+  "Seafood is the reason that many people come. At Toyohama fish market you can buy the morning's catch, have it cut and eat a rice bowl at once. In summer the star is octopus, and from October to March it is tiger pufferfish. Aichi cooking uses strong red soybean miso and thick tamari soy sauce, a speciality of Handa further north on this peninsula."
+ ],
+ "dishes": [
+  {
+   "name": "Tako (たこ)",
+   "what": "Whole boiled octopus, or octopus rice, on Himakajima."
+  },
+  {
+   "name": "Fugu (ふぐ)",
+   "what": "Tiger pufferfish in thin slices, fried or in hot pot, prepared by licensed cooks."
+  },
+  {
+   "name": "Shirasu (しらす)",
+   "what": "Tiny white fish, raw or boiled, a speciality of Shinojima."
+  },
+  {
+   "name": "Kaisendon (海鮮丼)",
+   "what": "Rice with mixed raw fish at Toyohama fish market."
+  },
+  {
+   "name": "Miso-nikomi udon (味噌煮込みうどん)",
+   "what": "Firm noodles boiled in dark red miso, eaten everywhere in Aichi."
+  },
+  {
+   "name": "Utsumi mikan (内海みかん)",
+   "what": "Mandarins that made Utsumi known in the past."
+  }
+ ],
+ "transport": [
+  "From abroad you land at Chubu Centrair, on the same peninsula, about 35 minutes away by car. From Nagoya, the drive takes about an hour. The Meitetsu train goes to Utsumi, the last station of the line, and another branch goes to Kowa on the east coast in about 50 minutes.",
+  "The town bus, called Umikko Bus (海っ子バス), links Utsumi and Kowa stations with Yamami, Toyohama and Morozaki. The fare was a flat 400 yen after the change in 2023. Services are not frequent, so plan to drive.",
+  "Fast boats go from Morozaki to Himakajima and Shinojima in about 10 minutes, and also to Irago on the other side of the bay. The last boats leave in the evening."
+ ],
+ "daily": [
+  "There is a convenience store about 1 km from the house, small supermarkets, drugstores and a home centre in Utsumi and Toyohama, and a bigger supermarket in Mihama, 10 minutes away. Chita Kosei Hospital in Mihama has emergency cover and is about 10 minutes by car.",
+  "We could not confirm the internet line at the house, so ask for it in writing. We found no co-working space that we could confirm. Do not expect much English outside the airport.",
+  "The coast had a resort boom in the 1980s, and a large theme park here closed in 2003. Tourism pressure is high in July and August and much lower in the rest of the year."
+ ],
+ "residents": [
+  "We searched for a personal account by a migrant or a foreign resident of mainland Minamichita and found none that we could open. So this page rests on official reports, tourism pages and reference works. Talk to neighbours in Yamami before you decide, also on a windy winter day.",
+  "The closest account is from Sakushima, the third island of the bay, which belongs to Nishio. A British craftsman who moved there in 2023 says that he never expected city convenience. Neighbours often give him fish and vegetables. His problem is that the last boat is too early for his wife's job on the mainland."
+ ],
+ "see": [
+  {
+   "name": "Utsumi beach (内海海水浴場)",
+   "what": "Two kilometres of fine sand, best at sunset outside the high season."
+  },
+  {
+   "name": "Toyohama fish market (豊浜魚ひろば)",
+   "what": "Fish stalls and simple restaurants in the port; closed on Tuesdays."
+  },
+  {
+   "name": "Himakajima (日間賀島)",
+   "what": "Octopus island, small enough to walk around (about 3.6 km)."
+  },
+  {
+   "name": "Shinojima (篠島)",
+   "what": "Quiet fishing island with an 800-metre natural beach."
+  },
+  {
+   "name": "Cape Hazu (羽豆岬)",
+   "what": "Oak forest path, shrine and lookout at the end of the peninsula."
+  },
+  {
+   "name": "Uchida house (内田家)",
+   "what": "Home of a shipping family from the 1800s in Utsumi."
+  }
+ ],
+ "photo": {
+  "file": "File:Utsumi River in Minamichita town ac.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Utsumi_River_in_Minamichita_town_ac.jpg/1280px-Utsumi_River_in_Minamichita_town_ac.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Utsumi_River_in_Minamichita_town_ac.jpg",
+  "author": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "alt": "The Utsumi river in Utsumi, Minamichita"
+ },
+ "sources": [
+  {
+   "title": "Aichi Prefecture: 2025 census, changes in population",
+   "url": "https://www.pref.aichi.jp/uploaded/attachment/618004.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Transport bureau: review of Minamichita's public transport",
+   "url": "https://wwwtb.mlit.go.jp/chubu/tsukuro/hyoka/pdf/jiko/R5/07minamichitachou.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Prefecture: tsunami heights and arrival times",
+   "url": "https://www.pref.aichi.jp/uploaded/attachment/50461.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Land ministry: Minamichita's islands",
+   "url": "https://www.mlit.go.jp/kokudoseisaku/chirit/content/04aichi_minamichitachou.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: beaches 2026",
+   "url": "https://aichinow.pref.aichi.jp/features/detail/229/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Toyohama Tai Matsuri",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/304/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Hazu shrine festival",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/2353/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Octopus festival",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/1519/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Shinojima Daimyo Gyoretsu",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/1086/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Toyohama fish market",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/1007/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: Cape Hazu",
+   "url": "https://aichinow.pref.aichi.jp/spots/detail/112/",
+   "kind": "official"
+  },
+  {
+   "title": "Aichi Now: column on Himakajima",
+   "url": "https://aichinow.pref.aichi.jp/en/columns/detail/293/",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf life: Yamami beach",
+   "url": "https://www.surf-life.blue/beach/aichi/356/",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf life: Utsumi beach",
+   "url": "https://www.surf-life.blue/beach/aichi/355/",
+   "kind": "reference"
+  },
+  {
+   "title": "Asoview: surfing lessons in Utsumi",
+   "url": "https://www.asoview.com/item/activity/pln3000019778/",
+   "kind": "travel"
+  },
+  {
+   "title": "Japan Guide: Himakajima, March 2026",
+   "url": "https://www.japan-guide.com/blog/far-flung/260314_himakajima.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Sakushima official site: a British craftsman on the island",
+   "url": "https://sakushima.com/all-event-repo/23928/",
+   "kind": "resident"
+  },
+  {
+   "title": "Agriculture ministry: food of Aichi",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/aichi.html",
+   "kind": "official"
+  },
+  {
+   "title": "Japanese Wikipedia: Minamichita",
+   "url": "https://ja.wikipedia.org/wiki/南知多町",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Bishu shipping",
+   "url": "https://ja.wikipedia.org/wiki/尾州廻船",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Chita pilgrimage",
+   "url": "https://ja.wikipedia.org/wiki/知多四国霊場",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Shinojima",
+   "url": "https://ja.wikipedia.org/wiki/篠島",
+   "kind": "reference"
+  },
+  {
+   "title": "Japanese Wikipedia: Ise Bay",
+   "url": "https://ja.wikipedia.org/wiki/伊勢湾",
+   "kind": "reference"
+  }
+ ]
+}
