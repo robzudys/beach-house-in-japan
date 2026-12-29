@@ -1,0 +1,1257 @@
+{
+ "period": "January to September 2026",
+ "compared": "the same months of 2025",
+ "published": "10 December 2026",
+ "source": {
+  "title": "Spain's Interior Ministry: quarterly crime balance, third quarter of 2026 (towns over 20,000 people)",
+  "url": "https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html",
+  "kind": "official"
+ },
+ "pop_source": [
+  {
+   "title": "INE (national statistics office): residents by town, province of Las Palmas",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=2889",
+   "kind": "official"
+  },
+  {
+   "title": "INE (national statistics office): residents by town, province of Santa Cruz de Tenerife",
+   "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=2892",
+   "kind": "official"
+  }
+ ],
+ "other_sources": [
+  {
+   "title": "Canarian Weekly: squatting reports in the Canary Islands fell by 10% in 2025 (April 2026)",
+   "url": "https://canarianweekly.com/posts/Number-of-squatters-in-the-Canary-Islands-fell-by-10-in-2025",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: summer burglaries of holiday homes and the police advice (July 2026)",
+   "url": "https://diariodeavisos.elespanol.com/canariasenred/aumentan-los-robos-en-viviendas-vacacionales-en-canarias-consejos-oficiales-para-proteger-tu-casa/",
+   "kind": "news"
+  }
+ ],
+ "note": "conv = conventional crime (everything except online crime), hom = killings, rv = robbery with violence, rf = burglary of homes and businesses, dom = burglary of homes, hur = theft without force, veh = vehicle theft. Each pair is [Jan-Sep 2025, Jan-Sep 2026]. pop = residents in the latest INE municipal register; Spain is rounded. rest = island total less its published towns (our sum).",
+ "tourist": [
+  "Adeje",
+  "Arona",
+  "Puerto de la Cruz",
+  "Tías",
+  "La Oliva",
+  "Pájara",
+  "Mogán",
+  "San Bartolomé de Tirajana"
+ ],
+ "resort_small": {
+  "Yaiza": "Playa Blanca",
+  "Antigua": "Caleta de Fuste"
+ },
+ "places": {
+  "Canary Islands": {
+   "pop": 2268939,
+   "conv": [
+    69921,
+    70315
+   ],
+   "hom": [
+    25,
+    16
+   ],
+   "rv": [
+    1471,
+    1643
+   ],
+   "rf": [
+    2214,
+    1997
+   ],
+   "dom": [
+    1264,
+    1242
+   ],
+   "hur": [
+    21860,
+    21186
+   ],
+   "veh": [
+    1063,
+    1234
+   ]
+  },
+  "Fuerteventura": {
+   "pop": 131705,
+   "conv": [
+    5117,
+    4933
+   ],
+   "hom": [
+    0,
+    2
+   ],
+   "rv": [
+    85,
+    51
+   ],
+   "rf": [
+    156,
+    151
+   ],
+   "dom": [
+    80,
+    103
+   ],
+   "hur": [
+    1696,
+    1587
+   ],
+   "veh": [
+    52,
+    45
+   ]
+  },
+  "La Oliva": {
+   "pop": 30500,
+   "conv": [
+    1536,
+    1418
+   ],
+   "hom": [
+    0,
+    1
+   ],
+   "rv": [
+    20,
+    9
+   ],
+   "rf": [
+    78,
+    63
+   ],
+   "dom": [
+    41,
+    47
+   ],
+   "hur": [
+    658,
+    612
+   ],
+   "veh": [
+    5,
+    3
+   ],
+   "island": "Fuerteventura"
+  },
+  "Pájara": {
+   "pop": 21887,
+   "conv": [
+    1121,
+    1094
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    14,
+    6
+   ],
+   "rf": [
+    21,
+    21
+   ],
+   "dom": [
+    10,
+    16
+   ],
+   "hur": [
+    470,
+    409
+   ],
+   "veh": [
+    4,
+    3
+   ],
+   "island": "Fuerteventura"
+  },
+  "Puerto del Rosario": {
+   "pop": 46813,
+   "conv": [
+    1551,
+    1501
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    39,
+    31
+   ],
+   "rf": [
+    26,
+    34
+   ],
+   "dom": [
+    15,
+    27
+   ],
+   "hur": [
+    317,
+    268
+   ],
+   "veh": [
+    41,
+    33
+   ],
+   "island": "Fuerteventura"
+  },
+  "Gran Canaria": {
+   "pop": 876693,
+   "conv": [
+    26152,
+    26369
+   ],
+   "hom": [
+    14,
+    8
+   ],
+   "rv": [
+    560,
+    617
+   ],
+   "rf": [
+    714,
+    673
+   ],
+   "dom": [
+    459,
+    403
+   ],
+   "hur": [
+    7369,
+    7322
+   ],
+   "veh": [
+    379,
+    429
+   ]
+  },
+  "Agüimes": {
+   "pop": 34471,
+   "conv": [
+    905,
+    947
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    8,
+    12
+   ],
+   "rf": [
+    38,
+    34
+   ],
+   "dom": [
+    20,
+    13
+   ],
+   "hur": [
+    202,
+    213
+   ],
+   "veh": [
+    3,
+    7
+   ],
+   "island": "Gran Canaria"
+  },
+  "Arucas": {
+   "pop": 39330,
+   "conv": [
+    752,
+    761
+   ],
+   "hom": [
+    1,
+    0
+   ],
+   "rv": [
+    6,
+    5
+   ],
+   "rf": [
+    37,
+    27
+   ],
+   "dom": [
+    22,
+    10
+   ],
+   "hur": [
+    126,
+    156
+   ],
+   "veh": [
+    9,
+    6
+   ],
+   "island": "Gran Canaria"
+  },
+  "Gáldar": {
+   "pop": 25062,
+   "conv": [
+    390,
+    507
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    1,
+    7
+   ],
+   "rf": [
+    10,
+    21
+   ],
+   "dom": [
+    7,
+    17
+   ],
+   "hur": [
+    62,
+    70
+   ],
+   "veh": [
+    1,
+    4
+   ],
+   "island": "Gran Canaria"
+  },
+  "Ingenio": {
+   "pop": 33039,
+   "conv": [
+    592,
+    577
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    6,
+    7
+   ],
+   "rf": [
+    19,
+    20
+   ],
+   "dom": [
+    15,
+    13
+   ],
+   "hur": [
+    96,
+    96
+   ],
+   "veh": [
+    6,
+    5
+   ],
+   "island": "Gran Canaria"
+  },
+  "Mogán": {
+   "pop": 21337,
+   "conv": [
+    1398,
+    1417
+   ],
+   "hom": [
+    0,
+    2
+   ],
+   "rv": [
+    9,
+    20
+   ],
+   "rf": [
+    45,
+    30
+   ],
+   "dom": [
+    30,
+    23
+   ],
+   "hur": [
+    648,
+    643
+   ],
+   "veh": [
+    4,
+    5
+   ],
+   "island": "Gran Canaria"
+  },
+  "Las Palmas de Gran Canaria": {
+   "pop": 384340,
+   "conv": [
+    11923,
+    11953
+   ],
+   "hom": [
+    6,
+    4
+   ],
+   "rv": [
+    372,
+    389
+   ],
+   "rf": [
+    284,
+    291
+   ],
+   "dom": [
+    181,
+    156
+   ],
+   "hur": [
+    3473,
+    3200
+   ],
+   "veh": [
+    200,
+    189
+   ],
+   "island": "Gran Canaria"
+  },
+  "San Bartolomé de Tirajana": {
+   "pop": 54520,
+   "conv": [
+    3362,
+    3556
+   ],
+   "hom": [
+    2,
+    2
+   ],
+   "rv": [
+    66,
+    98
+   ],
+   "rf": [
+    78,
+    49
+   ],
+   "dom": [
+    41,
+    28
+   ],
+   "hur": [
+    1478,
+    1671
+   ],
+   "veh": [
+    52,
+    49
+   ],
+   "island": "Gran Canaria"
+  },
+  "Santa Lucía de Tirajana": {
+   "pop": 79777,
+   "conv": [
+    2121,
+    1745
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    38,
+    28
+   ],
+   "rf": [
+    25,
+    29
+   ],
+   "dom": [
+    22,
+    18
+   ],
+   "hur": [
+    431,
+    321
+   ],
+   "veh": [
+    15,
+    12
+   ],
+   "island": "Gran Canaria"
+  },
+  "Telde": {
+   "pop": 104900,
+   "conv": [
+    2903,
+    3057
+   ],
+   "hom": [
+    3,
+    0
+   ],
+   "rv": [
+    45,
+    42
+   ],
+   "rf": [
+    86,
+    86
+   ],
+   "dom": [
+    55,
+    60
+   ],
+   "hur": [
+    564,
+    676
+   ],
+   "veh": [
+    80,
+    137
+   ],
+   "island": "Gran Canaria"
+  },
+  "Lanzarote": {
+   "pop": 169604,
+   "conv": [
+    5105,
+    4921
+   ],
+   "hom": [
+    1,
+    0
+   ],
+   "rv": [
+    62,
+    71
+   ],
+   "rf": [
+    105,
+    119
+   ],
+   "dom": [
+    58,
+    70
+   ],
+   "hur": [
+    1521,
+    1296
+   ],
+   "veh": [
+    50,
+    42
+   ]
+  },
+  "Arrecife": {
+   "pop": 71537,
+   "conv": [
+    1980,
+    1998
+   ],
+   "hom": [
+    1,
+    0
+   ],
+   "rv": [
+    35,
+    45
+   ],
+   "rf": [
+    23,
+    38
+   ],
+   "dom": [
+    9,
+    14
+   ],
+   "hur": [
+    491,
+    347
+   ],
+   "veh": [
+    20,
+    11
+   ],
+   "island": "Lanzarote"
+  },
+  "Teguise": {
+   "pop": 24366,
+   "conv": [
+    528,
+    508
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    6,
+    5
+   ],
+   "rf": [
+    8,
+    12
+   ],
+   "dom": [
+    5,
+    10
+   ],
+   "hur": [
+    158,
+    137
+   ],
+   "veh": [
+    3,
+    1
+   ],
+   "island": "Lanzarote"
+  },
+  "Tías": {
+   "pop": 21754,
+   "conv": [
+    1048,
+    904
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    13,
+    14
+   ],
+   "rf": [
+    43,
+    31
+   ],
+   "dom": [
+    25,
+    24
+   ],
+   "hur": [
+    454,
+    363
+   ],
+   "veh": [
+    4,
+    1
+   ],
+   "island": "Lanzarote"
+  },
+  "Tenerife": {
+   "pop": 969563,
+   "conv": [
+    31628,
+    32181
+   ],
+   "hom": [
+    4,
+    6
+   ],
+   "rv": [
+    747,
+    896
+   ],
+   "rf": [
+    1171,
+    1003
+   ],
+   "dom": [
+    624,
+    635
+   ],
+   "hur": [
+    11018,
+    10717
+   ],
+   "veh": [
+    569,
+    710
+   ]
+  },
+  "Adeje": {
+   "pop": 49753,
+   "conv": [
+    5110,
+    4233
+   ],
+   "hom": [
+    0,
+    1
+   ],
+   "rv": [
+    153,
+    150
+   ],
+   "rf": [
+    149,
+    113
+   ],
+   "dom": [
+    72,
+    67
+   ],
+   "hur": [
+    2724,
+    2220
+   ],
+   "veh": [
+    57,
+    55
+   ],
+   "island": "Tenerife"
+  },
+  "Arona": {
+   "pop": 89534,
+   "conv": [
+    4916,
+    6152
+   ],
+   "hom": [
+    1,
+    4
+   ],
+   "rv": [
+    172,
+    333
+   ],
+   "rf": [
+    151,
+    179
+   ],
+   "dom": [
+    84,
+    87
+   ],
+   "hur": [
+    2179,
+    2943
+   ],
+   "veh": [
+    128,
+    104
+   ],
+   "island": "Tenerife"
+  },
+  "Candelaria": {
+   "pop": 29326,
+   "conv": [
+    440,
+    422
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    4,
+    5
+   ],
+   "rf": [
+    22,
+    17
+   ],
+   "dom": [
+    14,
+    11
+   ],
+   "hur": [
+    83,
+    72
+   ],
+   "veh": [
+    9,
+    10
+   ],
+   "island": "Tenerife"
+  },
+  "Granadilla de Abona": {
+   "pop": 60286,
+   "conv": [
+    1993,
+    2066
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    21,
+    52
+   ],
+   "rf": [
+    71,
+    71
+   ],
+   "dom": [
+    35,
+    40
+   ],
+   "hur": [
+    557,
+    436
+   ],
+   "veh": [
+    43,
+    131
+   ],
+   "island": "Tenerife"
+  },
+  "Guía de Isora": {
+   "pop": 22947,
+   "conv": [
+    848,
+    796
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    9,
+    10
+   ],
+   "rf": [
+    34,
+    21
+   ],
+   "dom": [
+    21,
+    12
+   ],
+   "hur": [
+    234,
+    215
+   ],
+   "veh": [
+    11,
+    10
+   ],
+   "island": "Tenerife"
+  },
+  "Güímar": {
+   "pop": 22121,
+   "conv": [
+    389,
+    492
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    0,
+    10
+   ],
+   "rf": [
+    14,
+    19
+   ],
+   "dom": [
+    10,
+    11
+   ],
+   "hur": [
+    56,
+    71
+   ],
+   "veh": [
+    7,
+    6
+   ],
+   "island": "Tenerife"
+  },
+  "Icod de los Vinos": {
+   "pop": 24710,
+   "conv": [
+    343,
+    397
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    1,
+    1
+   ],
+   "rf": [
+    31,
+    23
+   ],
+   "dom": [
+    22,
+    18
+   ],
+   "hur": [
+    76,
+    100
+   ],
+   "veh": [
+    2,
+    1
+   ],
+   "island": "Tenerife"
+  },
+  "La Orotava": {
+   "pop": 42627,
+   "conv": [
+    1185,
+    1137
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    13,
+    5
+   ],
+   "rf": [
+    45,
+    30
+   ],
+   "dom": [
+    27,
+    25
+   ],
+   "hur": [
+    568,
+    528
+   ],
+   "veh": [
+    2,
+    5
+   ],
+   "island": "Tenerife"
+  },
+  "Puerto de la Cruz": {
+   "pop": 31198,
+   "conv": [
+    1513,
+    1410
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    42,
+    35
+   ],
+   "rf": [
+    53,
+    46
+   ],
+   "dom": [
+    27,
+    34
+   ],
+   "hur": [
+    621,
+    642
+   ],
+   "veh": [
+    34,
+    25
+   ],
+   "island": "Tenerife"
+  },
+  "Los Realejos": {
+   "pop": 38134,
+   "conv": [
+    423,
+    498
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    7,
+    5
+   ],
+   "rf": [
+    36,
+    22
+   ],
+   "dom": [
+    13,
+    19
+   ],
+   "hur": [
+    57,
+    58
+   ],
+   "veh": [
+    4,
+    15
+   ],
+   "island": "Tenerife"
+  },
+  "La Laguna": {
+   "pop": 162146,
+   "conv": [
+    3832,
+    3637
+   ],
+   "hom": [
+    2,
+    0
+   ],
+   "rv": [
+    92,
+    66
+   ],
+   "rf": [
+    138,
+    116
+   ],
+   "dom": [
+    55,
+    62
+   ],
+   "hur": [
+    913,
+    838
+   ],
+   "veh": [
+    93,
+    140
+   ],
+   "island": "Tenerife"
+  },
+  "San Miguel de Abona": {
+   "pop": 24789,
+   "conv": [
+    913,
+    1036
+   ],
+   "hom": [
+    1,
+    0
+   ],
+   "rv": [
+    10,
+    27
+   ],
+   "rf": [
+    35,
+    71
+   ],
+   "dom": [
+    13,
+    46
+   ],
+   "hur": [
+    250,
+    268
+   ],
+   "veh": [
+    33,
+    39
+   ],
+   "island": "Tenerife"
+  },
+  "Santa Cruz de Tenerife": {
+   "pop": 212301,
+   "conv": [
+    6610,
+    6795
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    196,
+    168
+   ],
+   "rf": [
+    197,
+    145
+   ],
+   "dom": [
+    112,
+    105
+   ],
+   "hur": [
+    1915,
+    1639
+   ],
+   "veh": [
+    113,
+    129
+   ],
+   "island": "Tenerife"
+  },
+  "Tacoronte": {
+   "pop": 24797,
+   "conv": [
+    476,
+    461
+   ],
+   "hom": [
+    0,
+    0
+   ],
+   "rv": [
+    5,
+    9
+   ],
+   "rf": [
+    37,
+    24
+   ],
+   "dom": [
+    19,
+    21
+   ],
+   "hur": [
+    96,
+    78
+   ],
+   "veh": [
+    12,
+    4
+   ],
+   "island": "Tenerife"
+  },
+  "Spain": {
+   "pop": 49500000,
+   "conv": [
+    1495733,
+    1500980
+   ],
+   "hom": [
+    275,
+    300
+   ],
+   "rv": [
+    47091,
+    46672
+   ],
+   "rf": [
+    77647,
+    72767
+   ],
+   "dom": [
+    54993,
+    52420
+   ],
+   "hur": [
+    480170,
+    459582
+   ],
+   "veh": [
+    24368,
+    25232
+   ]
+  }
+ },
+ "rest": {
+  "Fuerteventura": {
+   "pop": 32505,
+   "conv": [
+    909,
+    920
+   ],
+   "dom": [
+    14,
+    13
+   ]
+  },
+  "Gran Canaria": {
+   "pop": 99917,
+   "conv": [
+    1806,
+    1849
+   ],
+   "dom": [
+    66,
+    65
+   ]
+  },
+  "Lanzarote": {
+   "pop": 51947,
+   "conv": [
+    1549,
+    1511
+   ],
+   "dom": [
+    19,
+    22
+   ]
+  },
+  "Tenerife": {
+   "pop": 134894,
+   "conv": [
+    2637,
+    2649
+   ],
+   "dom": [
+    100,
+    77
+   ]
+  }
+ },
+ "small": {
+  "Firgas": [
+   "Gran Canaria",
+   7884
+  ],
+  "Santa Brígida": [
+   "Gran Canaria",
+   18729
+  ],
+  "Valsequillo": [
+   "Gran Canaria",
+   9887
+  ],
+  "San Bartolomé": [
+   "Lanzarote",
+   19781
+  ],
+  "Tinajo": [
+   "Lanzarote",
+   7045
+  ],
+  "Yaiza": [
+   "Lanzarote",
+   19436
+  ],
+  "Antigua": [
+   "Fuerteventura",
+   14497
+  ],
+  "El Rosario": [
+   "Tenerife",
+   18124
+  ],
+  "El Sauzal": [
+   "Tenerife",
+   9340
+  ],
+  "Arico": [
+   "Tenerife",
+   9753
+  ],
+  "Arafo": [
+   "Tenerife",
+   6098
+  ]
+ }
+}

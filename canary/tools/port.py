@@ -51,6 +51,7 @@ const usd=n=>{const v=n*fx();return v>=10000?'$'+Math.round(v/1000)+'k':'$'+(Mat
 const eur=n=>`${eur0(n)} (${usd(n)})`;
 ''')
 rep("const SHOW=['Building','Beach','Sea view',", "const SHOW=['Verdict','Building','Pool','Beach','Sea view',")
+rep("'Hospital','Shops','Surf',", "'Hospital','Shops','Crime','Surf',")
 for k in ['deleted', 'interesting', 'seen', 'progress', 'compare']: rep('bhj_' + k, 'chm_' + k)
 rep(' (Rob, 23 Dec 2026)', '')
 rep('>Japan basics</a>', '>Canary basics</a>')

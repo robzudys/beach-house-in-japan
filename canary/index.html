@@ -169,7 +169,7 @@ const eur0=n=>'€'+Math.round(n).toLocaleString('en-GB');
 const usd=n=>{const v=n*fx();return v>=10000?'$'+Math.round(v/1000)+'k':'$'+(Math.round(v/10)*10).toLocaleString('en-US')};
 const eur=n=>`${eur0(n)} (${usd(n)})`;
 let leg='';
-const SHOW=['Verdict','Building','Pool','Beach','Sea view','Living there','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
+const SHOW=['Verdict','Building','Pool','Beach','Sea view','Living there','School','Hospital','Shops','Crime','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null,guides=[];
 // Houses the owner deleted in this browser. The daily update reads this list and removes them from listings.json for good.
 const DK='chm_deleted';

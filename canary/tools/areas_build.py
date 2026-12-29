@@ -12,6 +12,9 @@ DATA, OUT = ROOT / 'areas/data', ROOT / 'areas'
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 LONG = 'January February March April May June July August September October November December'.split()
 E = lambda s: html.escape(str(s), quote=True)
+import sys
+sys.dont_write_bytecode = True
+import crime as CRIME
 load = lambda p: json.loads(p.read_text(encoding='utf-8'))
 
 ORDER = load(DATA / '_order.json')   # guides in reading order, island by island
@@ -21,7 +24,7 @@ OUTLINE = (DATA / '_canary-outline.txt').read_text()   # Natural Earth coastline
 KINDS = {'official': 'official', 'reference': 'reference', 'resident': "resident's account", 'news': 'news', 'travel': 'travel guide'}
 SECTIONS = [('houses-here', 'Houses here'), ('good-hard', 'Good and hard'), ('weather', 'Weather'), ('sea', 'Surf, dive and swim'),
             ('nature', 'Nature'), ('culture', 'Culture and history'), ('customs', 'Local customs'), ('festivals', 'Festivals'), ('food', 'Food'),
-            ('transport', 'Getting there and around'), ('daily', 'Daily life'), ('family', 'Children and schools'), ('residents', 'What residents say'), ('see', 'Worth a visit'), ('sources', 'Sources')]
+            ('transport', 'Getting there and around'), ('daily', 'Daily life'), ('crime', 'Crime and safety'), ('family', 'Children and schools'), ('residents', 'What residents say'), ('see', 'Worth a visit'), ('sources', 'Sources')]
 
 for a in AREAS:
     if a['tagline'].count('.') == 1:
@@ -138,7 +141,10 @@ def guide(i, a):
             f'<a href="{E(p["page"])}" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>') if p else ''
     items = lambda v, when=False: '<ul class="items">' + ''.join(
         f'<li><span><b>{E(x["name"])}</b>' + (f'<span class="when">{E(x["when"])}</span>' if when else '') + f'</span><span>{E(x["what"])}</span></li>' for x in v) + '</ul>'
+    munis = list(dict.fromkeys([HOUSES[h]['muni'] for h in a['houses'] if h in HOUSES] + a.get('crime_also', [])))
+    srcs = a['sources'] + [x for x in CRIME.sources() if x['url'] not in {y['url'] for y in a['sources']}]
     sec = {
+        'crime': paras(CRIME.guide(munis)),
         'houses-here': '<div class="houses" id="houses" data-area="%s"><p>Loading the houses…</p></div>' % a['slug'],
         'good-hard': f'<div class="two"><div><h3>Good</h3>{bullets(a["good"])}</div><div><h3>Hard</h3>{bullets(a["hard"])}</div></div>',
         'weather': paras(a['weather']) + f'<div class="charts">{chart_temp(a["climate"])}{chart_rain(a["climate"])}</div>' + climate_table(a['climate']),
@@ -146,7 +152,7 @@ def guide(i, a):
         'food': paras(a['food']) + items(a['dishes']),
         'daily': paras(a['daily']) + UNCONFIRMED,
         'see': items(a['see']),
-        'sources': '<ol class="src">' + ''.join(f'<li><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["title"])}</a> <span class="muted">({KINDS.get(s["kind"], E(s["kind"]))})</span></li>' for s in a['sources'])
+        'sources': '<ol class="src">' + ''.join(f'<li><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["title"])}</a> <span class="muted">({KINDS.get(s["kind"], E(s["kind"]))})</span></li>' for s in srcs)
                    + '</ol><p class="small muted">Written on 29 December 2026 from these pages. Nobody visited the area for this guide. Dates, fares and timetables change, so check them before you travel.</p>',
     }
     titles = dict(SECTIONS)
@@ -176,7 +182,7 @@ def index():
                     + f'<div><h3>{E(a["name"])}</h3><p>{E(a["tagline"])}</p><p class="w"><span data-count="{a["slug"]}">{len(a["houses"])} houses</span> · {E(a["island"])}<br>Day high {c["high"][0]:.0f}°C in January, {c["high"][7]:.0f}°C in August<br>{sum(c["rain"]):,.0f} mm of rain a year<br><span class="muted">Weather station {c["km"]} km away{", at sea level" if (c.get("station_elev_m") or 0) < 100 else f", at {c['station_elev_m']} m"}</span></p></div></a>')
         out += '</div></section>'
     return page('Area guides: Canary Islands house map', 'A guide to every area of the Canary Islands where the houses on the map are.', f'''<header class="idx"><div><h1>Area guides</h1>
-<p class="lead">{len(AREAS)} guides cover the places where the <span id="total">{sum(len(a["houses"]) for a in AREAS)}</span> houses on the map are: weather, nature, culture, customs, food, transport, daily life, schools and what residents say.</p>
+<p class="lead">{len(AREAS)} guides cover the places where the <span id="total">{sum(len(a["houses"]) for a in AREAS)}</span> houses on the map are: weather, nature, culture, customs, food, transport, daily life, crime, schools and what residents say.</p>
 <p>Start with <a href="basics.html">Canary Islands basics</a> if the islands are new to you.</p></div>
 <svg viewBox="0 0 374 166" role="group" aria-label="Map of the Canary Islands with a link to each guide"><path class="jp" d="{OUTLINE}"/>{dots}</svg></header>
 <div class="tools"><label>Find a place<input id="q" type="search" placeholder="Town or island"></label>

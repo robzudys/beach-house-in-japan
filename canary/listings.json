@@ -20,6 +20,7 @@
     "School": "Canterbury 18 min, British School (Tafira) 19 by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 16.7 km, about 17 min by car; Google 3.2 from 742 reviews. Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 21.4 km, about 22 min by car; Google 2.8 from 644 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "HiperDino (Cardones): 4.1 km, about 5 min by car; Google 4.0 from 358 reviews. Spar (Santidad Baja): 4.5 km, about 5 min by car; Google 4.0 from 183 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Firgas has fewer than 20,000 residents (7,884), so the Interior Ministry publishes no crime figure for it. The small towns of Gran Canaria together recorded about 19 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Gran Canaria as a whole 30, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Sardina 34 min, El Cabrón 44 by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -51,7 +52,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/17543/9965530/20261216093530/w1973h1316/s1600x1200/x-297083012.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/17543/9965530/20261216093530/w1973h1316/s1600x1200/x-297083012.jpg",
+   "muni": "Firgas"
   },
   {
    "id": "2",
@@ -70,6 +72,7 @@
     "School": "British School of Lanzarote 5 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 7.5 km, about 10 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (Arrecife): 6.8 km, about 10 min by car; Google 4.2 from 3,216 reviews. Lidl (Arrecife): 7.2 km, about 9 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Teguise municipality: 508 crimes recorded from January to September 2026, about 21 for every 1,000 residents (Canary Islands 31, Spain about 30), 4% fewer than in the same months of 2025. Of these, 10 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 5 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Playa Chica 23 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -101,7 +104,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/5524/10238051/20261125000313/w1000h665/s1600x1200/x-295321118.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/5524/10238051/20261125000313/w1000h665/s1600x1200/x-295321118.jpg",
+   "muni": "Teguise"
   },
   {
    "id": "3",
@@ -120,6 +124,7 @@
     "School": "British School of Tenerife 8 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 28.9 km, about 22 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 29.5 km, about 22 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (Dehesa Alta): 2.4 km, about 3 min by car; Google 4.0 from 1,222 reviews. Mercadona (Barrio Antonio Afonso): 2.8 km, about 3 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "La Orotava municipality: 1,137 crimes recorded from January to September 2026, about 27 for every 1,000 residents (Canary Islands 31, Spain about 30), 4% fewer than in the same months of 2025. Of these, 25 were home burglaries (0.6 per 1,000 residents; Spain 1.1), 5 were robberies with violence, and 46% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 30 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -151,7 +156,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/50399/50399-57923656-1535063260.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/50399/50399-57923656-1535063260.jpg",
+   "muni": "La Orotava"
   },
   {
    "id": "4",
@@ -170,6 +176,7 @@
     "School": "German School 20 min, British School of Tenerife 21 by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 12.2 km, about 11 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 12.8 km, about 11 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (El Ortigal): 1.1 km, about 2 min by car; Google 4.2 from 2,521 reviews. HiperDino (La Cuesta): 4.6 km, about 7 min by car; Google 4.2 from 3,693 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "La Laguna municipality: 3,637 crimes recorded from January to September 2026, about 22 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% fewer than in the same months of 2025. Of these, 62 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 66 were robberies with violence, and 23% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 20 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -202,7 +209,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/84050/84050-57247072-1537033140.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/84050/84050-57247072-1537033140.jpg",
+   "muni": "La Laguna"
   },
   {
    "id": "5",
@@ -221,6 +229,7 @@
     "School": "Wingate 22 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 25.3 km, about 24 min by car; Google 2.3 from 629 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 62.3 km, about 49 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "HiperDino (Castro): 5.1 km, about 6 min by car; Google 4.2 from 1,477 reviews. Mercadona (Granadilla de Abona): 6.2 km, about 7 min by car; Google 4.2 from 1,438 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Granadilla de Abona municipality: 2,066 crimes recorded from January to September 2026, about 34 for every 1,000 residents (Canary Islands 31, Spain about 30), 4% more than in the same months of 2025. Of these, 40 were home burglaries (0.7 per 1,000 residents; Spain 1.1), 52 were robberies with violence, and 21% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Abades 21 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -252,7 +261,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/95058/95058-58084819-1542268364.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/95058/95058-58084819-1542268364.jpg",
+   "muni": "Granadilla de Abona"
   },
   {
    "id": "6",
@@ -271,6 +281,7 @@
     "School": "British School 5 min, Oakley 6 by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 12.7 km, about 14 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 13.7 km, about 15 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (El Palmeral): 0.6 km, about 1 min by car; Google 4.2 from 185 reviews. Spar (Los Laureles): 1.7 km, about 3 min by car; Google 4.0 from 288 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Santa Brígida has fewer than 20,000 residents (18,729), so the Interior Ministry publishes no crime figure for it. The small towns of Gran Canaria together recorded about 19 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Gran Canaria as a whole 30, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "El Cabrón 32 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -302,7 +313,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/51004/51004-56088127-1541716559.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/51004/51004-56088127-1541716559.jpg",
+   "muni": "Santa Brígida"
   },
   {
    "id": "7",
@@ -321,6 +333,7 @@
     "School": "British School of Lanzarote 24 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 17.8 km, about 23 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "A Unide supermarket is listed on Avenida de Los Volcanes in Tinajo village (OpenStreetMap); distance not measured; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Tinajo has fewer than 20,000 residents (7,045), so the Interior Ministry publishes no crime figure for it. The small towns of Lanzarote together recorded about 29 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Lanzarote as a whole 29, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Playa Chica 24 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -352,7 +365,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://www.acatifepropiedades.com/_dat/1/32/fotos//223670/2-piscina-tn.jpg"
+   "photo": "https://www.acatifepropiedades.com/_dat/1/32/fotos//223670/2-piscina-tn.jpg",
+   "muni": "Tinajo"
   },
   {
    "id": "8",
@@ -371,6 +385,7 @@
     "School": "Hispano Británico 13 min, British School 15 by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 6.5 km, about 10 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (San Bartolomé): 4.9 km, about 7 min by car; Google 4.3 from 2,084 reviews. Mercadona (Playa Honda): 5 km, about 7 min by car; Google 4.2 from 3,773 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "San Bartolomé has fewer than 20,000 residents (19,781), so the Interior Ministry publishes no crime figure for it. The small towns of Lanzarote together recorded about 29 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Lanzarote as a whole 29, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Playa Chica 15 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -402,7 +417,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/23503/9961871/20260715211355/w675h900/s1600x1200/x-285461494.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/23503/9961871/20260715211355/w675h900/s1600x1200/x-285461494.jpg",
+   "muni": "San Bartolomé"
   },
   {
    "id": "9",
@@ -421,6 +437,7 @@
     "School": "Costa Adeje Int. 10 min, Wingate 20 by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 15.2 km, about 16 min by car; Google 2.3 from 629 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 83.8 km, about 60 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (Barranco de las Torres): 4.4 km, about 7 min by car; Google 4.3 from 4,713 reviews. Mercadona (Barranco de las Torres): 4.9 km, about 8 min by car; Google 4.3 from 4,187 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Adeje municipality: 4,233 crimes recorded from January to September 2026, about 85 for every 1,000 residents (Canary Islands 31, Spain about 30), 17% fewer than in the same months of 2025. Of these, 67 were home burglaries (1.3 per 1,000 residents; Spain 1.1), 150 were robberies with violence, and 52% were thefts without force. The rate is counted per resident, so the many tourists push it up: much of it is theft in the resorts. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "El Puertito, very close by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -452,7 +469,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://img.kyero.com/crop/480x320/properties/21677/21677617/437111063.jpg"
+   "photo": "https://img.kyero.com/crop/480x320/properties/21677/21677617/437111063.jpg",
+   "muni": "Adeje"
   },
   {
    "id": "10",
@@ -471,6 +489,7 @@
     "School": "Oakley 4 min, British School 4 by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 9.1 km, about 12 min by car; Google 3.2 from 742 reviews. Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 9.4 km, about 12 min by car; Google 2.8 from 644 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (El Palmeral): 4.3 km, about 5 min by car; Google 4.2 from 185 reviews. Spar (Los Laureles): 4.4 km, about 5 min by car; Google 4.0 from 288 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Las Palmas de Gran Canaria municipality: 11,953 crimes recorded from January to September 2026, about 31 for every 1,000 residents (Canary Islands 31, Spain about 30), about the same as in the same months of 2025. Of these, 156 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 389 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "El Cabrón 31 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -502,7 +521,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/44213/44213-56708354-1486396288.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/44213/44213-56708354-1486396288.jpg",
+   "muni": "Las Palmas de Gran Canaria"
   },
   {
    "id": "11",
@@ -521,6 +541,7 @@
     "School": "German School 4 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 8 km, about 11 min by car; Google 3.3 from 906 reviews. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 9 km, about 13 min by car; Google 2.7 from 927 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (La Gallega): 3 km, about 4 min by car; Google 4.0 from 189 reviews. HiperDino (La Gallega): 4.5 km, about 7 min by car; Google 4.0 from 1,249 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "El Rosario has fewer than 20,000 residents (18,124), so the Interior Ministry publishes no crime figure for it. The small towns of Tenerife together recorded about 20 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Tenerife as a whole 33, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 7 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -552,7 +573,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/75740/75740-57443761-1515353381.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/75740/75740-57443761-1515353381.jpg",
+   "muni": "El Rosario"
   },
   {
    "id": "12",
@@ -571,6 +593,7 @@
     "School": "No international school could be confirmed on Fuerteventura. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 12.4 km, about 12 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (Barrio Buenavista): 9.1 km, about 9 min by car; Google 4.2 from 2,713 reviews. HiperDino (Los Pozos): 10.5 km, about 11 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Puerto del Rosario municipality: 1,501 crimes recorded from January to September 2026, about 32 for every 1,000 residents (Canary Islands 31, Spain about 30), 3% fewer than in the same months of 2025. Of these, 27 were home burglaries (0.6 per 1,000 residents; Spain 1.1), 31 were robberies with violence, and 18% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Caleta de Fuste 21 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -606,7 +629,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/35639/10001026/20260904143330/w1600h1200/s1600x1200/x-288676135.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/35639/10001026/20260904143330/w1600h1200/s1600x1200/x-288676135.jpg",
+   "muni": "Puerto del Rosario"
   },
   {
    "id": "13",
@@ -625,6 +649,7 @@
     "School": "American School 21 min by car. Brains Telde is 17 min away, but its own website lists only secondary classes at that campus (read 29 Dec 2026), so it does not help for a small child. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 20.4 km, about 24 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 25.7 km, about 28 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (Lomo del Cementerio): 5 km, about 8 min by car; Google rating not confirmed. Mercadona (San José de las Longueras): 5.4 km, about 8 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Telde municipality: 3,057 crimes recorded from January to September 2026, about 29 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% more than in the same months of 2025. Of these, 60 were home burglaries (0.6 per 1,000 residents; Spain 1.1), 42 were robberies with violence, and 22% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "El Cabrón 22 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -657,7 +682,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/78251/78251-57040240-1498975429.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/78251/78251-57040240-1498975429.jpg",
+   "muni": "Telde"
   },
   {
    "id": "14",
@@ -676,6 +702,7 @@
     "School": "British School of Tenerife 29 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 20.7 km, about 23 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 21.3 km, about 23 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (Tejina): 3.8 km, about 5 min by car; Google 4.1 from 1,407 reviews. Mercadona (El Ortigal): 11.5 km, about 16 min by car; Google 4.2 from 2,521 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "La Laguna municipality: 3,637 crimes recorded from January to September 2026, about 22 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% fewer than in the same months of 2025. Of these, 62 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 66 were robberies with violence, and 23% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 31 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -707,7 +734,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/28733/10154109/20261125182728/w1600h1200/s1600x1200/x-295411870.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/28733/10154109/20261125182728/w1600h1200/s1600x1200/x-295411870.jpg",
+   "muni": "La Laguna"
   },
   {
    "id": "15",
@@ -726,6 +754,7 @@
     "School": "British School of Lanzarote 6 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 9.7 km, about 11 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (Arrecife): 9 km, about 11 min by car; Google 4.2 from 3,216 reviews. Lidl (Arrecife): 9.3 km, about 10 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Teguise municipality: 508 crimes recorded from January to September 2026, about 21 for every 1,000 residents (Canary Islands 31, Spain about 30), 4% fewer than in the same months of 2025. Of these, 10 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 5 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Playa Chica 25 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -757,7 +786,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/11203/9191731/20250826124940/w720h540/s1600x1200/x-260835101.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/11203/9191731/20250826124940/w720h540/s1600x1200/x-260835101.jpg",
+   "muni": "Teguise"
   },
   {
    "id": "16",
@@ -776,6 +806,7 @@
     "School": "Hispano Británico 32 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 40.2 km, about 40 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Hiperdino Express (Playa Blanca): 2.5 km, about 4 min by car; Google rating not confirmed. Spar (Playa Blanca): 2.5 km, about 3 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Yaiza has fewer than 20,000 residents (19,436), so the Interior Ministry publishes no crime figure for it. The small towns of Lanzarote together recorded about 29 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Lanzarote as a whole 29, Canary Islands 31, Spain about 30). Playa Blanca is a resort, where theft from visitors is the usual problem. Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Playa Chica 30 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -807,7 +838,8 @@
    "checked": "2026-12-28",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img.kyero.com/crop/480x320/properties/20971/20971926/428455221.jpg"
+   "photo": "https://img.kyero.com/crop/480x320/properties/20971/20971926/428455221.jpg",
+   "muni": "Yaiza"
   },
   {
    "id": "17",
@@ -826,6 +858,7 @@
     "School": "Wingate 16 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 18.8 km, about 19 min by car; Google 2.3 from 629 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 62 km, about 47 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (Granadilla de Abona): 0.2 km, about 1 min by car; Google 4.2 from 1,438 reviews. HiperDino (Castro): 5.4 km, about 6 min by car; Google 4.2 from 1,477 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Granadilla de Abona municipality: 2,066 crimes recorded from January to September 2026, about 34 for every 1,000 residents (Canary Islands 31, Spain about 30), 4% more than in the same months of 2025. Of these, 40 were home burglaries (0.7 per 1,000 residents; Spain 1.1), 52 were robberies with violence, and 21% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Abades 19 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -857,7 +890,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/3960/9163370/20250807230149/w2050h1500/s1600x1200/x-259868079.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/3960/9163370/20250807230149/w2050h1500/s1600x1200/x-259868079.jpg",
+   "muni": "Granadilla de Abona"
   },
   {
    "id": "18",
@@ -876,6 +910,7 @@
     "School": "German School 14 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 10.1 km, about 14 min by car; Google 3.3 from 906 reviews. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 13.6 km, about 15 min by car; Google 2.7 from 927 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (El Sobradillo): 6.2 km, about 8 min by car; Google 4.1 from 1,633 reviews. HiperDino (La Gallega): 6.6 km, about 10 min by car; Google 4.0 from 1,249 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "El Rosario has fewer than 20,000 residents (18,124), so the Interior Ministry publishes no crime figure for it. The small towns of Tenerife together recorded about 20 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Tenerife as a whole 33, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 18 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -907,7 +942,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://xaehjyex2p.cloudimg.io/https://moonimages.blob.core.windows.net/properties/5110_photos_A5A1qwECwEqxmFZpqPIC8Q.jpg?w=800&h=600"
+   "photo": "https://xaehjyex2p.cloudimg.io/https://moonimages.blob.core.windows.net/properties/5110_photos_A5A1qwECwEqxmFZpqPIC8Q.jpg?w=800&h=600",
+   "muni": "El Rosario"
   },
   {
    "id": "19",
@@ -926,6 +962,7 @@
     "School": "Costa Adeje Int. 19 min by car. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 26.3 km, about 25 min by car; Google 2.3 from 629 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (Puerto Santiago): 7.8 km, about 14 min by car; Google 4.5 from 3,261 reviews. Hiperdino (Guía de Isora): 7.9 km, about 18 min by car; Google 4.3 from 189 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Guía de Isora municipality: 796 crimes recorded from January to September 2026, about 35 for every 1,000 residents (Canary Islands 31, Spain about 30), 6% fewer than in the same months of 2025. Of these, 12 were home burglaries (0.5 per 1,000 residents; Spain 1.1), 10 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Abades 41 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -957,7 +994,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/28540/10012631/20261019173019/w1401h1051/s1600x1200/x-292490460.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/28540/10012631/20261019173019/w1401h1051/s1600x1200/x-292490460.jpg",
+   "muni": "Guía de Isora"
   },
   {
    "id": "20",
@@ -976,6 +1014,7 @@
     "School": "No international school could be confirmed on Fuerteventura. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 12.2 km, about 13 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Eurospar (Caleta de Fuste): 1.9 km, about 3 min by car; Google 4.3 from 2,858 reviews. Lidl (Costa de Antigua): 3.3 km, about 5 min by car; Google 4.4 from 1,742 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Antigua has fewer than 20,000 residents (14,497), so the Interior Ministry publishes no crime figure for it. The small towns of Fuerteventura together recorded about 28 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Fuerteventura as a whole 37, Canary Islands 31, Spain about 30). Caleta de Fuste is a resort, where theft from visitors is the usual problem. Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Caleta de Fuste 2 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -1007,7 +1046,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/11203/9742959/20260403101712/w1600h1067/s1600x1200/x-277557889.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/11203/9742959/20260403101712/w1600h1067/s1600x1200/x-277557889.jpg",
+   "muni": "Antigua"
   },
   {
    "id": "21",
@@ -1026,6 +1066,7 @@
     "School": "American School 31 min, British School of Gran Canaria 31 by car. Brains Telde is 28 min away, but its own website lists only secondary classes at that campus (read 29 Dec 2026), so it does not help for a small child. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 26.1 km, about 32 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 31.8 km, about 41 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (on the Tenteniguada road): 2.4 km, about 5 min by car; Google 3.7 from 80 reviews. SPAR Valsequillo (town centre): 3 km, about 7 min by car; Google 3.9 from 360 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Valsequillo has fewer than 20,000 residents (9,887), so the Interior Ministry publishes no crime figure for it. The small towns of Gran Canaria together recorded about 19 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Gran Canaria as a whole 30, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 32 min, El Cabrón 54 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1058,7 +1099,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/44634/44634-57426700-1515057030.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/44634/44634-57426700-1515057030.jpg",
+   "muni": "Valsequillo"
   },
   {
    "id": "22",
@@ -1077,6 +1119,7 @@
     "School": "American School 23 min, British School of Gran Canaria 23, Oakley College 27 by car. Brains Telde is 20 min away, but its own website lists only secondary classes at that campus (read 29 Dec 2026), so it does not help for a small child. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 18.9 km, about 24 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 27.4 km, about 32 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (La Barrera): 0.9 km, about 2 min by car; Google 4.2 from 376 reviews. SPAR Valsequillo (town centre): 2 km, about 4 min by car; Google 3.9 from 360 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 Dec 2026.",
+    "Crime": "Valsequillo has fewer than 20,000 residents (9,887), so the Interior Ministry publishes no crime figure for it. The small towns of Gran Canaria together recorded about 19 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Gran Canaria as a whole 30, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 23 min, El Cabrón 45 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1108,7 +1151,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/52494/52494-55223756-1433755008.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/52494/52494-55223756-1433755008.jpg",
+   "muni": "Valsequillo"
   },
   {
    "id": "23",
@@ -1127,6 +1171,7 @@
     "School": "American School 24 min, British School of Gran Canaria 24, Oakley College 27 by car. Brains Telde is 20 min away, but its own website lists only secondary classes at that campus (read 29 Dec 2026), so it does not help for a small child. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 21.6 km, about 27 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 28.2 km, about 31 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (La Barrera, Valsequillo road): 7 km, about 15 min by car; Google 4.2 from 376 reviews. Mercadona (San Gregorio, Telde): 7.5 km, about 11 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Telde municipality: 3,057 crimes recorded from January to September 2026, about 29 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% more than in the same months of 2025. Of these, 60 were home burglaries (0.6 per 1,000 residents; Spain 1.1), 42 were robberies with violence, and 22% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 23 min, El Cabrón 44 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1158,7 +1203,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/89468/89468-57889770-1533750131.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/89468/89468-57889770-1533750131.jpg",
+   "muni": "Telde"
   },
   {
    "id": "24",
@@ -1177,6 +1223,7 @@
     "School": "American School 29 min, British School of Gran Canaria 29, Oakley College 31 by car. Brains Telde is 28 min away, but its own website lists only secondary classes at that campus (read 29 Dec 2026), so it does not help for a small child. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 24.6 km, about 31 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 31.1 km, about 35 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (Llano Blanco, Agüimes): 2 km, about 6 min by car; Google rating not confirmed. Lidl (Carrizal): 3.5 km, about 10 min by car; Google 4.2 from 1,545 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Agüimes municipality: 947 crimes recorded from January to September 2026, about 27 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% more than in the same months of 2025. Of these, 13 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 12 were robberies with violence, and 22% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 20 min, El Cabrón 28 min by car (routed, no traffic). El Cabrón marine reserve is under 10 km away.",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1208,7 +1255,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/62080/62080-54738687-1416145002.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/62080/62080-54738687-1416145002.jpg",
+   "muni": "Agüimes"
   },
   {
    "id": "25",
@@ -1227,6 +1275,7 @@
     "School": "American School 23 min, British School of Gran Canaria 23, Oakley College 27 by car. Brains Telde is 20 min away, but its own website lists only secondary classes at that campus (read 29 Dec 2026), so it does not help for a small child. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 18.4 km, about 27 min by car; Google 2.8 from 644 reviews. Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 26.9 km, about 31 min by car; Google 3.2 from 742 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (La Barrera): 0.8 km, about 2 min by car; Google 4.2 from 376 reviews. SPAR Valsequillo (town centre): 2.1 km, about 4 min by car; Google 3.9 from 360 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Valsequillo has fewer than 20,000 residents (9,887), so the Interior Ministry publishes no crime figure for it. The small towns of Gran Canaria together recorded about 19 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Gran Canaria as a whole 30, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 23 min, El Cabrón 44 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1258,7 +1307,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/55821/55821-56315860-1526962380.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/55821/55821-56315860-1526962380.jpg",
+   "muni": "Valsequillo"
   },
   {
    "id": "26",
@@ -1277,6 +1327,7 @@
     "School": "Oakley College 3 min (1.3 km), British School of Gran Canaria 7 min, American School 10, Canterbury School 12 by car. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 11.8 km, about 17 min by car; Google 3.2 from 742 reviews. Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 13.2 km, about 19 min by car; Google 2.8 from 644 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar (Carretera de Bandama, Los Alvarados): 2.3 km, about 5 min by car; Google 4.2 from 185 reviews. Spar (Los Laureles): 2.4 km, about 5 min by car; Google 4.0 from 288 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Las Palmas de Gran Canaria municipality: 11,953 crimes recorded from January to September 2026, about 31 for every 1,000 residents (Canary Islands 31, Spain about 30), about the same as in the same months of 2025. Of these, 156 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 389 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 22 min, El Cabrón 44 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1308,7 +1359,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/44409/44409-54933159-1493495092.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/44409/44409-54933159-1493495092.jpg",
+   "muni": "Las Palmas de Gran Canaria"
   },
   {
    "id": "27",
@@ -1327,6 +1379,7 @@
     "School": "Canterbury School 14 min, British School of Gran Canaria 15, Oakley College 18, American School 20 by car. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor Negrín (Las Palmas), one of Gran Canaria's two main public hospitals: 11.4 km, about 15 min by car; Google 3.2 from 742 reviews. Hospital Insular and the Materno Infantil children's and maternity hospital (Las Palmas): 15.2 km, about 23 min by car; Google 2.8 from 644 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (Lomo de Arucas): 5.6 km, about 9 min by car; Google rating not confirmed. Hipercor (Siete Palmas): 7.2 km, about 12 min by car; Google 4.3 from 5,745 reviews. These are the nearest that OpenStreetMap lists; there may be closer shops at Tamaraceite. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Las Palmas de Gran Canaria municipality: 11,953 crimes recorded from January to September 2026, about 31 for every 1,000 residents (Canary Islands 31, Spain about 30), about the same as in the same months of 2025. Of these, 156 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 389 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Tufia 29 min, Sardina del Norte 40 min by car (routed, no traffic).",
     "Water": "About 18–19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–25 m; less on the north coast after swell and on the east coast when the trade wind blows hard.",
@@ -1358,7 +1411,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/44358/44358-50352784-1531331055.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/44358/44358-50352784-1531331055.jpg",
+   "muni": "Las Palmas de Gran Canaria"
   },
   {
    "id": "28",
@@ -1377,6 +1431,7 @@
     "School": "No international school could be confirmed on Fuerteventura. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 22.3 km, about 21 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "SuperDino (Antigua village): 0.5 km, about 1 min by car; Google 4.2 from 867 reviews. Road distance by OpenStreetMap routing from the map pin, which is approximate; rating from Google Maps, 29 Dec 2026.",
+    "Crime": "Antigua has fewer than 20,000 residents (14,497), so the Interior Ministry publishes no crime figure for it. The small towns of Fuerteventura together recorded about 28 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Fuerteventura as a whole 37, Canary Islands 31, Spain about 30). Caleta de Fuste is a resort, where theft from visitors is the usual problem. Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Caleta de Fuste 17 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -1408,7 +1463,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://img4.idealista.com/blur/WEB_DETAIL-M-L/0/id.pro.es.image.master/eb/8d/0a/1482354375.jpg"
+   "photo": "https://img4.idealista.com/blur/WEB_DETAIL-M-L/0/id.pro.es.image.master/eb/8d/0a/1482354375.jpg",
+   "muni": "Antigua"
   },
   {
    "id": "29",
@@ -1427,6 +1483,7 @@
     "School": "Colegio Hispano Británico 13 min, British School of Lanzarote 21, Arenas International 25 by car. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 16.3 km, about 17 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Eurospar (Mácher): 3 km, about 6 min by car; Google 4.3 from 907 reviews. A supermarket on the Tías to Conil road: 3.7 km, about 5 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Tías municipality: 904 crimes recorded from January to September 2026, about 42 for every 1,000 residents (Canary Islands 31, Spain about 30), 14% fewer than in the same months of 2025. Of these, 24 were home burglaries (1.1 per 1,000 residents; Spain 1.1), 14 were robberies with violence, and 40% were thefts without force. The rate is counted per resident, so the many tourists push it up: much of it is theft in the resorts. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Playa Chica 11 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -1462,7 +1519,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/25219/10297076/20261227220648/w828h621/s640x480/x-297583462.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/25219/10297076/20261227220648/w828h621/s640x480/x-297583462.jpg",
+   "muni": "Tías"
   },
   {
    "id": "30",
@@ -1481,6 +1539,7 @@
     "School": "British School of Tenerife 24 min by car (21.5 km). Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Norte (Icod), a small public hospital with an emergency department and about 50 beds: 7.6 km, about 10 min by car; Google rating not confirmed. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 52.5 km, about 45 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 53.1 km, about 45 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Supermercado Ofelia (Carretera del Amparo): 0.5 km, about 1 min by car; Google 4.3 from only 12 reviews. SuperDino (Las Granaderas, Icod): 2 km, about 5 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Icod de los Vinos municipality: 397 crimes recorded from January to September 2026, about 16 for every 1,000 residents (Canary Islands 31, Spain about 30), 16% more than in the same months of 2025. Of these, 18 were home burglaries (0.7 per 1,000 residents; Spain 1.1), 1 was a robbery with violence, and 25% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Los Gigantes 35 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -1512,7 +1571,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/34281/10264655/20261205041845/w800h600/s640x480/x-296324443.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/34281/10264655/20261205041845/w800h600/s640x480/x-296324443.jpg",
+   "muni": "Icod de los Vinos"
   },
   {
    "id": "31",
@@ -1531,6 +1591,7 @@
     "School": "British School of Tenerife about 24 min by car from Icod town centre; the house is somewhere in the hills, so allow more. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Norte (Icod), a small public hospital with an emergency department and about 50 beds: 5.8 km, about 8 min by car; Google rating not confirmed. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 52.8 km, about 45 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 53.4 km, about 45 min by car; Google 3.3 from 906 reviews. These are from Icod town centre, not from the house. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (Las Granaderas, Icod): Google 4.2 from 1,373 reviews. SuperDino (Las Granaderas, Icod): Google rating not confirmed. Both are in the town; the drive from the house is not known because the advert does not say where it is. Ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Icod de los Vinos municipality: 397 crimes recorded from January to September 2026, about 16 for every 1,000 residents (Canary Islands 31, Spain about 30), 16% more than in the same months of 2025. Of these, 18 were home burglaries (0.7 per 1,000 residents; Spain 1.1), 1 was a robbery with violence, and 25% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Los Gigantes about 39 min by car from Icod town centre (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -1562,7 +1623,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/31983/10254197/20261202004553/w1920h1440/s640x480/x-295953196.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/31983/10254197/20261202004553/w1920h1440/s640x480/x-295953196.jpg",
+   "muni": "Icod de los Vinos"
   },
   {
    "id": "32",
@@ -1581,6 +1643,7 @@
     "School": "Colegio Hispano Británico 32 min, British School of Lanzarote 40 by car, from the town centre. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Doctor José Molina Orosa (Arrecife), Lanzarote's main public hospital: 33.9 km, about 36 min by car; Google 2.9 from 601 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Spar and SuperDino in Playa Blanca town centre, within about 0.5 km of the map pin; Google ratings not confirmed. The map pin is the town centre, not the house.",
+    "Crime": "Yaiza has fewer than 20,000 residents (19,436), so the Interior Ministry publishes no crime figure for it. The small towns of Lanzarote together recorded about 29 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Lanzarote as a whole 29, Canary Islands 31, Spain about 30). Playa Blanca is a resort, where theft from visitors is the usual problem. Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Museo Atlántico underwater museum (boats from Marina Rubicón) 4 min, Playa Chica 30 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 20–30 m at Puerto del Carmen, among the clearest in the Canaries.",
@@ -1616,7 +1679,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/26565/9616229/20260220063521/w800h600/s640x480/x-273659392.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/26565/9616229/20260220063521/w800h600/s640x480/x-273659392.jpg",
+   "muni": "Yaiza"
   },
   {
    "id": "33",
@@ -1635,6 +1699,7 @@
     "School": "British School of Tenerife 7 min by car (4.3 km). Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 31.7 km, about 25 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 32.3 km, about 25 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (El Durazno): 0.5 km, about 1 min by car; Google 4.3 from 1,680 reviews. Tu Trébol (El Botánico): 1 km, about 2 min by car; Google 4.1 from 1,312 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Puerto de la Cruz municipality: 1,410 crimes recorded from January to September 2026, about 45 for every 1,000 residents (Canary Islands 31, Spain about 30), 7% fewer than in the same months of 2025. Of these, 34 were home burglaries (1.1 per 1,000 residents; Spain 1.1), 35 were robberies with violence, and 46% were thefts without force. The rate is counted per resident, so the many tourists push it up: much of it is theft in the resorts. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 37 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -1666,7 +1731,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://cdn.thinkwebcontent.com/property/34281/10150334/20261011031452/w800h600/s640x480/x-291968514.jpg"
+   "photo": "https://cdn.thinkwebcontent.com/property/34281/10150334/20261011031452/w800h600/s640x480/x-291968514.jpg",
+   "muni": "Puerto de la Cruz"
   },
   {
    "id": "34",
@@ -1685,6 +1751,7 @@
     "School": "British School of Tenerife 15 min by car (16.2 km), German School 27. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 21 km, about 19 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 21.6 km, about 19 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "A supermarket on Avenida Inmaculada Concepción (El Sauzal): 1.8 km, about 4 min by car; Google rating not confirmed. Alteza (La Matanza de Acentejo): 2.6 km, about 5 min by car; Google 4.1 from 382 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "El Sauzal has fewer than 20,000 residents (9,340), so the Interior Ministry publishes no crime figure for it. The small towns of Tenerife together recorded about 20 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Tenerife as a whole 33, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 30 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -1716,7 +1783,8 @@
    "checked": "2026-12-29",
    "over_budget": true,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/75740/75740-57371443-1512073505.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/75740/75740-57371443-1512073505.jpg",
+   "muni": "El Sauzal"
   },
   {
    "id": "35",
@@ -1735,6 +1803,7 @@
     "School": "German School (Deutsche Schule, Tabaiba) 6 min by car (2.2 km); it teaches mainly in German. British School of Tenerife 34 min. Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 8.2 km, about 11 min by car; Google 3.3 from 906 reviews. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 12.3 km, about 13 min by car; Google 2.7 from 927 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "SuperDino (Radazul): 1.4 km, about 4 min by car; Google rating not confirmed. Chamar (Llano Blanco): 1.4 km, about 4 min by car; Google 4.4 from 550 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "El Rosario has fewer than 20,000 residents (18,124), so the Interior Ministry publishes no crime figure for it. The small towns of Tenerife together recorded about 20 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Tenerife as a whole 33, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 7 min by car (routed, no traffic): the best-known shore dive on this coast.",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -1766,7 +1835,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/44765/44765-57965292-1536800338.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/44765/44765-57965292-1536800338.jpg",
+   "muni": "El Rosario"
   },
   {
    "id": "36",
@@ -1785,6 +1855,7 @@
     "School": "No international school could be confirmed on Fuerteventura; the nearest known are on Lanzarote, a ferry and a drive away, too far for a daily run. A school directory lists five state schools in Corralejo, about 9 minutes away, all teaching in Spanish. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 28.8 km, about 25 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "SuperDino (Tamaragua): 0.5 km, about 1 min by car; Google rating not confirmed. Lidl (Corralejo): 4 km, about 5 min by car; Google 4.4 from 1,402 reviews. Mercadona (Corralejo): 4 km, about 5 min by car; Google 4.4 from 3,528 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "La Oliva municipality: 1,418 crimes recorded from January to September 2026, about 46 for every 1,000 residents (Canary Islands 31, Spain about 30), 8% fewer than in the same months of 2025. Of these, 47 were home burglaries (1.5 per 1,000 residents; Spain 1.1), 9 were robberies with violence, and 43% were thefts without force. The rate is counted per resident, so the many tourists push it up: much of it is theft in the resorts. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Corralejo harbour 12 min by car (routed, no traffic): boats go to the Lobos channel.",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -1816,7 +1887,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/62289/62289-58073899-1541774067.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/62289/62289-58073899-1541774067.jpg",
+   "muni": "La Oliva"
   },
   {
    "id": "37",
@@ -1835,6 +1907,7 @@
     "School": "No international school could be confirmed on Fuerteventura. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 13.8 km, about 16 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Eurospar (Caleta de Fuste): 3.4 km, about 6 min by car; Google 4.3 from 2,858 reviews. Lidl (Costa de Antigua): 4.9 km, about 8 min by car; Google 4.4 from 1,743 reviews. Mercadona (El Matorral): 4.9 km, about 7 min by car; Google 4.3 from 4,248 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Antigua has fewer than 20,000 residents (14,497), so the Interior Ministry publishes no crime figure for it. The small towns of Fuerteventura together recorded about 28 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Fuerteventura as a whole 37, Canary Islands 31, Spain about 30). Caleta de Fuste is a resort, where theft from visitors is the usual problem. Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Caleta de Fuste harbour 6 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -1866,7 +1939,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/82241/82241-57686025-1525420832.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/82241/82241-57686025-1525420832.jpg",
+   "muni": "Antigua"
   },
   {
    "id": "38",
@@ -1885,6 +1959,7 @@
     "School": "No international school could be confirmed on Fuerteventura; the nearest known are on Lanzarote, a ferry and a drive away, too far for a daily run. The village has a state primary school and a state secondary school, teaching in Spanish. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 23.8 km, about 26 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "SuperDino (La Oliva): 3.3 km, about 5 min by car; Google rating not confirmed. SuperDino (Lajares): 8.7 km, about 9 min by car; Google 4.2 from 1,107 reviews. Lidl (Corralejo): 16 km, about 19 min by car; Google 4.4 from 1,402 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "La Oliva municipality: 1,418 crimes recorded from January to September 2026, about 46 for every 1,000 residents (Canary Islands 31, Spain about 30), 8% fewer than in the same months of 2025. Of these, 47 were home burglaries (1.5 per 1,000 residents; Spain 1.1), 9 were robberies with violence, and 43% were thefts without force. The rate is counted per resident, so the many tourists push it up: much of it is theft in the resorts. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Corralejo harbour 26 min by car (routed, no traffic): boats go to the Lobos channel.",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -1916,7 +1991,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/53357/53357-57671046-1524840088.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/53357/53357-57671046-1524840088.jpg",
+   "muni": "La Oliva"
   },
   {
    "id": "39",
@@ -1935,6 +2011,7 @@
     "School": "No international school could be confirmed on Fuerteventura. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 11.7 km, about 16 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Mercadona (La Hondura, Puerto del Rosario): 11.8 km, about 14 min by car; Google 4.2 from 3,056 reviews. Lidl (Barrio Buenavista): 11.5 km, about 14 min by car; Google 4.2 from 2,713 reviews. Aldi (La Hondura): 11.8 km, about 14 min by car; Google 3.9 from 586 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Puerto del Rosario municipality: 1,501 crimes recorded from January to September 2026, about 32 for every 1,000 residents (Canary Islands 31, Spain about 30), 3% fewer than in the same months of 2025. Of these, 27 were home burglaries (0.6 per 1,000 residents; Spain 1.1), 31 were robberies with violence, and 18% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Caleta de Fuste harbour 27 min, Corralejo harbour 38 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -1966,7 +2043,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/85038/85038-57512325-1518050195.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/85038/85038-57512325-1518050195.jpg",
+   "muni": "Puerto del Rosario"
   },
   {
    "id": "40",
@@ -1985,6 +2063,7 @@
     "School": "No international school could be confirmed on Fuerteventura. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital General de Fuerteventura (Puerto del Rosario), the island's general hospital: 11.8 km, about 14 min by car; Google 3.1 from 453 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 Dec 2026.",
     "Shops": "Lidl (Costa de Antigua): 2.9 km, about 5 min by car; Google 4.4 from 1,743 reviews. Mercadona (El Matorral): 2.9 km, about 5 min by car; Google 4.3 from 4,248 reviews. Eurospar (Caleta de Fuste): 5.1 km, about 8 min by car; Google 4.3 from 2,858 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Crime": "Antigua has fewer than 20,000 residents (14,497), so the Interior Ministry publishes no crime figure for it. The small towns of Fuerteventura together recorded about 28 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Fuerteventura as a whole 37, Canary Islands 31, Spain about 30). Caleta de Fuste is a resort, where theft from visitors is the usual problem. Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Caleta de Fuste harbour 6 min by car (routed, no traffic).",
     "Water": "About 18°C in February and March, 22–23°C in September and October. A 5 mm wetsuit in summer, 7 mm in winter.",
     "Visibility": "Usually 15–25 m.",
@@ -2024,7 +2103,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/89387/89387-57600175-1540898314.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/89387/89387-57600175-1540898314.jpg",
+   "muni": "Antigua"
   },
   {
    "id": "41",
@@ -2043,6 +2123,7 @@
     "School": "German School 19 min by car (17.3 km), British School of Tenerife 20 min (25.1 km). Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 11.5 km, about 11 min by car; Google 2.7 from 927 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 11.9 km, about 10 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 and 29 Dec 2026.",
     "Shops": "Mercadona (El Ortigal): 0.4 km, about 1 min by car; Google 4.2 from 2,521 reviews. Aldi (Carretera General del Norte, La Laguna): 3.4 km, about 5 min by car; Google 3.8 from 761 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "La Laguna municipality: 3,637 crimes recorded from January to September 2026, about 22 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% fewer than in the same months of 2025. Of these, 62 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 66 were robberies with violence, and 23% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 21 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -2074,7 +2155,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/62623/62623-56457161-1477266891.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/62623/62623-56457161-1477266891.jpg",
+   "muni": "La Laguna"
   },
   {
    "id": "42",
@@ -2093,6 +2175,7 @@
     "School": "German School 15 min by car (11.3 km), British School of Tenerife 24 min (30.9 km). Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 7.4 km, about 7 min by car; Google 3.3 from 906 reviews. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 7 km, about 8 min by car; Google 2.7 from 927 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 and 29 Dec 2026.",
     "Shops": "SuperDino (Avenida de la Trinidad, La Laguna): 2.1 km, about 3 min by car; Google 3.6 from 933 reviews. A second SuperDino: 3.1 km, about 5 min by car; Google rating not confirmed. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "La Laguna municipality: 3,637 crimes recorded from January to September 2026, about 22 for every 1,000 residents (Canary Islands 31, Spain about 30), 5% fewer than in the same months of 2025. Of these, 62 were home burglaries (0.4 per 1,000 residents; Spain 1.1), 66 were robberies with violence, and 23% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 19 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -2124,7 +2207,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/83329/83329-56195768-1472119981.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/83329/83329-56195768-1472119981.jpg",
+   "muni": "La Laguna"
   },
   {
    "id": "43",
@@ -2143,6 +2227,7 @@
     "School": "Wingate School 26 min by car (25.2 km), Costa Adeje International 32 min (34.3 km). Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 28.8 km, about 29 min by car; Google 2.3 from 631 reviews. Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 54.1 km, about 44 min by car; Google 3.3 from 906 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 and 29 Dec 2026.",
     "Shops": "A village supermarket in El Río: 5.8 km, about 6 min by car; Google rating not confirmed. Mercadona (Granadilla de Abona): 10.7 km, about 11 min by car; Google 4.2 from 1,438 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Arico has fewer than 20,000 residents (9,753), so the Interior Ministry publishes no crime figure for it. The small towns of Tenerife together recorded about 20 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Tenerife as a whole 33, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Abades about 16 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -2174,7 +2259,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/50055/50055-55368414-1439114385.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/50055/50055-55368414-1439114385.jpg",
+   "muni": "Arico"
   },
   {
    "id": "44",
@@ -2193,6 +2279,7 @@
     "School": "Costa Adeje International 17 min by car (18.1 km), Wingate School 26 min (28.7 km). Drive times routed without traffic from the map pin, which is approximate. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital del Sur (Arona), the smaller public hospital for south Tenerife: confirm which services it has: 25.2 km, about 22 min by car; Google 2.3 from 631 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 and 29 Dec 2026.",
     "Shops": "Alteza (Guía de Isora): 3.3 km, about 5 min by car; Google rating not confirmed. Mercadona (Puerto Santiago): 5.1 km, about 8 min by car; Google 4.5 from 3,261 reviews. Road distances by OpenStreetMap routing from the map pin, which is approximate; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Guía de Isora municipality: 796 crimes recorded from January to September 2026, about 35 for every 1,000 residents (Canary Islands 31, Spain about 30), 6% fewer than in the same months of 2025. Of these, 12 were home burglaries (0.5 per 1,000 residents; Spain 1.1), 10 were robberies with violence, and 27% were thefts without force. These are figures for the whole municipality, not for this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Los Gigantes 12 min, El Puertito 22 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -2224,7 +2311,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/66628/66628-56000328-1461621133.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/66628/66628-56000328-1461621133.jpg",
+   "muni": "Guía de Isora"
   },
   {
    "id": "45",
@@ -2243,6 +2331,7 @@
     "School": "German School 22 min by car (20.7 km); it teaches mainly in German. British School of Tenerife 47 min. Drive times routed without traffic from the map pin. Google shows no star rating for most schools here. School starts at about age 3: ask each school about nursery places and waiting lists.",
     "Hospital": "Hospital Nuestra Señora de Candelaria (Santa Cruz), one of Tenerife's two main public hospitals: 26.1 km, about 25 min by car; Google 3.3 from 906 reviews. Hospital Universitario de Canarias (La Laguna), one of Tenerife's two main public hospitals: 29.2 km, about 25 min by car; Google 2.7 from 927 reviews. Hospital scores on Google mostly reflect waiting times. Road distances by OpenStreetMap routing from the map pin, no traffic; ratings from Google Maps, 28 and 29 Dec 2026.",
     "Shops": "Supermercado La Fuente (Arafo): 2 km, about 3 min by car; Google 4.5 from only 69 reviews. Lidl (El Carretón industrial estate): 7.3 km, about 9 min by car; Google 4.2 from 3,221 reviews. Aldi (same estate): 7.3 km, about 9 min by car; Google 3.9 from 485 reviews. Road distances by OpenStreetMap routing from the map pin; ratings from Google Maps, 28 and 29 Dec 2026.",
+    "Crime": "Arafo has fewer than 20,000 residents (6,098), so the Interior Ministry publishes no crime figure for it. The small towns of Tenerife together recorded about 20 crimes for every 1,000 residents from January to September 2026 (our sum: the island total less the towns published; Tenerife as a whole 33, Canary Islands 31, Spain about 30). Ask neighbours and the Guardia Civil post about break-ins in this street. Source: Spain's Interior Ministry, crime balance for the third quarter of 2026.",
     "Dive": "Radazul 21 min, Abades 35 min by car (routed, no traffic).",
     "Water": "About 19°C in February and March, 23–24°C in September and October. A 5 mm wetsuit most of the year, 7 mm in late winter.",
     "Visibility": "Usually 15–30 m on the south and west coasts; less in the north after swell.",
@@ -2274,7 +2363,8 @@
    "checked": "2026-12-29",
    "over_budget": false,
    "status_code": "live",
-   "photo": "https://media.yaencontre.com/img/photo/w630/66196/66196-50559441-1267140529.jpg"
+   "photo": "https://media.yaencontre.com/img/photo/w630/66196/66196-50559441-1267140529.jpg",
+   "muni": "Arafo"
   }
  ]
 }
