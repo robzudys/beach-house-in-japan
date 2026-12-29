@@ -36,9 +36,11 @@ This repository is public: no personal details in these files.
 - Local agents' own sites: readable one by one. Ray White Jurien Bay and Jurien Bay Realty had no pool house.
 - Not readable: realestate.com.au, Domain, realty.com.au, Soho, LJ Hooker and Ray White search, Nestoria. Harcourts, The Agency and Mitula ignore the pool filter.
 - Never solve or go around a bot check. Wait a few minutes, try again, then use another source.
-- Driving and walking distances: Valhalla, `https://valhalla1.openstreetmap.de/sources_to_targets`, from a browser (at most 100 pairs a call).
+- Driving and walking distances: Valhalla, `https://valhalla1.openstreetmap.de/sources_to_targets`, from a browser (at most 100 pairs a call). Coordinates of schools, shops and beaches: Overpass, `https://overpass-api.de/api/interpreter`, from the same tab.
 
 ## Looked at and left out (28 Dec 2026)
 
 19 Ochre (no pool); 65 Linksman, Yanchep (under offer); 15 Steamer, Heathridge (from a million); 84 June, 9 Ganfield, 21 Mercury, 4 Askew (A$945,000 to A$949,000 and no better than cheaper ones); 53B Brede (198 m² plot); 16 Seabird, Craigie (118 m², one bathroom); 10 Travers, 11 Doreen, 15 Wakefield (one bathroom); 88 Brockway, Gelorup (2 ha, no price); Port Hedland, Baldivis, Carramar (poor fit or inland).
 No pool house in budget found in Kalbarri, Jurien Bay, Cervantes, Green Head, Dongara, Lancelin, Albany, Denmark, Bremer Bay, Hopetoun, Esperance, Busselton, Dunsborough, Margaret River, Exmouth, Carnarvon or Denham. No beachfront pool house in budget found anywhere.
+
+Daily run, 29 Dec 2026: 3,055 houses in 30 coastal councils on view.com.au screened. Left out: 23 Conkerberry, Cable Beach (A$960,000) and 35 Stuart Road, Moresby (A$950,000), all-in over budget; 72 Petherick, East Bunbury (one bathroom, pool needs restoring); 31 Wisteria, Edgewater (from A$949,000); inland Wellard, Leda, Parmelia, Baldivis, Atwell, Success, Yangebup, Banksia Grove, Warwick, Balga and Pinjarra. No pool in the advert: 23 Chesapeake, 11 Sorelle, 13 Riviera Vista, 4 Georgina, 4 Sevilla and 10 Shore Lane (Port Kennedy), 14 Twilight Ridge and 15 Lacrosse Vista (Secret Harbour), and the Ray White Geraldton houses in Drummond Cove, Beresford, Wandina and Quarry Street. To check again: 28 Lombadina Parade, Secret Harbour (pool, 189 m², no price, only an 11 December copy could be read).

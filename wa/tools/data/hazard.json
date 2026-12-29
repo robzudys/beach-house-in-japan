@@ -955,5 +955,117 @@
 "tide_m": 990,
 "tide": "sea",
 "erosion": null
+},
+"61": {
+"at": [
+-32.636849,
+115.630519
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+6,
+8
+],
+"tide_m": 1119,
+"tide": "sea",
+"erosion": null
+},
+"62": {
+"at": [
+-32.572619,
+115.663638
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+16,
+20
+],
+"tide_m": 190,
+"tide": "sea",
+"erosion": "Falcon Bay"
+},
+"63": {
+"at": [
+-32.466655,
+115.771097
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+6,
+12
+],
+"tide_m": 2331,
+"tide": "sea",
+"erosion": null
+},
+"64": {
+"at": [
+-32.466605,
+115.782467
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+12,
+20
+],
+"tide_m": 3398,
+"tide": "sea",
+"erosion": null
+},
+"65": {
+"at": [
+-33.256774,
+115.746781
+],
+"bush": true,
+"flood": true,
+"noise": true,
+"elev": [
+4,
+14
+],
+"tide_m": 2903,
+"tide": "estuary",
+"erosion": null
+},
+"66": {
+"at": [
+-33.275907,
+115.715865
+],
+"bush": false,
+"flood": true,
+"noise": false,
+"elev": [
+4,
+8
+],
+"tide_m": 179,
+"tide": "estuary",
+"erosion": null
+},
+"67": {
+"at": [
+-33.342433,
+115.685857
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+10,
+10
+],
+"tide_m": 2325,
+"tide": "estuary",
+"erosion": null
 }
 }
