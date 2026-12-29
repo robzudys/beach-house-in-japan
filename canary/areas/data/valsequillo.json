@@ -1,0 +1,342 @@
+{
+ "slug": "valsequillo",
+ "name": "Valsequillo, the almond valley",
+ "es": "Valsequillo de Gran Canaria",
+ "island": "Gran Canaria",
+ "group": "Gran Canaria",
+ "houses": [
+  "21",
+  "22"
+ ],
+ "climate": {
+  "station": "Gran Canaria Aeropuerto (Gando)",
+  "km": 13,
+  "station_elev_m": 24,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+  "high": [
+   20.8,
+   21.2,
+   22.3,
+   22.6,
+   23.6,
+   25.3,
+   26.9,
+   27.5,
+   27.2,
+   26.2,
+   24.2,
+   22.2
+  ],
+  "low": [
+   15.0,
+   15.0,
+   15.7,
+   16.2,
+   17.3,
+   19.2,
+   20.8,
+   21.6,
+   21.4,
+   20.1,
+   18.1,
+   16.2
+  ],
+  "rain": [
+   25,
+   24,
+   12,
+   6,
+   1,
+   0,
+   0,
+   0,
+   9,
+   16,
+   22,
+   31
+  ],
+  "sun": [
+   184,
+   191,
+   229,
+   228,
+   272,
+   284,
+   308,
+   300,
+   242,
+   220,
+   185,
+   179
+  ],
+  "note": "The station is at sea level on the coast; the houses are inland at about 485 m and 695 m (pins approximate), so they are several degrees cooler all year, with cold winter nights and more rain."
+ },
+ "tagline": "A farming valley above Telde: almond blossom, strawberries, cold winter nights and a long school run",
+ "intro": [
+  "Valsequillo is a farming valley in the hills of eastern Gran Canaria, between Telde and the peaks. The town is 11 kilometres above Telde and 24 kilometres from Las Palmas. The municipality covers 32.74 square kilometres and climbs to 1,800 metres at its highest point.",
+  "The valley is known across the island for its almond trees, which flower in late winter, and for its strawberries. It is not a resort, and it has no sea. One of the two houses here is the cheapest on the map with a confirmed pool. The price of that is distance.",
+  "One house is in a private estate at about 695 metres. The other is on the Telde side of the town at about 485 metres. Both map pins are approximate, because the adverts give only the town. School, beach and hospital are each 20 to 40 minutes away by car."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Not confirmed: we could not open the official figures"
+  ],
+  [
+   "Municipality",
+   "Valsequillo de Gran Canaria, 32.74 km²"
+  ],
+  [
+   "Height above the sea",
+   "Houses about 485 m and 695 m (pins approximate); the municipality rises to 1,800 m"
+  ],
+  [
+   "Nearest full-service town",
+   "Telde, 11 km: about 13 minutes from the lower house and 23 from the upper"
+  ],
+  [
+   "Airport",
+   "Gran Canaria Airport, 12 to 14 km in a straight line; drive time not confirmed"
+  ],
+  [
+   "Main hospital",
+   "Hospital Insular with the Materno Infantil, Las Palmas: about 24 minutes from the lower house, 32 from the upper"
+  ]
+ ],
+ "good": [
+  "Both houses are renovated, with solar power and heated pools that the photos confirm.",
+  "The valley is quiet farming country, with walks in the Cernícalos ravine and up to the Los Marteles crater.",
+  "Small supermarkets are 2 to 7 minutes away, and Telde's big shops 13 to 23 minutes.",
+  "The Tufia shore dive is 23 to 32 minutes away and the family beach at Melenara 21 to 30.",
+  "The village year has real events: almond blossom in late winter, a strawberry fair in May and San Miguel in September."
+ ],
+ "hard": [
+  "Every school on the house cards is 20 to 31 minutes away, each way, before traffic.",
+  "Winter nights are cold at 700 metres, and both houses have heating for that reason.",
+  "The official wildfire map rates the lower house's spot High and shows a fire zone within 200 metres of the upper pin.",
+  "There is no beach, surf or diving nearby: the sea is at least 21 minutes away by car.",
+  "The children's hospital is 24 to 32 minutes away, and nothing can be reached without a car."
+ ],
+ "weather": [
+  "The nearest official station is at the airport, at sea level on the coast. January days there average 20.8 degrees and nights 15.0. August days average 27.5 and nights 21.6. Rain is 151 millimetres a year, almost all from October to March.",
+  "The valley is higher and cooler. A house at 500 metres is several degrees cooler than the airport, and one at 700 metres cooler still. The upper house card says winter nights are cold and that the house has radiators for that reason. The lower house has a heat pump and a fireplace. Expect more rain than at the station, though we found no official figures for the valley.",
+  "Summer brings the opposite problem. A resident writer speaks of \"scorching inland temperatures\" in the east of the island in summer. Calima, hot dusty air from the Sahara, arrives now and then. On hot, dry, windy days follow the official fire alerts. Both pools are heated, which matters at this height; ask what the heating costs to run."
+ ],
+ "nature": [
+  "The municipality runs from the foothills above Telde up to 1,800 metres. The Barranco de los Cernícalos is a gully with wild olive trees and willows, and it suits walking. At its head is the Caldera de los Marteles, an oval volcano crater 500 metres across and 80 metres deep, inside a nature reserve. Almond trees flower across the valley in late winter.",
+  "Wildfire is part of life in these hills. On 25 July 2023 a fire began at Tejeda, in the island's peaks, and burned about 210 hectares on its first day. The Pico de las Nieves area and the locality of Cuevas Blancas were evacuated. The report we read did not name Valsequillo. We could not confirm whether the 2019 or 2023 fires reached the valley. A headline records a small fire start in Valsequillo itself in October 2023. Keep the plot clear of dry brush and ask the town hall about the fire plan."
+ ],
+ "sea": [
+  "There is no coast here. The nearest beach for a small child is Melenara in Telde, a sheltered family beach. It is 13.2 kilometres and about 21 minutes from the lower house, and 17.6 kilometres and about 30 minutes from the upper. Salinetas, also in Telde, is small and sheltered too. We could not confirm lifeguard seasons.",
+  "For surf lessons, Playa del Hombre on the Telde coast is a sandy beach break with small, regular waves. La Cícer in Las Palmas, a beginner-friendly beach, is 33 to 42 minutes away. The nearest dive is Tufia, 23 to 32 minutes away, a walk-in from black sand that suits all levels. El Cabrón marine reserve is 45 to 54 minutes away.",
+  "The sea is about 18 to 19 degrees in February and March and 23 to 24 in September and October. On the east coast the summer trade wind roughens the water and cuts visibility. A beach day from here is a planned trip, not a quick swim after school."
+ ],
+ "culture": [
+  "Valsequillo lies in the foothills above the Telde basin, and Telde, down the road, was the island's first capital. The parish church of San Miguel was built between 1903 and 1918 on an old burial ground. It holds a baptism font of green Seville ceramic and a figure of San Miguel by the sculptor Luján Pérez. The tourist board says it is the only angel shown with a dog at its feet.",
+  "The town library keeps five painted wooden sculptures from Flanders, brought from a chapel at Era de Mota. Beyond that, this is a farming place: almonds, strawberries, potatoes and maize. The yearly fairs are built around those crops.",
+  "We could not open the pages on the town's history, so we give no founding date. For the older story of the area, see the caves of Cuatro Puertas and the old quarters of Telde, 11 kilometres down the road."
+ ],
+ "customs": [
+  "Daily life is in Spanish, and we found no sign of a foreign community here. A British writer on the island says Canarians tend to socialise within their families, so making local friends takes effort. The fairs and fiestas are open to all and are a simple way to meet people.",
+  "We could not confirm shop or office hours; ask at the tourist office in the old quarter of the town. A bus is called a guagua. The upper house is in a private estate with a community fee, which the advert does not give. Ask what the fee covers and what the estate rules are."
+ ],
+ "festivals": [
+  {
+   "when": "Late January or February",
+   "name": "Ruta del Almendrero en Flor (Almond Blossom Route)",
+   "what": "Three days of folklore, food, traditional sports and crafts, free to all. The Canary tourism site lists it for February 2027 without exact days."
+  },
+  {
+   "when": "Late May",
+   "name": "Feria de la Fresa (Strawberry Fair)",
+   "what": "A Sunday fair for the valley's strawberries, with potatoes and maize. Headlines place it on 25 May in 2025 and 24 May in 2026."
+  },
+  {
+   "when": "28 September",
+   "name": "Suelta del Perro Maldito",
+   "what": "The \"release of the cursed dog\", a night street show on the eve of San Miguel. A headline confirms it for 28 September 2026; we could not open the details."
+  },
+  {
+   "when": "29 September",
+   "name": "San Miguel Arcángel",
+   "what": "The day of the saint of the parish church, at the end of the town's San Miguel fiestas."
+  }
+ ],
+ "food": [
+  "We could not open a source on the valley's cooking, so this list is of its crops and of island staples. Strawberries are the best known product, with their own fair in May. Almonds come next. The May fair also shows potatoes and millo, the Canarian word for maize.",
+  "For olive oil, an estate called Los Olivos in Telde presses its own. For fish, go down to Melenara."
+ ],
+ "dishes": [
+  {
+   "name": "Fresas de Valsequillo",
+   "what": "Strawberries from the valley, sold at the fair in late May."
+  },
+  {
+   "name": "Almendras",
+   "what": "Almonds from the terraces that flower in late winter."
+  },
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "The island staple: small potatoes boiled in very salty water, served with a red or green sauce."
+  },
+  {
+   "name": "Gofio de millo",
+   "what": "Flour of toasted maize, a Canarian staple eaten with milk, soup or stew."
+  },
+  {
+   "name": "Aceite de oliva",
+   "what": "Olive oil pressed at the Los Olivos estate in Telde."
+  }
+ ],
+ "transport": [
+  "The road down the valley leads to Telde, 11 kilometres away, and to the GC-1 motorway beyond it. From the lower house Telde is about 13 minutes; from the upper house the routing gives 23. The advert for the upper house says 15. The airport is 12 to 14 kilometres away in a straight line; we could not confirm the drive time.",
+  "Buses (guaguas) on line 12 link Las Palmas with Telde, and a bus to Valsequillo connects there. We could not confirm its number or timetable. Weekend services on the island are thinner.",
+  "Both house cards say the same thing: a car for every trip. With school, work and shopping all down the hill, plan for a lot of driving."
+ ],
+ "daily": [
+  "From the lower house a Spar at La Barrera is 0.9 kilometres away and the Spar in the town centre 2 kilometres. From the upper house, a Spar on the Tenteniguada road is 2.4 kilometres away and the town centre 3 kilometres. Anything bigger means Telde.",
+  "We could not confirm what the local health centre offers: ask at the town hall when you register. The main hospitals are in Las Palmas, 24 to 41 minutes away. A resident wrote in 2016 that public care is \"pretty good\" for urgent illness, but waits for tests can be months long.",
+  "Both houses have solar power, and the upper one has batteries, an oil boiler and a 10,000 litre drinking-water tank. Ask why the tank was fitted and how reliable the mains water is."
+ ],
+ "family": [
+  "School is the hard part. From the lower house the cards give 23 minutes to the American School and to the British School, and 27 to Oakley College. From the upper house they give 31 minutes to each of the first two. These times are without traffic. Brains Telde is nearer, but its website lists only secondary classes.",
+  "The American School of Las Palmas runs from nursery to grade 12. The British School of Gran Canaria teaches from infants to sixth form at Tafira. Oakley College takes children from 2 to 18. We could not confirm a nursery or the state school in Valsequillo, so ask the town hall. State schools are free, but families pay for books and materials.",
+  "The Materno Infantil children's and maternity hospital in Las Palmas is 24 to 32 minutes away. For weekends there are ravine walks, the almond blossom, the fairs and the beach at Melenara. We could not confirm playgrounds or sports clubs for small children."
+ ],
+ "residents": [
+  "We found no first-hand account by a resident of Valsequillo, in English or in Spanish. We could not open the local news pages either, so this section is thin. Treat it as a gap to fill on a visit: talk to neighbours of both houses.",
+  "Alex Bramwell, a British writer on the island, wrote in 2016 that rural Gran Canaria works best for people who want \"peace and quiet\". A property site in 2025 spoke of the \"greener villages\" of the interior and warned of calima and sudden changes of local weather."
+ ],
+ "see": [
+  {
+   "name": "Church of San Miguel",
+   "what": "The parish church of 1903 to 1918, with a San Miguel by Luján Pérez and a dog at his feet."
+  },
+  {
+   "name": "Barranco de los Cernícalos",
+   "what": "A green gully with wild olives and willows, good for walking."
+  },
+  {
+   "name": "Caldera de los Marteles",
+   "what": "An oval crater 500 metres across and 80 metres deep, in a nature reserve."
+  },
+  {
+   "name": "Almond terraces",
+   "what": "Slopes of almond trees in flower in late winter, the reason for the valley's best known fair."
+  },
+  {
+   "name": "Benito Pérez Galdós library",
+   "what": "The town library, which keeps five old Flemish wooden sculptures."
+  },
+  {
+   "name": "Cuatro Puertas caves, Telde",
+   "what": "A hand-cut cave with four doors and a cave village, on the road from Telde to Ingenio."
+  }
+ ],
+ "photo": {
+  "file": "File:Valsequillo de Gran Canaria, en Las Palmas (España).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Valsequillo_de_Gran_Canaria%2C_en_Las_Palmas_%28Espa%C3%B1a%29.jpg/1280px-Valsequillo_de_Gran_Canaria%2C_en_Las_Palmas_%28Espa%C3%B1a%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valsequillo_de_Gran_Canaria,_en_Las_Palmas_(Espa%C3%B1a).jpg",
+  "author": "Bengt Nyman",
+  "license": "CC BY 2.0",
+  "alt": "The town of Valsequillo in its valley"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Gran Canaria Aeropuerto",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+   "kind": "official"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Valsequillo de Gran Canaria",
+   "url": "https://www.grancanaria.com/turismo/en/tours-around-the-island/eastern-route/valsequillo-de-gran-canaria",
+   "kind": "official"
+  },
+  {
+   "title": "Hello Canary Islands: Valsequillo, Almond Blossom Route",
+   "url": "https://www.hellocanaryislands.com/events/gran-canaria/valsequillo-festivities-almond-blossom-route",
+   "kind": "official"
+  },
+  {
+   "title": "Diario de Avisos: the Tejeda fire of 25 July 2023",
+   "url": "https://diariodeavisos.elespanol.com/2023/07/incendio-tejeda/",
+   "kind": "news"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Telde",
+   "url": "https://www.grancanaria.com/turismo/en/tours-around-the-island/eastern-route/telde",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Four Doors cave site, Telde",
+   "url": "https://en.wikipedia.org/wiki/Four_Doors_cave_site,_Telde",
+   "kind": "reference"
+  },
+  {
+   "title": "Divernet: top shore dives in Gran Canaria (2023)",
+   "url": "https://divernet.com/world-dives/europe/my-top-3-shore-dives-in-gran-canaria/",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Info: guide to the island's surf spots",
+   "url": "https://www.gran-canaria-info.com/en/content/sports-activities/water-sports/surfing/the-ultimate-guide-to-gran-canaria-top-surfing-spots",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Info: useful bus routes",
+   "url": "https://gran-canaria-info.com/en/blog/11-really-useful-gran-canaria-bus-routes",
+   "kind": "travel"
+  },
+  {
+   "title": "Brains International Schools: Telde campus",
+   "url": "https://www.colegiobrains.com/en/schools/telde/",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: American School of Las Palmas",
+   "url": "https://en.wikipedia.org/wiki/American_School_of_Las_Palmas",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: British School of Gran Canaria",
+   "url": "https://en.wikipedia.org/wiki/British_School_of_Gran_Canaria",
+   "kind": "reference"
+  },
+  {
+   "title": "NABSS: Oakley College",
+   "url": "https://nabss.org/colegios-nabss/oakley-college/",
+   "kind": "reference"
+  },
+  {
+   "title": "Alex Bramwell: the ultimate guide to relocating to Gran Canaria (2016)",
+   "url": "https://medium.com/@alexbramwellgc/the-ultimate-guide-to-relocating-to-gran-canaria-e562fd7033af",
+   "kind": "resident"
+  },
+  {
+   "title": "idealista: living on Gran Canaria (October 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/10/21/868417-living-on-gran-canaria-costs-top-areas-and-expat-community",
+   "kind": "reference"
+  },
+  {
+   "title": "RTVC: Valsequillo holds its Strawberry Fair, 24 May 2026 (headline only; page not opened)",
+   "url": "https://rtvc.es/valsequillo-celebra-la-feria-de-la-fresa-este-24-de-mayo-de-2026/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: Valsequillo's strawberry, potato and maize fair, 25 May 2025 (headline only; page not opened)",
+   "url": "https://rtvc.es/valsequillo-celebra-la-feria-de-la-fresa-papa-millo-25-mayo-2025/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: the Suelta del Perro Maldito, 28 September 2026 (headline only; page not opened)",
+   "url": "https://rtvc.es/valsequillo-revive-esta-noche-la-suelta-del-perro-maldito-28-septiembre-2026/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: small fire start declared in Valsequillo, October 2023 (headline only; page not opened)",
+   "url": "https://diariodeavisos.elespanol.com/2023/10/declaran-un-conato-de-incendio-en-valsequillo-en-gran-canaria/",
+   "kind": "news"
+  }
+ ]
+}

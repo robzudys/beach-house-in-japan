@@ -1,0 +1,322 @@
+{
+ "slug": "la-laguna",
+ "name": "La Laguna and the north-east: Guamasa, Tejina and La Esperanza",
+ "es": "San Cristóbal de La Laguna · Guamasa · Tejina · Bajamar · La Esperanza (El Rosario)",
+ "island": "Tenerife",
+ "group": "Tenerife",
+ "houses": [
+  "4",
+  "14",
+  "18"
+ ],
+ "climate": {
+  "station": "Tenerife Norte Aeropuerto (Los Rodeos)",
+  "km": 4,
+  "station_elev_m": 632,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C447A",
+  "high": [
+   16.0,
+   16.7,
+   18.2,
+   18.5,
+   20.1,
+   22.2,
+   24.7,
+   25.7,
+   24.9,
+   22.5,
+   19.6,
+   17.1
+  ],
+  "low": [
+   10.2,
+   10.0,
+   10.7,
+   10.9,
+   12.0,
+   14.0,
+   15.7,
+   16.6,
+   16.5,
+   15.2,
+   13.3,
+   11.5
+  ],
+  "rain": [
+   80,
+   70,
+   61,
+   39,
+   19,
+   11,
+   6,
+   5,
+   16,
+   47,
+   81,
+   82
+  ],
+  "sun": [
+   150,
+   168,
+   188,
+   202,
+   234,
+   237,
+   262,
+   269,
+   213,
+   194,
+   155,
+   137
+  ],
+  "note": "The table fits Guamasa (4 km away, same height); Tejina, 7 km north at about 190 m by the sea, is warmer and less foggy, and La Esperanza, 6 km south-west at about 880 m, is cooler and wetter."
+ },
+ "tagline": "An old university city on a cool, misty plateau, with a banana coast below and pine forest above",
+ "intro": [
+  "San Cristóbal de La Laguna, known simply as La Laguna, is the old capital of Tenerife. About 161,000 people live in the municipality. The city stands on a plateau at about 540 metres, next to Santa Cruz. It has the first university of the Canaries, a cathedral and an old town on the World Heritage list.",
+  "The three houses on this page are around the city, not in it, and they are very different places. Guamasa is a suburb on the plateau at about 640 metres, beside Tenerife North airport. Tejina is a farming town above the north coast at about 190 metres, close to the sea pools of Bajamar. La Esperanza is a hill village at about 880 metres on the edge of the pine forest. It belongs to another municipality, El Rosario.",
+  "What they share is the city, the motorway and the weather of the north-east. It is cooler, greener and damper than the Tenerife of the holiday brochures."
+ ],
+ "facts": [
+  [
+   "Population",
+   "161,108 in La Laguna (1 January 2025); 17,866 in El Rosario (2023)"
+  ],
+  [
+   "Municipality",
+   "Guamasa and Tejina: San Cristóbal de La Laguna. La Esperanza: El Rosario"
+  ],
+  [
+   "Height above the sea",
+   "Tejina house about 190 m; Guamasa about 640 m; La Esperanza about 880 m"
+  ],
+  [
+   "Nearest full-service town",
+   "La Laguna: about 10 min from Guamasa, 15 from La Esperanza, 20 from Tejina"
+  ],
+  [
+   "Airport",
+   "Tenerife North: about 4 km, 5 min from Guamasa; 6 to 7 km in a straight line from the other two"
+  ],
+  [
+   "Main hospital",
+   "Hospital Universitario de Canarias and Hospital de La Candelaria: 11 to 23 min by car, no traffic"
+  ]
+ ],
+ "good": [
+  "La Laguna is a real city, with a university, a cathedral, a theatre and a World Heritage old town.",
+  "Both main public hospitals of Tenerife are 11 to 23 minutes from each house when the road is clear.",
+  "Guamasa lies between the German School and the British School, each about 20 minutes away.",
+  "The Tejina house is 1.6 kilometres from the free sea-water pools at Bajamar.",
+  "Summers are mild. On the plateau, August days average 26 degrees and nights 17."
+ ],
+ "hard": [
+  "The plateau is the cool, damp part of the island. The airport records about 78 foggy days a year, and winter nights near 10 degrees.",
+  "Guamasa is beside the airport. Aircraft noise at the house is not confirmed, so listen on a visit.",
+  "The TF-5 motorway at Guamasa is the busiest road on Tenerife, with about 109,000 vehicles a day.",
+  "La Esperanza sits by pine forest. In August 2023 a wildfire burned into El Rosario and the village was told to stay indoors.",
+  "The north coast is rough. Sand beaches are few, small and black, and the calm golden beach is across the city."
+ ],
+ "weather": [
+  "The official station is at Tenerife North airport, at 632 metres. It is 4 kilometres from the Guamasa house and at the same height, so the table describes Guamasa well. January days average 16 degrees and nights 10. August days average 26 and nights 17. About 520 millimetres of rain fall in a year, most of it from October to March, on about 64 rainy days. The station records no frost. It counts about 2,400 hours of sun a year. Santa Cruz, about 7 kilometres away, counts about 2,900.",
+  "Fog is the plateau's trademark. The station records about 78 foggy days a year. Oddly, the foggiest months are in summer: about 11 days in July and 10 in August. The trade winds push cloud onto the north-east slopes, and it rests on the plateau, often with drizzle. Average humidity is 73 percent. A house here needs heating in winter and a dehumidifier. Check every room for mould. We could not confirm from our sources how often calima (dust from the Sahara) arrives.",
+  "The other two houses differ from the table in opposite ways. Tejina is 450 metres lower and near the sea. It is mild and breezy, but still cloudier than the south. We expect far less fog there. No official normals exist for it. La Esperanza is about 250 metres higher than the station. A table on Spanish Wikipedia gives it a yearly mean of 14.9 degrees, against 16.8 at the airport; we could not check its source. Expect cold, wet, misty winter days there. We expect an unheated pool to be comfortable only in summer at Guamasa and La Esperanza, and for longer at Tejina."
+ ],
+ "nature": [
+  "The three places show three landscapes. Guamasa is a residential area on the plateau, beside the golf club and the airport. At Tejina the land drops to the coast through banana plantations, many under plastic covers. The town once grew sugar cane and tomatoes for export. The Milán ravine at its edge marks the border of the Anaga mountains, a Biosphere Reserve since 2015.",
+  "La Esperanza is forest country. The heights of El Rosario carry damp Canary pine forest, part of the protected landscape of Las Lagunetas. The village also has a patch of laurel forest, the Bosque del Adelantado. Potatoes are the main crop, then vines. The long-distance path GR-131 crosses the municipality. The price of living by the trees is fire: see the note on 2023 below, and ask an insurer about cover before you buy."
+ ],
+ "sea": [
+  "The usual place to swim on this coast is the set of natural sea-water pools at Bajamar. They are free, and 1.6 kilometres from the Tejina house in a straight line. Playa del Arenal, 2.8 kilometres away, is a small black-sand beach with waves. From Guamasa the nearest swim is at Mesa del Mar in Tacoronte, 5.7 kilometres away in a straight line. It has a sea pool and a small black beach, rough in winter. For a small child on a calm day, families drive to Las Teresitas in Santa Cruz. It is a golden beach behind a breakwater, the calmest swimming on Tenerife.",
+  "Bajamar is also a surf spot. A surf guide describes a reef beside the natural pool that suits experienced surfers in solid north swells, with easier waves in summer. We could not confirm details of the pools and surf at Punta del Hidalgo, further along the coast. The beach break at El Socorro is 26 to 36 minutes from these houses. North swells are most consistent from October to March.",
+  "The sea is about 19 degrees in February and March and 23 to 24 in September and October. A 5 millimetre wetsuit suits most of the year. North-coast diving depends on swell and is best from June to October. The steadier dive area is Radazul on the east coast: 18 minutes from La Esperanza, 20 from Guamasa and 31 from Tejina, without traffic."
+ ],
+ "culture": [
+  "La Laguna was founded in 1496 and 1497 by Alonso Fernández de Lugo, the Spanish conqueror of the island. It became the capital of Tenerife and later of all the Canary Islands. The capital moved down to Santa Cruz in 1723. The layout of its streets served as a model for cities in Latin America. UNESCO put the historic centre on the World Heritage list in 1999.",
+  "It is still the island's city of learning and of the Church. The University of La Laguna dates from 1701 and was the first in the Canaries. The cathedral is the seat of the bishop of Tenerife. Holy Week here is described as the largest in the Canary Islands, and 14 September is the holiday of the Cristo de La Laguna.",
+  "The villages have their own stories. Tejina had its own council from 1813 to 1850, before it joined La Laguna. Its church of San Bartolomé goes back to a chapel of 1536. La Esperanza has been the seat of El Rosario since 1813. In 1972 that municipality gave up much of its land and people to Santa Cruz. At Las Raíces, in the forest nearby, the military coup of 1936 was prepared."
+ ],
+ "customs": [
+  "Each village has its own fiesta and its own patron saint, and these are the main social events of the year. La Esperanza is described as mostly local families, and it is known for its country restaurants. Spanish is the working language everywhere. We found no figures for foreign residents here. Expect to use Spanish every day.",
+  "The Tejina house stands among working banana farms, so ask about spraying and farm traffic. We did not confirm shop hours. Small shops in Spain often close in the early afternoon. On the plateau, carry a jumper even in summer. Buses are called guaguas."
+ ],
+ "festivals": [
+  {
+   "when": "Night of 5 January",
+   "name": "Auto Sacramental de los Reyes Magos, Tejina",
+   "what": "A traditional Three Kings play. The city's guide calls it one of the oldest in Spain."
+  },
+  {
+   "when": "March or April",
+   "name": "Holy Week (Semana Santa), La Laguna",
+   "what": "Processions through the old town, described as the largest Holy Week in the Canaries."
+  },
+  {
+   "when": "Second Sunday of July",
+   "name": "Romería Regional de San Benito Abad, La Laguna",
+   "what": "A country pilgrimage through the city in honour of Saint Benedict."
+  },
+  {
+   "when": "4 August",
+   "name": "Nuestra Señora de la Esperanza, La Esperanza",
+   "what": "The village's patron saint day and a local holiday in El Rosario, with a romería (country procession) in the summer weeks around it."
+  },
+  {
+   "when": "24 August, or the Sunday after",
+   "name": "Los Corazones de Tejina",
+   "what": "The \"Hearts of Tejina\", the town's fiesta for San Bartolomé. It has been a protected cultural tradition since 2003."
+  }
+ ],
+ "food": [
+  "This is the home ground of plain Canarian country cooking. La Esperanza is known for its country restaurants. The fields of El Rosario grow potatoes and vines. Tejina has its own goat stew and a festival bread baked in wood ovens, and it kept gofio mills, which ground roasted grain into flour. A distillery founded in Tejina in 1948 by sugar-cane growers made spirits and liqueurs."
+ ],
+ "dishes": [
+  {
+   "name": "Carne de cabra a la tejinera",
+   "what": "Goat stewed with onion, garlic, carrot, white wine, beer and herbs, the Tejina way."
+  },
+  {
+   "name": "Pan de fiesta",
+   "what": "Tejina's festival bread of wheat flour, water and salt, baked in a wood oven, sometimes with aniseed."
+  },
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salty water, with a garlic and pepper sauce."
+  },
+  {
+   "name": "Carne fiesta",
+   "what": "A pork dish whose name means \"party meat\"."
+  },
+  {
+   "name": "Escaldón de gofio",
+   "what": "Gofio flour stirred into hot fish broth with onion."
+  }
+ ],
+ "transport": [
+  "Everything depends on the TF-5 motorway. Island counts for 2025 put the stretch from the airport to La Laguna at 109,473 vehicles a day, the most on Tenerife. Another stretch in La Laguna carried about 107,000. In a 2021 newspaper report, a student who lived 15 kilometres from campus said queues had held him up to an hour and a half. Test the school run at rush hour before you decide.",
+  "Tejina is off the motorway. The house card gives 20 minutes to La Laguna on a slow single-lane road. The city's guide lists bus lines 050 and 105, which go on to Bajamar and Punta del Hidalgo. La Esperanza is reached by the TF-24 road and has its own small bus company, Transportes La Esperanza. The card gives 15 minutes to La Laguna and 20 to Santa Cruz.",
+  "Tenerife North airport is at Los Rodeos, about 5 minutes from Guamasa. It opened in the 1930s and is being expanded. A tram has joined La Laguna and Santa Cruz since 2007. We did not confirm drive times to Tenerife South airport. A car is needed at all three houses."
+ ],
+ "daily": [
+  "Each house has a Mercadona supermarket within reach. From Guamasa it is 1.1 kilometres, at El Ortigal. From the Tejina house it is 3.8 kilometres, in Tejina. From La Esperanza it is 6.2 kilometres, about 8 minutes down the hill at El Sobradillo. La Laguna, a city of 161,000 people, has the rest.",
+  "We did not confirm the health centre for each village or its hours. Ask at the town halls of La Laguna and El Rosario. The two main public hospitals are close to all three houses. We could not confirm water supply or power cuts. Ask each seller for recent bills. Budget for heating and dehumidifiers on the plateau.",
+  "El Rosario is listed as the Canary municipality with the second highest income per person. We found no housing or price figures for La Laguna itself."
+ ],
+ "family": [
+  "Two international schools are in reach. The German School (Colegio Alemán) is at Tabaiba Alta in El Rosario: 14 minutes from La Esperanza and 20 from Guamasa. It runs from kindergarten to the last school year. The British School of Tenerife, in La Orotava and Los Realejos, is 21 minutes from Guamasa and 29 from Tejina. It takes children from 18 months to 18 years. All times are without traffic, and the school run uses the TF-5 at its worst hour.",
+  "For state schooling, La Esperanza has the CEO Leoncio Rodríguez school and a nursery school (escuela infantil). Tejina has a secondary school, the IES Dr. Antonio González González. We did not confirm the names of nurseries and primary schools in Guamasa or Tejina. We also did not confirm where each village's paediatrician sits. Both hospitals are 11 to 23 minutes away.",
+  "At weekends families use the sea pools at Bajamar, the old town of La Laguna and the forest paths above La Esperanza. Tejina has a short walk to the Milán ravine and a viewpoint, the Mirador de La Tejinetilla."
+ ],
+ "residents": [
+  "We found no account by a foreign family living in Guamasa, Tejina or La Esperanza. What we have is local news. In a 2021 report on the TF-5, commuters from towns further west described setting alarms for 5.30 to beat the queue. A nursing student said she had been stuck for up to two and a half hours and had thought of moving. A teacher said she felt anxious every Sunday at the thought of the week's queues.",
+  "The 2023 fire is the other thing residents remember. On 18 August 2023 officials said 3,820 people in La Esperanza had been confined to their homes. That day they released the part of the village furthest from the forest, and 1,671 people stayed confined. By then the fire had burned 505 hectares in El Rosario. The report did not mention any houses lost there. The whole fire burned about 15,000 hectares and was declared out on 10 November 2023."
+ ],
+ "see": [
+  {
+   "name": "La Laguna old town (casco histórico)",
+   "what": "Streets of old mansions, churches and convents, on the World Heritage list since 1999."
+  },
+  {
+   "name": "La Laguna Cathedral (Catedral de La Laguna)",
+   "what": "The cathedral of Tenerife, with a neoclassical front from 1819."
+  },
+  {
+   "name": "Museum of the History of Tenerife (Palacio Lercaro)",
+   "what": "The island's history told inside an old city mansion."
+  },
+  {
+   "name": "Bajamar sea pools (piscinas naturales de Bajamar)",
+   "what": "Free sea-water pools on the rocky north coast, the local place to swim."
+  },
+  {
+   "name": "Barranco de Milán, Tejina",
+   "what": "A ravine with old Guanche burial caves, on the border of the Anaga Biosphere Reserve."
+  },
+  {
+   "name": "Las Lagunetas and the Bosque del Adelantado, La Esperanza",
+   "what": "Damp pine forest and a patch of laurel forest, with marked walking paths."
+  }
+ ],
+ "photo": {
+  "file": "File:Edificio en calle San Agustín 22, San Cristóbal de La Laguna, Tenerife, España, 2012-12-15, DD 01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edificio_en_calle_San_Agust%C3%ADn_22%2C_San_Crist%C3%B3bal_de_La_Laguna%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-15%2C_DD_01.jpg/1280px-Edificio_en_calle_San_Agust%C3%ADn_22%2C_San_Crist%C3%B3bal_de_La_Laguna%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-15%2C_DD_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edificio_en_calle_San_Agust%C3%ADn_22,_San_Crist%C3%B3bal_de_La_Laguna,_Tenerife,_Espa%C3%B1a,_2012-12-15,_DD_01.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "alt": "Calle San Agustín in the old town of La Laguna"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Tenerife Norte Aeropuerto",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C447A",
+   "kind": "official"
+  },
+  {
+   "title": "AEMET: standard climate values, Santa Cruz de Tenerife",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C449C",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (English): San Cristóbal de La Laguna",
+   "url": "https://en.wikipedia.org/wiki/San_Cristóbal_de_La_Laguna",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Spanish): El Rosario (Tenerife)",
+   "url": "https://es.wikipedia.org/wiki/El_Rosario_(Tenerife)",
+   "kind": "reference"
+  },
+  {
+   "title": "La Laguna tourism office: Tejina farm-tourism guide (PDF)",
+   "url": "https://turismo.aytolalaguna.es/wp-content/uploads/2023/04/Tejina_Guia-agroturistica-La-Laguna-Ecotours-PLIEGO-min.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (English): 2023 Tenerife wildfire",
+   "url": "https://en.wikipedia.org/wiki/2023_Tenerife_wildfire",
+   "kind": "reference"
+  },
+  {
+   "title": "Diario de Avisos: the areas still confined in El Rosario (18 August 2023)",
+   "url": "https://diariodeavisos.elespanol.com/2023/08/las-zonas-que-siguen-confinadas-en-el-rosario/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: nearly 110,000 cars a day on the northern motorway (April 2025)",
+   "url": "https://diariodeavisos.elespanol.com/2025/04/cerca-de-110-000-coches-circulan-a-diario-por-la-autopista-del-norte/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: the voices of the TF-5 (December 2021)",
+   "url": "https://diariodeavisos.elespanol.com/2021/12/las-voces-de-la-tf-5-sufro-ansiedad-cada-domingo-al-pensar-en-las-colas-de-la-semana/",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia (English): Deutsche Schule Santa Cruz de Tenerife",
+   "url": "https://en.wikipedia.org/wiki/Deutsche_Schule_Santa_Cruz_de_Tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): British School of Tenerife",
+   "url": "https://en.wikipedia.org/wiki/British_School_of_Tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "The Surf Atlas: Puerto de la Cruz and the north coast",
+   "url": "https://thesurfatlas.com/surfing-in-canary-islands/puerto-de-la-cruz/",
+   "kind": "travel"
+  },
+  {
+   "title": "Wikipedia (English): Tenerife",
+   "url": "https://en.wikipedia.org/wiki/Tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  }
+ ]
+}

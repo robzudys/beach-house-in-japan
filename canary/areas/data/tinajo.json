@@ -1,0 +1,329 @@
+{
+ "slug": "tinajo",
+ "name": "Tinajo and La Santa, the wild north-west",
+ "es": "Tinajo · La Santa · Mancha Blanca",
+ "island": "Lanzarote",
+ "group": "Lanzarote",
+ "houses": [
+  "7"
+ ],
+ "climate": {
+  "station": "Lanzarote Aeropuerto (AEMET C029O)",
+  "km": 14,
+  "station_elev_m": 14,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=coo&l=C029O",
+  "high": [
+   20.7,
+   21.3,
+   22.9,
+   23.5,
+   24.6,
+   26.3,
+   28.2,
+   29.1,
+   28.6,
+   26.7,
+   24.2,
+   21.8
+  ],
+  "low": [
+   14.0,
+   14.3,
+   15.0,
+   15.7,
+   16.8,
+   18.8,
+   20.4,
+   21.2,
+   20.8,
+   19.4,
+   17.2,
+   15.4
+  ],
+  "rain": [
+   16,
+   18,
+   12,
+   5,
+   2,
+   0,
+   0,
+   0,
+   2,
+   10,
+   15,
+   29
+  ],
+  "sun": [
+   203,
+   201,
+   241,
+   255,
+   297,
+   292,
+   308,
+   295,
+   248,
+   235,
+   207,
+   196
+  ],
+  "note": "The station is on the sheltered south-east coast at 14 m; Tinajo is at about 215 m on the windward north-west side, so expect it one to two degrees cooler and windier. There is no official station with full normals nearer."
+ },
+ "tagline": "A farming village between the lava of Timanfaya and the heaviest surf on the island",
+ "intro": [
+  "Tinajo is the small municipality in the north-west of Lanzarote. About 6,800 people live in it, spread over the main village and a few hamlets such as Mancha Blanca and La Santa. It is the least touristy part of the island. Most of its land is lava from the eruptions of 1730 to 1736 and 1824, and a large part lies inside Timanfaya National Park.",
+  "The village itself is a long line of low white houses among small fields. Farming is still the main work: vines, onions, sweet potatoes and fruit trees. The coast is about 5 kilometres away at La Santa. It is a fishing hamlet known to surfers, with a large sports resort, Club La Santa.",
+  "For a family this is the quiet, real Lanzarote, with the island's patron saint, a farmers' market and strong wind. It is also the area furthest from the schools, with the fewest services, and with no calm beach for a small child nearby."
+ ],
+ "facts": [
+  [
+   "Population",
+   "6,832 in the municipality (2024 estimate); the town hall says about 6,500"
+  ],
+  [
+   "Municipality",
+   "Tinajo, 135 square kilometres"
+  ],
+  [
+   "Height above the sea",
+   "About 215 m at the village (map pin, approximate)"
+  ],
+  [
+   "Nearest full-service town",
+   "Arrecife, the island capital, 20 to 25 minutes by car"
+  ],
+  [
+   "Airport",
+   "César Manrique-Lanzarote, about 14 km in a straight line; drive not timed, Arrecife beside it is 20 to 25 min"
+  ],
+  [
+   "Main hospital",
+   "Hospital Universitario Doctor José Molina Orosa, Arrecife: 17.8 km, about 23 min by car"
+  ]
+ ],
+ "good": [
+  "La Santa, 8 minutes away, has famous reef waves, at their best from November to March.",
+  "The village is quiet, local and unspoilt, with a farmers' market every Sunday.",
+  "Timanfaya National Park and its lava fields begin at the edge of the municipality.",
+  "Arrecife, the hospital and the airport are still only 20 to 25 minutes away.",
+  "Famara, the island's learner surf beach, and the vineyards of La Geria are a short drive away."
+ ],
+ "hard": [
+  "It is the windiest side of the island, and the wind blows most of the year.",
+  "The British School is 24 minutes away, so the school run is about an hour a day.",
+  "In August 2025 Tinajo was the only municipality on Lanzarote with no public nursery, and its one private nursery was closing.",
+  "The nearest sheltered swimming beaches are in Puerto del Carmen, about 16 kilometres away in a straight line.",
+  "There are few foreign residents apart from surfers, so expect to need Spanish."
+ ],
+ "weather": [
+  "The official figures come from the airport on the other side of the island. There, January days reach about 21 degrees and nights 14. August days reach about 29 and nights 21. Tinajo is higher and faces the open Atlantic, so take one or two degrees off and add wind. Winter evenings in an unheated house feel cool.",
+  "Rain is rare: about 111 millimetres a year at the airport, almost all between October and March. Summer is dry. The trade wind blows from the north-east for much of the year and is strongest in July and August. On this side there is nothing to stop it. A hot wind from Africa sometimes brings dry air and dust, called calima.",
+  "For a house, shelter is everything. The pool of house 7 sits in a courtyard behind a high stone wall, which is how people here make an outdoor space usable. Expect salt and dust on windows, and more wear on paint and metal than in the south."
+ ],
+ "nature": [
+  "Timanfaya National Park, created in 1974, covers the south-west of the municipality. The eruptions that began in 1730 lasted six years, covered a quarter of Lanzarote and buried 11 villages. At Islote de Hilario, inside the park, visitors are shown that the ground is still hot.",
+  "Outside the park the land is open and bare: lava, cinder cones and small walled fields. Montaña de Tinajo, above the village, gives a wide view over the island. To the north-east are the cliffs of Famara, the highest part of Lanzarote at about 670 metres. To the south is La Geria, where each vine grows in its own pit behind a small stone wall."
+ ],
+ "sea": [
+  "This is a coast for surfers, not for swimmers. La Santa has several reef breaks over sharp lava. El Quemao is a shallow left-hand tube that one surf guide calls one of Europe's heaviest waves, for experts only. La Santa Left is a long wave for good surfers. Morro Negro is a hollow right. The best season is November to March. The same guide calls the local crowd territorial, so newcomers should be modest and patient.",
+  "Learners go to Famara, a sandy beach about six kilometres long with surf schools and board hire. It has strong currents and is not a relaxed swimming beach. For a small child the nearest calm, sandy bays are Playa Grande and Playa Chica in Puerto del Carmen.",
+  "Divers also go to Playa Chica, about 24 minutes away, which is sheltered and can be dived all year. The water is about 18 degrees in February and March and 22 to 23 in September and October."
+ ],
+ "culture": [
+  "Tinajo lives in the shadow of the volcanoes. The eruptions of the 1730s buried villages and farmland to the south. A second eruption came in 1824, and its lava stopped near Mancha Blanca. The chapel of Nuestra Señora de los Dolores at Mancha Blanca belongs to the patron saint of all Lanzarote. Every September the island's biggest pilgrimage ends there.",
+  "The people who stayed learned to farm in volcanic ground. The town hall still calls agriculture the main driver of the local economy. The Sunday market shows the old skills: threshing, treading grapes, roasting maize and milling gofio. Young donkeys born in the municipality are shown there too.",
+  "The other Tinajo is sport. Club La Santa, on the coast, is a sports resort with pools, running tracks and gyms. The town hall calls La Santa a place for high-performance sport. The surfers form a community of their own. Not everything is looked after. A local columnist complained in May 2026 of broken courts and a leaking sports hall."
+ ],
+ "customs": [
+  "This is a Spanish-speaking farming village, and Sunday is for the market and the family. Supermarkets outside the resorts have long been closed on Sundays. Do not count on English outside Club La Santa and the surf shops. Learn some Spanish early and greet the neighbours.",
+  "The year turns around the church. The village church is San Roque, and the whole island comes to Mancha Blanca for Los Dolores in September. In the sea, the unwritten rules of the surf line-up matter: wait your turn and do not arrive in a group."
+ ],
+ "festivals": [
+  {
+   "when": "15 September",
+   "name": "Fiesta de Nuestra Señora de los Dolores, Mancha Blanca",
+   "what": "The feast of Lanzarote's patron saint. Many people walk to the village as pilgrims, and there is a church procession and many food stalls."
+  },
+  {
+   "when": "Sundays, 9:00 to 14:00",
+   "name": "Farmers' and craft market, Mancha Blanca",
+   "what": "Nine stone stalls of local farm produce, fish and sweets. It has run since July 2006."
+  },
+  {
+   "when": "Last Sunday of each month",
+   "name": "Tradition days at the market",
+   "what": "Folk music and shows of threshing, grape treading, maize roasting and gofio making."
+  },
+  {
+   "when": "30 May",
+   "name": "Día de Canarias",
+   "what": "The islands' own holiday, with traditional dress, local food, folk music and Canarian wrestling."
+  },
+  {
+   "when": "Late February, dates change each year",
+   "name": "Carnival",
+   "what": "The big parades are in Arrecife, with a week of events before the main one. Whether Tinajo holds its own: not confirmed."
+  }
+ ],
+ "food": [
+  "Tinajo grows much of what Lanzarote eats: onions, sweet potatoes, fruit and grapes. The Sunday market at Mancha Blanca sells them direct, with fresh fish and home-made sweets. The cooking is plain island food, built on fish, potatoes, pulses, goat and gofio. A Unide supermarket on Avenida de Los Volcanes covers the daily shop. The big supermarkets are in San Bartolomé and Arrecife."
+ ],
+ "dishes": [
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce of oil, garlic and vinegar."
+  },
+  {
+   "name": "Gofio",
+   "what": "Flour of roasted maize, long the staple of the islands. You can watch it being milled at the Sunday market."
+  },
+  {
+   "name": "Sancocho canario",
+   "what": "Boiled fish with potatoes, sweet potato, gofio and mojo."
+  },
+  {
+   "name": "Puchero canario",
+   "what": "A meat soup with chickpeas, maize and vegetables, the island version of Spanish cocido."
+  },
+  {
+   "name": "Carne de cabra",
+   "what": "Goat meat, eaten on the islands since before the Spanish came, usually as a stew."
+  }
+ ],
+ "transport": [
+  "You need a car, and probably two. Arrecife, the hospital and the big shops are 20 to 25 minutes away, and the airport is next to Arrecife. The island is small: even Playa Blanca in the far south is about 40 minutes from La Santa.",
+  "Bus line 16 runs between Arrecife and La Santa through San Bartolomé and Tinajo, about 12 times a day on weekdays. Line 52 links La Santa and Tinajo with Tahíche, Nazaret and Teguise four times a day, and line 53 does so on weekdays. That is enough for a teenager to reach Arrecife, but not for a daily school run."
+ ],
+ "daily": [
+  "The village has basic shops, bars and the town hall. The house card lists a health centre in the village. For anything serious you drive to the hospital in Arrecife. Children's doctor hours in Tinajo: not confirmed, so ask before you rely on them.",
+  "Tap water on Lanzarote is made from sea water and the supply is fragile. The island has been under a water emergency since 14 January 2025, extended to February 2027. Residents of inland villages complain of regular cuts. Ask the seller how often the water fails and how big the house's own tank (aljibe) is.",
+  "Daily costs are those of the island: a coffee about 2 euros and a cheap meal about 10 in 2025. You will meet few other foreign families here. About one islander in four is a foreign citizen, but few of them live in Tinajo."
+ ],
+ "family": [
+  "Small children are the weak point of Tinajo. In August 2025 the opposition Socialists said it was the only municipality on Lanzarote without a public nursery for children under 3. They added that its one private nursery would close that month. Check what exists now with the town hall. The names of the state primary and secondary schools in Tinajo: not confirmed by a page we could open. State school is free and in Spanish, with hours of about 9:00 to 13:00 in primary.",
+  "The British School of Lanzarote in Tahíche is 24 minutes away by car. Arenas International School in Costa Teguise and Colegio Hispano Británico near Puerto del Carmen are further. No school bus from Tinajo to any of them is confirmed.",
+  "For children who love sport and the outdoors there is a lot: surf lessons at Famara and the lava landscape on the doorstep. The public sports grounds were in poor repair in 2026, according to the local press. Whether residents can use the pools and tracks of Club La Santa: not confirmed, so ask the club."
+ ],
+ "residents": [
+  "We found no account by a foreign family living in Tinajo. Local voices in the press are critical of the town hall. In May 2026 a columnist in La Voz de Lanzarote, Jose Pérez, described a tennis court with a broken net. He also described a sports hall that leaks when it rains. He also wrote that street cleaning is good on the main avenue and much worse elsewhere. He praised one new square, Plaza del Calvario.",
+  "Surfers describe La Santa with respect and some fear. The Surf Atlas guide calls the line-up at Morro Negro territorial and advises a helmet at El Quemao. It describes the hamlet itself as small and functional. The house card notes that few foreigners live here apart from surfers. Come for a week in winter before you decide."
+ ],
+ "see": [
+  {
+   "name": "Timanfaya National Park",
+   "what": "The lava and craters of the 1730s eruptions, with demonstrations of the ground's heat at Islote de Hilario."
+  },
+  {
+   "name": "Ermita de Los Dolores, Mancha Blanca",
+   "what": "The white chapel of Lanzarote's patron saint, with the Sunday market beside it."
+  },
+  {
+   "name": "La Santa",
+   "what": "A fishing hamlet with famous reef waves. Watch El Quemao from the shore on a big winter day."
+  },
+  {
+   "name": "Montaña de Tinajo",
+   "what": "A hill above the village with a wide view over the island."
+  },
+  {
+   "name": "Caleta de Famara",
+   "what": "A sandy surf village under high cliffs, with schools for beginners."
+  },
+  {
+   "name": "La Geria",
+   "what": "The wine valley where each vine grows in a pit behind a small stone wall."
+  }
+ ],
+ "photo": {
+  "file": "File:Tinajo La Santa - Lugar la Santa 02 ies.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tinajo_La_Santa_-_Lugar_la_Santa_02_ies.jpg/1280px-Tinajo_La_Santa_-_Lugar_la_Santa_02_ies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tinajo_La_Santa_-_Lugar_la_Santa_02_ies.jpg",
+  "author": "Frank Vincentz",
+  "license": "CC BY-SA 3.0",
+  "alt": "The fishing village of La Santa in Tinajo"
+ },
+ "sources": [
+  {
+   "title": "AEMET: normal climate values, Lanzarote Aeropuerto (1981-2010)",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=coo&l=C029O",
+   "kind": "official"
+  },
+  {
+   "title": "Ayuntamiento de Tinajo: about Tinajo",
+   "url": "https://tinajo.es/en/node/1194",
+   "kind": "official"
+  },
+  {
+   "title": "Ayuntamiento de Tinajo: agricultural and artisanal market",
+   "url": "https://tinajo.es/en/node/1115",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Tinajo (municipality)",
+   "url": "https://en.wikipedia.org/wiki/Tinajo_(municipality)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Lanzarote",
+   "url": "https://en.wikipedia.org/wiki/Lanzarote",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "The Surf Atlas: La Santa, Lanzarote",
+   "url": "https://thesurfatlas.com/surfing-in-canary-islands/la-santa-lanzarote/",
+   "kind": "travel"
+  },
+  {
+   "title": "Lanzarote.com: buses in Lanzarote",
+   "url": "https://www.lanzarote.com/en/blog/buses-in-lanzarote/",
+   "kind": "travel"
+  },
+  {
+   "title": "La Voz de Lanzarote: opposition asks for a public nursery in Tinajo (August 2025)",
+   "url": "https://www.lavozdelanzarote.com/en/news/politics/the-psoe-of-tinajo-demands-public-children-school-from-jesus-machin-he-has-abandoned-families_237375_102.html",
+   "kind": "news"
+  },
+  {
+   "title": "La Voz de Lanzarote: opinion, Tinajo between what is said and what is lived (May 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/opinion/tinajo-between-what-is-said-and-what-is-lived_243495_102.html",
+   "kind": "resident"
+  },
+  {
+   "title": "La Voz de Lanzarote: the water emergency and its third extension (August 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/news/politics/lanzarote-prolongs-its-water-emergency-and-chains-the-third-extension_245726_102.html",
+   "kind": "news"
+  },
+  {
+   "title": "Moncloa.com: Lanzarote extends the water emergency to February 2027",
+   "url": "https://www.moncloa.com/2026/08/02/emergencia-hidrica-lanzarote-canarias-2027-3409222/",
+   "kind": "news"
+  },
+  {
+   "title": "Lanzarote Information: schools in Lanzarote",
+   "url": "https://lanzaroteinformation.co.uk/?p=7444",
+   "kind": "travel"
+  },
+  {
+   "title": "International Schools Database: Lanzarote",
+   "url": "https://www.international-schools-database.com/in/lanzarote",
+   "kind": "reference"
+  },
+  {
+   "title": "Idealista: living in Lanzarote (December 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/12/22/809878-living-in-lanzarote-advantages-cost-of-living-and-why-choose-it",
+   "kind": "travel"
+  },
+  {
+   "title": "Lanzarote Guidebook: fiestas and festivals",
+   "url": "https://www.lanzaroteguidebook.com/information/sightseeing/fiestas-and-festivals",
+   "kind": "travel"
+  }
+ ]
+}

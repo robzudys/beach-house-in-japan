@@ -1,0 +1,330 @@
+{
+ "slug": "playa-blanca",
+ "name": "Playa Blanca and the south of Lanzarote",
+ "es": "Playa Blanca · Montaña Roja · Yaiza",
+ "island": "Lanzarote",
+ "group": "Lanzarote",
+ "houses": [
+  "16"
+ ],
+ "climate": {
+  "station": "Lanzarote Aeropuerto (AEMET C029O)",
+  "km": 27,
+  "station_elev_m": 14,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=coo&l=C029O",
+  "high": [
+   20.7,
+   21.3,
+   22.9,
+   23.5,
+   24.6,
+   26.3,
+   28.2,
+   29.1,
+   28.6,
+   26.7,
+   24.2,
+   21.8
+  ],
+  "low": [
+   14.0,
+   14.3,
+   15.0,
+   15.7,
+   16.8,
+   18.8,
+   20.4,
+   21.2,
+   20.8,
+   19.4,
+   17.2,
+   15.4
+  ],
+  "rain": [
+   16,
+   18,
+   12,
+   5,
+   2,
+   0,
+   0,
+   0,
+   2,
+   10,
+   15,
+   29
+  ],
+  "sun": [
+   203,
+   201,
+   241,
+   255,
+   297,
+   292,
+   308,
+   295,
+   248,
+   235,
+   207,
+   196
+  ],
+  "note": "The station is 27 km to the north-east, also near sea level on the sheltered side, so temperatures at the house should be close; the south tip is said to be a little sunnier and drier, but no official normals exist to prove it."
+ },
+ "tagline": "A resort town at the sunny south tip: sheltered beaches, a marina and the ferry, far from the schools",
+ "intro": [
+  "Playa Blanca is the southernmost town on Lanzarote and its newest resort. It belongs to the municipality of Yaiza. About 14,000 people are registered there, and many more stay as visitors. The town faces south, across a strait, to the island of Fuerteventura. A ferry crosses in 20 to 35 minutes.",
+  "The town is a long seafront promenade with three small sandy beaches, a ferry harbour and a large marina, Marina Rubicón. Low white estates of villas spread to both sides. Montaña Roja is the western one, on the slopes of a small volcanic hill. It is mostly detached houses with gardens and private pools, many with a view of the sea.",
+  "It is the easiest place on the island for a beach life with a small child. It is also the furthest from everything else. The hospital, the airport and the international schools are 30 to 40 minutes away in the middle of the island."
+ ],
+ "facts": [
+  [
+   "Population",
+   "14,276 in Playa Blanca (2025); 17,901 in the municipality of Yaiza (2024 estimate)"
+  ],
+  [
+   "Municipality",
+   "Yaiza"
+  ],
+  [
+   "Height above the sea",
+   "About 20 m at the house (map pin, approximate), on the lower slopes of Montaña Roja"
+  ],
+  [
+   "Nearest full-service town",
+   "Playa Blanca itself for daily needs; Arrecife, the capital, for the rest, about 40 minutes by car"
+  ],
+  [
+   "Airport",
+   "César Manrique-Lanzarote, about 45 km, about 40 min by car"
+  ],
+  [
+   "Main hospital",
+   "Hospital Universitario Doctor José Molina Orosa, Arrecife: 40.2 km, about 40 min by car"
+  ]
+ ],
+ "good": [
+  "Sheltered sandy bays good for small children are a few minutes away, and Playa Flamingo is about 1.2 kilometres from the house.",
+  "It is the sunniest and driest corner of the island, with about 300 days of sun a year.",
+  "The town has dive centres, and the underwater museum, Museo Atlántico, lies just off the coast.",
+  "The ferry reaches Corralejo on Fuerteventura in 20 minutes, for dunes and more surf.",
+  "The town has supermarkets, restaurants, a health centre and its own local bus."
+ ],
+ "hard": [
+  "The hospital in Arrecife is about 40 minutes away, which is a long way with a sick child.",
+  "The nearest international school is 32 minutes away, so the school run is over an hour a day.",
+  "Many houses on the estate are holiday lets, so neighbours change every week and it is quiet out of season.",
+  "The state school CEO Montaña Roja had its secondary building closed in December 2025 after ceilings fell.",
+  "It is still windy, and house prices in Yaiza are among the highest on the island."
+ ],
+ "weather": [
+  "The south is warm and dry all year. At the airport, the nearest official station, January days reach about 21 degrees and nights 14. August days reach about 29 and nights 21. Playa Blanca is also at sea level, so expect much the same. Frost is unknown.",
+  "Rain is rare. The airport gets about 111 millimetres in a normal year, and summer is completely dry. Playa Blanca is described as having about 300 days of sun and about 16 days of rain a year, mostly from December to February. The wind is the weak point. It blows from the north-east for much of the year and is strongest in July and August. A hot wind from Africa sometimes brings dust, called calima.",
+  "For a house, the sun is the gift and the wind is the cost. House 16 has a heated pool. Ask which terrace is out of the wind. Sun, salt and dust age paint, wood and metal quickly. Storms are rare but real: a tropical storm nearly destroyed Playa Flamingo beach in November 2005, and its sea wall was rebuilt only in 2011."
+ ],
+ "nature": [
+  "The land around Playa Blanca is dry and open. Montaña Roja, the hill behind the estate, is an old volcano. To the east the coast becomes a protected area of cliffs and coves, the Papagayo beaches. They are reached by a dirt road, with a fee of 3 euros a car in 2024, or on foot from Las Coloradas.",
+  "Timanfaya National Park is a short drive to the north. The eruptions of 1730 to 1736 covered a quarter of the island. There are almost no trees and no rivers. The clear sea is the main piece of nature here."
+ ],
+ "sea": [
+  "The three town beaches are small, sandy and sheltered. Playa Blanca, in the centre, is the quietest and has lifeguards. Playa Dorada, a 10 minute walk to the east, is a calm man-made cove with lifeguards. Playa Flamingo, to the west and nearest the house, is a sheltered man-made bay good for small children. It has no lifeguards. The Papagayo coves are wilder.",
+  "Divers are well served. The house card lists Rubicon Diving in Playa Blanca for trips to the Museo Atlántico. The Museo Atlántico, opened in 2016, is an underwater museum by the sculptor Jason deCaires Taylor. It has more than 300 life-size figures at 12 to 15 metres. The island's best known shore dive, Playa Chica in Puerto del Carmen, is 30 minutes away. The water is about 18 degrees in February and March and 22 to 23 in September and October.",
+  "The house card lists no surf nearer than La Santa, 40 minutes away. A neighbours' group asked in August 2026 for buoys to separate swimmers from boats and jet skis. It also said that dirty water reaches the beach after heavy rain."
+ ],
+ "culture": [
+  "This corner is where the Spanish Canaries began. The first European settlement in the islands was founded at El Rubicón in 1402, when Jean de Béthencourt landed to begin the conquest. Pirates were a danger for centuries. The round tower east of the marina, Castillo de las Coloradas, was built from 1741 to 1744 as a watchtower.",
+  "The resort is new, the last to be built on the island. Its buildings are low and white, under the planning rules that César Manrique helped to shape. Yaiza, the municipal seat inland, and the hamlet of Uga are older, rural and far less touristy.",
+  "The result is a town with two populations. Residents are a mix of Canarians and foreigners, and about one islander in four is a foreign citizen. Around them is a changing crowd of holidaymakers. You will hear a lot of English in the resort. Traditional village life is inland, in Yaiza and Uga."
+ ],
+ "customs": [
+  "The resort keeps tourist hours, so supermarkets and restaurants open on Sundays, unlike in most of the island. Markets are held at Marina Rubicón on Wednesday and Saturday mornings. Spanish is still the language of the town hall, the school and the health centre. The town's own fiesta is Nuestra Señora del Carmen in July. The date of Yaiza's village fiesta: not confirmed here.",
+  "On an estate of holiday villas you may have few permanent neighbours. Ask which houses nearby are lived in all year, and whether there is an owners' association with fees and rules. Do not count on holiday letting: new registrations are blocked in most places under the 2025 law."
+ ],
+ "festivals": [
+  {
+   "when": "Mid to late July, around 16 July",
+   "name": "Nuestra Señora del Carmen",
+   "what": "The fishermen's saint is carried to the water in Playa Blanca, and a boat covered in flowers is escorted by the fishing boats."
+  },
+  {
+   "when": "Late February, dates change each year",
+   "name": "Carnival",
+   "what": "Playa Blanca holds a small parade of its own. The big ones are in Arrecife and Puerto del Carmen."
+  },
+  {
+   "when": "Wednesday and Saturday mornings",
+   "name": "Marina Rubicón market",
+   "what": "A market at the marina, a 15 minute walk along the promenade from the town."
+  },
+  {
+   "when": "15 September",
+   "name": "Fiesta de Los Dolores, Mancha Blanca",
+   "what": "The island's most important pilgrimage, to the chapel of Lanzarote's patron saint in Tinajo."
+  },
+  {
+   "when": "Sundays",
+   "name": "Teguise market",
+   "what": "The weekly market in Teguise. A semi-direct bus leaves Playa Blanca at 9:00 and returns at 13:30."
+  }
+ ],
+ "food": [
+  "There are many restaurants along the promenade and the marina, most of them aimed at visitors. A casual set menu cost 12 to 15 euros in 2026. A couple spends about 250 to 350 euros a month on groceries, according to a property portal. Hiperdino Express and Spar are each 2.5 kilometres from the house. The island's own wine comes from La Geria, further north."
+ ],
+ "dishes": [
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce of oil, garlic and vinegar."
+  },
+  {
+   "name": "Sancocho canario",
+   "what": "Boiled fish with potatoes, sweet potato, gofio and mojo."
+  },
+  {
+   "name": "Caldo de pescado",
+   "what": "Fish soup, often made with cherne, a large local fish."
+  },
+  {
+   "name": "Gofio escaldado",
+   "what": "Roasted maize flour stirred into hot fish broth with onion."
+  },
+  {
+   "name": "Bienmesabe",
+   "what": "A thick sweet paste of almonds, honey and sugar, often served with ice cream."
+  }
+ ],
+ "transport": [
+  "The airport is about 45 kilometres away, a drive of about 40 minutes. Arrecife and the hospital are just beyond it. Puerto del Carmen is about 20 minutes away. Every trip to a school, a specialist or a government office starts with this road, so count the hours before you choose the south.",
+  "Buses are better here than in the villages. Line 60 runs every hour to Arrecife through Yaiza and Puerto del Carmen, from about 7:00 to 22:00. Line 61 runs every hour to the airport. A local bus, line 30, loops through the town from Faro Park to Las Coloradas every half hour. Fares are about 1.40 to 2.80 euros.",
+  "Ferries to Corralejo on Fuerteventura leave from the town harbour. Fred. Olsen crosses in 20 minutes and Naviera Armas in 35, with seven sailings a day each way. A family still needs a car."
+ ],
+ "daily": [
+  "Daily needs are met in the town: supermarkets, shops and restaurants, about 5 minutes from the house by car. A public health centre gives primary care. For a hospital you drive to Arrecife. What the local emergency service can treat, and the hours of the children's doctor: not confirmed.",
+  "Housing is expensive. In April 2026 the average asking price in Yaiza was 3,644 euros a square metre, against 2,279 in Arrecife. Tap water is desalinated sea water. The island has been under a water emergency since January 2025, though residents' letters say resort areas are cut less than inland villages.",
+  "Foreign citizens are about one in four of the island's people. How many live all year in Playa Blanca: not confirmed. Paperwork needs Spanish or a helper."
+ ],
+ "family": [
+  "Schools are the hard part. Colegio Hispano Británico, between Tías and Puerto del Carmen, is 32 minutes from the house. The British School of Lanzarote in Tahíche and Arenas International School in Costa Teguise are further. An older guide lists a small private British primary school in Playa Blanca, Queens School, opened in 2009. It is not in a 2026 schools directory, so check whether it still exists.",
+  "The state school named after the estate is CEO Montaña Roja, in Playa Blanca. Its secondary building was closed on 15 December 2025 after ceilings fell and rain came in, and pupils were taught online for weeks. A state primary school, CEIP Playa Blanca, is listed on the Canary government's school site, which we could not open. State school is free and in Spanish. Nurseries for children under 3: not confirmed, so ask the town hall of Yaiza.",
+  "Outside school, life is easy for a child: calm beaches, a long seafront promenade and boats. At weekends families take the ferry to Fuerteventura or drive to Timanfaya."
+ ],
+ "residents": [
+  "We found no long account by a family living all year in Montaña Roja. The clearest local voices are in the press. In August 2026 the Playa Blanca neighbours' association met a local party and asked for better town management. They listed dirty playgrounds and squares, hire cars parked for weeks on public streets, and terraces blocking pavements. They also complained of scooters in pedestrian areas and of sewage reaching the beach after rain.",
+  "In January 2026 families at CEO Montaña Roja were still waiting to hear when their children could go back into the closed building. A property portal calls Yaiza quiet and safe, and names car dependence and high housing costs as the drawbacks. The house card adds that many neighbours here are weekly holiday guests."
+ ],
+ "see": [
+  {
+   "name": "Papagayo coves",
+   "what": "A string of coves in a protected area east of the town, reached by a dirt road or on foot."
+  },
+  {
+   "name": "Marina Rubicón",
+   "what": "A marina with 550 berths and a market on Wednesday and Saturday mornings."
+  },
+  {
+   "name": "Museo Atlántico",
+   "what": "An underwater museum of more than 300 sculptures at 12 to 15 metres, opened in 2016."
+  },
+  {
+   "name": "Castillo de las Coloradas",
+   "what": "A stone watchtower of 1741 to 1744 on the point east of the marina."
+  },
+  {
+   "name": "Faro de Pechiguera",
+   "what": "The lighthouse near Faro Park, at the western end of the town."
+  },
+  {
+   "name": "Corralejo, Fuerteventura",
+   "what": "The harbour town on the next island, 20 to 35 minutes away by ferry."
+  }
+ ],
+ "photo": {
+  "file": "File:Beach in Playa Blanca - Lanzarote -B20.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Beach_in_Playa_Blanca_-_Lanzarote_-B20.jpg/1280px-Beach_in_Playa_Blanca_-_Lanzarote_-B20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_in_Playa_Blanca_-_Lanzarote_-B20.jpg",
+  "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "license": "CC BY-SA 3.0",
+  "alt": "The bay and town of Playa Blanca"
+ },
+ "sources": [
+  {
+   "title": "AEMET: normal climate values, Lanzarote Aeropuerto (1981-2010)",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=coo&l=C029O",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Playa Blanca",
+   "url": "https://en.wikipedia.org/wiki/Playa_Blanca",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Lanzarote",
+   "url": "https://en.wikipedia.org/wiki/Lanzarote",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: César Manrique",
+   "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Manrique",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "Idealista: living in Yaiza (May 2026)",
+   "url": "https://www.idealista.com/en/news/node/896729",
+   "kind": "travel"
+  },
+  {
+   "title": "La Voz de Lanzarote: the closed building of CEO Montaña Roja (January 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/news/politics/education-still-doesn-know-when-students-will-be-able-to-return-to-the-classrooms-of-ceo-montana-roja_240475_102.html",
+   "kind": "news"
+  },
+  {
+   "title": "La Voz de Lanzarote: neighbours and a local party list Playa Blanca's problems (August 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/news/politics/new-canarias-demands-urgent-solutions-for-playa-blanca_245483_102.html",
+   "kind": "resident"
+  },
+  {
+   "title": "La Voz de Lanzarote: reader's letter on water cuts in the villages (January 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/your-voice/guime-wakes-up-without-water-on-three-kings-day-due-to-new-scheduled-cuts_240418_102.html",
+   "kind": "resident"
+  },
+  {
+   "title": "La Voz de Lanzarote: the water emergency and its third extension (August 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/news/politics/lanzarote-prolongs-its-water-emergency-and-chains-the-third-extension_245726_102.html",
+   "kind": "news"
+  },
+  {
+   "title": "Lanzarote Information: schools in Lanzarote",
+   "url": "https://lanzaroteinformation.co.uk/?p=7444",
+   "kind": "travel"
+  },
+  {
+   "title": "International Schools Database: Lanzarote",
+   "url": "https://www.international-schools-database.com/in/lanzarote",
+   "kind": "reference"
+  },
+  {
+   "title": "Lanzarote.com: buses in Lanzarote",
+   "url": "https://www.lanzarote.com/en/blog/buses-in-lanzarote/",
+   "kind": "travel"
+  },
+  {
+   "title": "The Surf Atlas: La Santa, Lanzarote",
+   "url": "https://thesurfatlas.com/surfing-in-canary-islands/la-santa-lanzarote/",
+   "kind": "travel"
+  },
+  {
+   "title": "Ayuntamiento de Tinajo: about Tinajo and the Fiesta de Los Dolores",
+   "url": "https://tinajo.es/en/node/1194",
+   "kind": "official"
+  },
+  {
+   "title": "Lanzarote Guidebook: fiestas and festivals",
+   "url": "https://www.lanzaroteguidebook.com/information/sightseeing/fiestas-and-festivals",
+   "kind": "travel"
+  }
+ ]
+}

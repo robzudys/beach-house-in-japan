@@ -26,10 +26,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Filled and in use in the advert photos (28 Dec 2026)"
@@ -183,10 +179,6 @@
     "A",
     "Ask about the cistern size and how often the mains water is cut"
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "P",
     "The advert says the pool is empty and its photos were edited to show water: get a repair quote before any offer"
@@ -337,10 +329,6 @@
     "Built 1950: full structural, wiring and damp survey needed"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -497,10 +485,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "A",
     "Listed, but no ground photo shows it: ask for photos and the size"
@@ -653,10 +637,6 @@
     "Build year not given"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -819,10 +799,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "P",
     "The portal ticks pool, but no photo shows one and the text only proposes one: ask if a pool exists and if one can be licensed"
@@ -974,10 +950,6 @@
     "Build year not given"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -1133,10 +1105,6 @@
    "util": [
     "A",
     "Ask about the cistern and water cuts"
-   ],
-   "net": [
-    "A",
-    ""
    ],
    "pool": [
     "P",
@@ -1301,10 +1269,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "P",
     "Not built: the private pool is only in the computer images"
@@ -1454,10 +1418,6 @@
     "Built 1978 and needs renovation"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -1614,10 +1574,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Filled in the real photos"
@@ -1768,10 +1724,6 @@
    "util": [
     "A",
     "Ask if water is mains or delivered"
-   ],
-   "net": [
-    "A",
-    ""
    ],
    "pool": [
     "C",
@@ -1930,10 +1882,6 @@
     "A",
     "Ask what the solar and battery system covers and whether there is mains power and water"
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Heated pool, filled, in the advert photos; the advert says house and pool are registered"
@@ -2084,10 +2032,6 @@
     "Built 2018, under the 2006 building code"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -2248,10 +2192,6 @@
     "A",
     "Ask about the cistern and water cuts"
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Filled in the advert photos"
@@ -2396,10 +2336,6 @@
    "util": [
     "A",
     "Ask about the cistern and water cuts"
-   ],
-   "net": [
-    "A",
-    ""
    ],
    "pool": [
     "C",
@@ -2549,10 +2485,6 @@
     "Build year not given"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -2720,10 +2652,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Round pool, filled, in the advert photos: ask if it is licensed"
@@ -2874,10 +2802,6 @@
     "Built 2017, under the 2006 building code"
    ],
    "util": [
-    "A",
-    ""
-   ],
-   "net": [
     "A",
     ""
    ],
@@ -3038,10 +2962,6 @@
     "A",
     ""
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Filled in the advert photos"
@@ -3187,10 +3107,6 @@
     "A",
     "Ask what the solar and battery system covers, and the community fee of the private estate"
    ],
-   "net": [
-    "A",
-    ""
-   ],
    "pool": [
     "C",
     "Heated pool, filled, in the advert photos"
@@ -3320,7 +3236,7 @@
  },
  "22": {
   "why": "It is inland, directly on a road, and the advert has been running without a price cut. At this price there is nothing left in the budget for repairs.",
-  "trade": "A large renovated house with a heated salt-water pool and a 6-car garage 20 minutes from the Telde and Tafira schools, but it only fits the budget with a discount.",
+  "trade": "A large renovated house with a heated salt-water pool and a 6-car garage about 23 minutes from the Tafira schools, but it only fits the budget with a discount.",
   "notfor": "you want a view or a garden to look out on: the house faces inward behind 3 m walls.",
   "traffic": "The GC-41 down to Telde is a winding two-lane road; from Telde the GC-1 queues towards Las Palmas in the morning.",
   "car": "need",
@@ -3344,10 +3260,6 @@
    "util": [
     "A",
     "Ask what the solar system covers and whether there is mains water and sewer"
-   ],
-   "net": [
-    "A",
-    ""
    ],
    "pool": [
     "C",

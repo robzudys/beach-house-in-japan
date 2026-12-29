@@ -1,0 +1,321 @@
+{
+ "slug": "arucas-firgas",
+ "name": "Firgas and Arucas, north Gran Canaria",
+ "es": "Firgas · Arucas",
+ "island": "Gran Canaria",
+ "group": "Gran Canaria",
+ "houses": [
+  "1"
+ ],
+ "climate": {
+  "station": "Gran Canaria Aeropuerto (Gando)",
+  "km": 28,
+  "station_elev_m": 24,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+  "high": [
+   20.8,
+   21.2,
+   22.3,
+   22.6,
+   23.6,
+   25.3,
+   26.9,
+   27.5,
+   27.2,
+   26.2,
+   24.2,
+   22.2
+  ],
+  "low": [
+   15.0,
+   15.0,
+   15.7,
+   16.2,
+   17.3,
+   19.2,
+   20.8,
+   21.6,
+   21.4,
+   20.1,
+   18.1,
+   16.2
+  ],
+  "rain": [
+   25,
+   24,
+   12,
+   6,
+   1,
+   0,
+   0,
+   0,
+   9,
+   16,
+   22,
+   31
+  ],
+  "sun": [
+   184,
+   191,
+   229,
+   228,
+   272,
+   284,
+   308,
+   300,
+   242,
+   220,
+   185,
+   179
+  ],
+  "note": "The station is at sea level on the dry east coast; the house is at about 230 m on the cloudier north side. Firgas town, at 465 m, averages 17.8 °C and 268 mm of rain a year, against 21.1 °C and 151 mm at the station."
+ },
+ "tagline": "Banana fields, spring water and grey trade-wind mornings, 20 to 25 minutes from Las Palmas",
+ "intro": [
+  "Firgas and Arucas are two neighbouring towns on the green north side of Gran Canaria. Arucas is the larger, with 37,691 people in 2018, and is counted as part of the Las Palmas urban area. Firgas is the smallest municipality on the island, with 7,728 people in 2025.",
+  "The land climbs from a rocky coast through banana fields to wooded ravines full of springs. Arucas town sits at about 240 metres and Firgas town at 465 metres. The house is in Cambalud, a farming district between the two, at about 230 metres.",
+  "This is a working, Spanish-speaking area, not a resort. Las Palmas is 20 to 25 minutes away by the GC-2 coast motorway. Expect more cloud than in the south of the island, and expect to drive for everything."
+ ],
+ "facts": [
+  [
+   "Population",
+   "7,728 in Firgas (1 January 2025); 37,691 in Arucas (2018)"
+  ],
+  [
+   "Municipality",
+   "Firgas, 15.77 km², the smallest on the island; Arucas, 33 km², is next door"
+  ],
+  [
+   "Height above the sea",
+   "House about 230 m; Arucas town about 240 m; Firgas town 465 m"
+  ],
+  [
+   "Nearest full-service town",
+   "Arucas, about 5 minutes by car; Las Palmas is 20 to 25 minutes"
+  ],
+  [
+   "Airport",
+   "Gran Canaria Airport, about 28 km in a straight line; drive time not confirmed"
+  ],
+  [
+   "Main hospital",
+   "Hospital Doctor Negrín in Las Palmas, 16.7 km, about 17 minutes; the children's hospital is about 22 minutes"
+  ]
+ ],
+ "good": [
+  "Las Palmas, its two main hospitals and the city beach of Las Canteras are 20 to 25 minutes away outside rush hour.",
+  "Two British-curriculum schools, Canterbury and the British School, are under 20 minutes by car without traffic.",
+  "This is the greenest part of the island, with ravines, springs and signed walks that start in the town square.",
+  "Beginner surf at La Cícer and stronger waves along the north coast are both within a short drive.",
+  "These are real Canarian towns with life all year, their own fiestas and no tourist season."
+ ],
+ "hard": [
+  "The north side gets more cloud and more rain than the south, and the house has only a distant sea view.",
+  "The GC-2 jams towards Las Palmas in the morning, just when the school run happens.",
+  "There are few foreigners and little English, so daily life needs Spanish from the first week.",
+  "The local coast is rock and swell; a safe sandy beach for a small child means driving to Las Canteras.",
+  "The dive sites are 34 to 44 minutes away, and the north coast is often too rough to dive in winter."
+ ],
+ "weather": [
+  "The nearest official station with full records is Gran Canaria Airport, on the dry east coast. There, January days average 20.8 degrees and nights 15.0. August days average 27.5 and nights 21.6. Rain is only 151 millimetres a year, and almost all of it falls from October to March.",
+  "The north is different. The trade wind (alisio) pushes cloud against this side of the island. Local people call the low grey layer panza de burro (donkey's belly). Firgas town, at 465 metres, averages 17.8 degrees over the year and gets 268 millimetres of rain. The house, at about 230 metres, lies between the station and the town in both height and weather.",
+  "Calima, dusty air from the Sahara, arrives now and then and leaves dust on terraces and in pools. No frost or snow is recorded at the station. In a north-side house, check for damp: look inside cupboards and at north walls. The pool is filled and in use, but ask the owners in which months they swim without heating."
+ ],
+ "nature": [
+  "Firgas calls itself the Villa del Agua (town of water) because of its springs. The ravines of Las Madres, Guadalupe and Azuaje all belong to the Doramas Rural Park. Azuaje is a lush green ravine and a special nature reserve. A circular walk of 8.1 kilometres starts at the Plaza de San Roque in Firgas, takes about four hours and is fairly hard. An easier family route starts at the ruined spa in the ravine.",
+  "Around the house the land is farmed, mostly with bananas. Above Arucas stands the Montaña de Arucas, an old volcanic cone. From the Las Madres viewpoint, 300 metres from the centre of Firgas, you can see Mount Teide on Tenerife on clear days. The highest point of Firgas is Pico de Osorio, at 967 metres."
+ ],
+ "sea": [
+  "The coast is about 3 kilometres from the house in a straight line. It is dark lava rock, open to the Atlantic swell. El Puertillo, at Bañaderos, has a small sheltered beach and natural sea pools. For a small child the safer choice is Las Canteras in Las Palmas, a 3 kilometre city beach behind a reef, swimmable all year. We could not confirm lifeguard seasons at El Puertillo.",
+  "For learning to surf, La Cícer at the south end of Las Canteras has a sandy bottom and suits beginners. It works best in spring, autumn and winter and can be flat in summer. On the coast below Arucas, Los Enanos at San Andrés is a sandy beach break for small days. Quintanilla, past El Puertillo, is a fast wave over rock and often the biggest on this coast. Boquines has rocks and sea urchins. The north coast is at its biggest in winter.",
+  "The nearest dive site is Sardina del Norte, 34 minutes away. It has an easy entry from the pier, and rays and angel sharks rest on the sand. The sea is about 18 to 19 degrees in February and March and 23 to 24 in September and October. Divers use a 5 millimetre wetsuit most of the year."
+ ],
+ "culture": [
+  "Arucas was a settlement of the island's first people. It was destroyed in 1478 during the Spanish conquest and rebuilt in 1480; the tourist board gives 1503 as the founding year. Doramas, a leader of the islanders, is thought to have been killed near the Montaña de Arucas in 1481. Sugar cane was the main crop from the 15th century, and rum has long been made here. Cochineal, a red dye insect, followed in the 19th century, and then bananas.",
+  "The pride of Arucas is the church of San Juan Bautista, built from 1909 entirely in dark local stone by the town's own masons. Visitors call it a cathedral, but it is a parish church. Nearby are the Arehucas rum distillery and the Jardín de la Marquesa, a private botanical garden with more than 500 plant species.",
+  "Firgas was founded in 1488 and has always lived from water. Its mill, the Molino del Conde, was built in 1517 and is the oldest working water mill in the Canary Islands. In 1868 a spa opened in the Azuaje ravine; only ruins remain. Agua de Firgas, formed in 1930, bottles the spring water at Las Madres and is one of the most drunk waters in the islands."
+ ],
+ "customs": [
+  "Spanish is the language of every shop, office and school gate here. A British writer on the island says Canarians tend to socialise within their families, so making local friends takes effort.",
+  "Public offices keep morning hours: the Firgas tourist office opens Monday to Friday from 8:00 to 13:30. We could not confirm small-shop hours, so ask locally. A bus here is called a guagua. Each town stops for its patron saint: San Juan in Arucas in June and San Roque in Firgas in August."
+ ],
+ "festivals": [
+  {
+   "when": "February",
+   "name": "Carnival (Arucas)",
+   "what": "The tourist board calls it the town's most popular festival."
+  },
+  {
+   "when": "24 June",
+   "name": "San Juan Bautista (Arucas)",
+   "what": "Bonfires on the night before, then a livestock fair and a romería (a procession in traditional dress) with folk dancing."
+  },
+  {
+   "when": "Early to mid August",
+   "name": "San Roque and the Traída del Palo (Firgas)",
+   "what": "Villagers bring a tall pole down from the hills and raise a flag on it. An offering procession follows on 15 August and the saint's mass and procession on 16 August."
+  },
+  {
+   "when": "13 December",
+   "name": "Santa Lucía (Arucas)",
+   "what": "A saint's day, followed by a full programme of Christmas events. San Sebastián follows on 20 January."
+  }
+ ],
+ "food": [
+  "The food is plain Canarian country cooking. Firgas is known for watercress, grown since the 1930s in running spring water and now on small terraces in the San Antón district. It goes into the island's best known stew. The old mill still grinds gofio, a flour of toasted grain that is a Canarian staple.",
+  "Arucas adds rum from the Arehucas distillery and bananas from the fields around the house. Its factories also make La Isleña pasta and Bandama biscuits."
+ ],
+ "dishes": [
+  {
+   "name": "Potaje de berros",
+   "what": "A thick watercress stew, the best known dish of Firgas."
+  },
+  {
+   "name": "Gofio",
+   "what": "Flour of toasted grain, ground at the Firgas mill and eaten with milk, soup or stew."
+  },
+  {
+   "name": "Ron Arehucas",
+   "what": "Rum made from sugar cane at the distillery in Arucas."
+  },
+  {
+   "name": "Agua de Firgas",
+   "what": "Spring water bottled at Las Madres by a company formed in 1930."
+  },
+  {
+   "name": "Plátanos de Arucas",
+   "what": "Canary bananas, the crop of the fields around the house."
+  }
+ ],
+ "transport": [
+  "The GC-2 motorway runs along the coast just north of Arucas and reaches Las Palmas in 20 to 25 minutes from the house. It jams towards the city on weekday mornings. The airport is on the east coast beyond Las Palmas, about 28 kilometres away in a straight line. We could not confirm the drive time.",
+  "Buses (guaguas) are run by the company Global. Line 206 follows the north coast to El Puertillo and then climbs to Arucas. Lines 205, 210, 234 and 256 also reach Arucas. We could not confirm the line numbers or times for Firgas. Weekend and fiesta services are thinner. Registered residents can travel free with an official card if they make enough trips each month; the scheme is reviewed from time to time.",
+  "Ferries to Tenerife leave from Agaete, further west along the same coast. For daily life at this house a car is needed for every trip."
+ ],
+ "daily": [
+  "The advert says a health centre, a pharmacy and a bar-restaurant are a short walk from the house. The nearest supermarkets are a HiperDino at Cardones and a Spar at Santidad Baja, each about 5 minutes by car. Arucas has the banks, offices and shops of a town of 37,000 people.",
+  "For public health care you register with the Seguridad Social (social security) and are given a family doctor. A long-term resident wrote in 2016 that public care is \"pretty good\" for accidents and urgent illness. He added that waits for tests can be months long, so many locals pay for private care.",
+  "Island prices in late 2025 were about 10 euros for a cheap main meal and 2.10 euros for a cappuccino. Basic bills for an 85 square metre flat were about 92 euros a month, so budget more for a large house. Many households buy bottled drinking water."
+ ],
+ "family": [
+  "We could not confirm a nursery for children under 3 in Firgas or Arucas. Ask both town halls about the public escuela infantil (nursery school). Canterbury School, founded in 1972, follows the English National Curriculum. Its nursery and infant school are in the city of Las Palmas, and its main campus is about 4 kilometres outside the city. The British School of Gran Canaria, founded in 1966, teaches from infants to sixth form at Tafira. The house card gives 18 minutes to Canterbury and 19 to the British School, without traffic.",
+  "Fees at the top private schools were around 600 euros a month in 2016, a resident wrote. Ask each school for current fees and waiting lists. State schools are free, but families pay for books and materials, which he put at several hundred euros a year. There are also colegios concertados, part state-funded schools that are often Catholic.",
+  "The children's and maternity hospital, the Materno Infantil in Las Palmas, is 21.4 kilometres away, about 22 minutes. We could not confirm whether the local health centre has a paediatrician: ask before you buy. Weekend choices are ravine walks, the garden in Arucas, the sea pools at El Puertillo and the beach at Las Canteras. The San Roque fiesta has a children's day with workshops and a foam party."
+ ],
+ "residents": [
+  "We found no first-hand account by a resident of Firgas or Arucas, in English or in Spanish. The house card describes a Spanish-speaking area with few foreigners, and that fits what we read. Treat the notes below as island-wide views, not local ones.",
+  "Alex Bramwell, a British writer on the island, called the north \"the greenest area of Gran Canaria\" in 2016. He wrote that most places there are \"within 30 minutes drive of the capital city\". A property site described the north in 2025 as \"cooler and more local\" and suited to families who want space and greenery."
+ ],
+ "see": [
+  {
+   "name": "Paseo de Gran Canaria and Paseo de Canarias, Firgas",
+   "what": "A 30 metre stone water cascade down the main street, with the arms of the island's towns and relief models of each island."
+  },
+  {
+   "name": "Molino del Conde, Firgas",
+   "what": "A water mill from 1517 that still works and houses a small gofio museum; open on weekday mornings."
+  },
+  {
+   "name": "Barranco de Azuaje",
+   "what": "A lush green ravine and nature reserve with the ruins of a spa from 1868."
+  },
+  {
+   "name": "Church of San Juan Bautista, Arucas",
+   "what": "A huge dark-stone church of 1909 with carved columns and stained glass."
+  },
+  {
+   "name": "Arehucas distillery, Arucas",
+   "what": "The town's rum maker, which distils from sugar cane; ask about visits."
+  },
+  {
+   "name": "Jardín de la Marquesa, Arucas",
+   "what": "A botanical garden of more than 500 plant species, good for a morning with a small child."
+  }
+ ],
+ "photo": {
+  "file": "File:Paseo de Canarias, cities, Firgas, Gran Canaria.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Paseo_de_Canarias%2C_cities%2C_Firgas%2C_Gran_Canaria.jpg/1280px-Paseo_de_Canarias%2C_cities%2C_Firgas%2C_Gran_Canaria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paseo_de_Canarias,_cities,_Firgas,_Gran_Canaria.jpg",
+  "author": "Gerda Arendt",
+  "license": "CC BY-SA 4.0",
+  "alt": "The water cascade and tiled benches of the Paseo de Canarias in Firgas"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Gran Canaria Aeropuerto",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Firgas",
+   "url": "https://en.wikipedia.org/wiki/Firgas",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Arucas, Las Palmas",
+   "url": "https://en.wikipedia.org/wiki/Arucas,_Las_Palmas",
+   "kind": "reference"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Firgas",
+   "url": "https://www.grancanaria.com/turismo/en/tours-around-the-island/the-northern-route/firgas",
+   "kind": "official"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Arucas, fiestas and information",
+   "url": "https://grancanaria.com/turismo/en/the-island/municipios-de-gran-canaria/arucas/fiestas-and-information",
+   "kind": "official"
+  },
+  {
+   "title": "Gran Canaria Tourist Board blog: the fiesta of San Roque in Firgas (2017)",
+   "url": "https://www.grancanaria.com/blog/en/article/the-fiesta-of-san-roque-in-firgas-gran-canaria",
+   "kind": "official"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Firgas, watercress and water",
+   "url": "https://grancanaria.com/turismo/en/gastronomy/21-secret-ingredients/firgas",
+   "kind": "official"
+  },
+  {
+   "title": "Princess Hotels blog: Firgas, springs and walks",
+   "url": "https://www.princess-hotels.com/en/blog/firgas-gran-canaria",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Info: guide to the island's surf spots",
+   "url": "https://www.gran-canaria-info.com/en/content/sports-activities/water-sports/surfing/the-ultimate-guide-to-gran-canaria-top-surfing-spots",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Info: useful bus routes",
+   "url": "https://gran-canaria-info.com/en/blog/11-really-useful-gran-canaria-bus-routes",
+   "kind": "travel"
+  },
+  {
+   "title": "Divernet: top shore dives in Gran Canaria (2023)",
+   "url": "https://divernet.com/world-dives/europe/my-top-3-shore-dives-in-gran-canaria/",
+   "kind": "travel"
+  },
+  {
+   "title": "Wikipedia: Canterbury School (Gran Canaria)",
+   "url": "https://en.wikipedia.org/wiki/Canterbury_School_(Gran_Canaria)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: British School of Gran Canaria",
+   "url": "https://en.wikipedia.org/wiki/British_School_of_Gran_Canaria",
+   "kind": "reference"
+  },
+  {
+   "title": "Alex Bramwell: the ultimate guide to relocating to Gran Canaria (2016)",
+   "url": "https://medium.com/@alexbramwellgc/the-ultimate-guide-to-relocating-to-gran-canaria-e562fd7033af",
+   "kind": "resident"
+  },
+  {
+   "title": "idealista: living on Gran Canaria (October 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/10/21/868417-living-on-gran-canaria-costs-top-areas-and-expat-community",
+   "kind": "reference"
+  }
+ ]
+}

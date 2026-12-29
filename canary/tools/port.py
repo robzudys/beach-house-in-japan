@@ -53,6 +53,7 @@ const eur=n=>`${eur0(n)} (${usd(n)})`;
 rep("const SHOW=['Building','Beach','Sea view',", "const SHOW=['Verdict','Building','Pool','Beach','Sea view',")
 for k in ['deleted', 'interesting', 'seen', 'progress', 'compare']: rep('bhj_' + k, 'chm_' + k)
 rep(' (Rob, 23 Dec 2026)', '')
+rep('>Japan basics</a>', '>Canary basics</a>')
 
 # checklist, money helpers and the blocks on the card
 cut('const CHECKS={', 'function progBlock(d){', '''const CHECKS={
@@ -61,7 +62,6 @@ cut('const CHECKS={', 'function progBlock(d){', '''const CHECKS={
   zone:['Land is urban, not rustic','Is the plot classed as urban land? If it is rustic or protected land, which category, and is the house legal there?','¿El suelo está clasificado como urbano? Si es rústico o protegido, ¿de qué categoría, y cuál es la situación legal de la vivienda?'],
   struct:['Structure, wiring and damp are sound','In which year was the house built and last rewired? Is there a structural report, and any history of damp or of aluminous cement?','¿En qué año se construyó la casa y se renovó la instalación eléctrica? ¿Hay informe estructural, humedades o cemento aluminoso?'],
   util:['Mains water, sewer and power','Is the water mains or delivered, and how big is the cistern? Is there a public sewer or a septic tank? What power is contracted?','¿El agua es de red o de cuba, y qué capacidad tiene el aljibe? ¿Hay alcantarillado o fosa séptica? ¿Qué potencia eléctrica está contratada?'],
-  net:['Fibre internet','Is fibre internet connected, or can it be installed at this address?','¿Hay fibra óptica instalada, o se puede contratar en esta dirección?'],
   pool:['Pool is private, legal and working','Is the pool private to this house, is it licensed, and does it work without leaks? When was it last refurbished?','¿La piscina es privada de esta vivienda, tiene licencia y funciona sin fugas? ¿Cuándo se reformó por última vez?'],
   debts:['No debts, tenants or tourist licence problems','Is the house sold empty, with property tax and community fees paid? Is there a holiday-let licence, and does it pass to the buyer?','¿Se vende libre de inquilinos y al corriente de IBI y comunidad? ¿Tiene licencia de vivienda vacacional, y se transmite al comprador?'],
   ref:['Tax reference value is not above the price','What is the official reference value (valor de referencia de Catastro) of the property?','¿Cuál es el valor de referencia de Catastro del inmueble?'],
@@ -106,7 +106,9 @@ cut("  const aw=`<div class=\"blk\"><h3>When you are away</h3>", "  return money
 """)
 rep("['Price',d=>`¥${d.price_yen_m}M ($${d.price_usd_k}k)`],", "['Price',d=>eur(d.price_eur)],")
 rep("['Per year',d=>P(d,p=>yrange(p.cost.year)+(p.cost.estate?' plus estate fee':''))],", "['Per year',d=>P(d,p=>yrange(p.cost.year)+(p.cost.estate?' plus community fee':''))],\n   ['Pool',d=>md((d.fields||{}).Pool||'')],\n   ['School',d=>md((d.fields||{}).School||'')],")
-rep("' of 9 points')", "' of '+Object.keys(CHECKS).length+' points')")
+import re as _re
+s, _n = _re.subn(r"' of \d+ points'\)", "' of '+Object.keys(CHECKS).length+' points')", s)
+assert _n == 1, 'points count text not found'
 
 # hazard layers: Spanish and Canary WMS services instead of the Japanese tiles
 cut("const HB='https://disaportaldata.gsi.go.jp/raster/';", "document.getElementById('cardbody').addEventListener('change'", """const IDEE='https://servicios.idee.es/wms-inspire/riesgos-naturales/inundaciones',RMAP='https://idecan1.grafcan.es/ServicioWMS/RIESGOMAP',ZARI='https://idecan2.grafcan.es/ServicioWMS/ZARI';

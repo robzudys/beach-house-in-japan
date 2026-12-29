@@ -1,0 +1,322 @@
+{
+ "slug": "adeje-guia-de-isora",
+ "name": "Costa Adeje to Alcalá, the south-west of Tenerife",
+ "es": "Adeje · Playa Paraíso · Guía de Isora · Alcalá",
+ "island": "Tenerife",
+ "group": "Tenerife",
+ "houses": [
+  "9",
+  "19"
+ ],
+ "climate": {
+  "station": "Tenerife Sur Aeropuerto",
+  "km": 22,
+  "station_elev_m": 64,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C429I&k=coo",
+  "high": [
+   21.7,
+   22.0,
+   23.1,
+   23.1,
+   23.9,
+   25.4,
+   27.7,
+   28.4,
+   27.9,
+   26.8,
+   24.8,
+   22.8
+  ],
+  "low": [
+   15.2,
+   15.0,
+   15.6,
+   16.0,
+   17.0,
+   18.8,
+   20.2,
+   21.1,
+   21.1,
+   20.0,
+   18.2,
+   16.5
+  ],
+  "rain": [
+   17,
+   20,
+   15,
+   7,
+   1,
+   0,
+   0,
+   1,
+   4,
+   12,
+   26,
+   30
+  ],
+  "sun": [
+   193,
+   195,
+   226,
+   219,
+   246,
+   259,
+   295,
+   277,
+   213,
+   214,
+   193,
+   195
+  ],
+  "note": "The station is on the windier south-east coast, 22 to 30 km from the houses; this coast is calmer, and the Alcalá farm is higher and a little cooler."
+ },
+ "tagline": "Tenerife's sunniest, busiest coast: resort estates in Adeje and a working fishing village at Alcalá",
+ "intro": [
+  "The south-west coast of Tenerife faces the island of La Gomera. It is sheltered from the wind and gets very little rain. The coast of Adeje is built up with hotels and resort estates. Adeje had 50,549 residents in 2024, and its page on Wikipedia claims the highest concentration of five-star hotels in Europe.",
+  "Further north the hotels thin out. Guía de Isora is a farming municipality that runs from the foot of the Pico Viejo volcano, at about 2,700 metres, down to the sea. Its coast is banana and tomato country, with the fishing villages of Alcalá and Playa San Juan. Tourism has arrived there too, with luxury hotels and a golf course, but Alcalá keeps its traditional fishing.",
+  "The two houses show the two faces of this coast. One is in Playa Paraíso, a resort estate in Adeje among hotels and apartment blocks. The other is a small farm on a dry hillside above Alcalá, reached by a track."
+ ],
+ "facts": [
+  [
+   "Population",
+   "50,549 in Adeje (2024, national statistics); figures for Guía de Isora and Alcalá not confirmed"
+  ],
+  [
+   "Municipality",
+   "Adeje for Playa Paraíso; Guía de Isora (143 square kilometres) for Alcalá"
+  ],
+  [
+   "Height above the sea",
+   "Playa Paraíso about 40 m; the Alcalá farm about 240 m at the map pin (the advert says 320 m)"
+  ],
+  [
+   "Nearest full-service town",
+   "Costa Adeje and Adeje town for Playa Paraíso; Playa San Juan and Guía de Isora town for Alcalá"
+  ],
+  [
+   "Airport",
+   "Tenerife South, about 22 km from Playa Paraíso and 30 km from Alcalá in a straight line; drive time not confirmed, and queues on the TF-1 add to it"
+  ],
+  [
+   "Main hospital",
+   "Hospital del Sur in Arona, about 16 min from Playa Paraíso and 25 min from Alcalá by car without traffic"
+  ]
+ ],
+ "good": [
+  "This is one of the sunniest, calmest parts of Tenerife, and it is warm all year.",
+  "The sea is sheltered, with small coves for children and dive sites that can be used almost every day.",
+  "About 200 pilot whales live off this coast all year, and several kinds of dolphin are present.",
+  "Costa Adeje International School is 10 minutes from Playa Paraíso and 19 from Alcalá by car, without traffic.",
+  "Alcalá and Playa San Juan are real villages, with fishing, small beaches and a weekly market, a short drive below the farm."
+ ],
+ "hard": [
+  "The TF-1 motorway between Adeje and the airport is heavily congested at peak times; the planned third lane has no start date.",
+  "Playa Paraíso is a resort district with a mostly foreign, seasonal population, so neighbours change often.",
+  "Tens of thousands of islanders have marched against mass tourism since 2024, and holiday lets are a sore subject.",
+  "From Alcalá the school and hospital runs are long, and the farm is reached by a track.",
+  "The local beaches are small coves of grey sand or pebbles, one of them man-made, and not long natural beaches."
+ ],
+ "weather": [
+  "The official figures come from Tenerife South airport, on the south-east coast. January days there average 21.7 degrees and nights 15.2. August days average 28.4 and nights 21.1. Rain is rare: about 132 millimetres a year, on about 15 days, nearly all from October to March. A station in Adeje town, at 130 metres, records about 145 millimetres a year.",
+  "The airport coast is windy. This coast is calmer. The house cards describe the Alcalá coast as one of the sunniest, calmest parts of Tenerife. Wikipedia classes Adeje's climate as hot desert. Calima is dust blown from the Sahara. It usually comes in summer and lasts 3 to 5 days. It cuts visibility and can trouble people with breathing problems. Ask neighbours how hot the house gets on those days.",
+  "For a house this means sun on most days of the year, very little rain and a garden that lives on piped water. Shade and good ventilation matter more than heating. A pool can be used for many months, but ask about the price of water. The Alcalá farm sits higher and will be a little cooler at night."
+ ],
+ "nature": [
+  "The land rises fast from the coast to Teide National Park. Above about 1,000 metres lies the Corona Forestal, a ring of pine forest. Adeje has the Barranco del Infierno, a gorge listed among its main sights. In Guía de Isora, much of the ground is lava. The coast there has cliffs about 40 metres high, the Acantilados de la Isorana, home to seabirds such as shearwaters.",
+  "The sea is the great natural wealth. The strip of water from Teno to Rasca is protected under European law. In January 2021 it was named a Whale Heritage Site by the World Cetacean Alliance, the first in Europe and the third in the world. About 200 pilot whales live here all year, and several kinds of dolphin are seen."
+ ],
+ "sea": [
+  "The beaches are small and sheltered. Playa Las Galgas, in Playa Paraíso, is a man-made cove about 300 metres from the house pin. Playa de Ajabo in Callao Salvaje is a small grey-sand beach about a kilometre away. Below the farm, Alcalá has a small pebble beach off the main square and coves at La Jaquita. Playa San Juan has a sheltered beach of pebbles and sand.",
+  "Diving is possible all year. El Puertito, a small bay beside Playa Paraíso, is the nearest site and is widely advertised for its sea turtles. We did not open a source that confirms how often turtles are seen. Los Gigantes, further north, is the other well known area. Visibility is usually 15 to 30 metres. Dive shops in Costa Adeje include Ocean Trek and Blue Bottom Diving.",
+  "The water is about 19 degrees in February and March and 23 to 24 degrees in September and October. For surf, the house cards name Las Américas, 16 minutes from Playa Paraíso and 24 from Alcalá. A travel guide warns of a strong current on the Alcalá coast. Families there use the natural rock pools beside La Jaquita, which fill at high tide. We did not confirm lifeguard cover."
+ ],
+ "culture": [
+  "About a century before the Spanish conquest of 1494, Adeje was the seat of one of the Guanche kingdoms of Tenerife. The old town, 4 kilometres inland, keeps the Casa Fuerte (a fortified manor), the church of Santa Úrsula and a former Franciscan convent. The resort coast below it is new.",
+  "Guía de Isora has a different story. In 1558 a visitor described the area as empty. Settlers from La Gomera founded the first village. In the 19th century people lived from cochineal, an insect farmed for red dye. When that trade failed, many emigrated to America. Water tunnels dug from the 1940s and 1950s allowed tomatoes and bananas to be grown for export.",
+  "So the two places feel different. Playa Paraíso is a resort district with a mostly foreign, seasonal population. Alcalá is a working village that keeps its fishing, although it is now the main tourist centre of its municipality. Guía de Isora's old centre, up the hill, has been a protected historic site since 2009."
+ ],
+ "customs": [
+  "In the villages, life is local and Spanish, and the fiestas of each parish are the big social events. The resort population is mostly foreign, so expect to hear many languages there. The town hall, the health centre and state school work in Spanish. A bus is called a guagua here. We did not confirm shop opening hours for either place.",
+  "Tourism is a tense subject. On 18 May 2025 islanders marched under the slogan \"Canarias tiene un límite\" (the Canaries have a limit). It was the third such protest since April 2024. Police counted about 15,000 marchers on Tenerife, and organisers claimed 90,000 or more. They asked for no new hotels and strict control of holiday lets. A Canary law in force since late 2025 already blocks new holiday-let registrations in most places."
+ ],
+ "festivals": [
+  {
+   "when": "February",
+   "name": "Carnival in Guía de Isora",
+   "what": "A week of carnival that ends with the Quema de El Lucas, the burning of a carnival figure."
+  },
+  {
+   "when": "Date not confirmed",
+   "name": "Fiesta del Son, Alcalá",
+   "what": "A village fiesta with Cuban music and food, when people dress in white; described by a visitor in 2018."
+  },
+  {
+   "when": "Dates not confirmed",
+   "name": "Romerías of San Isidro and San Roque",
+   "what": "Country pilgrimages in traditional dress in Guía de Isora."
+  },
+  {
+   "when": "Dates not confirmed",
+   "name": "Fiestas of the Virgen de la Luz and the Cristo de la Dulce Muerte",
+   "what": "The patron saint fiestas of Guía de Isora town."
+  },
+  {
+   "when": "Dates not confirmed",
+   "name": "Festival Internacional de Documentales del Sur",
+   "what": "A documentary film festival held in Guía de Isora."
+  }
+ ],
+ "food": [
+  "Local cooking is Canarian: fresh fish, salted potatoes with mojo sauce, goat cheese and gofio, a flour of roasted maize. Guía de Isora grows bananas, tomatoes, vines, figs and almonds. The largest tomato cooperative in the Canaries is in the village of Tejina.",
+  "Tenerife has five wine regions. One of them, Ycoden-Daute-Isora, takes part of its name from this district."
+ ],
+ "dishes": [
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce of oil, garlic, vinegar and spices."
+  },
+  {
+   "name": "Caldo de pescado",
+   "what": "Fish soup made with local fish such as cherne (wreckfish), mero or sama."
+  },
+  {
+   "name": "Sancocho canario",
+   "what": "Boiled fish with potatoes, sweet potato, gofio and mojo, served in a pot on Tenerife."
+  },
+  {
+   "name": "Gofio escaldado (escaldón)",
+   "what": "Gofio flour stirred into hot fish stock with onion."
+  },
+  {
+   "name": "Bienmesabe",
+   "what": "A sweet paste of almonds, honey and sugar, often served with ice cream."
+  }
+ ],
+ "transport": [
+  "Tenerife South airport is in Granadilla de Abona. Adeje town is about 17 kilometres north-west of it. The TF-1 motorway links the airport, Los Cristianos, Las Américas and Adeje. Alcalá is on the TF-47 coast road, which is slow by day because of its many pedestrian crossings. We did not confirm drive times to the airport.",
+  "The TF-1 is the weak point. About 94,000 vehicles a day use the 23 kilometres between San Isidro and Adeje. A third lane from Oroteanda to Las Américas was approved in November 2025 at 175 million euros. A year later it still had no start date. A tunnel project between Las Américas and Fañabé, awarded in 2023, has stopped, and the contract is being cancelled.",
+  "Buses on Tenerife are run by Titsa. A 2021 travel guide lists lines 473, 477 and 494 for Alcalá. We did not confirm the lines for Playa Paraíso. From the Alcalá farm a car is needed for everything. In Playa Paraíso shops and restaurants are on foot, but school, hospital and big supermarkets need a car."
+ ],
+ "daily": [
+  "From Playa Paraíso, a Lidl and a Mercadona supermarket are 4 to 5 kilometres away, about 8 minutes by car. Costa Adeje has large shopping centres, including Siam Mall with free parking. From the Alcalá farm, the nearest Mercadona is in Puerto Santiago, about 14 minutes away. A HiperDino in Guía de Isora town is about 18 minutes away. Alcalá and Playa San Juan have small shops 5 to 10 minutes down the hill. Alcalá holds a market on Monday mornings in Plaza del Llano.",
+  "The public hospital for the south is Hospital del Sur in Arona. In 2024 it had adult and children's emergency rooms, four operating theatres, scanners and clinics in more than 14 specialities. Complex cases go to the Candelaria hospital in Santa Cruz, about an hour from Playa Paraíso. Private hospitals such as Hospiten Sur also serve the resorts. We could not open their pages, so their services are not confirmed here.",
+  "Guía de Isora is rich in water for the south-west, with more than 40 water tunnels. The Playa Paraíso house is in a complex and probably pays a community fee. We did not confirm mains water or sewage for the farm, which stands on rural land. Check these before any offer. We did not confirm which languages are spoken in local shops and offices."
+ ],
+ "family": [
+  "State school starts at age 3 and teaches in Spanish. We did not confirm the names of the state schools or public nurseries near either house. Ask the two town halls about places for children under 3.",
+  "Two international schools are in reach. Costa Adeje International School opened in 1986 and has about 900 to 1,000 pupils of 40 nationalities. Spanish is its main language, with English from preschool and German later. It follows the Spanish system and adds an American diploma. It takes children from 4 months to 18 years. It is 10 minutes from Playa Paraíso and 19 from Alcalá by car, and its school bus has a Los Gigantes route. Listed fees for 2026 to 2027 run from 3,130 to 6,190 euros a year. Wingate School in Arona is British, for ages 3 to 18, and is 20 minutes from Playa Paraíso.",
+  "For a sick child, Hospital del Sur has a children's emergency room and has held paediatric clinics since March 2024. At weekends families use the sheltered coves, go out on a whale-watching boat, visit Siam Park or drive up to the pine forest and Teide. We did not confirm playgrounds or sports clubs near the houses."
+ ],
+ "residents": [
+  "We found no published account by a resident of Playa Paraíso or Alcalá that we could read in full. This section therefore rests on local news only.",
+  "The news shows what local people complain about. They complain about the daily queues on the TF-1 and about the years of delay to the third lane. They also complain about the cost of housing and the spread of holiday lets, which brought the large marches of 2024 and 2025."
+ ],
+ "see": [
+  {
+   "name": "Barranco del Infierno",
+   "what": "A gorge in the hills of Adeje, listed among the main sights of the municipality."
+  },
+  {
+   "name": "Adeje old town",
+   "what": "The Casa Fuerte, the church of Santa Úrsula and a former Franciscan convent, 4 kilometres from the coast."
+  },
+  {
+   "name": "Whale watching in the Teno-Rasca strip",
+   "what": "Boat trips to see the resident pilot whales and dolphins in Europe's first Whale Heritage Site."
+  },
+  {
+   "name": "Alcalá and Playa San Juan",
+   "what": "Two coastal villages below the farm, with small beaches, a seafront walk and a Monday market in Alcalá."
+  },
+  {
+   "name": "Guía de Isora old centre",
+   "what": "A protected historic town at about 580 metres, with the church of Nuestra Señora de la Luz."
+  },
+  {
+   "name": "Siam Park",
+   "what": "A well known water park in Costa Adeje."
+  }
+ ],
+ "photo": {
+  "file": "File:Bananenplantage auf Teneriffa, Spanien (48225460801).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bananenplantage_auf_Teneriffa%2C_Spanien_%2848225460801%29.jpg/1280px-Bananenplantage_auf_Teneriffa%2C_Spanien_%2848225460801%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bananenplantage_auf_Teneriffa,_Spanien_(48225460801).jpg",
+  "author": "dronepicr",
+  "license": "CC BY 2.0",
+  "alt": "Banana plantations running down to the coast of Tenerife"
+ },
+ "sources": [
+  {
+   "title": "AEMET: climate normals for Tenerife Sur Aeropuerto, 1981-2010",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C429I&k=coo",
+   "kind": "official"
+  },
+  {
+   "title": "Wikiwand: Adeje",
+   "url": "https://www.wikiwand.com/en/articles/Adeje",
+   "kind": "reference"
+  },
+  {
+   "title": "EcuRed: Guía de Isora",
+   "url": "https://www.ecured.cu/Gu%C3%ADa_de_Isora",
+   "kind": "reference"
+  },
+  {
+   "title": "Canarian Weekly: Tenerife is Europe's first Whale Heritage Site (28 January 2021)",
+   "url": "https://canarianweekly.com/posts/tenerife-first-whale-heritage-site-europe",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: thousands march for a change in the tourism model (19 May 2025)",
+   "url": "https://rtvc.es/canarias-manifestaciones-18m-15-mayo-2025/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: the pending third lane of the TF-1 (29 November 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/11/radiografia-de-un-tercer-carril-pendiente/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: specialities at Hospital del Sur (March 2024)",
+   "url": "https://diariodeavisos.elespanol.com/2024/03/especialidades-hospital-sur-tenerife/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: plans for a larger Hospital del Sur (3 July 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/07/ampliacion-del-hospital-del-sur-de-tenerife/",
+   "kind": "news"
+  },
+  {
+   "title": "International Schools Database: schools in Tenerife",
+   "url": "https://www.international-schools-database.com/in/tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Wingate School (Spain)",
+   "url": "https://en.wikipedia.org/wiki/Wingate_School_(Spain)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Calima (Saharan sand)",
+   "url": "https://en.wikipedia.org/wiki/Calima_(Saharan_sand)",
+   "kind": "reference"
+  },
+  {
+   "title": "Doris: Costa Adeje International School profile",
+   "url": "https://www.doris.school/schools/spain/costa-adeje-international-school",
+   "kind": "reference"
+  },
+  {
+   "title": "Guide to Canary Islands: Alcalá (2021)",
+   "url": "https://www.guidetocanaryislands.com/alcala-tenerife/",
+   "kind": "travel"
+  }
+ ]
+}

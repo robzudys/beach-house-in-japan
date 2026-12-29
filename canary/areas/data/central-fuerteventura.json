@@ -1,0 +1,337 @@
+{
+ "slug": "central-fuerteventura",
+ "name": "Central Fuerteventura: Casillas del Ángel and Caleta de Fuste",
+ "es": "Casillas del Ángel · Puerto del Rosario · Caleta de Fuste · Antigua",
+ "island": "Fuerteventura",
+ "group": "Fuerteventura",
+ "houses": [
+  "12",
+  "20"
+ ],
+ "climate": {
+  "station": "Fuerteventura Aeropuerto",
+  "km": 5,
+  "station_elev_m": 25,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C249I&k=coo",
+  "high": [
+   20.6,
+   21.0,
+   22.2,
+   22.9,
+   24.1,
+   25.8,
+   27.3,
+   27.8,
+   27.5,
+   26.1,
+   24.0,
+   22.0
+  ],
+  "low": [
+   14.7,
+   14.8,
+   15.5,
+   16.0,
+   17.1,
+   19.1,
+   20.8,
+   21.5,
+   21.2,
+   19.8,
+   17.7,
+   15.9
+  ],
+  "rain": [
+   14,
+   16,
+   12,
+   5,
+   1,
+   0,
+   0,
+   0,
+   2,
+   8,
+   13,
+   26
+  ],
+  "sun": [
+   190,
+   190,
+   233,
+   242,
+   280,
+   285,
+   294,
+   289,
+   246,
+   227,
+   203,
+   186
+  ],
+  "note": "The Caleta de Fuste house is on the coast 5 km from the station; Casillas del Ángel is 11 km inland at about 220 m, with no official figures of its own."
+ },
+ "tagline": "A dry, windy desert island: a quiet inland village and a resort bay beside the airport",
+ "intro": [
+  "Fuerteventura is the second largest Canary Island and the oldest. It lies only 97 kilometres from the coast of Africa. It is long, low and almost bare, with one of the largest desert landscapes in the European Union. About 131,000 people live here, the fourth largest population among the islands. Tourism is the main business.",
+  "The middle of the island holds the capital, Puerto del Rosario, the airport, the port and the only general hospital. Both houses are within 15 minutes of all of these, but they are in very different places.",
+  "Casillas del Ángel is a small village about 10 kilometres inland, on an open plain with bare hills behind. It has almost no services and is very quiet. Caleta de Fuste is a purpose-built holiday resort on the coast, 10 minutes south of the airport. It has hotels, golf courses, a sheltered beach and a large British and Irish community."
+ ],
+ "facts": [
+  [
+   "Population",
+   "About 131,500 on the island (April 2026); Antigua municipality 11,948 (2018); the two villages not confirmed"
+  ],
+  [
+   "Municipality",
+   "Puerto del Rosario for Casillas del Ángel (290 square kilometres); Antigua for Caleta de Fuste (251 square kilometres)"
+  ],
+  [
+   "Height above the sea",
+   "Casillas del Ángel about 220 m; Caleta de Fuste about 15 m"
+  ],
+  [
+   "Nearest full-service town",
+   "Puerto del Rosario, the island capital, about 12 minutes from Casillas del Ángel and 10 from Caleta de Fuste"
+  ],
+  [
+   "Airport",
+   "Fuerteventura Airport at El Matorral: 5 km in a straight line, about 10 min from Caleta de Fuste; 11 km, about 15 min from Casillas del Ángel"
+  ],
+  [
+   "Main hospital",
+   "Hospital General de Fuerteventura in Puerto del Rosario, about 12 to 13 min by car from either house"
+  ]
+ ],
+ "good": [
+  "The airport records about 2,800 hours of sun and under 100 millimetres of rain a year, with mild winters.",
+  "Airport, capital and hospital are all 10 to 15 minutes by car from both houses.",
+  "Caleta de Fuste has a shallow, sheltered bay about 400 metres from the house, good for a small child.",
+  "The island has about 50 kilometres of white sand beaches and famous surf, windsurf and kite spots.",
+  "Life is slow and uncrowded, and one guide for buyers calls Caleta de Fuste a safe place for families."
+ ],
+ "hard": [
+  "We could not confirm any international school on Fuerteventura; this is the main problem for a family.",
+  "It is windy all year, and Saharan dust can cut visibility and raise the temperature by about 10 degrees.",
+  "It is a small island: one general hospital, few well-paid jobs outside tourism, and imported goods that cost more.",
+  "Fresh water comes from desalination plants, so ask what water costs for a garden and a pool.",
+  "Casillas del Ángel has almost no services, and the surf beaches of the north are 37 to 43 minutes away."
+ ],
+ "weather": [
+  "The official figures come from Fuerteventura airport, on the coast, 5 to 11 kilometres from the houses. January days average 20.6 degrees and nights 14.7. August days average 27.8 and nights 21.5. Rain is very rare: about 98 millimetres a year on about 16 days. December is the wettest month, with 26 millimetres. From May to August almost none falls.",
+  "Wind is the real weather here. Wikipedia describes the island as mild but windy all year. The sky is often partly cloudy: the airport counts only about 69 fully clear days a year. Calima is dust blown from the Sahara. It usually comes in summer and lasts 3 to 5 days. It can cut visibility to 100 or 200 metres, raise the temperature by about 10 degrees and trouble people with breathing problems.",
+  "For a house this means sun and dry air, little need for heating on the coast, and dust on everything after a calima. On a windy island, look at how sheltered the pool and terrace are when you visit. Tap water comes from desalination plants that run on electricity, so ask about water bills. Casillas del Ángel is inland and higher, so nights there may be cooler; we found no figures."
+ ],
+ "nature": [
+  "The whole island and its sea became a UNESCO biosphere reserve on 27 May 2009. It is the oldest island of the group, low and dry. The highest point is only 807 metres. Farmers caught the rare rain in fields called gavias, built to hold water.",
+  "Wildlife is that of a desert. The island has the largest known population of the houbara bustard, a desert bird. The Egyptian vulture survives here and nowhere else in the Canaries. Goats have overgrazed the coastal plants, and up to 80 percent of winter rain now runs into the sea. Offshore, 22 kinds of whale and dolphin and 4 kinds of sea turtle are often seen. The municipality of Antigua has the lava field of Malpaís Grande and the crater of Gairía."
+ ],
+ "sea": [
+  "Fuerteventura has 152 beaches. About 50 kilometres of them are white sand and about 25 are black shingle. For a small child the best is on the doorstep of the resort house. Playa del Castillo in Caleta de Fuste is a shallow, sheltered horseshoe bay. From Casillas del Ángel the nearest beach is Playa Blanca in Puerto del Rosario, about 10 kilometres away. It is a town beach with waves and has lifeguards in season.",
+  "The surf is on the north and west coasts, around Corralejo and El Cotillo. The house cards put Corralejo 37 minutes from Casillas del Ángel and 43 from Caleta de Fuste. Windsurfers use Corralejo and the long beaches of Sotavento in the south. A world championship has been held at Sotavento since 1985. The open beaches have waves and wind, so ask the lifeguards before a child swims.",
+  "Diving is possible all year on the sheltered east coast. Deep Blue Diving works from the harbour at Caleta de Fuste, 2 minutes from the house there. The water is about 18 degrees in February and March and 22 to 23 in September and October. Visibility is usually 15 to 25 metres."
+ ],
+ "culture": [
+  "The first islanders probably came from North Africa. They were called Mahos, and islanders are still called majoreros. Jean de Béthencourt and Gadifer de la Salle began the conquest in 1402. Betancuria was founded inland in 1404 and became the capital in 1405. In 1593 a raid from North Africa reached it. After that, forts were built on the coast and people were moved inland.",
+  "Life was hard for centuries. Famines pushed many people to Tenerife and Gran Canaria. Farming declined after droughts, and goats stayed at the centre of the economy. The capital moved to the coast around 1860, to a fishing harbour called Puerto de Cabras, the Port of the Goats. It was renamed Puerto del Rosario in the 1950s.",
+  "Tourism came late. The first tourist hotel opened in 1965 and the airport in 1969. Caleta de Fuste grew as a resort beside a harbour that has a stone tower from 1743. It is now the largest community in the municipality of Antigua. Casillas del Ángel has stayed a village, and its main event is the fiesta of Santa Ana in July."
+ ],
+ "customs": [
+  "The pace is slow. A British resident who moved here in 2013 calls it \"certainly relaxed\" and adds: \"Some might say even horizontal.\" He also warns that modern fiesta music is played \"ridiculously loud\" until 5 or 6 in the morning. Ask how close the fiesta ground is to the house.",
+  "Spanish is the language of the villages, the town halls, the schools and the health service. In Caleta de Fuste you will hear a lot of English. The same resident's advice is: \"Start learning Spanish as soon as possible.\" Local sports include Canarian wrestling, held in 14 sand rings on the island, and juego del palo, a stick-fighting art. We did not confirm shop opening hours."
+ ],
+ "festivals": [
+  {
+   "when": "February and March",
+   "name": "Carnival",
+   "what": "Each town on the island holds its own carnival."
+  },
+  {
+   "when": "July",
+   "name": "Fiestas de Santa Ana, Casillas del Ángel",
+   "what": "The village fiesta, with a pilgrimage, a procession and open-air dances; it ran from 11 to 26 July in 2026."
+  },
+  {
+   "when": "Late July",
+   "name": "Windsurf and wingfoil world cup, Sotavento",
+   "what": "The island's biggest sports event, on La Barca beach in the south; it ran from 18 July to 2 August in 2025."
+  },
+  {
+   "when": "Third Saturday of September",
+   "name": "Virgen de la Peña, Betancuria",
+   "what": "A religious fiesta held in the old capital, Betancuria."
+  },
+  {
+   "when": "Around 7 October",
+   "name": "Our Lady of the Rosary, Puerto del Rosario",
+   "what": "The fiesta of the capital, Puerto del Rosario."
+  }
+ ],
+ "food": [
+  "This is goat country. Goat is the main meat, and the island's cheese, queso majorero, has a protected name under European law. It is a firm cheese made from the rich milk of the local Majorera goat. The rind is rubbed with oil, paprika or roasted gofio flour.",
+  "The rest is plain Canarian cooking: salted potatoes with mojo sauce, stews, gofio, and seafood such as mussels and limpets. Many goods are imported, which raises prices in the shops."
+ ],
+ "dishes": [
+  {
+   "name": "Queso majorero",
+   "what": "Firm goat cheese from the island, sold young or aged, with a rind of oil, paprika or gofio."
+  },
+  {
+   "name": "Carne de cabra",
+   "what": "Goat, the main meat of the island."
+  },
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce of oil, garlic and spices."
+  },
+  {
+   "name": "Sancocho",
+   "what": "Boiled fish with potatoes, sweet potato, gofio and mojo."
+  },
+  {
+   "name": "Puchero canario",
+   "what": "A thick soup of meat, chickpeas, maize, sweet potato and vegetables."
+  }
+ ],
+ "transport": [
+  "Fuerteventura Airport is at El Matorral, about 5 kilometres south of Puerto del Rosario. It has flights to more than 80 places and handled 5.6 million passengers in 2016. Binter flies to the other islands. Gran Canaria, Tenerife and mainland Spain are a flight or a ferry away.",
+  "Ferries leave from four ports. Puerto del Rosario has ships to Gran Canaria. Corralejo, in the north, links to Lanzarote. Gran Tarajal and Morro Jable, in the south, link to Gran Canaria, and Morro Jable also to Tenerife.",
+  "Buses are run by Tiadhe. In a 2019 list, line 03 links Puerto del Rosario, the airport and Caleta de Fuste. Line 06 goes to Corralejo and line 01 to Morro Jable. We did not confirm a bus for Casillas del Ángel. A car is needed there for everything. In Caleta de Fuste the beach and shops are close, but school and hospital trips still need a car."
+ ],
+ "daily": [
+  "From Casillas del Ángel the nearest supermarkets are a Lidl and a HiperDino, 9 to 11 kilometres away towards the capital. The village itself has almost no shops. In Caleta de Fuste a Eurospar is about 2 kilometres from the house and a Lidl about 3.",
+  "The Hospital General de Fuerteventura opened in 1982 on the airport road in Puerto del Rosario. A hospital guide lists an emergency department, intensive care, paediatrics, gynaecology and obstetrics, and most common specialities. We did not confirm the number of beds, or which cases are flown to Gran Canaria.",
+  "A guide for buyers put the average rent at about 700 euros a month in 2024. It says imported goods, electricity and water push costs up, while a lower sales tax than mainland Spain helps. Caleta de Fuste has a large British and Irish community; Casillas del Ángel is a local village."
+ ],
+ "family": [
+  "School is the hard question. We searched for an international or British school on Fuerteventura and could not confirm one. The island has 116 schools with about 14,300 pupils, among them 45 primary and 10 secondary schools. These follow the Spanish system in Spanish. Schooling in English would probably mean another island.",
+  "We did not confirm nurseries for children under 3 near either house, so ask both town halls. For health, the general hospital lists a paediatric service and is 12 to 13 minutes away. We did not confirm the health centres or paediatricians in Caleta de Fuste or the village.",
+  "For a small child, daily life is easier in Caleta de Fuste: a calm beach, other English speakers and shops close by. Casillas del Ángel offers space, silence and a big plot, with every outing by car. At weekends families can go to the beach, the dunes of Corralejo or a village fiesta. Older children can learn to surf, windsurf and dive."
+ ],
+ "residents": [
+  "We found no published account by a resident of Casillas del Ángel or Caleta de Fuste. The nearest is a 2016 interview with an Englishman who moved to the north of the island in 2013. He enjoys the relaxed pace. He also says well-paid jobs \"are hard to come by\" because most work is in tourism. He advises renting for six months before buying, because \"Buying costs are high here.\"",
+  "A 2024 guide for buyers lists the low population and mild weather as the good side. It lists the narrow job market and the cost of imported goods as the bad side. Islanders have their own worries about growth. On 18 May 2025 between 500 and 1,500 people marched on Fuerteventura against mass tourism, on the same day as far larger marches on Tenerife."
+ ],
+ "see": [
+  {
+   "name": "Betancuria",
+   "what": "The first capital, founded inland in 1404, now inside the Betancuria rural park."
+  },
+  {
+   "name": "Caleta de Fuste tower",
+   "what": "A stone fort tower built in 1743, beside the harbour of the resort."
+  },
+  {
+   "name": "Salinas de El Carmen",
+   "what": "Old salt works in the municipality of Antigua, begun around 1800."
+  },
+  {
+   "name": "Corralejo and Lobos",
+   "what": "The surf town of the north, its dune reserve, and the small island of Lobos, a natural park."
+  },
+  {
+   "name": "Playas de Sotavento",
+   "what": "Long sandy beaches in the south, home of the windsurf world championship."
+  },
+  {
+   "name": "Atalayita and Malpaís Grande",
+   "what": "The remains of a village of the first islanders and a protected lava field, both in the municipality of Antigua."
+  }
+ ],
+ "photo": {
+  "file": "File:Antigua Caleta de Fuste - Calle del Castillo - Castillo 01 ies.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Antigua_Caleta_de_Fuste_-_Calle_del_Castillo_-_Castillo_01_ies.jpg/1280px-Antigua_Caleta_de_Fuste_-_Calle_del_Castillo_-_Castillo_01_ies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antigua_Caleta_de_Fuste_-_Calle_del_Castillo_-_Castillo_01_ies.jpg",
+  "author": "Frank Vincentz",
+  "license": "CC BY-SA 3.0",
+  "alt": "The old stone tower at Caleta de Fuste"
+ },
+ "sources": [
+  {
+   "title": "AEMET: climate normals for Fuerteventura Aeropuerto, 1981-2010",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C249I&k=coo",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Fuerteventura",
+   "url": "https://en.wikipedia.org/wiki/Fuerteventura",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikiwand: Fuerteventura",
+   "url": "https://origin-production.wikiwand.com/en/Fuerteventura",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Caleta de Fuste",
+   "url": "https://en.wikipedia.org/wiki/Caleta_de_Fuste",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Antigua, Fuerteventura",
+   "url": "https://en.wikipedia.org/wiki/Antigua,_Fuerteventura",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikiwand: Puerto del Rosario",
+   "url": "https://www.wikiwand.com/en/articles/Puerto_del_Rosario",
+   "kind": "reference"
+  },
+  {
+   "title": "Spanish Ministry for the Ecological Transition: Fuerteventura biosphere reserve",
+   "url": "https://www.miteco.gob.es/en/parques-nacionales-oapn/reservas-biosfera-mab/programa-mab-espana/nuestras-reservas-de-la-biosfera/fuerteventura.html",
+   "kind": "official"
+  },
+  {
+   "title": "Redacción Médica: Hospital General de Fuerteventura (2019)",
+   "url": "https://www.redaccionmedica.com/recursos-salud/hospitales-espana/hospital-general-de-fuerteventura",
+   "kind": "reference"
+  },
+  {
+   "title": "Hello Canary Islands: Santa Ana festivities in Casillas del Ángel, 2026",
+   "url": "https://www.hellocanaryislands.com/events/fuerteventura/casillas-de-angel-festivities/",
+   "kind": "official"
+  },
+  {
+   "title": "Canarian Weekly: the windsurfing world cup returns to Sotavento (16 July 2025)",
+   "url": "https://canarianweekly.com/posts/Windsurfing-World-Cup-returns-to-Sotavento-in-Fuerteventura",
+   "kind": "news"
+  },
+  {
+   "title": "Wikipedia: Majorero cheese",
+   "url": "https://en.wikipedia.org/wiki/Majorero",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Calima (Saharan sand)",
+   "url": "https://en.wikipedia.org/wiki/Calima_(Saharan_sand)",
+   "kind": "reference"
+  },
+  {
+   "title": "Guide to Canary Islands: Fuerteventura buses (2019)",
+   "url": "https://www.guidetocanaryislands.com/amp/fuerteventura-buses/",
+   "kind": "travel"
+  },
+  {
+   "title": "idealista: living on Fuerteventura, pros and cons (March 2024)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2024/03/06/176394-living-on-fuerteventura-what-its-like-pros-and-cons",
+   "kind": "travel"
+  },
+  {
+   "title": "Expat.com: interview with a British resident of Fuerteventura (2016)",
+   "url": "https://www.expat.com/en/expat-mag/685-interview-of-an-uk-expat-john-in-fuerteventura-canary-islands.html",
+   "kind": "resident"
+  },
+  {
+   "title": "RTVC: thousands march for a change in the tourism model (19 May 2025)",
+   "url": "https://rtvc.es/canarias-manifestaciones-18m-15-mayo-2025/",
+   "kind": "news"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "slug": "tabaiba-radazul",
+ "name": "Tabaiba and Radazul, the coast south of Santa Cruz",
+ "es": "Tabaiba · Radazul · El Rosario",
+ "island": "Tenerife",
+ "group": "Tenerife",
+ "houses": [
+  "11"
+ ],
+ "climate": {
+  "station": "Santa Cruz de Tenerife",
+  "km": 10,
+  "station_elev_m": 36,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C449C",
+  "high": [
+   21.0,
+   21.2,
+   22.1,
+   22.7,
+   24.1,
+   26.2,
+   28.7,
+   29.0,
+   28.1,
+   26.3,
+   24.1,
+   22.1
+  ],
+  "low": [
+   15.4,
+   15.3,
+   15.9,
+   16.5,
+   17.8,
+   19.5,
+   21.2,
+   21.9,
+   21.7,
+   20.3,
+   18.4,
+   16.6
+  ],
+  "rain": [
+   32,
+   35,
+   38,
+   12,
+   4,
+   1,
+   0,
+   2,
+   7,
+   19,
+   34,
+   43
+  ],
+  "sun": [
+   178,
+   186,
+   221,
+   237,
+   282,
+   306,
+   337,
+   319,
+   253,
+   222,
+   178,
+   168
+  ],
+  "note": "The station is on the same dry east coast but in the city at 36 m; the house is at about 230 m on an open slope, so it should be slightly cooler and windier."
+ },
+ "tagline": "Steep, sunny hillside estates above the sea, minutes from Santa Cruz, the German School and a dive wreck",
+ "intro": [
+  "Tabaiba and Radazul are two housing estates on the east coast of Tenerife, just south of the capital, Santa Cruz. They climb a steep, dry hillside from the sea to above the TF-1 motorway. About 3,700 people live in Tabaiba and about 4,900 in Radazul. Radazul is the largest settlement in its municipality, El Rosario.",
+  "These are planned residential estates, not old villages. Tabaiba is built in steps: Tabaiba Baja by the sea, Tabaiba Media, and Tabaiba Alta at the top. The German School stands in Tabaiba Alta. Radazul, next door, has a marina. The house is in Calle Tajinaste at about 230 metres, with a wide view of the sea.",
+  "People choose this coast for sun, the short drive to the city and hospitals, and the diving. They pay for it with wind, slopes and a busy motorway."
+ ],
+ "facts": [
+  [
+   "Population",
+   "3,671 in Tabaiba (2020); 4,930 in Radazul (2015); 17,866 in El Rosario (2023)"
+  ],
+  [
+   "Municipality",
+   "El Rosario; its town hall is in La Esperanza, 11 km uphill, with a branch office in Tabaiba Baja"
+  ],
+  [
+   "Height above the sea",
+   "House about 230 m; the estates run from the shore to above the motorway"
+  ],
+  [
+   "Nearest full-service town",
+   "Santa Cruz de Tenerife, about 15 min by car"
+  ],
+  [
+   "Airport",
+   "Tenerife North, about 8 km in a straight line; drive time not confirmed"
+  ],
+  [
+   "Main hospital",
+   "Hospital Nuestra Señora de Candelaria, Santa Cruz: 8 km, about 11 min with no traffic"
+  ]
+ ],
+ "good": [
+  "The German School is 4 minutes from the house by car.",
+  "Both main public hospitals of Tenerife are within 9 kilometres, 11 to 13 minutes with no traffic.",
+  "This is the sunny side: the nearest station counts about 2,900 hours of sun and only 226 millimetres of rain a year.",
+  "A marina, a small sheltered beach and one of the most popular dive sites in the Canaries are a few minutes downhill.",
+  "Santa Cruz, with its shops, offices and the calm beach of Las Teresitas, is close."
+ ],
+ "hard": [
+  "The streets are steep and there is little flat land. Almost nothing is walkable from the house.",
+  "The slope is exposed to wind, which matters for terraces, the pool and the garden.",
+  "The TF-1 at Radazul carries about 99,000 vehicles a day and jams towards Santa Cruz in the morning.",
+  "Parking by the sea in Tabaiba Baja is hard all year and almost impossible in summer.",
+  "There is no surf here. The nearest surf on the house card is El Médano, 39 minutes away."
+ ],
+ "weather": [
+  "The official station is in Santa Cruz, 10 kilometres up the coast at 36 metres. January days there average 21 degrees and nights 15. August days average 29 degrees and nights 22. Rain is scarce: about 226 millimetres a year on about 30 rainy days, almost none from May to September. The station counts about 2,900 hours of sun a year, with 337 in July. Fog is almost unknown.",
+  "The reason is the shape of the island. The trade winds pile cloud on the north and north-east slopes, and the south-east stays much drier. The house card warns that this hillside is exposed to wind. The house is about 200 metres higher than the station, so expect it to be slightly cooler and breezier. We could not confirm wind figures for Tabaiba, or how often calima (dust from the Sahara) arrives. Visit on a windy day.",
+  "For a house, this climate is easy on walls and hard on anything left outside. We expect little need for heating and little trouble with damp, unlike the north. We expect wind to cool an open pool, so a cover and a windbreak are worth pricing. Ask the seller which months they actually swim."
+ ],
+ "nature": [
+  "The land here is a dry slope cut by ravines that run down to the sea. There is very little flat ground, and houses stand on terraces, one above the next. A marked coastal path joins Tabaiba and Radazul. Tabaiba Alta has a park on the edge of the estate, the Parque Periurbano La Higuera.",
+  "The municipality changes fast with height. La Esperanza, the seat of El Rosario, is only 11 kilometres away but stands at 900 metres in damp pine forest. The great wildfire of August 2023 had burned 505 hectares in El Rosario by 18 August, and La Esperanza was confined. We found no report that it came near the coast. Beyond Santa Cruz, the Anaga mountains have been a Biosphere Reserve since 2015."
+ ],
+ "sea": [
+  "The nearest beach is Playa de La Nea in Radazul, about 1 kilometre from the house in a straight line. It is a small black-sand beach, and it is sheltered. Tabaiba Baja has its own beach and a natural sea pool, the Piscina Natural del Rosario. A 2025 news report said a new bathing area was about to open there. For a toddler, the easiest day out is Las Teresitas in Santa Cruz, about 18 kilometres away in a straight line. It is a golden beach behind a breakwater, the calmest swimming on Tenerife.",
+  "Divers know Tabaiba for the wreck of El Peñón. It is a tugboat built in Seville in 1958. It was sunk on purpose in 2006, just off the coast, to make an artificial reef. It lies at 20 to 32 metres, tilted to one side. Divers walk in from the shore and follow the volcanic slope down. One dive centre lists it for advanced divers, with moray eels, octopus, barracuda and rays, and currents from none to moderate. A 2025 article calls it one of the most popular dive sites in the Canaries. We did not confirm a dive shop in Tabaiba or Radazul; clubs and shops drive here. Radazul is 7 minutes from the house.",
+  "The sea is about 19 degrees in February and March and 23 to 24 in September and October. A 5 millimetre wetsuit suits most of the year. This coast is more sheltered than the north, but it has no surf. A news headline from August 2026 reported a discharge into the sea beside the Tabaiba pool. We did not read the full report, so ask locally about water quality."
+ ],
+ "culture": [
+  "Tabaiba and Radazul have little history of their own. They belong to El Rosario, a municipality named after the Virgin of the Rosary. It has had its own council since 1813, with its seat up in La Esperanza. In 1972 it gave up much of its land and people to Santa Cruz. Today nearly half of its people live in Tabaiba and Radazul. El Rosario is now listed as the Canary municipality with the second highest income per person.",
+  "The German School gives Tabaiba Alta much of its character. German and Swiss families founded it in 1909. Its first classes met in Puerto de la Cruz, and it later moved between several sites. Today it stands in Tabaiba Alta, and the house card describes the estate as built around it.",
+  "For city life you will use Santa Cruz, the island's capital since 1723. La Laguna, the old university city, is just above it. Both are about a quarter of an hour away. The two cities are joined by a tram that opened in 2007."
+ ],
+ "customs": [
+  "These estates have no old village centre. Daily life runs by car: to school, to work in the city and to the shops. Spanish is the everyday language. The German School suggests a German-speaking community, but we found no figures for foreign residents.",
+  "Residents in Tabaiba Baja are organised in neighbourhood associations and speak up. In 2025 some opposed more parking spaces, to keep crowds away. We did not confirm shop hours. Small shops in Spain often close in the early afternoon. Buses are called guaguas."
+ ],
+ "festivals": [
+  {
+   "when": "February or March",
+   "name": "Carnival Tuesday (Martes de Carnaval)",
+   "what": "A local holiday in El Rosario, in the week of the Canary carnivals."
+  },
+  {
+   "when": "24 June",
+   "name": "San Juan Bautista, Tabaiba",
+   "what": "The day of Tabaiba's patron saint, Saint John the Baptist."
+  },
+  {
+   "when": "July",
+   "name": "Virgen del Carmen, Boca Cangrejo",
+   "what": "The fiesta of the Virgin of Carmen, held at her chapel in the coastal part of Radazul."
+  },
+  {
+   "when": "4 August",
+   "name": "Nuestra Señora de la Esperanza",
+   "what": "The municipal holiday of El Rosario, with a romería (country procession) up in La Esperanza in the summer weeks."
+  },
+  {
+   "when": "September and October",
+   "name": "Virgen del Rosario, Machado",
+   "what": "The fiesta of the Virgin who gives the municipality its name, at the 18th-century chapel in Machado."
+  }
+ ],
+ "food": [
+  "We found no account of restaurants in Tabaiba or Radazul, so judge them on a visit. By the sea the Canarian table is fish, boiled or in soup, with potatoes and mojo sauce. Up the hill, La Esperanza is known for country restaurants, and the fields of El Rosario grow potatoes and vines. Santa Cruz has the full range of a capital city."
+ ],
+ "dishes": [
+  {
+   "name": "Sancocho canario",
+   "what": "Boiled fish with potatoes, sweet potato, gofio (roasted grain flour) and mojo sauce."
+  },
+  {
+   "name": "Caldo de pescado",
+   "what": "Fish soup, often made with cherne (wreckfish)."
+  },
+  {
+   "name": "Papas arrugadas con mojo verde",
+   "what": "Small salty potatoes in their skins with the green herb sauce that goes with fish."
+  },
+  {
+   "name": "Barraquito",
+   "what": "A layered coffee with condensed milk, liqueur and frothed milk."
+  },
+  {
+   "name": "Bienmesabe",
+   "what": "A sweet paste of almonds, honey and sugar, often served with ice cream."
+  }
+ ],
+ "transport": [
+  "The TF-1 motorway serves both estates. Island counts for 2025 gave 99,450 vehicles a day between Radazul and Añaza, the busiest stretch of the TF-1 in that report. Santa Cruz is about 15 minutes away on a clear road. The house card warns that the road into the city jams in the morning. The old main road, the TF-28, also passes through.",
+  "Guaguas (buses) are run by TITSA. Many lines pass on the main roads. Lines 138 and 139 come from Santa Cruz through Radazul to Tabaiba Baja. There are taxi ranks in Tabaiba Baja and at the Radazul marina. The tram serves Santa Cruz and La Laguna only. Because of the slopes, a car is needed for almost every trip.",
+  "Tenerife North airport is about 8 kilometres away in a straight line. Tenerife South, the island's main international airport, is down the TF-1. We did not confirm drive times to either."
+ ],
+ "daily": [
+  "The nearest supermarkets on the house card are a Lidl at La Gallega, 3 kilometres away, and a HiperDino 4.5 kilometres away. Radazul has a pharmacy, a shopping centre, a post office, a local police station and a Guardia Civil office. Tabaiba Baja has a public library and a branch office of the town hall.",
+  "We did not confirm a state health centre in Tabaiba or Radazul. Ask the town hall where residents are registered. The big hospitals are close: La Candelaria at 8 kilometres and the Hospital Universitario de Canarias at 9. We could not confirm water supply or power cuts. Ask the seller for bills.",
+  "For prices, a property portal put Santa Cruz at 2,175 euros per square metre to buy in March 2025. Rents there were 12.4 euros per square metre a month. In November 2026 neighbourhood groups in Tabaiba Baja complained of a plague of cockroaches coming up from the drains. They asked the town hall to treat the sewers. The report gave no reply from the town hall."
+ ],
+ "family": [
+  "The German School (Colegio Alemán, Deutsche Schule Santa Cruz de Tenerife) is in Tabaiba Alta, 4 minutes from the house. It runs from kindergarten to year 12. It is a German school abroad, so ask early how much German a child needs to enter, and at what age. We did not confirm fees, the kindergarten starting age or waiting lists. El Rosario also has a private Spanish school, Colegio Rodríguez Campos, in El Chorrillo.",
+  "We did not confirm which state primary school serves Tabaiba. The state schools named in our sources are in other villages of the municipality. El Rosario has nursery schools (escuelas infantiles), but we did not confirm one on the coast. For a child's health care, both hospitals are 11 to 13 minutes away. Ask about a paediatrician at the nearest health centre.",
+  "There are playgrounds in Tabaiba Baja and Radazul. Radazul has a sports hall and a sports centre. Tabaiba Baja has a sports club, the Club Deportivo Jardín del Mar. Radazul has a sea club, the Club de Mar Radazul, at the marina. At weekends families swim at La Nea or the sea pool, walk the coastal path, or drive to Las Teresitas."
+ ],
+ "residents": [
+  "We found no long personal account by someone living in Tabaiba or Radazul. Local news gives the residents' voice instead. In August 2025 the Canary public broadcaster reported that parking in coastal Tabaiba was hard all year and nearly impossible in summer. Some residents did not want more spaces, because they feared crowds and wanted to keep the area quiet. Others worried that a new bathing area would make things worse.",
+  "In November 2026 several neighbourhood associations in Tabaiba Baja reported cockroaches in streets and buildings, even on upper floors. On a British forum in 2013, a woman who had moved from the north to Santa Cruz called it \"sunny 99% of the time\". Another poster found Las Teresitas too windy. Sun and wind are the two things people repeat about this coast."
+ ],
+ "see": [
+  {
+   "name": "Radazul marina (Puerto Deportivo de Radazul)",
+   "what": "A yacht harbour in Radazul Bajo, the base for sailing on this coast."
+  },
+  {
+   "name": "Playa de La Nea",
+   "what": "A small, sheltered black-sand beach in Radazul, about 1 kilometre from the house."
+  },
+  {
+   "name": "Piscina Natural del Rosario, Tabaiba",
+   "what": "A natural sea-water pool by the shore in Tabaiba Baja."
+  },
+  {
+   "name": "El Peñón wreck",
+   "what": "A tugboat sunk in 2006 off Tabaiba as an artificial reef, at 20 to 32 metres."
+  },
+  {
+   "name": "Tabaiba to Radazul coastal path (sendero litoral)",
+   "what": "A walk along the shore between the two estates."
+  },
+  {
+   "name": "Las Teresitas, Santa Cruz",
+   "what": "A golden-sand beach behind a breakwater, the calmest swimming on the island."
+  }
+ ],
+ "photo": {
+  "file": "File:Playa de La Nea.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Playa_de_La_Nea.JPG/1280px-Playa_de_La_Nea.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_de_La_Nea.JPG",
+  "author": "Pablo Jones (Peejayem)",
+  "license": "CC BY-SA 3.0",
+  "alt": "La Nea beach at Radazul, with the hillside estates behind"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Santa Cruz de Tenerife",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C449C",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (Spanish): El Rosario (Tenerife)",
+   "url": "https://es.wikipedia.org/wiki/El_Rosario_(Tenerife)",
+   "kind": "reference"
+  },
+  {
+   "title": "Hispanopedia (copy of Spanish Wikipedia): Tabaiba (El Rosario)",
+   "url": "https://es.hispanopedia.com/wiki/Tabaiba_(El_Rosario)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Spanish): Radazul",
+   "url": "https://es.wikipedia.org/wiki/Radazul",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Deutsche Schule Santa Cruz de Tenerife",
+   "url": "https://en.wikipedia.org/wiki/Deutsche_Schule_Santa_Cruz_de_Tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Canarian Weekly: how a sunken tug boat became a popular dive site (September 2025)",
+   "url": "https://canarianweekly.com/posts/How-a-sunken-tug-boat-became-one-of-the-most-popular-dive-sites-in-the-Canaries",
+   "kind": "news"
+  },
+  {
+   "title": "Aquarius Diving Tenerife: El Peñón wreck",
+   "url": "https://www.aquarius-divingtenerife.com/el-penon-wreck/",
+   "kind": "travel"
+  },
+  {
+   "title": "Diario de Avisos: nearly 110,000 cars a day on the northern motorway, with TF-1 counts (April 2025)",
+   "url": "https://diariodeavisos.elespanol.com/2025/04/cerca-de-110-000-coches-circulan-a-diario-por-la-autopista-del-norte/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: parking, a growing problem in Tabaiba (August 2025)",
+   "url": "https://rtvc.es/problema-aparcamiento-tabaiba-tenerife-13-agosto-2025/",
+   "kind": "resident"
+  },
+  {
+   "title": "Diario de Avisos: Tabaiba residents report cockroaches (November 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/11/vecinos-tabaiba-denuncian-cucarachas/",
+   "kind": "resident"
+  },
+  {
+   "title": "Diario de Avisos: the areas still confined in El Rosario (18 August 2023)",
+   "url": "https://diariodeavisos.elespanol.com/2023/08/las-zonas-que-siguen-confinadas-en-el-rosario/",
+   "kind": "news"
+  },
+  {
+   "title": "Wikipedia (English): Tenerife",
+   "url": "https://en.wikipedia.org/wiki/Tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): San Cristóbal de La Laguna",
+   "url": "https://en.wikipedia.org/wiki/San_Cristóbal_de_La_Laguna",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "Idealista: Living in Puerto de la Cruz, with Santa Cruz prices (April 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/04/21/841645-living-in-puerto-de-la-cruz-a-gateway-to-tenerife-s-wild-side",
+   "kind": "travel"
+  },
+  {
+   "title": "British Expats forum: Moving to North Tenerife / Weather (2013)",
+   "url": "https://britishexpats.com/forum/spain-75/moving-north-tenerife-weather-783804/",
+   "kind": "resident"
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "slug": "santa-brigida-tafira",
+ "name": "Santa Brígida and Tafira, the hills above Las Palmas",
+ "es": "Santa Brígida · Tafira Alta · Tafira Baja",
+ "island": "Gran Canaria",
+ "group": "Gran Canaria",
+ "houses": [
+  "6",
+  "10"
+ ],
+ "climate": {
+  "station": "Gran Canaria Aeropuerto (Gando)",
+  "km": 16,
+  "station_elev_m": 24,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+  "high": [
+   20.8,
+   21.2,
+   22.3,
+   22.6,
+   23.6,
+   25.3,
+   26.9,
+   27.5,
+   27.2,
+   26.2,
+   24.2,
+   22.2
+  ],
+  "low": [
+   15.0,
+   15.0,
+   15.7,
+   16.2,
+   17.3,
+   19.2,
+   20.8,
+   21.6,
+   21.4,
+   20.1,
+   18.1,
+   16.2
+  ],
+  "rain": [
+   25,
+   24,
+   12,
+   6,
+   1,
+   0,
+   0,
+   0,
+   9,
+   16,
+   22,
+   31
+  ],
+  "sun": [
+   184,
+   191,
+   229,
+   228,
+   272,
+   284,
+   308,
+   300,
+   242,
+   220,
+   185,
+   179
+  ],
+  "note": "The station is at sea level on the dry east coast; the houses are in the hills at about 340 m (Tafira) and 470 m (Santa Brígida), so they are cooler, cloudier and wetter than these figures, with mist in winter."
+ },
+ "tagline": "The leafy school belt above Las Palmas: old villas, a volcano crater, vineyards and misty winters",
+ "intro": [
+  "Tafira and Santa Brígida lie on the old road that climbs from Las Palmas into the hills. Tafira Baja and Tafira Alta are wealthy suburbs of the city. Santa Brígida, a little higher, is a separate town of 18,510 people (2023), about 14 kilometres from the capital.",
+  "Well-off city families have long lived here, in villas with gardens. The island's British and American schools are here, and so is the main university campus. One house is in Tafira at about 340 metres. The other is at El Reventón in Santa Brígida, at about 470 metres.",
+  "It is cooler and wetter than the coast, with mist in winter. There is no beach: the sea is a drive down the hill. In return, the school run takes a few minutes instead of half an hour."
+ ],
+ "facts": [
+  [
+   "Population",
+   "18,510 in Santa Brígida (2023); Tafira is a district of Las Palmas, figure not confirmed"
+  ],
+  [
+   "Municipality",
+   "House 6: Santa Brígida (23.8 km²). House 10: Las Palmas de Gran Canaria, Tafira district"
+  ],
+  [
+   "Height above the sea",
+   "Tafira house about 340 m; Santa Brígida house about 470 m; the town lies between 400 and 680 m"
+  ],
+  [
+   "Nearest full-service town",
+   "Las Palmas, 10 to 20 minutes by car; Santa Brígida has daily shops and a market"
+  ],
+  [
+   "Airport",
+   "Gran Canaria Airport, 15 to 17 km in a straight line; drive time not confirmed"
+  ],
+  [
+   "Main hospital",
+   "Hospital Insular with the Materno Infantil children's hospital, and Hospital Doctor Negrín, 12 to 15 minutes"
+  ]
+ ],
+ "good": [
+  "The British School and Oakley College are 4 to 6 minutes from both houses, without traffic.",
+  "Las Palmas, with both main hospitals and Las Canteras beach, is 10 to 20 minutes down the hill.",
+  "These are green, settled districts of gardens and old trees, with a volcano crater and a botanical garden to walk in.",
+  "Santa Brígida has a farmers' market every weekend and its own wine.",
+  "Beginner surf at La Cícer is 13 to 16 minutes away by car."
+ ],
+ "hard": [
+  "It is cooler, cloudier and wetter than the coast, so check both houses for damp and ask about heating.",
+  "The GC-4 and GC-110 roads are slow at school time and in the rush hour.",
+  "Neither house has a sea view, and no beach is within walking distance.",
+  "Both houses are old, from 1967 and 1978, and need work; one pool is empty and the other is not confirmed.",
+  "The nearest good shore diving, at El Cabrón, is more than 30 minutes away."
+ ],
+ "weather": [
+  "The nearest official station with full records is Gran Canaria Airport, at sea level on the east coast. There, January days average 20.8 degrees and nights 15.0. August days average 27.5 and nights 21.6. Rain is only 151 millimetres a year, nearly all from October to March.",
+  "The hills are different. The trade wind (alisio) pushes cloud against the north-east slopes of the island. Above about 600 metres in Santa Brígida, the low cloud called panza de burro (donkey's belly) keeps days cool. A house at 470 metres is several degrees cooler than the airport, and the Tafira house a little less so. Expect mist in winter and more rain than the station records.",
+  "Calima, dusty air from the Sahara, arrives now and then and leaves dust on terraces and in pools. Frost is not recorded at the station, but winter evenings in the hills are cool, so ask what heating each house has. An unheated pool has a shorter season here than on the coast. Ask neighbours in which months they really swim."
+ ],
+ "nature": [
+  "The great sight is the Caldera de Bandama, a volcano crater about 1,000 metres wide and 200 metres deep. It was formed about 2,000 years ago. Beside it rises the Pico de Bandama, 569 metres high, with views over the centre and east of the island. A bush called dama de Bandama grows here and nowhere else. The crater is part of the Tafira Protected Landscape.",
+  "In Tafira Baja is the Jardín Botánico Canario Viera y Clavijo, which the tourist board calls the largest botanical garden in the Canaries. Santa Brígida sits in a gully among palm groves. The slopes of Monte Lentiscal, around Bandama, are planted with vines."
+ ],
+ "sea": [
+  "There is no sea here, only the drive to it. For a small child the best beach is Las Canteras in Las Palmas, a 3 kilometre city beach behind a reef, swimmable all year. It is 8.5 to 12 kilometres away in a straight line. The nearest beach, La Laja, is dark sand with waves and currents, so swim near the lifeguards.",
+  "La Cícer, at the south end of Las Canteras, is a beginner-friendly surf beach with a sandy bottom. It works best in spring, autumn and winter and can be flat in summer. El Confital, north of the city, is a fast wave over shallow reef for experts only. La Laja has a hollow wave over shallow rock, used mostly by bodyboarders.",
+  "For diving, El Cabrón marine reserve is 31 to 32 minutes away. Entries there are over rough rock and it is not for beginners, but more than 400 species have been recorded. Tufia, on the Telde coast, has an easy walk-in from black sand. The sea is about 18 to 19 degrees in February and March and 23 to 24 in September and October."
+ ],
+ "culture": [
+  "The first people of the island called this place Sataute, and people of Santa Brígida are still called satauteños. In 1599 the island's militia defeated the Dutch commander Van der Does, and the island's government sat in the town for a week. The first chapel was built in 1522. A fire in 1897 left only the tower, and the church was rebuilt in neo-Gothic style. The old centre has been a protected historic quarter since 2011.",
+  "Tourism began here in the late 19th century, with Victorian-style hotels. A group of British residents founded the Real Club de Golf de Las Palmas in 1891, the first golf club in Spain. In the early 20th century the British built elegant hotels in Tafira. The villas of Tafira Alta still have wide terraces, verandas and gardens. A local guide calls Tafira Alta the favoured home of the city's financial elite and of wealthy foreigners.",
+  "Two old trades survive. Wine from Monte Lentiscal almost vanished in the 20th century and was then revived under the Gran Canaria wine label. At La Atalaya, a village of cave houses near Bandama, potters still shape clay by old methods. The University of Las Palmas de Gran Canaria, founded in 1989, has its campus in Tafira Baja."
+ ],
+ "customs": [
+  "The school run sets the rhythm: roads fill before school starts and again in the afternoon. The international schools teach in English, but shops, offices and neighbours work in Spanish. We found no figures for foreign residents. A British writer on the island says Canarians tend to socialise within their families, so making local friends takes effort.",
+  "Weekend mornings belong to the market in Santa Brígida. Most stalls do not take cards, so bring cash, and come before 9:00 on Saturdays to park. Opening hours can be short: the wine museum opens only on weekdays from 10:00 to 14:00. A bus is called a guagua."
+ ],
+ "festivals": [
+  {
+   "when": "13 June",
+   "name": "San Antonio de Padua (Santa Brígida)",
+   "what": "One of the town's three feast days. We could not confirm the programme."
+  },
+  {
+   "when": "First Sunday of August",
+   "name": "Fiesta de Santa Brígida",
+   "what": "The feast of the town's patron saint, in the middle of the summer holidays."
+  },
+  {
+   "when": "8 September",
+   "name": "Nuestra Señora del Pino",
+   "what": "The day of the Virgin of the Pine, kept across the island and listed among the town's feast days."
+  }
+ ],
+ "food": [
+  "The Santa Brígida market sells what the hills produce: fruit and vegetables straight from the growers, cheese, honey, jams and country bread. The town was long known for the sweets of an old inn called La Fonda. It made marzipan and syrup-soaked sponge cakes from a 19th century recipe.",
+  "Local wine carries the Gran Canaria label and can be tasted at the Casa del Vino, the wine museum in the old centre."
+ ],
+ "dishes": [
+  {
+   "name": "Vino de Monte Lentiscal",
+   "what": "Wine from vines on the volcanic slopes around Bandama, sold at the market and the wine museum."
+  },
+  {
+   "name": "Bizcochos lustrados",
+   "what": "Sponge cakes cut and soaked in lemon syrup, a 19th century recipe of the town."
+  },
+  {
+   "name": "Mazapán",
+   "what": "Marzipan, the other sweet that made the old La Fonda inn famous."
+  },
+  {
+   "name": "Pan de puño",
+   "what": "Country bread shaped by hand, sold at the weekend market."
+  },
+  {
+   "name": "Queso and miel",
+   "what": "Farm cheeses and honey, including honey from the black Canarian bee, at the market stalls."
+  }
+ ],
+ "transport": [
+  "Two roads link the area to Las Palmas, the GC-4 and the GC-110, and Santa Brígida also joins the city ring road. The centre of Las Palmas is 10 to 15 minutes from Tafira and 15 to 20 from Santa Brígida. Both roads are slow at school time and in the rush hour. The airport is 15 to 17 kilometres away in a straight line; we could not confirm the drive time.",
+  "Buses (guaguas) of the company Global serve Santa Brígida on lines 24, 301, 302, 303, 311, 318 and 331. Line 311 runs about once an hour past the Jardín Canario and Bandama, with a break at 13:00. Line 303 goes on to San Mateo. Registered residents can travel free with an official card if they make enough trips each month.",
+  "Santa Brígida has two taxi ranks. Even so, both houses need a car for school, shopping and the beach."
+ ],
+ "daily": [
+  "From the Santa Brígida house, a Spar at El Palmeral is 0.6 kilometres away and another at Los Laureles 1.7 kilometres. From the Tafira house both are about 5 minutes by car. Large supermarkets and shopping centres are in Las Palmas. The market stands on the Paseo del Guiniguada, with 31 stalls and a children's play area. One guide gives its hours as Friday to Sunday from 8:00 to 14:00; the tourist board says Saturday until 20:00.",
+  "Both main public hospitals are 12 to 15 minutes away. A bus stop beside the market is named Ambulatorio (health centre), but we did not confirm what the centre offers. A resident wrote in 2016 that public care is \"pretty good\" for urgent illness, but waits for tests can be months long. Many locals pay for private care for that reason.",
+  "Island prices in late 2025 were about 10 euros for a cheap main meal and 2.10 euros for a cappuccino. Basic bills for an 85 square metre flat were about 92 euros a month, so budget more for a large house."
+ ],
+ "family": [
+  "This is the island's private-school belt. The British School of Gran Canaria, founded in 1966, teaches from infants to sixth form at Tafira. Oakley College in Tafira Alta, founded in 1989, takes children from 2 to 18 and teaches about 80 percent in English. The American School of Las Palmas, founded in 1967, runs from nursery to grade 12. Canterbury School, founded in 1972, has its infant school in the city and its main campus 4 kilometres outside it.",
+  "The house cards give 4 minutes to the British School and to Oakley from Tafira, and 5 and 6 minutes from Santa Brígida. Top private schools cost around 600 euros a month in 2016, a resident wrote. Ask each school for current fees, nursery places and waiting lists. We could not confirm public nurseries for children under 3; ask each town hall.",
+  "The Materno Infantil children's and maternity hospital in Las Palmas is 12 to 14 minutes away. For weekends there are the botanical garden, the path around the Bandama crater and the market with its play area. Las Canteras beach is a short drive. We could not confirm local sports clubs for small children."
+ ],
+ "residents": [
+  "We found no first-hand account by a resident of Tafira or Santa Brígida. What follows comes from guides and from writers who know the island, not from neighbours.",
+  "A property site wrote in 2025 that Tafira and Santa Brígida offer \"greener, villa-style homes near top schools\". It said Santa Brígida suits families who want a garden within reach of the city. Alex Bramwell, a British writer on the island, noted in 2016 that Las Palmas is \"cloudier than the rest of the island\". The house cards add that these hills are cooler and wetter than the coast."
+ ],
+ "see": [
+  {
+   "name": "Caldera and Pico de Bandama",
+   "what": "A crater 1,000 metres wide with a viewpoint at 569 metres on its rim."
+  },
+  {
+   "name": "Jardín Botánico Canario Viera y Clavijo",
+   "what": "A large garden of Canary plants in Tafira Baja, where birdsong meets you at the car park."
+  },
+  {
+   "name": "Santa Brígida market",
+   "what": "Farmers' stalls with cheese, bread, honey and plants on weekend mornings."
+  },
+  {
+   "name": "Casa del Vino",
+   "what": "The island's wine museum in the old centre, with tastings on weekday mornings."
+  },
+  {
+   "name": "La Atalaya",
+   "what": "A village of cave houses where potters still work, with a pottery centre and the Casa Panchito museum."
+  },
+  {
+   "name": "Old centre of Santa Brígida",
+   "what": "A protected quarter around the rebuilt church and its surviving old tower."
+  }
+ ],
+ "photo": {
+  "file": "File:Bandama Caldera, Gran Canaria, May 2018.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bandama_Caldera%2C_Gran_Canaria%2C_May_2018.jpg/1280px-Bandama_Caldera%2C_Gran_Canaria%2C_May_2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bandama_Caldera,_Gran_Canaria,_May_2018.jpg",
+  "author": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "alt": "The Bandama volcanic crater between Tafira and Santa Brígida"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Gran Canaria Aeropuerto",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (Spanish): Santa Brígida (Gran Canaria)",
+   "url": "https://es.wikipedia.org/wiki/Santa_Brígida_(Gran_Canaria)",
+   "kind": "reference"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Santa Brígida",
+   "url": "https://grancanaria.com/turismo/en/tours-around-the-island/central-route/santa-brigida",
+   "kind": "official"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Santa Brígida, food and wine",
+   "url": "https://grancanaria.com/turismo/en/gastronomy/21-secret-ingredients/santa-brigida",
+   "kind": "official"
+  },
+  {
+   "title": "Mercadillos.org: Santa Brígida market",
+   "url": "https://mercadillos.org/es/santa-brigida/mercadillo-santa-brigida",
+   "kind": "travel"
+  },
+  {
+   "title": "Wikipedia: Bandama Caldera",
+   "url": "https://en.wikipedia.org/wiki/Bandama_Caldera",
+   "kind": "reference"
+  },
+  {
+   "title": "Spain-GranCanaria.com: Tafira",
+   "url": "https://www.spain-grancanaria.com/en/places/centre/tafira.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Wikipedia: British School of Gran Canaria",
+   "url": "https://en.wikipedia.org/wiki/British_School_of_Gran_Canaria",
+   "kind": "reference"
+  },
+  {
+   "title": "NABSS: Oakley College",
+   "url": "https://nabss.org/colegios-nabss/oakley-college/",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: American School of Las Palmas",
+   "url": "https://en.wikipedia.org/wiki/American_School_of_Las_Palmas",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canterbury School (Gran Canaria)",
+   "url": "https://en.wikipedia.org/wiki/Canterbury_School_(Gran_Canaria)",
+   "kind": "reference"
+  },
+  {
+   "title": "Gran Canaria Info: guide to the island's surf spots",
+   "url": "https://www.gran-canaria-info.com/en/content/sports-activities/water-sports/surfing/the-ultimate-guide-to-gran-canaria-top-surfing-spots",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Info: useful bus routes",
+   "url": "https://gran-canaria-info.com/en/blog/11-really-useful-gran-canaria-bus-routes",
+   "kind": "travel"
+  },
+  {
+   "title": "Divernet: top shore dives in Gran Canaria (2023)",
+   "url": "https://divernet.com/world-dives/europe/my-top-3-shore-dives-in-gran-canaria/",
+   "kind": "travel"
+  },
+  {
+   "title": "Alex Bramwell: the ultimate guide to relocating to Gran Canaria (2016)",
+   "url": "https://medium.com/@alexbramwellgc/the-ultimate-guide-to-relocating-to-gran-canaria-e562fd7033af",
+   "kind": "resident"
+  },
+  {
+   "title": "idealista: living on Gran Canaria (October 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/10/21/868417-living-on-gran-canaria-costs-top-areas-and-expat-community",
+   "kind": "reference"
+  }
+ ]
+}

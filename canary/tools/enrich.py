@@ -12,7 +12,7 @@ LIST = os.path.join(HERE, '..', 'listings.json')
 OUT = os.path.join(HERE, '..', 'plus.json')
 HAZ = os.path.join(HERE, 'data', 'hazard.json')
 
-KEYS = ['land', 'licence', 'zone', 'struct', 'util', 'net', 'pool', 'debts', 'ref', 'buyer']
+KEYS = ['land', 'licence', 'zone', 'struct', 'util', 'pool', 'debts', 'ref', 'buyer']
 REF = {'6': 573000}                                # official tax reference value, where it is known and above the price
 ESTATE = {'9', '16', '20', '21'}                         # in a resort urbanisation: a community fee is likely, amount unknown
 MARKET = {'2': 'An older advert on another portal for what looks like the same house asks €575,000. The advert photos date from November 2026.', '1': 'The advert photos date from 16 December 2026: a new listing.', '12': 'The advert photos date from September 2026.', '14': 'The advert photos date from November 2026.', '19': 'The advert photos date from October 2026.',

@@ -1,0 +1,337 @@
+{
+ "slug": "granadilla",
+ "name": "Granadilla de Abona and the south-east of Tenerife",
+ "es": "Granadilla de Abona · El Desierto · San Isidro · El Médano",
+ "island": "Tenerife",
+ "group": "Tenerife",
+ "houses": [
+  "5",
+  "17"
+ ],
+ "climate": {
+  "station": "Tenerife Sur Aeropuerto",
+  "km": 8,
+  "station_elev_m": 64,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C429I&k=coo",
+  "high": [
+   21.7,
+   22.0,
+   23.1,
+   23.1,
+   23.9,
+   25.4,
+   27.7,
+   28.4,
+   27.9,
+   26.8,
+   24.8,
+   22.8
+  ],
+  "low": [
+   15.2,
+   15.0,
+   15.6,
+   16.0,
+   17.0,
+   18.8,
+   20.2,
+   21.1,
+   21.1,
+   20.0,
+   18.2,
+   16.5
+  ],
+  "rain": [
+   17,
+   20,
+   15,
+   7,
+   1,
+   0,
+   0,
+   1,
+   4,
+   12,
+   26,
+   30
+  ],
+  "sun": [
+   193,
+   195,
+   226,
+   219,
+   246,
+   259,
+   295,
+   277,
+   213,
+   214,
+   193,
+   195
+  ],
+  "note": "The station is at 64 m by the sea; the houses, at about 430 m and 650 m, will be several degrees cooler, above all in winter."
+ },
+ "tagline": "An old hill town above Tenerife's windiest beach, in the dry south, 15 minutes from the airport",
+ "intro": [
+  "Granadilla de Abona is a large municipality in the dry south-east of Tenerife. It runs from the sea up to Mount Guajara, more than 2,700 metres high, on the edge of Teide National Park. Tenerife South airport lies inside it. National statistics gave 58,752 residents in 2025, and local news in December 2026 spoke of more than 70,000 on the register. The number has grown fast for 30 years.",
+  "Most people live near the coast and the TF-1 motorway. San Isidro is the big service town, with about 26,700 people in 2020. El Médano is the beach town, known for wind and kite surfing. The old capital, Granadilla town, sits about 650 metres up the hill and had about 6,000 people.",
+  "The two houses are in different places. One is in Granadilla town itself. The other is in El Desierto, a scattered farming hamlet of about 320 people at about 430 metres, above San Isidro."
+ ],
+ "facts": [
+  [
+   "Population",
+   "58,752 in the municipality (1 January 2025, national statistics); Granadilla town 6,042 and El Desierto 320 (2020)"
+  ],
+  [
+   "Municipality",
+   "Granadilla de Abona, 162 square kilometres, province of Santa Cruz de Tenerife"
+  ],
+  [
+   "Height above the sea",
+   "Granadilla town about 650 m; El Desierto about 430 m; El Médano on the coast"
+  ],
+  [
+   "Nearest full-service town",
+   "San Isidro, about 6 minutes from El Desierto by car; Granadilla town has its own shops and health centre"
+  ],
+  [
+   "Airport",
+   "Tenerife South, about 8 km in a straight line, about 15 min by car"
+  ],
+  [
+   "Main hospital",
+   "Hospital del Sur in Arona, about 19 to 24 min by car; the large Candelaria hospital in Santa Cruz is 47 to 49 min"
+  ]
+ ],
+ "good": [
+  "The south-east is the dry, sunny side: the airport station records about 132 millimetres of rain and about 2,700 hours of sun a year.",
+  "The international airport is about 15 minutes away, inside the same municipality.",
+  "El Médano has some of the largest natural sand beaches on Tenerife, and wind sports all year.",
+  "Granadilla town is a real Canarian town with shops, a health centre and schools within walking distance.",
+  "Wingate School, a British school for ages 3 to 18, is 16 to 22 minutes away by car without traffic."
+ ],
+ "hard": [
+  "The wind at El Médano is strong and almost constant. Many beach days are too windy for a small child.",
+  "The TF-1 motorway carries about 94,000 vehicles a day between San Isidro and Adeje, and the third lane is not funded yet.",
+  "Hospital del Sur is a small hospital. We could not confirm a maternity unit, and serious cases go to Santa Cruz.",
+  "The hill houses are clearly cooler than the coast, with cold winter nights, and no official climate figures exist for them.",
+  "The beaches are 8 to 10 kilometres away in a straight line, and you need a car for almost everything."
+ ],
+ "weather": [
+  "The official figures come from Tenerife South airport, at 64 metres beside the sea. January days there average 21.7 degrees and nights 15.2. August days average 28.4 and nights 21.1. Rain is rare: about 132 millimetres a year on about 15 days, nearly all between October and March.",
+  "The wind is the main fact of life on this coast. A long-term resident of El Médano describes an \"almost constant stiff breeze\". July is the clearest month at the airport, with about 20 cloudless days and 295 hours of sun. Calima is dust blown from the Sahara. It usually comes in summer and lasts 3 to 5 days. It cuts visibility and can trouble people with breathing problems. We did not open an official source on trade-wind cloud, so we give no figures for it.",
+  "Both houses are well above the station, at about 430 and 650 metres. Expect them to be several degrees cooler, with cold winter nights in Granadilla town. Plan some heating for the house. An unheated pool will be cold in winter. With so little rain, the garden and the pool depend on piped or stored water, so ask about the supply and its cost."
+ ],
+ "nature": [
+  "About a quarter of the municipality is protected land. At the top are part of Teide National Park and the Corona Forestal pine forest. Lower down there are three natural monuments: Montaña Pelada, Los Derriscaderos and the Ifara hills.",
+  "The best known place is Montaña Roja, a red volcanic cone 171 metres high between the beaches of El Médano and La Tejita. Its nature reserve covers 166 hectares of sand, dunes and small wetlands, protected since 1994. Wading birds rest here in winter and on migration. It is the last place in the province where the Kentish plover nests, so keep to the paths and keep dogs away. In May 2025, marchers against mass tourism demanded a halt to a hotel planned at La Tejita."
+ ],
+ "sea": [
+  "The beaches are at El Médano, 8 to 10 kilometres from the houses in a straight line. The town beach, Leocadio Machado, is about 750 metres long, with showers and a swimming area marked by buoys. It is shallow, which suits small children when the wind is light. Playa Grande and La Tejita, beside Montaña Roja, are among the largest natural beaches on Tenerife. All of them are windy.",
+  "El Médano has hosted important windsurfing competitions. There are three wind and kite spots: the flat bay, the harbour wall and the wave beach at El Cabezo. Swimmers must stay inside the buoys, away from boards and kites. For surfing, the house cards give El Médano as the nearest spot, 12 to 14 minutes away by car.",
+  "The nearest dive site on the house cards is Abades, about 20 minutes north by car. The water is about 19 degrees in February and March and 23 to 24 degrees in September and October. Visibility on this coast is usually 15 to 30 metres. Dive shops are mostly in Costa Adeje and drive to the sites."
+ ],
+ "culture": [
+  "Before the Spanish conquest this land was Abona, one of the Guanche kingdoms of Tenerife. Magellan's fleet stopped on this coast for supplies in 1519. European settlers came after 1503, and the town was founded around 1570. Franciscan friars built a convent here in 1665. It burned in 1745, was rebuilt, and closed in 1836.",
+  "For centuries the south was poor and cut off. Until a road reached the area in the 1930s, people travelled by boat from El Médano or Los Abrigos. Farmers grew cereals and potatoes, and later tomatoes for export once irrigation water arrived. The king gave Granadilla the title of villa (town) in 1908.",
+  "Everything changed when Tenerife South airport opened in 1978. Tourism and building work drew people to the coast, and the population more than tripled between 1991 and 2025. Today the municipality also has a wind farm, a renewable energy institute and an industrial port. Granadilla town stays quiet and traditional, while San Isidro is the newest and most populated place."
+ ],
+ "customs": [
+  "Each village has its own patron saint and its own fiesta, so there is a local party somewhere most months. El Desierto celebrates San Francisco de Asís on 4 October. Fiestas often include a romería (a pilgrimage in traditional dress, with carts and food) and a Baile de Taifas, a traditional dance.",
+  "Spanish is the daily language in Granadilla town and El Desierto, and you will need it at the town hall, the health centre and school. El Médano is more international: in 2013 about 41 percent of its residents were of foreign origin, mainly Italian, German, British and Uruguayan. A bus is called a guagua here. We did not confirm shop opening hours, so check locally."
+ ],
+ "festivals": [
+  {
+   "when": "Around 13 June",
+   "name": "Fiestas de San Antonio de Padua",
+   "what": "The main fiesta of Granadilla town, with a romería, a Baile de Taifas and a craft and food fair. It also hosts a meeting of Juego del Palo, a stick-fighting game."
+  },
+  {
+   "when": "Around 15 May",
+   "name": "San Isidro Labrador",
+   "what": "The fiesta of San Isidro, for the patron saint of farmers, with a pilgrimage."
+  },
+  {
+   "when": "Late September",
+   "name": "Nuestra Señora de las Mercedes",
+   "what": "The fiesta of El Médano, with a procession of boats on the bay."
+  },
+  {
+   "when": "February or March, and Easter week",
+   "name": "Carnival and Semana Santa",
+   "what": "Carnival has a parade and ends with the mock burial of a sardine. In Easter week the town stages a Passion play."
+  },
+  {
+   "when": "4 October",
+   "name": "San Francisco de Asís",
+   "what": "The small local fiesta of the hamlet of El Desierto."
+  }
+ ],
+ "food": [
+  "The food is Canarian home cooking: salted potatoes with mojo sauce, fish, goat cheese, stews and gofio, a flour of roasted maize. The resident we quote says many local places use fresh, local produce. A farmers' market stands near the motorway at San Isidro; check its opening days.",
+  "Abona, the old name of this district, is also one of the five wine regions of Tenerife."
+ ],
+ "dishes": [
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce of oil, garlic, vinegar and spices."
+  },
+  {
+   "name": "Gofio escaldado (escaldón)",
+   "what": "Gofio flour stirred into hot fish stock with onion, eaten as a thick paste."
+  },
+  {
+   "name": "Conejo en salmorejo",
+   "what": "Rabbit marinated in a coriander sauce and stewed. It is not the cold soup of mainland Spain."
+  },
+  {
+   "name": "Sancocho canario",
+   "what": "Boiled fish with potatoes, sweet potato, gofio and mojo."
+  },
+  {
+   "name": "Barraquito",
+   "what": "A layered glass of coffee, condensed milk, frothed milk and a sweet liqueur."
+  }
+ ],
+ "transport": [
+  "Tenerife South airport is about 15 minutes from both houses. The TF-1 motorway runs along the coast to Santa Cruz in one direction and to Los Cristianos and Adeje in the other. El Médano is close to the runway, and aircraft noise is frequent there.",
+  "Traffic is the daily complaint of the south. About 94,000 vehicles a day use the 23 kilometres of TF-1 between San Isidro and Adeje. The plan for a third lane from San Isidro to Oroteanda was approved in January 2026 at 126 million euros. In November 2026 it had no money in the 2027 budget and no start date.",
+  "Buses are run by Titsa. On 14 December 2026 five new local lines began, numbered 401 to 405, on weekdays only. Line 402 links Las Rosas and San Isidro through El Desierto. They are aimed at commuters, so a family here still needs a car. The port of Granadilla is industrial, not a ferry port."
+ ],
+ "daily": [
+  "Granadilla town has a Mercadona supermarket, a health centre, bars and small shops in walking distance of the house there. From El Desierto the nearest supermarkets are a HiperDino about 5 kilometres away and the same Mercadona about 6 kilometres away. San Isidro has the widest choice of shops and services. There are doctors' surgeries in San Isidro, El Médano and Chimiche.",
+  "Hospital del Sur in Arona is the public hospital for the south. In 2024 it had adult and children's emergency rooms, four operating theatres, scanners and outpatient clinics in more than 14 specialities. It depends on the Candelaria hospital in Santa Cruz, where complex cases go. In July 2026 the health service only ordered the plans for a larger hospital with a critical care unit. Building had not started.",
+  "San Isidro keeps growing. In December 2026 the town hall began planning a new district of about 874 homes, 40 percent of them for affordable rent. We did not confirm water supply or power for the two houses. The El Desierto plot is probably rural land, so ask about mains water and sewage before any offer."
+ ],
+ "family": [
+  "A child can start state school at 3. The municipality has 13 state primary schools, four secondary schools and one municipal nursery, Sani Peques, in San Isidro. We did not confirm private nurseries or waiting lists. State schools teach in Spanish.",
+  "The nearest international school is Wingate School in Arona, a British school founded in 1982 for ages 3 to 18. It had about 560 pupils in 2022, and British inspectors rated it outstanding in every category. The house cards put it 16 minutes from Granadilla town and 22 from El Desierto, without traffic. Costa Adeje International School, further west, teaches mainly in Spanish with English from preschool. It takes children from 4 months and runs a school bus to San Isidro. Ask both about places early.",
+  "For a sick child, Hospital del Sur has a children's emergency room and has held paediatric clinics since March 2024. It recorded about 11,500 children's emergency visits in 2023. At weekends families go to the beach at El Médano, walk around Montaña Roja or drive up to the pine forest. We did not confirm playgrounds or sports clubs near the houses."
+ ],
+ "residents": [
+  "We found no published account by a resident of Granadilla town or El Desierto. The nearest is an interview from 2017 with a blogger who has lived on Tenerife for about 30 years and in El Médano since 2003. She calls the climate one that is \"often described as perfect\" and says rain is so rare that the town has few indoor activities. She likes its \"bohemian quality\", with sporty and creative people.",
+  "In August the town gets \"swamped a bit\" by day trippers. Apart from sport and relaxing there is \"little else\" to do, and she advises having a car. Local news adds the residents' other complaints: villages waited years for a bus, and the motorway queues are still not solved."
+ ],
+ "see": [
+  {
+   "name": "Montaña Roja",
+   "what": "A red volcanic cone 171 metres high, inside a nature reserve between two beaches."
+  },
+  {
+   "name": "Playa de La Tejita",
+   "what": "A long natural sand beach below Montaña Roja, open and windy."
+  },
+  {
+   "name": "El Médano seafront",
+   "what": "A boardwalk along the bay from the town square to the kite beach, lined with bars and cafés."
+  },
+  {
+   "name": "Granadilla old town",
+   "what": "The church of San Antonio de Padua, the former Franciscan convent of San Luis and an old tobacco drying house."
+  },
+  {
+   "name": "Cueva del Hermano Pedro",
+   "what": "A cave shrine near El Médano where Saint Peter of Betancur, born in 1626, once lived; a place of pilgrimage."
+  },
+  {
+   "name": "Paisaje Lunar path",
+   "what": "The marked mountain path PR-TF 72 follows the old Chasna road up to the Paisaje Lunar, the 'lunar landscape'."
+  }
+ ],
+ "photo": {
+  "file": "File:El Médano - Tenerife 08.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/El_M%C3%A9dano_-_Tenerife_08.jpg/1280px-El_M%C3%A9dano_-_Tenerife_08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_M%C3%A9dano_-_Tenerife_08.jpg",
+  "author": "Ronny Siegel",
+  "license": "CC BY 3.0",
+  "alt": "Montaña Roja seen across the bay at El Médano"
+ },
+ "sources": [
+  {
+   "title": "AEMET: climate normals for Tenerife Sur Aeropuerto, 1981-2010",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C429I&k=coo",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Granadilla de Abona",
+   "url": "https://en.wikipedia.org/wiki/Granadilla_de_Abona",
+   "kind": "reference"
+  },
+  {
+   "title": "Kiddle (Spanish encyclopedia): Granadilla de Abona",
+   "url": "https://ninos.kiddle.co/Granadilla_de_Abona",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikiwand: El Médano",
+   "url": "https://www.wikiwand.com/en/articles/El_Medano",
+   "kind": "reference"
+  },
+  {
+   "title": "Hispanopedia: Montaña Roja special nature reserve",
+   "url": "https://es.hispanopedia.com/wiki/Reserva_natural_especial_de_Monta%C3%B1a_Roja",
+   "kind": "reference"
+  },
+  {
+   "title": "Diario de Avisos: the pending third lane of the TF-1 (29 November 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/11/radiografia-de-un-tercer-carril-pendiente/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: five new bus lines in Granadilla (11 December 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/12/granadilla-de-abona-tendra-desde-el-lunes-cinco-nuevas-lineas-de-guaguas/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: a new district for San Isidro (5 December 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/12/transformacion-san-isidro-viviendas/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: specialities at Hospital del Sur (March 2024)",
+   "url": "https://diariodeavisos.elespanol.com/2024/03/especialidades-hospital-sur-tenerife/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: plans for a larger Hospital del Sur (3 July 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/07/ampliacion-del-hospital-del-sur-de-tenerife/",
+   "kind": "news"
+  },
+  {
+   "title": "The Globetrotter GP: interview with a local in El Médano (2017)",
+   "url": "https://www.theglobetrottergp.com/1654/",
+   "kind": "resident"
+  },
+  {
+   "title": "Wikipedia: Wingate School (Spain)",
+   "url": "https://en.wikipedia.org/wiki/Wingate_School_(Spain)",
+   "kind": "reference"
+  },
+  {
+   "title": "International Schools Database: schools in Tenerife",
+   "url": "https://www.international-schools-database.com/in/tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Calima (Saharan sand)",
+   "url": "https://en.wikipedia.org/wiki/Calima_(Saharan_sand)",
+   "kind": "reference"
+  },
+  {
+   "title": "Doris: Costa Adeje International School profile",
+   "url": "https://www.doris.school/schools/spain/costa-adeje-international-school",
+   "kind": "reference"
+  },
+  {
+   "title": "RTVC: thousands march for a change in the tourism model (19 May 2025)",
+   "url": "https://rtvc.es/canarias-manifestaciones-18m-15-mayo-2025/",
+   "kind": "news"
+  }
+ ]
+}

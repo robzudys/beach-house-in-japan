@@ -1,0 +1,348 @@
+{
+ "slug": "central-lanzarote",
+ "name": "Central Lanzarote: Tahiche, Nazaret and Güime",
+ "es": "Tahíche · Nazaret · Güime",
+ "island": "Lanzarote",
+ "group": "Lanzarote",
+ "houses": [
+  "2",
+  "15",
+  "8"
+ ],
+ "climate": {
+  "station": "Lanzarote Aeropuerto (AEMET C029O)",
+  "km": 9,
+  "station_elev_m": 14,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=coo&l=C029O",
+  "high": [
+   20.7,
+   21.3,
+   22.9,
+   23.5,
+   24.6,
+   26.3,
+   28.2,
+   29.1,
+   28.6,
+   26.7,
+   24.2,
+   21.8
+  ],
+  "low": [
+   14.0,
+   14.3,
+   15.0,
+   15.7,
+   16.8,
+   18.8,
+   20.4,
+   21.2,
+   20.8,
+   19.4,
+   17.2,
+   15.4
+  ],
+  "rain": [
+   16,
+   18,
+   12,
+   5,
+   2,
+   0,
+   0,
+   0,
+   2,
+   10,
+   15,
+   29
+  ],
+  "sun": [
+   203,
+   201,
+   241,
+   255,
+   297,
+   292,
+   308,
+   295,
+   248,
+   235,
+   207,
+   196
+  ],
+  "note": "The station is by the sea at 14 m; the three villages stand at about 155 to 210 m, so expect them about 1 degree cooler and more open to the wind. Güime is 3 km from the station, Nazaret 10 km."
+ },
+ "tagline": "Three quiet inland villages 5 to 10 minutes from the capital, the schools, the hospital and the airport",
+ "intro": [
+  "Lanzarote is a small, dry, volcanic island, about 60 kilometres long and 25 wide. About 163,000 people live on it, and 68,000 of them in Arrecife, the capital. Tahíche, Nazaret and Güime are three villages on the plain behind Arrecife. None is on the coast, and none is a resort. People live here because everything they need on a working day is a short drive away.",
+  "Tahíche and Nazaret belong to the municipality of Teguise, on the road north from Arrecife. Tahíche is the larger one, with a private British school, a university centre and the house of the artist César Manrique. Nazaret is a small, tidy village a little higher up. Güime lies to the south-west in the municipality of San Bartolomé, just inland from the airport and the shops of Playa Honda.",
+  "The land is flat and bare, with black lava, white houses and almost no trees. There is wind on most days. This is a place for a practical family life, with beaches, diving and surf 10 to 25 minutes away by car."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Tahíche 4,101 (2011); Teguise municipality 24,027 (2025); San Bartolomé municipality 19,664 (2024). Figures for Nazaret and Güime alone: not confirmed"
+  ],
+  [
+   "Municipality",
+   "Teguise (Tahíche and Nazaret) and San Bartolomé (Güime)"
+  ],
+  [
+   "Height above the sea",
+   "About 155 m in Tahíche, 210 m in Nazaret and 170 m in Güime (map pins, approximate)"
+  ],
+  [
+   "Nearest full-service town",
+   "Arrecife, the island capital, 68,025 people (2024), 5 to 10 minutes by car"
+  ],
+  [
+   "Airport",
+   "César Manrique-Lanzarote, about 3 km from Güime in a straight line, 5 to 10 min; 10 to 15 min from Tahíche"
+  ],
+  [
+   "Main hospital",
+   "Hospital Universitario Doctor José Molina Orosa, Arrecife: 6.5 to 9.7 km, about 10 min by car"
+  ]
+ ],
+ "good": [
+  "The British School of Lanzarote is in Tahíche, and two more international schools are within a short drive.",
+  "The island's main hospital, the airport and the big supermarkets are all about 10 minutes away.",
+  "You get much more house and land for the money than on the coast.",
+  "The villages are low, white and quiet, because the island's building rules kept out high-rise blocks.",
+  "Calm beaches, the best dive sites and the surf beach of Famara are all 10 to 25 minutes by car."
+ ],
+ "hard": [
+  "It is windy most of the year, and there is almost no natural shade.",
+  "Tap water is cut often. In January 2026 a resident of Güime wrote that families plan their washing around the cuts every week.",
+  "No beach is in walking distance, and every errand needs a car.",
+  "Güime is close to the runway. The airport operator has a plan to soundproof more than 1,600 buildings around the airport.",
+  "Some hospital care is not available on the island and means a flight to Gran Canaria."
+ ],
+ "weather": [
+  "The weather changes little through the year. At the airport, January days reach about 21 degrees and nights fall to 14. August days reach about 29 degrees and nights stay near 21. The villages are a little higher, so take about one degree off. There is no frost and no real winter, but a house without heating feels cool on January evenings.",
+  "This is a desert island. The airport gets about 111 millimetres of rain in a normal year, on about 19 days, almost all from October to March. June, July and August are normally completely dry. The sun shines for almost 3,000 hours a year. The wind is the thing people notice most. It blows from the north-east on most days and is strongest in July and August. A hot wind from Africa sometimes brings dry air and dust, called calima.",
+  "For a house, this means walls and wind screens matter more than insulation. Ask where the sheltered corner of the garden is, and visit on a windy day. A pool loses water fast in wind and sun, and water is the island's weak point. Two of the three houses here are sold with an empty pool. Salt and dust are hard on paint, metal and pool equipment."
+ ],
+ "nature": [
+  "Lanzarote has been a UNESCO Biosphere Reserve since 1993. Eruptions from 1730 to 1736 covered a quarter of the island and buried 11 villages. Around Tahíche the black lava reaches the edge of the village, and César Manrique built his house inside its hollows. The plain around Güime and San Bartolomé is dry, open farmland.",
+  "There are no forests and no rivers. Plants are low: cactus, palms in sheltered spots, and vines grown one by one in pits with a small stone wall. That wine landscape, La Geria, is a short drive to the south-west. The cliffs of Famara, the highest part of the island at about 670 metres, are north of Nazaret."
+ ],
+ "sea": [
+  "None of these villages is by the sea, but the coast is close on three sides. For a small child there are two calm choices. Playa Honda is a long sandy beach about 3 kilometres from Güime. Playa del Reducto is the town beach of Arrecife. Playa de Las Cucharas in Costa Teguise is sheltered but windy. The beaches of Puerto del Carmen are sheltered and good for swimming all year.",
+  "Famara, on the north-west coast, is the island's surf centre. It is a sandy beach about six kilometres long with waves for all levels and several surf schools. It has strong currents, so it is for surfing and paddling, not relaxed swimming. The heavy reef waves at La Santa are for experts.",
+  "Divers go to Playa Chica in Puerto del Carmen, which is sheltered from the trade wind and can be dived all year. Visibility is usually 20 to 30 metres. The water is about 18 degrees in February and March and 22 to 23 in September and October. Angel sharks are seen from about November to March."
+ ],
+ "culture": [
+  "Europeans reached Lanzarote early. A Genoese sailor, Lancelotto Malocello, arrived in 1336 and gave the island its name. The Norman Jean de Béthencourt began the conquest in 1402. For centuries pirates raided the island, and in 1586 the Ottoman admiral Murat Reis held it for a time. Then the eruptions of the 1730s buried the best farmland.",
+  "The island you see today owes much to one man. César Manrique was born in Arrecife in 1919, lived in Madrid and New York, and came home in 1966. He helped write the planning rules that banned high-rise hotels. Owners are asked to keep houses white, with set colours for the woodwork. He made his home at Taro de Tahíche in 1968, in caves in the lava. It is now the seat of his foundation. He died in 1992 in a car accident at the roundabout beside it.",
+  "Tahíche is more than a dormitory village. It has centres of the University of Las Palmas de Gran Canaria, the island's schools of tourism and nursing, and the island prison. About one resident of Lanzarote in four is a foreign citizen. The largest groups are Colombian, British, Italian and Moroccan, so a newcomer is nothing unusual here."
+ ],
+ "customs": [
+  "Life runs on Spanish hours. State primary schools teach from 9:00 to 13:00 and secondary schools from 8:00 to 14:00, and children eat lunch at home. Outside the resorts, supermarkets have long been closed on Sundays, so people shop on Saturday. One returning resident noted in 2016 that only the tourist south stayed open. Sunday is also the day of the big weekly market in Teguise, from 9:00 to 14:00.",
+  "Spanish is the language of the villages, the town hall and the health centre. English is common in the private schools and in the resorts, not at the counter of a village shop. The local word for a bus is guagua. Village streets are narrow, whitewashed and often have no pavement. Keep to the white walls and plain colours when you repaint: the look of the island is taken seriously."
+ ],
+ "festivals": [
+  {
+   "when": "5 January",
+   "name": "Cabalgata de Reyes (Three Kings parade)",
+   "what": "The Three Kings ride through Arrecife on camels from about 18:00 and throw sweets. Children get their presents the next morning."
+  },
+  {
+   "when": "Late February, dates change each year",
+   "name": "Carnival",
+   "what": "A week of costumes, music and floats in Arrecife, ending in the main parade. Puerto del Carmen, Costa Teguise and Playa Blanca hold smaller ones."
+  },
+  {
+   "when": "Mid-June, date changes each year",
+   "name": "Corpus Christi",
+   "what": "People lay carpets of coloured sea salt in the streets around San Ginés church in Arrecife. A procession walks over them the next day."
+  },
+  {
+   "when": "15 to 25 August",
+   "name": "Fiesta de San Ginés, Arrecife",
+   "what": "The capital's patron saint fiesta, with Canarian wrestling and sailing by day and fireworks on the seafront on the last night."
+  },
+  {
+   "when": "15 September",
+   "name": "Fiesta de Los Dolores, Mancha Blanca",
+   "what": "The island's patron saint is honoured for a lava flow of 1824 that stopped near the village. Many people walk there as pilgrims."
+  }
+ ],
+ "food": [
+  "Home cooking is simple and filling: fish, potatoes, pulses, goat and rabbit. A meal often starts with soup. Small plates to share are called enyesques. Lanzarote adds its own onions, sweet potatoes and the white wine of La Geria. The big supermarkets are Lidl in Arrecife and San Bartolomé and Mercadona in Playa Honda, each about 7 to 11 minutes from the houses.",
+  "Eating out costs less than in most of western Europe. In 2025 a property portal put a cheap main course at about 10 euros and a meal for two at about 50. A beer was 2.50 and a coffee 2."
+ ],
+ "dishes": [
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce of oil, garlic and vinegar."
+  },
+  {
+   "name": "Gofio",
+   "what": "Flour of roasted maize, long the staple of the islands, often stirred into fish broth."
+  },
+  {
+   "name": "Sancocho canario",
+   "what": "Boiled fish with potatoes, sweet potato, gofio and mojo."
+  },
+  {
+   "name": "Conejo en salmorejo",
+   "what": "Rabbit stew, marinated in a coriander sauce."
+  },
+  {
+   "name": "Bienmesabe",
+   "what": "A thick sweet paste of almonds, honey and sugar, often served with ice cream."
+  }
+ ],
+ "transport": [
+  "The airport is about 5 kilometres south-west of Arrecife and handled 7.3 million passengers in 2018. A second terminal serves the flights between the islands, flown by Binter Canarias and Canaryfly. From Güime it is 5 to 10 minutes by car, from Tahíche and Nazaret a little more. Ferries leave Arrecife for Gran Canaria, Tenerife and Cádiz on the mainland.",
+  "Distances are short. Nothing on the island is more than about 40 minutes away.",
+  "Buses exist but do not replace a car. Lines 7, 9, 10 and 26 run from Arrecife through Tahíche and Nazaret to Teguise and the north, some only every two hours. Line 31 links Costa Teguise, Tahíche, Nazaret, Teguise and Famara, and has stops in Güime. Fares run from about 0.87 to 2.67 euros. A family here needs a car, and often two."
+ ],
+ "daily": [
+  "The villages have small shops and bars, and the weekly shop is done in Arrecife or Playa Honda. The public hospital in Arrecife is about 10 minutes from all three houses. A new wing with about 100 more beds was due to open in 2022, and a radiotherapy unit was being fitted out then. The house cards mention health centres in Teguise and Tahíche. Which one you are given depends on your address: not confirmed here.",
+  "Water is the daily problem. Almost all tap water on Lanzarote is made from sea water. The pipes are old, and in some sections about 45 percent of the water is lost. The island declared a water emergency on 14 January 2025 and has extended it three times, most recently to February 2027. Cuts hit the inland villages most. Most houses have their own water tank (aljibe). Ask how big it is and how often the supply fails in that street.",
+  "A property portal put utilities for an 85 square metre flat at about 92 euros a month in 2025. A large house with a pool will cost more."
+ ],
+ "family": [
+  "This is the best part of the island for schools. The British School of Lanzarote is in Tahíche, 5 minutes from house 2, 6 from house 15 and 15 from house 8. It follows the British curriculum, has small classes and a uniform, and most of its pupils are Spanish. One schools directory lists it for ages 3 to 18. Colegio Hispano Británico, between Tías and Puerto del Carmen, was founded in 1976 and is listed from age 5. Arenas International School in Costa Teguise teaches in English and Spanish, offers the International Baccalaureate and is listed from age 1.",
+  "Fees at Arenas were 5,750 to 6,330 euros a year in 2024/25. The other two do not publish theirs. State schools are free and teach in Spanish. To enrol you need the certificate of registration at the town hall (empadronamiento), passports and vaccination records. A child living more than 3 kilometres from school may get a free bus place. Public nurseries for children under 3 in Teguise and San Bartolomé: not confirmed, so ask each town hall.",
+  "Where the nearest public children's doctor works for each village: not confirmed, so ask at the health centre when you register. At weekends families go to the calm beaches, to surf lessons at Famara, to the Sunday market in Teguise and to César Manrique's sites."
+ ],
+ "residents": [
+  "We found no long account by a newcomer living in Tahíche, Nazaret or Güime. What residents say in the local press is mostly about water. On 6 January 2026 a resident of Güime wrote to La Voz de Lanzarote that the village had woken up without water again. The letter says the cuts have gone on for years and that families plan washing and cleaning around them every week. It adds that resort areas are not cut. It ends: \"Enough is enough.\" This is one reader's letter, and the water company did not reply in the article.",
+  "The writer Isobel Blackthorn lived on the island in 1988 and came back in 2016. She wrote of \"the ever present wind\" and of it \"howling through the shutters\". She also wrote that coming back felt like coming home. A property portal describes San Bartolomé as popular with families because it has detached houses with outdoor space close to the town."
+ ],
+ "see": [
+  {
+   "name": "Fundación César Manrique, Tahíche",
+   "what": "The artist's house of 1968, built into caves in the lava, now a museum."
+  },
+  {
+   "name": "Monumento al Campesino, San Bartolomé",
+   "what": "Manrique's white monument of 1968 to the island's farm workers, in the centre of the island."
+  },
+  {
+   "name": "Teguise old town",
+   "what": "The old town above Nazaret, at 360 metres, best known for its Sunday market."
+  },
+  {
+   "name": "Jardín de Cactus",
+   "what": "Manrique's last large work on the island, a cactus garden opened in 1991."
+  },
+  {
+   "name": "Jameos del Agua",
+   "what": "A lava tunnel turned into gardens, a pool and a concert hall, opened in 1977."
+  },
+  {
+   "name": "Mirador del Río",
+   "what": "A viewpoint of 1973 on the northern cliffs, looking down on the island of La Graciosa."
+  }
+ ],
+ "photo": {
+  "file": "File:Teguise Tahiche - LZ-34-Calle Jorge Luis Borges - Fundación César Manrique-Montaña de Maneje 01 ies.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Teguise_Tahiche_-_LZ-34-Calle_Jorge_Luis_Borges_-_Fundaci%C3%B3n_C%C3%A9sar_Manrique-Monta%C3%B1a_de_Maneje_01_ies.jpg/1280px-Teguise_Tahiche_-_LZ-34-Calle_Jorge_Luis_Borges_-_Fundaci%C3%B3n_C%C3%A9sar_Manrique-Monta%C3%B1a_de_Maneje_01_ies.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teguise_Tahiche_-_LZ-34-Calle_Jorge_Luis_Borges_-_Fundaci%C3%B3n_C%C3%A9sar_Manrique-Monta%C3%B1a_de_Maneje_01_ies.jpg",
+  "author": "Frank Vincentz",
+  "license": "CC BY-SA 3.0",
+  "alt": "White houses on black lava at Tahiche, beside the César Manrique Foundation"
+ },
+ "sources": [
+  {
+   "title": "AEMET: normal climate values, Lanzarote Aeropuerto (1981-2010)",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?k=coo&l=C029O",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Lanzarote",
+   "url": "https://en.wikipedia.org/wiki/Lanzarote",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Teguise (municipality)",
+   "url": "https://en.wikipedia.org/wiki/Teguise_(municipality)",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Tahíche",
+   "url": "https://en.wikipedia.org/wiki/Tah%C3%ADche",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: César Manrique",
+   "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Manrique",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Canarian cuisine",
+   "url": "https://en.wikipedia.org/wiki/Canarian_cuisine",
+   "kind": "reference"
+  },
+  {
+   "title": "La Voz de Lanzarote: the water emergency and its third extension (August 2026)",
+   "url": "https://www.lavozdelanzarote.com/en/news/politics/lanzarote-prolongs-its-water-emergency-and-chains-the-third-extension_245726_102.html",
+   "kind": "news"
+  },
+  {
+   "title": "Moncloa.com: Lanzarote extends the water emergency to February 2027",
+   "url": "https://www.moncloa.com/2026/08/02/emergencia-hidrica-lanzarote-canarias-2027-3409222/",
+   "kind": "news"
+  },
+  {
+   "title": "La Voz de Lanzarote: reader's letter, Güime without water on 6 January 2026",
+   "url": "https://www.lavozdelanzarote.com/en/your-voice/guime-wakes-up-without-water-on-three-kings-day-due-to-new-scheduled-cuts_240418_102.html",
+   "kind": "resident"
+  },
+  {
+   "title": "Isobel Blackthorn: And the wind it blows (2016)",
+   "url": "https://isobelblackthorn.com/2016/03/01/and-the-wind-it-blows/",
+   "kind": "resident"
+  },
+  {
+   "title": "Lanzarote Information: schools in Lanzarote",
+   "url": "https://lanzaroteinformation.co.uk/?p=7444",
+   "kind": "travel"
+  },
+  {
+   "title": "International Schools Database: Lanzarote",
+   "url": "https://www.international-schools-database.com/in/lanzarote",
+   "kind": "reference"
+  },
+  {
+   "title": "Gobierno de Canarias: new wing of the Molina Orosa hospital (April 2022)",
+   "url": "https://www3.gobiernodecanarias.org/noticias/blas-trujillo-visita-el-nuevo-edificio-de-hospitalizacion-del-molina-orosa-que-aumentara-en-100-camas-su-capacidad/",
+   "kind": "official"
+  },
+  {
+   "title": "Aena: soundproofing plan around Lanzarote airport (December 2021)",
+   "url": "https://www.aena.es/es/prensa/aena-preve-insonorizar-mas-de-1.600-inmuebles-en-el-entorno-del---aeropuerto-de-cesar-manrique-lanzarote.html",
+   "kind": "official"
+  },
+  {
+   "title": "Lanzarote.com: buses in Lanzarote",
+   "url": "https://www.lanzarote.com/en/blog/buses-in-lanzarote/",
+   "kind": "travel"
+  },
+  {
+   "title": "Idealista: living in Lanzarote (December 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/12/22/809878-living-in-lanzarote-advantages-cost-of-living-and-why-choose-it",
+   "kind": "travel"
+  },
+  {
+   "title": "The Surf Atlas: La Santa and Famara",
+   "url": "https://thesurfatlas.com/surfing-in-canary-islands/la-santa-lanzarote/",
+   "kind": "travel"
+  },
+  {
+   "title": "Ayuntamiento de Tinajo: the farmers' market and the Fiesta de Los Dolores",
+   "url": "https://tinajo.es/en/node/1115",
+   "kind": "official"
+  },
+  {
+   "title": "Lanzarote Guidebook: fiestas and festivals",
+   "url": "https://www.lanzaroteguidebook.com/information/sightseeing/fiestas-and-festivals",
+   "kind": "travel"
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "slug": "telde",
+ "name": "Telde and the east coast",
+ "es": "Telde · Cuatro Puertas · Melenara",
+ "island": "Gran Canaria",
+ "group": "Gran Canaria",
+ "houses": [
+  "13"
+ ],
+ "climate": {
+  "station": "Gran Canaria Aeropuerto (Gando)",
+  "km": 5,
+  "station_elev_m": 24,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+  "high": [
+   20.8,
+   21.2,
+   22.3,
+   22.6,
+   23.6,
+   25.3,
+   26.9,
+   27.5,
+   27.2,
+   26.2,
+   24.2,
+   22.2
+  ],
+  "low": [
+   15.0,
+   15.0,
+   15.7,
+   16.2,
+   17.3,
+   19.2,
+   20.8,
+   21.6,
+   21.4,
+   20.1,
+   18.1,
+   16.2
+  ],
+  "rain": [
+   25,
+   24,
+   12,
+   6,
+   1,
+   0,
+   0,
+   0,
+   9,
+   16,
+   22,
+   31
+  ],
+  "sun": [
+   184,
+   191,
+   229,
+   228,
+   272,
+   284,
+   308,
+   300,
+   242,
+   220,
+   185,
+   179
+  ],
+  "note": "The station is the airport, 5 km away on the same dry east side; the house is on a hillside at about 290 m, so nights are a little cooler than these figures."
+ },
+ "tagline": "The island's old first capital: dry, sunny and windy, with the airport and the best shore diving close by",
+ "intro": [
+  "Telde is the second town of Gran Canaria, with 104,168 people in 2025. It lies on the dry east side, 13 kilometres south of Las Palmas, and the island's airport is next door. It is the oldest city on the island and was its first capital.",
+  "Today Telde is a working town and the island's main industrial area, with old quarters at its heart. Its coast has about 10 kilometres of dark-sand beaches among cliffs. The house is not in the town. It stands on a rural hillside at Cuatro Puertas, about 290 metres up, 5 kilometres to the south.",
+  "Life here is sunnier and drier than in the north, and windier. The airport is about 10 minutes away and Las Palmas 20 to 25. The road to the house is unpaved, and every trip needs a car."
+ ],
+ "facts": [
+  [
+   "Population",
+   "104,168 in Telde (1 January 2025), the second largest town on the island"
+  ],
+  [
+   "Municipality",
+   "Telde, 102.43 km²"
+  ],
+  [
+   "Height above the sea",
+   "House about 290 m, on the Cuatro Puertas hill; Telde centre about 130 m"
+  ],
+  [
+   "Nearest full-service town",
+   "Telde, about 8 minutes by car"
+  ],
+  [
+   "Airport",
+   "Gran Canaria Airport, about 5 km in a straight line, about 10 minutes"
+  ],
+  [
+   "Main hospital",
+   "Hospital Insular with the Materno Infantil children's hospital, Las Palmas: 20.4 km, about 24 minutes"
+  ]
+ ],
+ "good": [
+  "The airport is about 10 minutes away, with flights to the other islands, mainland Spain and the UK.",
+  "The weather station next door records about 2,800 hours of sun and only 151 millimetres of rain a year.",
+  "Two sheltered family beaches, Melenara and Salinetas, are about 5 kilometres away in a straight line.",
+  "The island's best known shore dives are close: Tufia on the Telde coast and El Cabrón, 22 minutes away.",
+  "A town of 100,000 people, with large supermarkets, is 8 minutes down the road."
+ ],
+ "hard": [
+  "The trade wind blows hard on this coast in summer, and it roughens the sea and the beaches.",
+  "The access road is unpaved, and the plan to pave it in 2027 is not confirmed.",
+  "The nearest international school, Brains Telde, lists only secondary classes; schools for a 3-year-old are 20 minutes or more away.",
+  "Both main hospitals are in Las Palmas, 24 to 28 minutes by car.",
+  "Telde is an industrial town beside a busy airport: listen for aircraft when you visit, as we could not confirm noise levels."
+ ],
+ "weather": [
+  "The official station is at the airport, only 5 kilometres from the house. January days there average 20.8 degrees and nights 15.0. August days average 27.5 and nights 21.6. Rain is 151 millimetres a year, on about 22 days, and June to August are almost completely dry. July has about 308 hours of sun.",
+  "The trade wind (alisio) is the main fact of the east coast. It blows from the north-east for much of the summer, hard enough to make this coast a windsurfing centre. A resident writer describes \"scorching inland temperatures and windy beaches during summer\" in the east. The house is about 270 metres above the station, so nights are a little cooler. We could not confirm how exposed the hillside is: visit on a windy day.",
+  "Calima, dusty air from the Sahara, arrives now and then and leaves dust on terraces, solar panels and pools. Frost and snow are not recorded at the station. With so little rain, gardens need watering all year. The pool is heated, and the long sunny season suits it, but wind cools the water, so ask about a cover."
+ ],
+ "nature": [
+  "The land around the house is dry, open hillside with wide views. Close by stands Montaña Bermeja, a hill of soft volcanic rock where the first islanders cut the caves of Cuatro Puertas. A barranco (ravine) of the same name runs nearby. Wikipedia describes the climate here as moderate desert, quite unlike the green north.",
+  "The coast is lava cliffs with beaches of dark sand. Offshore, the El Cabrón marine reserve near Arinaga holds more than 400 recorded species. Divers there see seahorses, octopuses, moray eels, rays and angel sharks. A property site says the island winds give Telde some of the cleanest air in Spain."
+ ],
+ "sea": [
+  "Telde has about 10 kilometres of coast. Melenara, known for its fishing tradition, is a sheltered family beach 5.5 kilometres from the house in a straight line. Salinetas, 4.6 kilometres away, is small and sheltered too. La Garita is another town beach. We could not confirm lifeguard seasons, so check the flags on the day.",
+  "For first surf lessons, Playa del Hombre on the Telde coast is a sandy beach break with small, regular waves. It gets crowded, and there are sharp rocks at its south end. La Cícer in Las Palmas is 29 minutes away. Windsurfers use Ojos de Garza and Vargas on this coast. The east coast gets its best surf in winter, when the onshore wind eases.",
+  "Tufia is a walk-in dive from black sand, sheltered from the usual wind and suited to all levels. El Cabrón, 22 minutes from the house, has rough rocky entries and is not for beginners. The sea is about 18 to 19 degrees in February and March and 23 to 24 in September and October. Visibility drops on this coast when the trade wind blows hard."
+ ],
+ "culture": [
+  "Before the Spanish conquest, Telde was the seat of one of the two kingdoms of the island. Early records speak of about 14,000 dwellings. A bishopric for the islands was created in 1351 and carried Telde's name from 1369, a century before the conquest. The Spanish town was founded in 1483. A figure found here, the Ídolo de Tara, is now in the Museo Canario in Las Palmas.",
+  "The old town has three quarters. San Juan, the founding quarter, has the church of San Juan Bautista, with a Flemish altarpiece. Its figure of Christ was made of maize paste by Purépecha people in Mexico and brought here before 1550. San Francisco is a maze of narrow lanes and whitewashed houses. San Gregorio is the shopping quarter. Later Telde grew sugar cane, vines, bananas and tomatoes, and it is now the island's industrial centre.",
+  "The house's district takes its name from the Cuatro Puertas (Four Doors) cave site. The main cave is about 17 metres by 7, cut by hand with stone picks, with four large doors. Nearby are a ritual space and a cave village that looks south over the coast. The site has been protected since 1972 and is open as an archaeological park."
+ ],
+ "customs": [
+  "Telde is a local town, not a resort. A British writer on the island says it has \"a local feel along with a healthy South American influence\". Daily life is in Spanish. He adds that Canarians tend to socialise within their families, so making local friends takes effort.",
+  "We could not confirm shop hours; ask locally. The León y Castillo museum opens on weekdays from 9:00 to 20:00 and on Sunday mornings. A bus is called a guagua. The town's patron is San Juan, whose day is 24 June."
+ ],
+ "festivals": [
+  {
+   "when": "24 June",
+   "name": "San Juan Bautista",
+   "what": "The feast of San Juan, patron of the founding quarter and its church. The Canary tourism calendar lists it; we could not open the programme."
+  },
+  {
+   "when": "Early August",
+   "name": "Traída del Agua, Lomo Magullo",
+   "what": "The \"bringing of the water\" in the district of Lomo Magullo. News headlines dated it to the weekend of 10 August in 2025; details not confirmed."
+  },
+  {
+   "when": "Date not confirmed",
+   "name": "San Gregorio",
+   "what": "The feast of the shopping quarter, listed in the Canary tourism calendar. We could not open the page for its date."
+  }
+ ],
+ "food": [
+  "We could not open a source on dishes special to Telde, so this list is of local products and island staples. Melenara beach is known for its fishing tradition. An estate called Los Olivos presses its own olive oil and gives guided visits.",
+  "The fields around Telde once grew sugar cane, vines, bananas and tomatoes. Large supermarkets, including a Mercadona, are about 8 minutes from the house."
+ ],
+ "dishes": [
+  {
+   "name": "Pescado fresco",
+   "what": "Fresh fish, best looked for at Melenara with its fishing tradition."
+  },
+  {
+   "name": "Aceite de oliva",
+   "what": "Olive oil pressed at the Los Olivos estate in Telde."
+  },
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "The island staple: small potatoes boiled in very salty water, served with a red or green sauce."
+  },
+  {
+   "name": "Gofio",
+   "what": "Flour of toasted grain, a Canarian staple eaten with milk, soup or stew."
+  },
+  {
+   "name": "Tomates and plátanos",
+   "what": "Tomatoes and bananas, old crops of the Telde plain."
+  }
+ ],
+ "transport": [
+  "The airport, at Gando just south of Telde, is about 10 minutes from the house. The island airlines Binter and Canaryfly are based there, and a property site notes frequent flights to mainland Spain and the UK. We could not confirm aircraft noise at the house, so listen when you visit.",
+  "The GC-1 motorway passes east of Telde and reaches Las Palmas in 20 to 25 minutes without traffic. A 2025 news headline reported the island's president demanding answers about its jams. The GC-100 road from Telde to Ingenio passes the Cuatro Puertas site.",
+  "Buses (guaguas) on lines 12 and 80 link Telde with Las Palmas, and line 60 links Las Palmas with the airport. We found no bus to the house, and its access road is unpaved. A car is needed for every trip."
+ ],
+ "daily": [
+  "The nearest shops are a Spar at Lomo del Cementerio, 5 kilometres away, and a Mercadona at San José de las Longueras, 5.4 kilometres. Each is about 8 minutes by car. Telde has the banks, offices and shops of a large town. A resident writer noted in 2016 that property in the east is cheaper than elsewhere.",
+  "The main public hospitals are in Las Palmas, 24 and 28 minutes away. We could not confirm the nearest public health centre: ask at the town hall when you register. The same writer says public care is \"pretty good\" for urgent illness, but waits for tests can be months long.",
+  "The advert says the house has solar panels and batteries. Ask how the house gets its water; we could not confirm it. Island prices in late 2025 were about 10 euros for a cheap main meal and 2.10 euros for a cappuccino."
+ ],
+ "family": [
+  "Schools need care here. The nearest international school is Brains Telde, at La Pardilla, 17 minutes away. Its own website shows only secondary and baccalaureate classes there, taught mostly in English. Ask the Brains group where its younger children are taught. The American School of Las Palmas, 21 minutes away, runs from nursery to grade 12. Telde also has a French school, the Lycée Français René-Verneau; we did not confirm its ages.",
+  "The British School of Gran Canaria and Oakley College are at Tafira, above Las Palmas; the card gives no drive time. Top private schools cost around 600 euros a month in 2016, a resident wrote. We could not confirm nurseries for children under 3 in Telde, so ask the town hall. State schools are free, but families pay for books and materials.",
+  "The Materno Infantil children's and maternity hospital in Las Palmas is about 24 minutes away. For weekends there are the sheltered beaches at Melenara and Salinetas and the caves of Cuatro Puertas, a short walk from the hamlet. The old quarters of Telde make an easy morning. We could not confirm local sports clubs for small children."
+ ],
+ "residents": [
+  "We found no first-hand account by a resident of Telde or of the Cuatro Puertas hillside. Local news headlines show two worries. In 2025 the island's president pressed the traffic authority about jams and safety on the GC-1. Telde's council has also asked for a planned third airport runway to be dropped. We could not open either article, so treat these as pointers.",
+  "Alex Bramwell, a British writer on the island, wrote in 2016 that Telde has \"a local feel\". He added that property in the east is cheaper. A property site in 2025 said the east suits \"budget-minded families and commuters\". The house card adds that the photos look several years old: ask how long it has been for sale."
+ ],
+ "see": [
+  {
+   "name": "San Juan quarter",
+   "what": "The founding quarter, with the church of San Juan Bautista and its maize-paste Christ from Mexico."
+  },
+  {
+   "name": "San Francisco quarter",
+   "what": "Narrow lanes and low whitewashed houses, with the church of San Francisco."
+  },
+  {
+   "name": "León y Castillo House Museum",
+   "what": "The birthplace of the brothers Fernando and Juan de León y Castillo, open daily."
+  },
+  {
+   "name": "Cuatro Puertas caves",
+   "what": "A hand-cut cave with four doors and a cave village, 500 metres by footpath from the hamlet."
+  },
+  {
+   "name": "Melenara beach",
+   "what": "The town's sheltered family beach, with a fishing tradition."
+  },
+  {
+   "name": "Tufia",
+   "what": "A beach with an archaeological site and an easy shore dive."
+  }
+ ],
+ "photo": {
+  "file": "File:Gran Canaria, Telde, Playa de Melenara.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gran_Canaria%2C_Telde%2C_Playa_de_Melenara.jpg/1280px-Gran_Canaria%2C_Telde%2C_Playa_de_Melenara.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Canaria,_Telde,_Playa_de_Melenara.jpg",
+  "author": "Wiki05",
+  "license": "CC BY-SA 3.0",
+  "alt": "Melenara beach in Telde on a busy day"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Gran Canaria Aeropuerto",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C649I",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Telde",
+   "url": "https://en.wikipedia.org/wiki/Telde",
+   "kind": "reference"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: Telde",
+   "url": "https://www.grancanaria.com/turismo/en/tours-around-the-island/eastern-route/telde",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Four Doors cave site, Telde",
+   "url": "https://en.wikipedia.org/wiki/Four_Doors_cave_site,_Telde",
+   "kind": "reference"
+  },
+  {
+   "title": "Divernet: top shore dives in Gran Canaria (2023)",
+   "url": "https://divernet.com/world-dives/europe/my-top-3-shore-dives-in-gran-canaria/",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Info: guide to the island's surf spots",
+   "url": "https://www.gran-canaria-info.com/en/content/sports-activities/water-sports/surfing/the-ultimate-guide-to-gran-canaria-top-surfing-spots",
+   "kind": "travel"
+  },
+  {
+   "title": "Gran Canaria Tourist Board: surfing and windsurfing spots",
+   "url": "https://www.grancanaria.com/turismo/en/nautical/surf-bodyboard-windsurf-y-kitesurf/surfing-and-windsurfing-spots/",
+   "kind": "official"
+  },
+  {
+   "title": "Gran Canaria Info: useful bus routes",
+   "url": "https://gran-canaria-info.com/en/blog/11-really-useful-gran-canaria-bus-routes",
+   "kind": "travel"
+  },
+  {
+   "title": "Brains International Schools: Telde campus",
+   "url": "https://www.colegiobrains.com/en/schools/telde/",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: American School of Las Palmas",
+   "url": "https://en.wikipedia.org/wiki/American_School_of_Las_Palmas",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: British School of Gran Canaria",
+   "url": "https://en.wikipedia.org/wiki/British_School_of_Gran_Canaria",
+   "kind": "reference"
+  },
+  {
+   "title": "Alex Bramwell: the ultimate guide to relocating to Gran Canaria (2016)",
+   "url": "https://medium.com/@alexbramwellgc/the-ultimate-guide-to-relocating-to-gran-canaria-e562fd7033af",
+   "kind": "resident"
+  },
+  {
+   "title": "idealista: living on Gran Canaria (October 2025)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/10/21/868417-living-on-gran-canaria-costs-top-areas-and-expat-community",
+   "kind": "reference"
+  },
+  {
+   "title": "RTVC: island president asks the traffic authority about jams on the GC-1, October 2025 (headline only; page not opened)",
+   "url": "https://rtvc.es/antonio-morales-exige-respuestas-a-trafico-sobre-la-gc-1-17-octubre-2025/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: Telde asks to drop the airport's third runway (headline only; page not opened)",
+   "url": "https://rtvc.es/telde-pide-eliminacion-de-tercera-pista-del-aeropuerto/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: the Traída del Agua at Lomo Magullo, August 2025 (headline only; page not opened)",
+   "url": "https://rtvc.es/lomo-magullo-y-su-tradicional-traida-del-agua-10-de-agosto-de-2025/",
+   "kind": "news"
+  },
+  {
+   "title": "Hello Canary Islands: San Juan Bautista festivities in Telde (headline only; page not opened)",
+   "url": "https://www.hellocanaryislands.com/events/gran-canaria/san-juan-bautista-festivities-in-telde",
+   "kind": "official"
+  }
+ ]
+}
