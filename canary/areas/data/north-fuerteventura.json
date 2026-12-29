@@ -1,0 +1,347 @@
+{
+ "slug": "north-fuerteventura",
+ "name": "North Fuerteventura: Corralejo and La Oliva",
+ "es": "Corralejo · La Oliva · Villaverde · Lajares · El Cotillo",
+ "island": "Fuerteventura",
+ "group": "Fuerteventura",
+ "houses": [
+  "36",
+  "38"
+ ],
+ "climate": {
+  "station": "Fuerteventura Aeropuerto",
+  "km": 33,
+  "station_elev_m": 25,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C249I&k=coo",
+  "high": [
+   20.6,
+   21.0,
+   22.2,
+   22.9,
+   24.1,
+   25.8,
+   27.3,
+   27.8,
+   27.5,
+   26.1,
+   24.0,
+   22.0
+  ],
+  "low": [
+   14.7,
+   14.8,
+   15.5,
+   16.0,
+   17.1,
+   19.1,
+   20.8,
+   21.5,
+   21.2,
+   19.8,
+   17.7,
+   15.9
+  ],
+  "rain": [
+   14,
+   16,
+   12,
+   5,
+   1,
+   0,
+   0,
+   0,
+   2,
+   8,
+   13,
+   26
+  ],
+  "sun": [
+   190,
+   190,
+   233,
+   242,
+   280,
+   285,
+   294,
+   289,
+   246,
+   227,
+   203,
+   186
+  ],
+  "note": "The station is 33 km south of Corralejo on the east coast; the north is windier and a little cooler in summer, with no official figures."
+ },
+ "tagline": "A surf town, dunes and lagoons at the windy north tip, with a quiet old village inland",
+ "intro": [
+  "The north of Fuerteventura is one municipality, La Oliva. It covers 356 square kilometres and had 30,022 residents on 1 January 2025. In the 1975 census it had 2,900. The municipality runs from the old inland village of La Oliva to the harbour town of Corralejo. It also includes the small island of Lobos.",
+  "Corralejo is the main town. It sits at the northern tip of the island and faces Lobos and Lanzarote. It had 14,318 residents in 2023 and is one of the two main tourist towns of Fuerteventura. It has a ferry harbour, and long dunes begin just to the south. House 36 is in Tamaragua, a residential estate about 5 minutes by car south-west of the centre.",
+  "House 38 is in La Oliva village, the seat of the town hall, about 20 minutes inland from Corralejo. The village had 1,720 residents in 2023 and was once the capital of the island. Villaverde lies between the two, and Lajares is on the road to the west coast. El Cotillo, a fishing village with calm lagoons, is on the west coast. The general hospital is about 25 minutes south and the airport about 30."
+ ],
+ "facts": [
+  [
+   "Population",
+   "La Oliva municipality 30,022 (1 January 2025). In 2023: Corralejo 14,318, Villaverde 2,118, Lajares 2,012, La Oliva village 1,720, El Cotillo 1,474"
+  ],
+  [
+   "Municipality",
+   "La Oliva (356 square kilometres) for both houses; it includes the island of Lobos"
+  ],
+  [
+   "Height above the sea",
+   "Corralejo is at sea level. The Tamaragua house is at about 90 m and the La Oliva house at about 220 m"
+  ],
+  [
+   "Nearest full-service town",
+   "Corralejo: about 9 minutes from the Tamaragua house and about 23 from La Oliva village. Puerto del Rosario, the capital, is about 23 minutes south of either house"
+  ],
+  [
+   "Airport",
+   "Fuerteventura Airport: about 35 km by road and 30 min by car from either house, without traffic"
+  ],
+  [
+   "Main hospital",
+   "Hospital General de Fuerteventura in Puerto del Rosario, the only general hospital: about 25 min by car from either house"
+  ]
+ ],
+ "good": [
+  "The nearest station records about 2,800 hours of sun and under 100 millimetres of rain a year, with mild winters.",
+  "Corralejo is a real town: five state schools, a health centre, a harbour and a ferry to Lanzarote.",
+  "Eleven kilometres of dune beaches start about 3 kilometres from Corralejo, and El Cotillo has calm lagoons for small children.",
+  "The north shore has surf for every level, from a beginners' beach to expert reefs.",
+  "La Oliva village is quiet and historic, with its own primary school, secondary school and local clinic."
+ ],
+ "hard": [
+  "We could not confirm any international school on Fuerteventura; the state schools teach in Spanish.",
+  "It is windy on most days, hardest in summer, and Saharan dust can cut visibility and raise the heat for days.",
+  "Tap water is desalinated; a fault left several northern villages without normal supply for days in August 2025.",
+  "The only hospital is about 25 minutes away, and the health minister says the Corralejo health centre is almost at its limit.",
+  "There is no direct bus to the airport, and both houses need a car for school, shops and doctors."
+ ],
+ "weather": [
+  "No official weather station covers Corralejo or La Oliva. The nearest is at Fuerteventura airport, on the east coast about 33 kilometres south of Corralejo. There, January days average 20.6 degrees and nights 14.7. August days average 27.8 and nights 21.5. Rain is very rare: under 100 millimetres a year, with almost none from May to August. December is the wettest month, with 26 millimetres.",
+  "Wind is the real weather. The north-east trade wind blows hardest in summer, and the north coast is more open to it than the airport. Expect Corralejo to be windier and a little cooler in summer than the figures above. A local guide says wind is almost guaranteed at the Tostón lighthouse near El Cotillo. Kitesurfers come here for it.",
+  "Calima is dust blown from the Sahara. It usually comes in summer and lasts 3 to 5 days. It can cut visibility to 100 or 200 metres and raise the temperature by about 10 degrees. For a house this means dry air, little need for heating, and dust on the terrace and in the pool afterwards. When you visit, check how well the pool is sheltered from the north-east. La Oliva village is inland and higher, so nights may be cooler there; we found no figures."
+ ],
+ "nature": [
+  "The dunes begin south of Corralejo. Wikipedia describes 11 kilometres of fine sand, starting about 3 kilometres outside the town. They have been protected since 1982 and form the Corralejo Natural Park. We did not confirm the size of the park. A hotel was allowed inside the dunes in the 1970s. Its concession was declared expired in 2024, and the national government has ordered it demolished.",
+  "Lobos is a small island north-east of Corralejo. It belongs to La Oliva, has no fresh water and no hotels, and is reached only by boat. We did not confirm boat times or the current rules for visitors, so check before you go. Inland, the country is bare lava, old craters and stony plain. Near Lajares a path climbs the Calderón Hondo crater. A local guide calls it the easiest volcano walk in the area. The whole island has been a UNESCO biosphere reserve since 2009."
+ ],
+ "sea": [
+  "For a small child the best water is at El Cotillo, about 20 kilometres and 25 minutes from Corralejo by road. North of the village, coves of white sand lie behind a natural wall of volcanic rock. La Concha is the first and largest; a local guide rates it for families and easy swimming. Los Lagos is a string of smaller pools further north. Go at mid to high tide, because several pools are almost dry at low tide. Bring water shoes and shade. When a north or north-west swell runs, water spills over the reef and currents form at the gaps. We did not confirm lifeguards. In Corralejo the town beaches are more sheltered than the dunes, where the open water has strong currents.",
+  "The north shore is the surf coast. The main season is October to March; summer waves are smaller and friendlier. For beginners a surf guide names Playa del Morro, a beach break near Corralejo that gets crowded. El Burro suits all levels but is shared with kitesurfers. Rocky Point at Corralejo is a reef for all levels that is shallow in places. Majanicho, along the dirt track to the west, has a protected bay for stormy days. El Hierro, also called the Bubble, breaks over shallow volcanic reef and is for experts only. So is the wave on Lobos. At El Cotillo, Piedra Playa is a long beach under cliffs with near-constant surf and rip currents. Beginners should go there only with a surf school. The north shore track is slow and bumpy, and many hire-car contracts do not cover unpaved roads.",
+  "The sea is about 18 to 20 degrees in winter and 22 to 24 in summer and autumn. Surfers wear a 3/2 wetsuit and boots in winter. We could not open a dive centre's page for Corralejo, so dive sites off Corralejo and Lobos are not confirmed. The house cards for this island give visibility of 15 to 25 metres. At high tide the deeper lagoon pools at El Cotillo suit a first snorkel."
+ ],
+ "culture": [
+  "The conquest touched this coast first. Gadifer de la Salle landed near today's Corralejo in 1402, and his men hunted seals on Lobos. An old manuscript says La Oliva village was founded in 1500 by settlers from Betancuria. It became the seat of the island's Colonels, who lived in the Casa de los Coroneles. From 1834 to 1860 it was the capital of Fuerteventura.",
+  "Corralejo is much younger. Local tradition dates it to about 1810; others say there was no real settlement before the 1850s. Until the 1950s it had little more than 100 people and about 11 surnames. A British prince who stopped there in 1910 is quoted as saying: \"If I could make this my home, I would gladly do so.\" The townspeople built their chapel of Our Lady of Mount Carmel in 1925.",
+  "Tourism reached the north in the early 1970s and grew for thirty years. Many British and Irish visitors later settled. Today Wikipedia lists Italian, Irish, British, German and Finnish residents beside local families; it gives no numbers. The main street has been closed to cars in stages since about 2017, which some locals criticise. El Cotillo keeps its old harbour and the Tostón tower of 1700, a protected monument since 1949."
+ ],
+ "customs": [
+  "Spanish is the language of the schools, the town hall and the health service. In Corralejo you will also hear English, Italian and German. La Oliva village, Villaverde and Lajares are more local. A British resident who moved to the north of the island in 2013 advises: \"Start learning Spanish as soon as possible.\" He calls the pace of life \"certainly relaxed\".",
+  "The same resident warns that fiesta music is played \"ridiculously loud\" until 5 or 6 in the morning. Ask how close each house is to the fiesta ground. Corralejo is a resort, so it is busy in season; in September 2024 police removed 242 electric scooters that had no permit. We did not confirm shop opening hours."
+ ],
+ "festivals": [
+  {
+   "when": "February and March",
+   "name": "Carnival",
+   "what": "Each town on the island holds its own carnival, and Corralejo's is one of the listed events of the town."
+  },
+  {
+   "when": "July",
+   "name": "Fiestas del Carmen, Corralejo",
+   "what": "The town's fiesta for Our Lady of Mount Carmel; it ran from 6 to 23 July in 2023."
+  },
+  {
+   "when": "Mid to late August",
+   "name": "Virgen del Buen Viaje, El Cotillo",
+   "what": "The patron saint fiesta of the fishing village; in 2025 it came just after the water cuts of mid-August."
+  },
+  {
+   "when": "End of October",
+   "name": "International Blues and Jazz Festival, Corralejo",
+   "what": "One weekend of concerts; listed for the end of October in 2026."
+  },
+  {
+   "when": "Around November",
+   "name": "International Kite Festival, Corralejo dunes",
+   "what": "First held in 1987; the 39th edition was in 2026, and a guide's report on it is dated 12 November."
+  }
+ ],
+ "food": [
+  "The north eats from the sea. In El Cotillo the fish restaurants stand around the old harbour and the west-facing promenade. A local guide names vieja (parrotfish) and cherne (wreckfish) as the fish to ask for, depending on the season. It advises booking a table for sunset in high season.",
+  "The side dishes are the same all over the island: salted potatoes with mojo sauce, goat cheese and gofio, a flour of roasted grain. The island's cheese, queso majorero, has a protected name under European law. Goat is the main meat inland. Many goods are imported, which raises prices in the shops."
+ ],
+ "dishes": [
+  {
+   "name": "Vieja",
+   "what": "Parrotfish, a local fish served in the harbour restaurants of El Cotillo."
+  },
+  {
+   "name": "Cherne",
+   "what": "Wreckfish, a firm white fish, offered when in season."
+  },
+  {
+   "name": "Papas arrugadas con mojo",
+   "what": "Small potatoes boiled in their skins in salt water, served with a red or green sauce."
+  },
+  {
+   "name": "Queso majorero",
+   "what": "Firm goat cheese from the island, with a rind of oil, paprika or gofio."
+  },
+  {
+   "name": "Gofio escaldado",
+   "what": "Gofio flour stirred into hot stock, served as a side dish with fish."
+  }
+ ],
+ "transport": [
+  "The airport is on the east coast, about 33 kilometres south of Corralejo in a straight line. The FV-1 is the main road south from Corralejo to Puerto del Rosario and the airport. The FV-101 runs inland from Corralejo through Villaverde to La Oliva village. We did not confirm traffic levels. El Cotillo is about 20 kilometres from Corralejo by the road through Lajares.",
+  "Buses are called guaguas and are run by Tiadhe. A guide updated in October 2025 lists line 06 from Corralejo to Puerto del Rosario, taking 35 to 45 minutes. Readers report a bus about every 30 minutes on weekdays. Line 08 links Corralejo, Villaverde, La Oliva, Lajares and El Cotillo, mostly once an hour. There is no direct bus to the airport: change in Puerto del Rosario to line 03. Readers put the whole trip at 1.5 to 2 hours. Check times with Tiadhe.",
+  "Ferries run regularly from Corralejo harbour to Playa Blanca on Lanzarote. Our guide to Playa Blanca gives a crossing of 20 to 35 minutes. We did not confirm the companies or the fares. A car is needed at both houses. Tamaragua is outside the town, and La Oliva village has a bus about once an hour."
+ ],
+ "daily": [
+  "Corralejo is a town of 14,000 people plus its visitors, with shopping centres such as El Campanario. A Lidl and a Mercadona stand side by side on the southern edge of the town, 5 minutes from the Tamaragua house, which also has a SuperDino a minute away. La Oliva village has a SuperDino, and Lajares another. A traditional market at El Campanario sells local products, from jewellery to aloe vera; its days are not confirmed. We did not confirm a regular market in La Oliva village.",
+  "Water is the thing to ask about. All tap water is desalinated. The island declared a water emergency in 2020 after long cuts, and ended it on 2 September 2025. More than 60 million euros went into larger plants, including Corralejo's, and new storage tanks, including one at Tamaragua. The Cabildo (island council) says cuts fell by more than 80 percent. Even so, a fault at Villaverde in August 2025 left Majanicho, Lajares, Villaverde and El Cotillo short of water for days. Ask each seller about a storage tank and the cost of filling a pool.",
+  "Health care is under strain. Patient cards in the area rose from 16,875 in 2006 to more than 28,000. In October 2026 the Canary health minister said the Corralejo health centre had practically reached its limit. The first stone of a second centre, Corralejo II Dunas, was laid on 1 October 2026. It will cost 9.9 million euros and take 23 months to build. La Oliva village has a local clinic that is being enlarged, and El Cotillo has a new one. A guide for buyers put the average rent on the island at about 700 euros a month in 2024."
+ ],
+ "family": [
+  "School is the hard question. We searched for an international or British school on Fuerteventura and could not confirm one. A national school directory lists five schools in Corralejo, all state schools. Four are primary schools: Parque Natural Corralejo, Bernabé Figueroa Umpiérrez, María Castrillo García and Antoñito El Farero. The fifth is the secondary school. La Oliva village has a state primary school and a state secondary school. All teach in Spanish, and children start at age 3. The nearest international schools we know of are on Lanzarote, a ferry and a drive away. That is too far for a daily run.",
+  "We found no nursery for children under 3 in that directory, so ask the town hall of La Oliva. We did not confirm whether today's Corralejo health centre has a paediatrician or all-night emergency care. The new centre is planned with paediatrics, X-ray and an emergency point, but cannot open before autumn 2028. The general hospital, about 25 minutes away, lists a paediatric service.",
+  "Weekends are easy. Families go to the lagoons of El Cotillo, the dune beaches, Lobos by boat or the crater walk at Lajares. Corralejo has a football club, CD Corralejo, founded in 2005, and a paddleboard club that Wikipedia calls the most titled in Spain. From Tamaragua, Corralejo's schools are about 5 minutes away. In La Oliva village both schools are close by, and the sea is a drive."
+ ],
+ "residents": [
+  "We found no published account by a resident of Tamaragua or La Oliva village. The nearest is a 2016 interview with an Englishman who moved to the north of the island in 2013. He likes the relaxed pace. He says well-paid jobs \"are hard to come by\" because most work is in tourism. He advises renting for six months before buying, because \"Buying costs are high here.\"",
+  "Local news shows what residents press for. Thousands marched in 2016 for better health care. The president of the Canary government says local people have long asked for the new health centre. Water cuts in the northern villages made the news again in August 2025. Some residents dislike the closing of Corralejo's main street to cars."
+ ],
+ "see": [
+  {
+   "name": "Corralejo dunes",
+   "what": "Eleven kilometres of pale sand and blue water south of the town, protected since 1982."
+  },
+  {
+   "name": "Lobos",
+   "what": "A small island off Corralejo with no hotels and no fresh water, reached by boat, with a lighthouse walk."
+  },
+  {
+   "name": "El Cotillo lagoons",
+   "what": "La Concha and Los Lagos, calm white-sand coves behind a reef, best at mid to high tide."
+  },
+  {
+   "name": "Casa de los Coroneles, La Oliva",
+   "what": "The house of the Colonels who once ran the island, in the village that was capital from 1834 to 1860."
+  },
+  {
+   "name": "Tostón tower and lighthouse",
+   "what": "A fort of 1700 at El Cotillo harbour, and a lighthouse 4 kilometres north with a museum of traditional fishing."
+  },
+  {
+   "name": "Calderón Hondo",
+   "what": "A volcanic crater near Lajares; a local guide calls it the easiest volcano walk in the area."
+  }
+ ],
+ "photo": {
+  "file": "File:Montaña y duna, Dunas de Corralejo, Fuerteventura, España, 2015.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Monta%C3%B1a_y_duna%2C_Dunas_de_Corralejo%2C_Fuerteventura%2C_Espa%C3%B1a%2C_2015.JPG/1280px-Monta%C3%B1a_y_duna%2C_Dunas_de_Corralejo%2C_Fuerteventura%2C_Espa%C3%B1a%2C_2015.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_y_duna,_Dunas_de_Corralejo,_Fuerteventura,_Espa%C3%B1a,_2015.JPG",
+  "author": "Benjamín Núñez González",
+  "license": "CC BY-SA 4.0",
+  "alt": "A bare volcanic hill rising behind pale sand in the Corralejo dunes park"
+ },
+ "sources": [
+  {
+   "title": "AEMET: climate normals for Fuerteventura Aeropuerto, 1981-2010",
+   "url": "https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C249I&k=coo",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Corralejo",
+   "url": "https://en.wikipedia.org/wiki/Corralejo",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: La Oliva",
+   "url": "https://en.wikipedia.org/wiki/La_Oliva",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Fuerteventura",
+   "url": "https://en.wikipedia.org/wiki/Fuerteventura",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia: Majorero cheese",
+   "url": "https://en.wikipedia.org/wiki/Majorero",
+   "kind": "reference"
+  },
+  {
+   "title": "Spanish Ministry for the Ecological Transition: Fuerteventura biosphere reserve",
+   "url": "https://www.miteco.gob.es/en/parques-nacionales-oapn/reservas-biosfera-mab/programa-mab-espana/nuestras-reservas-de-la-biosfera/fuerteventura.html",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia: Calima (Saharan sand)",
+   "url": "https://en.wikipedia.org/wiki/Calima_(Saharan_sand)",
+   "kind": "reference"
+  },
+  {
+   "title": "RTVC: water cuts persist in the north of Fuerteventura (14 August 2025)",
+   "url": "https://rtvc.es/persisten-cortes-agua-norte-fuerteventura-14-agosto-2025/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: Fuerteventura ends its water emergency (5 September 2025)",
+   "url": "https://rtvc.es/fuerteventura-supera-la-emergencia-hidrica-05-septiembre-2025/",
+   "kind": "news"
+  },
+  {
+   "title": "RTVC: first stone laid for the Corralejo II health centre (1 October 2026)",
+   "url": "https://rtvc.es/primera-piedra-centro-salud-corralejo-ii-1-octubre-2026/",
+   "kind": "news"
+  },
+  {
+   "title": "BuscoColegio: schools in Corralejo",
+   "url": "https://www.buscocolegio.com/Canarias/Las-Palmas/buscar-Colegios-Corralejo.jsp",
+   "kind": "reference"
+  },
+  {
+   "title": "BuscoColegio: schools in La Oliva",
+   "url": "https://www.buscocolegio.com/Canarias/Las-Palmas/buscar-Colegios-La-Oliva.jsp",
+   "kind": "reference"
+  },
+  {
+   "title": "The Surf Atlas: Fuerteventura surf",
+   "url": "https://thesurfatlas.com/surfing-in-canary-islands/fuerteventura-surf/",
+   "kind": "travel"
+  },
+  {
+   "title": "Corralejo Fuerteventura: El Cotillo, lagoons, beaches and sunsets (updated 20 December 2026)",
+   "url": "https://corralejofuerteventura.com/en/things-to-do/el-cotillo/",
+   "kind": "travel"
+  },
+  {
+   "title": "Fuerteventura Guide: bus routes and timetables (updated 9 October 2025)",
+   "url": "https://www.fuerteventuraguide.com/fuerteventura-bus-routes-and-timetables/",
+   "kind": "travel"
+  },
+  {
+   "title": "Guide to Canary Islands: Corralejo, events and news",
+   "url": "https://www.guidetocanaryislands.com/corralejo/",
+   "kind": "travel"
+  },
+  {
+   "title": "Redacción Médica: Hospital General de Fuerteventura (2019)",
+   "url": "https://www.redaccionmedica.com/recursos-salud/hospitales-espana/hospital-general-de-fuerteventura",
+   "kind": "reference"
+  },
+  {
+   "title": "idealista: living on Fuerteventura, pros and cons (March 2024)",
+   "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2024/03/06/176394-living-on-fuerteventura-what-its-like-pros-and-cons",
+   "kind": "travel"
+  },
+  {
+   "title": "Expat.com: interview with a British resident of Fuerteventura (2016)",
+   "url": "https://www.expat.com/en/expat-mag/685-interview-of-an-uk-expat-john-in-fuerteventura-canary-islands.html",
+   "kind": "resident"
+  }
+ ]
+}
