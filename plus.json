@@ -6902,9 +6902,9 @@
  },
  "S9": {
   "why": "Not cheap: it is a 2023 house on the front row at sea level.",
-  "trade": "New and close to Nagoya and an airport, but salt, wind and tsunami exposure.",
-  "notfor": "flood or tsunami exposure would keep you awake.",
-  "traffic": "The coast road is busy on summer weekends.",
+  "trade": "New, near an airport and near an occasional surf beach, but salt, wind and tsunami exposure.",
+  "notfor": "you want waves every week, or tsunami exposure would keep you awake.",
+  "traffic": "The coast road runs in front of the house and is busy on summer weekends.",
   "car": "need",
   "checks": {
    "land": [
@@ -6928,8 +6928,8 @@
     "Built 2023, after the stricter 2000 rules"
    ],
    "util": [
-    "A",
-    ""
+    "C",
+    "Mains water, own septic tank, bottled gas (listing)"
    ],
    "abroad": [
     "A",
@@ -6954,7 +6954,7 @@
     27.6
    ],
    "year": [
-    455,
+    495,
     1425
    ],
    "rows": [
@@ -6989,8 +6989,8 @@
      60
     ],
     [
-     "Septic tank service, if it has one",
-     0,
+     "Septic tank service",
+     40,
      70
     ]
    ],
@@ -7016,11 +7016,11 @@
   "hazard": {
    "tsunami": {
     "pin": "3 to 5 m",
-    "near": "5 to 10 m"
+    "near": "3 to 5 m"
    },
    "surge": {
-    "pin": "under 0.5 m",
-    "near": "3 to 5 m",
+    "pin": "under 0.3 m",
+    "near": "0.5 to 3 m",
     "covered": true
    },
    "flood": {
@@ -7028,15 +7028,18 @@
     "near": null
    },
    "slide": {
-    "pin": [],
+    "pin": [
+     "steep slope"
+    ],
     "near": [
+     "debris flow",
      "steep slope"
     ]
    },
-   "elev": 3.2,
+   "elev": 3.1,
    "shelter": {
     "name": "総合体育館",
-    "m": 2620
+    "m": 2400
    },
    "doubt": false
   }
