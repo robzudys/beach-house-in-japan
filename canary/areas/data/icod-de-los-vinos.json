@@ -1,0 +1,312 @@
+{
+ "slug": "icod-de-los-vinos",
+ "name": "Icod de los Vinos and the north-west of Tenerife",
+ "es": "Icod de los Vinos · El Amparo · La Vega",
+ "island": "Tenerife",
+ "group": "Tenerife",
+ "houses": [
+  "30",
+  "31"
+ ],
+ "climate": {
+  "station": "Tenerife Norte Aeropuerto (Los Rodeos)",
+  "km": 39,
+  "station_elev_m": 632,
+  "period": "1981-2010",
+  "source_url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C447A",
+  "high": [
+   16.0,
+   16.7,
+   18.2,
+   18.5,
+   20.1,
+   22.2,
+   24.7,
+   25.7,
+   24.9,
+   22.5,
+   19.6,
+   17.1
+  ],
+  "low": [
+   10.2,
+   10.0,
+   10.7,
+   10.9,
+   12.0,
+   14.0,
+   15.7,
+   16.6,
+   16.5,
+   15.2,
+   13.3,
+   11.5
+  ],
+  "rain": [
+   80,
+   70,
+   61,
+   39,
+   19,
+   11,
+   6,
+   5,
+   16,
+   47,
+   81,
+   82
+  ],
+  "sun": [
+   150,
+   168,
+   188,
+   202,
+   234,
+   237,
+   262,
+   269,
+   213,
+   194,
+   155,
+   137
+  ],
+  "note": "The station is 39 km east at 632 m on a foggy plateau; Icod town, at about 235 m on the north-west coast, is warmer, and the hill houses at about 450 to 500 m should fall between the two."
+ },
+ "tagline": "An old wine town under Teide, with a giant dragon tree, green hills and a sheltered black beach",
+ "intro": [
+  "Icod de los Vinos is a town of about 24,600 people in the north-west of Tenerife. It lies about 47 kilometres west of Santa Cruz, the island's capital. The town centre is at about 235 metres, on a slope between the sea and Mount Teide.",
+  "The municipality is large, at 96 square kilometres. It runs from almost 10 kilometres of coast up the north face of Teide to 2,755 metres. House 30 is at El Amparo, a hill district above the town, at about 450 to 500 metres. House 31 is in a quiet green valley in the same hills. La Vega is one of the hill districts there.",
+  "This is the green, farmed side of the island, not the dry resort coast of the south. Icod is a working Canarian town, known for wine, bananas and a very old dragon tree. Daily life is in Spanish, and both houses need a car."
+ ],
+ "facts": [
+  [
+   "Population",
+   "24,616 in the municipality (1 January 2025)"
+  ],
+  [
+   "Municipality",
+   "Icod de los Vinos, 95.9 km², from the coast to 2,755 m on Teide"
+  ],
+  [
+   "Height above the sea",
+   "Town centre about 235 m; house 30 at El Amparo about 450 to 500 m; house 31 in the hills, height not confirmed"
+  ],
+  [
+   "Nearest full-service town",
+   "Icod de los Vinos itself, with a hospital, a health centre, shops and a secondary school"
+  ],
+  [
+   "Airport",
+   "Tenerife North, about 39 km in a straight line; drive time not confirmed"
+  ],
+  [
+   "Main hospital",
+   "Hospital del Norte de Tenerife, in Icod (50 beds, emergencies). The big hospitals are in La Laguna and Santa Cruz"
+  ]
+ ],
+ "good": [
+  "Icod has its own public hospital, with an emergency department, scanners and two operating theatres.",
+  "Playa de San Marcos is a sheltered bay of black sand, calmer than most beaches on the north coast.",
+  "The hills are green farmland of bananas, vines and fruit trees, with pine forest and Teide above.",
+  "It is a real Canarian town with old streets and a full festival year, not a resort.",
+  "A state primary school at La Vega takes children from age 3 and lists school transport."
+ ],
+ "hard": [
+  "The nearest international school is a drive away along the TF-5, every school day.",
+  "We could not confirm a children's emergency unit or a delivery room at the Icod hospital.",
+  "A forest fire that crossed four municipalities reached the hills of Icod in July 2022.",
+  "The north side of Tenerife is cloudier and damper than the south, and the houses are high up.",
+  "The new road link to the south-west of the island is still unfinished."
+ ],
+ "weather": [
+  "Spain's weather agency, AEMET, publishes no climate normals for Icod. The figures here come from Tenerife North airport, 39 kilometres to the east. That station is at 632 metres, on a plateau known for fog. Icod town is lower, at about 235 metres, and on the north-west coast. A table on Spanish Wikipedia gives the town January days of 19 degrees and nights of 13. For August it gives days of 28 and nights of 20. That table has no rain figures and we could not see its source.",
+  "At the airport, January days average 16 degrees and nights 10. August days average 26 degrees and nights 17. About 520 millimetres of rain fall in a year, most of it from October to April. July and August are almost dry. The houses are in the hills, at roughly 450 to 500 metres. We expect them to fall between the town and the airport: cooler than Icod town, and less foggy than the airport. That is our estimate, not a measurement.",
+  "The north of Tenerife faces the trade winds. The La Orotava guide on this site describes the low grey cloud they bring to the next valley. We found no measurements or residents' reports of cloud for the hills of Icod. A house at 450 to 500 metres may sit in or just under that cloud on some days. Visit in winter and in July to see for yourself. We did not confirm how often calima (dust from the Sahara) reaches Icod. Check walls and cupboards for damp, and budget for winter heating. Ask what the heated pool at house 30 costs to run. We expect an unheated pool at this height to feel cool for much of the year."
+ ],
+ "nature": [
+  "The land climbs from sea cliffs to the upper slopes of Teide, cut by deep ravines called barrancos. The lower slopes are terraces of bananas, fruit trees and vines. Above them is a forest of Canary pine, inside the Corona Forestal natural park. The highest ground is part of Teide National Park. Under the hills runs the Cueva del Viento (cave of the wind), a lava tube with more than 17 kilometres of known passages. Spanish Wikipedia calls it the longest volcanic cave in Europe and the third longest in the world.",
+  "Fire is the main natural risk in the hills. In late July 2022 a forest fire burned through four municipalities of the north, Icod among them. News reports put it at about 2,000 hectares, with a perimeter of about 20 kilometres. It reached Icod moving west, weakly, through ravines. We did not confirm whether the larger fire of August 2023, described in the La Orotava guide, reached Icod. For each house, ask how close the pine forest is and how the plot is kept clear."
+ ],
+ "sea": [
+  "The town's beach is Playa de San Marcos, at the foot of the slope. It is 160 metres long and 40 metres wide, with black volcanic sand. The island's tourist office says its shell shape protects it from the strong northern waves that hit most beaches here. It has toilets, showers, sun loungers and restaurants with terraces. There is a small fishing harbour. It gets busy in summer and has a family feel. Parking is under 50 spaces. We did not confirm lifeguard cover, so ask before you swim with a small child.",
+  "The rest of this coast is rock and cliff, open to Atlantic swell. Garachico, the next town west, was a port until lava filled its bay in 1706. Spain's tourist office lists natural sea pools there, called El Caletón. We saw only the title of that page. Opening times and safety for a small child are not confirmed.",
+  "We could not confirm surf spots or dive sites close to Icod from the pages we opened. The house cards give the nearest ones. The La Orotava guide on this site covers surf, sea temperature and diving on the same north coast. Expect the open north coast to be rough in winter."
+ ],
+ "culture": [
+  "Before the Spanish conquest this was Icoden, one of the Guanche kingdoms of Tenerife. The Guanches were the island's first people. A cave here, the Cueva de los Guanches, has remains dated to about the 6th century BC. The conquest ended in 1496 and the town counts its founding from 1501. A chapel to San Marcos stood here by about 1500 and became a parish in 1515.",
+  "The island's conqueror built a sugar mill nearby. Wine became the main product. Writers in 1772 and 1848 both named malvasía wine as Icod's chief crop, and the wine is in the town's name. Garachico, next door, exported malmsey wine until an eruption began on 5 May 1706. Over several weeks the lava filled its bay. Icod had its own disaster on 2 May 1798. A fire began in a convent cell and destroyed more than 20 buildings in two and a half hours.",
+  "Icod became a municipality of its own in 1812. Its symbol is the Drago Milenario, a dragon tree about 22 metres high, with a lower trunk about 10 metres across. It is called a thousand years old, but is more likely 500 to 600. It has been a National Monument since 1917. The church of San Marcos, from the 16th century, is a protected monument with a museum of sacred art. Garachico next door has under 5,000 people and won Spain's Gold Medal of Fine Arts in 1980."
+ ],
+ "customs": [
+  "The year is marked by saints' days, and each district has its own. El Amparo, where house 30 is, keeps the feast of the Virgen del Amparo on 5 August. Joining in is the easy way to meet neighbours. Spanish is the language of the town hall, the health centre and the state schools. At the state school we checked, English is taught as a subject only. We found no figures for foreign residents, so expect to need Spanish.",
+  "At San Andrés in late November people slide down the steep streets on wooden boards, called tablas. Street signs show which runs are for adults and which for children. In 2023 the mayor asked first-timers to go with someone experienced. We did not confirm local shop hours. Small shops in Spain often close in the early afternoon, so check first. Buses here are called guaguas."
+ ],
+ "festivals": [
+  {
+   "when": "25 April",
+   "name": "Fiestas de San Marcos",
+   "what": "The town's patron saint festival."
+  },
+  {
+   "when": "Around 23 June",
+   "name": "Los Hachitos",
+   "what": "A midsummer festival at the feast of San Juan. We did not confirm the details."
+  },
+  {
+   "when": "5 August",
+   "name": "Virgen del Amparo",
+   "what": "The patron festival of El Amparo, the hill district where house 30 stands."
+  },
+  {
+   "when": "24 September",
+   "name": "Santísimo Cristo del Calvario",
+   "what": "A procession through the town for the Christ of Calvary."
+  },
+  {
+   "when": "Late November (28 to 30 November in 2023)",
+   "name": "Tablas de San Andrés",
+   "what": "The first bottle of the new wine is opened, and people slide down the streets on wooden boards. A wine fair fills the Plaza de Lorenzo Cáceres. The 2023 fair had 22 stalls, with 12 island wineries confirmed."
+  }
+ ],
+ "food": [
+  "Cooking here is plain Canarian food. A travel guide lists rabbit in salmorejo, goat in sauce, wrinkled potatoes with mojo sauces, and an almond dessert. The same guide says Icod makes good wines, especially whites. It names the grapes listán blanco, listán tinto and tintilla. Malvasía was the historic wine of the town. House 31 has its own wine cellar, which fits the place.",
+  "The wine year ends at San Andrés, on the last days of November. The first bottle of the new harvest is opened in public on 28 November. Local wineries and restaurants then set up in the main square. The festival poster shows chestnuts next to the wine and the boards."
+ ],
+ "dishes": [
+  {
+   "name": "Papas arrugadas",
+   "what": "Small wrinkled potatoes, served with mojo."
+  },
+  {
+   "name": "Mojo",
+   "what": "The Canarian sauces that come with potatoes, meat and fish."
+  },
+  {
+   "name": "Conejo en salmorejo",
+   "what": "Rabbit cooked in a salmorejo marinade."
+  },
+  {
+   "name": "Carne de cabra",
+   "what": "Goat meat served in sauce."
+  },
+  {
+   "name": "Bienmesabe",
+   "what": "A sweet almond dessert."
+  }
+ ],
+ "transport": [
+  "The TF-5 is the main road of the north. It links Icod with the Orotava valley, La Laguna and Santa Cruz. We understand that its dual carriageway ends before Icod and the last stretch is an ordinary road. We did not confirm the exact point from a page we opened. The La Orotava guide covers the rush-hour queues nearer La Laguna. Drive the school run at 8 in the morning before you decide.",
+  "A ring road around the island has been planned for many years. The stretch from Icod west to El Tanque is finished. The missing piece runs 11.3 kilometres from El Tanque to Santiago del Teide. About half is in tunnels, including the 5.1 kilometre Erjos tunnel. It will have one lane each way. A budget change was approved on 14 January 2026. The article gave no opening date, so that is not confirmed. When it opens, Icod will have a direct road to the south-west coast.",
+  "Tenerife North airport is about 39 kilometres away in a straight line, beside La Laguna. Wikipedia puts Garachico, next door, 50 kilometres from Tenerife North and 67 from Tenerife South. We did not confirm drive times. The tourist office lists an urban bus to San Marcos beach. We did not confirm other bus lines or times, so check with TITSA, the island bus company. Both houses are in the hills, and a family there needs a car."
+ ],
+ "daily": [
+  "Icod is a service town for the north-west of the island. Wikipedia describes lively trade, with a shopping area in the old centre. The town has a state health centre, the Hospital del Norte and three public libraries. We did not confirm which supermarkets are nearest to the houses, or a weekly market. The house cards give the nearest shops.",
+  "We could not confirm water supply or power cuts for the hill districts. Ask each seller for recent bills. House 31 has an orchard and chickens, so ask where its watering supply comes from and what it costs. We found no cost-of-living figures for Icod itself.",
+  "We found no sign of a large foreign community here, unlike Puerto de la Cruz. Expect neighbours, shopkeepers and officials to speak Spanish. A few words go a long way, and a family that learns the language will settle faster."
+ ],
+ "family": [
+  "The nearest international school is the British School of Tenerife, in the Orotava valley near Puerto de la Cruz. From Icod it is a drive east along the TF-5. The house cards give the times. The La Orotava guide on this site has more about the school. Think hard about that drive twice a day, for many years.",
+  "The state option is closer. Colegio La Vega is a public school in the hill district of La Vega. A school directory lists it for ages 3 to 12, with school transport. A parent's review there mentions a canteen and early drop-off. The town also has a state secondary school, IES San Marcos, with job-training courses. We did not confirm any state nursery for ages 0 to 3, or the other primary schools. Ask at the town hall.",
+  "For a child's health care the first stop is the health centre in Icod. We did not confirm its paediatric hours. The Hospital del Norte opened in 2012 and has 50 beds, an emergency department, scans and two operating theatres. It is attached to the university hospital in La Laguna. Its 17 outpatient clinics include gynaecology and obstetrics. Neither source mentions a children's emergency unit or a delivery room. Ask the hospital before you rely on either. At weekends families use San Marcos beach, the park around the dragon tree and guided visits to the Cueva del Viento. The Santa Bárbara library keeps children's books."
+ ],
+ "residents": [
+  "We found no published account by a foreign family living in Icod de los Vinos. We also found no forum thread about daily life there. The only resident's voice we read was a parent's short review of Colegio La Vega. It mentions the school's canteen and early drop-off.",
+  "Local news gives a few hints. During the fire of July 2022 the island's president said people wanted more information. He called the mayors together to watch the rural hamlets near the fire. The health minister told parliament in February 2025 that the Icod hospital did 2,039 operations in 2024, a quarter more than in 2023. It saw 11,749 emergencies in a year. Before you buy, talk to the neighbours of each house. Ask about cloud, damp, water, the road in winter and the drive to school."
+ ],
+ "see": [
+  {
+   "name": "Drago Milenario and Parque del Drago",
+   "what": "The famous dragon tree, about 22 metres high, in its own park. A National Monument since 1917."
+  },
+  {
+   "name": "Cueva del Viento",
+   "what": "A lava tube with more than 17 kilometres of passages, seen on small guided tours."
+  },
+  {
+   "name": "Iglesia de San Marcos",
+   "what": "The 16th-century parish church, with a museum that holds a silver cross 2.4 metres tall."
+  },
+  {
+   "name": "Plaza de la Pila",
+   "what": "An old square near the dragon tree, named in 1716 after its fountain. The Casa de los Cáceres museum is here."
+  },
+  {
+   "name": "Playa de San Marcos",
+   "what": "The town's sheltered black-sand bay, with a small fishing harbour and restaurants."
+  },
+  {
+   "name": "Garachico",
+   "what": "The old port next door, under a cliff more than 500 metres high. Lava filled its bay in 1706."
+  }
+ ],
+ "photo": {
+  "file": "File:Icod de los Vinos, en Santa Cruz de Tenerife (España).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Icod_de_los_Vinos%2C_en_Santa_Cruz_de_Tenerife_%28Espa%C3%B1a%29.jpg/1280px-Icod_de_los_Vinos%2C_en_Santa_Cruz_de_Tenerife_%28Espa%C3%B1a%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Icod_de_los_Vinos,_en_Santa_Cruz_de_Tenerife_(Espa%C3%B1a).jpg",
+  "author": "Marc Ryckaert",
+  "license": "CC BY 3.0",
+  "alt": "Icod de los Vinos with its ancient dragon tree and church tower"
+ },
+ "sources": [
+  {
+   "title": "AEMET: standard climate values, Tenerife Norte Aeropuerto",
+   "url": "https://www.aemet.es/en/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=C447A",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (English): Icod de los Vinos",
+   "url": "https://en.wikipedia.org/wiki/Icod_de_los_Vinos",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (Spanish): Icod de los Vinos",
+   "url": "https://es.wikipedia.org/wiki/Icod_de_los_Vinos",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikipedia (English): Hospital del Norte de Tenerife",
+   "url": "https://en.wikipedia.org/wiki/Hospital_del_Norte_de_Tenerife",
+   "kind": "reference"
+  },
+  {
+   "title": "Gobierno de Canarias: the Hospital del Norte raised its surgery by 25 per cent in 2024 (February 2025)",
+   "url": "https://www3.gobiernodecanarias.org/noticias/el-hospital-del-norte-aumenta-su-actividad-quirurgica-un-25-por-ciento-durante-2024/",
+   "kind": "official"
+  },
+  {
+   "title": "Wikipedia (English): Garachico",
+   "url": "https://en.wikipedia.org/wiki/Garachico",
+   "kind": "reference"
+  },
+  {
+   "title": "Wikivoyage: Icod de los Vinos",
+   "url": "https://en.wikivoyage.org/wiki/Icod_de_los_Vinos",
+   "kind": "travel"
+  },
+  {
+   "title": "Web Tenerife (island tourist office): San Marcos beach",
+   "url": "https://www.webtenerife.co.uk/what-see/beaches/san-marcos/",
+   "kind": "official"
+  },
+  {
+   "title": "Diario de Avisos: changes approved to the ring road between El Tanque and Santiago del Teide (January 2026)",
+   "url": "https://diariodeavisos.elespanol.com/2026/01/anillo-insular-tenerife-2/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: all you need to know about the Tablas de San Andrés in Icod (November 2023)",
+   "url": "https://diariodeavisos.elespanol.com/2023/11/todo-necesitas-saber-sobre-tablas-de-san-andres-icod/",
+   "kind": "news"
+  },
+  {
+   "title": "Diario de Avisos: the forest fire reaches Icod de los Vinos (July 2022)",
+   "url": "https://diariodeavisos.elespanol.com/2022/07/incendio-icod-de-los-vinos/",
+   "kind": "news"
+  },
+  {
+   "title": "Micole school directory: Colegio La Vega, Icod de los Vinos",
+   "url": "https://www.micole.net/santa-cruz-de-tenerife/icod-de-los-vinos/colegio-la-vega",
+   "kind": "reference"
+  }
+ ]
+}

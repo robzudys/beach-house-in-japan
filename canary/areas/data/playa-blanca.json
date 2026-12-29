@@ -5,7 +5,8 @@
  "island": "Lanzarote",
  "group": "Lanzarote",
  "houses": [
-  "16"
+  "16",
+  "32"
  ],
  "climate": {
   "station": "Lanzarote Aeropuerto (AEMET C029O)",
