@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "fx_yen_per_usd": 162,
  "budget_usd_allin": 150000,
  "listings": [
@@ -516,7 +516,7 @@
   },
   {
    "id": "K3",
-   "title": "Miyazaki Uchiumi RC, ¥16.5M (and a ¥13.5M alternative)",
+   "title": "Miyazaki Uchiumi (内海), 1987 concrete house, 6 bedrooms",
    "region": "Kyushu",
    "area": "Miyazaki (east coast): best surf in Kyushu",
    "area_notes": "**Area dive and surf facts (apply to all three Miyazaki houses):**\n- **Surf:** **Kisakihama** (beach break, NE–S swell, punchy on SE, all levels, ISA World Games venue); **Aoshima** (beach plus long outside left reef on SE swell, advanced, crowded, \"Kyushu's surfing capital\"); **Curren's Point** just south of Aoshima (jagged reef, big on typhoon swell); **Uchiumi** (left reef, steep and powerful on typhoon swell, quieter, local crew); **Ibii** (sheltered bay, beginners and schools). Season: Jul–Oct typhoon swell best; Nov–Feb clean, smaller NE groundswell with offshore NW wind; Mar–Jun hit-or-miss.\n- **Dive:** **Nango Oshima**, Nichinan (Kuroshio-fed, tropical fish, coral, nudibranchs), 45–60 min est. by car. **Miyazaki SeaQueen Nango Dive Center**: 2 boat dives ¥13,750. **Sakaematsu beach**, Nango: table coral around islets, good snorkelling. Visibility not published.\n- **Water:** 18°C Feb to 28°C Aug; 24°C+ Jul–Oct (Miyazaki data). Nango (Nichinan data) is about 1°C warmer.",
@@ -534,7 +534,6 @@
     "Risk": "Renovation scope unknown; get a quote. The map pin is approximate (village level, from the listing address).",
     "Agent": "Century21 Total Company",
     "Live link": "[SUUMO nc_22356667](https://suumo.jp/chukoikkodate/miyazaki/sc_miyazaki/nc_22356667/)",
-    "Alternative": "Uchiumi wood 1971, 94 m² on a 1,027 m² plot, ¥13.5M ($83k), ≈¥19.6M all-in with ¥5M renovation; pre-1981. [SUUMO nc_21120564](https://suumo.jp/chukoikkodate/miyazaki/sc_miyazaki/nc_21120564/)",
     "Sea view": "Not stated: the listing text (read again 26 Dec 2026) says nothing about a sea view. Treat as no sea view until photos or the agent show otherwise.",
     "Beach": "Nearest sand: Shirahama beach, about 2.9 km (4.0/45). (Google Maps, straight-line distance from the map pin.) Uchiumi port is a short walk.",
     "Visibility": "5–15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure for this coast from dive guides and operators, not a measurement; ask the shop for recent logs.",
@@ -559,6 +558,55 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/667/22356667/22356667_0001.jpg",
+   "category": "surfdive"
+  },
+  {
+   "id": "K16",
+   "title": "Miyazaki Uchiumi (内海), 1971 single-storey holiday house on a 1,027 m² plot, renovated inside",
+   "region": "Kyushu",
+   "area": "Miyazaki (east coast): best surf in Kyushu",
+   "area_notes": "**Area dive and surf facts (apply to all three Miyazaki houses):**\n- **Surf:** **Kisakihama** (beach break, NE–S swell, punchy on SE, all levels, ISA World Games venue); **Aoshima** (beach plus long outside left reef on SE swell, advanced, crowded, \"Kyushu's surfing capital\"); **Curren's Point** just south of Aoshima (jagged reef, big on typhoon swell); **Uchiumi** (left reef, steep and powerful on typhoon swell, quieter, local crew); **Ibii** (sheltered bay, beginners and schools). Season: Jul–Oct typhoon swell best; Nov–Feb clean, smaller NE groundswell with offshore NW wind; Mar–Jun hit-or-miss.\n- **Dive:** **Nango Oshima**, Nichinan (Kuroshio-fed, tropical fish, coral, nudibranchs), 45–60 min est. by car. **Miyazaki SeaQueen Nango Dive Center**: 2 boat dives ¥13,750. **Sakaematsu beach**, Nango: table coral around islets, good snorkelling. Visibility not published.\n- **Water:** 18°C Feb to 28°C Aug; 24°C+ Jul–Oct (Miyazaki data). Nango (Nichinan data) is about 1°C warmer.",
+   "fields": {
+    "Price / all-in": "**¥13.5M ($83k) / ≈¥19.6M ($121k)** with ≈¥1.1M buying costs and a ¥5M allowance for a 1971 timber house (my figures, not a quote). The interior has already been redone, so the real bill may be lower; the structure, roof and earthquake strength are the unknowns.",
+    "Building": "Wood, single storey, built August 1971, 4 rooms plus dining-kitchen, 93.86 m², on a flat, regular plot of 1,026.52 m² (310 tsubo) with roads on three sides (west 3.8 m, south 3.4 m, north 3 m). Used as a holiday home: the listing describes a modern, old-farmhouse-style renovation inside, with a new kitchen island, dark timber ceilings, two toilets and a bath with a window. Public water and public sewer. Vacant, but belongings are still inside; handover by agreement. 16 photos: interiors and the large grassed garden, no photo of the outside of the house. The agent notes the interior photos were edited by computer, so the real state may differ. Listing updated 28 Dec 2026.",
+    "Sea view": "None claimed and none shown: the garden photos show lawn, neighbours and green hills. The listing only says \"sea within 2 km\".",
+    "Beach": "Uchiumi port and its reef shore are a few minutes on foot (not measured). Nearest listed swimming sand: Shirahama, about 6.5 km, 9 min by car (Google 4.0 from 3 reviews), and Aoshima beach, about 6.2 km, 10 min. The Nichinan coast road park, with the \"devil's washboard\" rock shelf, is 1.5 km away.",
+    "Living there": "In Uchiumi village on the Nichinan coast, 6 minutes on foot from JR Uchiumi station on the Nichinan line (few trains). Uchiumi Elementary is 120 m away and a Lawson 1 km; supermarkets are in Aoshima, 8 min by car. Miyazaki airport is about 17 km, 24 min; the university hospital 20 min. The coast road, Route 220, can close after heavy rain, which cuts the village off toward Miyazaki. Warm, sunny winters; typhoons from August to October. A 1,000 m² lawn needs regular mowing or a gardener when you are away.",
+    "School": "Uchiumi Elementary, about 120 m (the listing says within 10 minutes on foot). Aoshima Junior High, about 5.1 km, 7 min by car. No Google ratings shown. Catchment not confirmed. Road distances by OSRM from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Hospital": "University of Miyazaki Hospital, the prefecture's top emergency hospital, about 15 km, 20 min; no overall Google rating found. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Shops": "Lawson Miyazaki Uchiumi, about 1.0 km, 2 min; Google 3.6 from 52 reviews. Bon Delice supermarket in Aoshima, about 5.5 km, 8 min; 4.0 from 698. 7-Eleven Aoshima, 4.0 km in a straight line; 4.1 from 65. Road distances by OSRM from the map pin; ratings from Google Maps, 29 Dec 2026.",
+    "Surf": "Uchiumi reef (a left, steep and powerful on typhoon swell, local crew) is in the village, walking distance. Ibii about 10 min and Aoshima about 10 to 15 min by car (estimates). See the area notes for the full list of breaks.",
+    "Dive": "Nango Oshima ~40–50 min est. (SeaQueen Nango Dive Center, 2 boat dives ¥13,750). Visibility not published.",
+    "Water": "18°C Feb to 28°C Aug; 24°C+ Jul–Oct.",
+    "Visibility": "5–15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure for this coast from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "Jul–Nov for warm water (24°C or more Jun–Oct). Clearest from late autumn into winter. Typhoon swell Aug–Oct often cancels boats.",
+    "Dive shops": "Nearest on Google Maps (29 Dec 2026; straight-line distance, rating and number of reviews): Bella Casa (\"Nango no diving-ya-san\"), in Uchiumi village (140 m, 3.5/4). Nice Dive and La Bomba Miyazaki are toward Miyazaki city (see house K3). SeaQueen Nango (Nango Oshima boats) is about 40 min south.",
+    "Rental": "Not modelled for this house. A renovated single-storey house with a huge garden near surf would suit groups and families; no licence or figures checked. Rental is a low priority for this search.",
+    "Risk": "Built 1971, well before the 1981 earthquake rules: get a structural and termite survey before anything else. The photos are computer-edited and there is no exterior photo: see it in person or ask for plain photos of the outside and roof. Belongings are still inside: agree who clears them. Roads of 3 to 3.8 m are narrow; confirm rebuilding rights with the city. Route 220 closures. National hazard map at the pin: 5 to 10 m of tsunami flooding on ground only about 4 m above sea level, the most serious risk here (this is a Nankai-trough coast); emergency evacuation stairs up to Route 220 are 130 m away. Storm surge 0.5 to 3 m and debris-flow and steep-slope zones nearby. The map pin is from SUUMO's map and may be approximate.",
+    "Agent": "(株)ハウザーライフ (Houser Life), Miyazaki, 0985-62-1711. Brokerage. Source: SUUMO, 29 Dec 2026. The same house is also on athome (6991226661)."
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_21120564",
+     "url": "https://suumo.jp/chukoikkodate/miyazaki/sc_miyazaki/nc_21120564/"
+    },
+    {
+     "label": "athome 6991226661",
+     "url": "https://www.athome.co.jp/kodate/6991226661/"
+    }
+   ],
+   "price_yen_m": 13.5,
+   "price_usd_k": 83,
+   "allin_yen_m": 19.6,
+   "allin_usd_k": 121,
+   "lat": 31.75969,
+   "lng": 131.47087,
+   "status": "listed (checked 29 Dec 2026)",
+   "found": "2026-12-20",
+   "added": "2026-12-29",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/564/21120564/21120564_0014.jpg",
    "category": "surfdive"
   },
   {

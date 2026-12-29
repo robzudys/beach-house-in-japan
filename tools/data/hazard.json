@@ -3244,5 +3244,36 @@
    "name": "淡路市立岩屋中学校",
    "m": 350
   }
+ },
+ "K16": {
+  "at": [
+   31.75969,
+   131.47087
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 4.0,
+  "shelter": {
+   "name": "一般国道２２０号宮崎市内海地区緊急避難階段施設",
+   "m": 130
+  }
  }
 }
