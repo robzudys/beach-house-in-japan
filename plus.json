@@ -1367,8 +1367,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -1510,8 +1510,8 @@
   "market": "",
   "ppm": {
    "own": 80,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -1647,8 +1647,8 @@
   "market": "",
   "ppm": {
    "own": 126,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -1790,8 +1790,8 @@
   "market": "",
   "ppm": {
    "own": 144,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -1932,8 +1932,8 @@
   "market": "",
   "ppm": {
    "own": 87,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2071,8 +2071,8 @@
   "market": "",
   "ppm": {
    "own": 103,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2212,8 +2212,8 @@
   "market": "",
   "ppm": {
    "own": 134,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2351,8 +2351,8 @@
   "market": "",
   "ppm": {
    "own": 145,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2492,8 +2492,8 @@
   "market": "",
   "ppm": {
    "own": 79,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2634,8 +2634,8 @@
   "market": "",
   "ppm": {
    "own": 81,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2773,8 +2773,8 @@
   "market": "",
   "ppm": {
    "own": 41,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2914,8 +2914,8 @@
   "market": "",
   "ppm": {
    "own": 151,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -2945,6 +2945,425 @@
    "shelter": {
     "name": "深江コミュニティセンター",
     "m": 740
+   },
+   "doubt": false
+  }
+ },
+ "K17": {
+  "why": "A 1991 house far from the station, sold as it stands before the seller refurbishes it.",
+  "trade": "Space and an easy road near Fukuoka for a fair price, but inland, with the beach a drive away.",
+  "notfor": "you want the sea on foot or warm water.",
+  "traffic": "Route 202 and the coast road jam badly on fine weekends.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "P",
+    "Freehold with shares in a private road and a drainage channel (listing)"
+   ],
+   "rebuild": [
+    "A",
+    ""
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "P",
+    "Built 1991; certificate available only at extra cost (listing)"
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    1.0,
+    1.5
+   ],
+   "fix": [
+    1.6,
+    3.0
+   ],
+   "total": [
+    18.6,
+    20.5
+   ],
+   "year": [
+    400,
+    1305
+   ],
+   "rows": [
+    [
+     "Property tax",
+     95,
+     225
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service, if it has one",
+     0,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "moderate: ask how far the sea is",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-20",
+    15.99
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 140,
+   "median": 100,
+   "n": 28
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": null
+   },
+   "surge": {
+    "pin": null,
+    "near": null,
+    "covered": true
+   },
+   "flood": {
+    "pin": null,
+    "near": null
+   },
+   "slide": {
+    "pin": [],
+    "near": [
+     "steep slope"
+    ]
+   },
+   "elev": 10.1,
+   "shelter": {
+    "name": "深江コミュニティセンター",
+    "m": 1780
+   },
+   "doubt": false
+  }
+ },
+ "K18": {
+  "why": "An unrenovated 1992 family house with no view.",
+  "trade": "Ten minutes on foot to a station on the Fukuoka line, but dated inside and not at the beach.",
+  "notfor": "you want a finished house or warm water.",
+  "traffic": "Route 202 and the coast road jam badly on fine weekends.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 205.59 m2 (listing)"
+   ],
+   "rebuild": [
+    "C",
+    "Faces a 5 m road (listing)"
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "P",
+    "Built 1992, before the 2000 timber rules"
+   ],
+   "util": [
+    "P",
+    "Public water, propane; sewage not stated"
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    1.0,
+    1.5
+   ],
+   "fix": [
+    1.6,
+    3.0
+   ],
+   "total": [
+    18.4,
+    20.3
+   ],
+   "year": [
+    400,
+    1300
+   ],
+   "rows": [
+    [
+     "Property tax",
+     95,
+     220
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service, if it has one",
+     0,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "moderate: ask how far the sea is",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-20",
+    15.8
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 164,
+   "median": 100,
+   "n": 28
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": null
+   },
+   "surge": {
+    "pin": "0.5 to 1 m",
+    "near": "0.5 to 3 m",
+    "covered": true
+   },
+   "flood": {
+    "pin": "0.5 to 3 m",
+    "near": "3 to 5 m"
+   },
+   "slide": {
+    "pin": [],
+    "near": []
+   },
+   "elev": 5.4,
+   "shelter": {
+    "name": "深江コミュニティセンター",
+    "m": 910
+   },
+   "doubt": false
+  }
+ },
+ "K19": {
+  "why": "Small: 67 m², already cut by ¥1M.",
+  "trade": "Nearly new and ready to use near a station, but little space for the money and no sea on foot.",
+  "notfor": "you need room for guests or a sea view.",
+  "traffic": "Route 202 and the coast road jam badly on fine weekends.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "C",
+    "Freehold 200.70 m2 (listing)"
+   ],
+   "rebuild": [
+    "A",
+    "Road frontage not stated"
+   ],
+   "reg": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "quake": [
+    "C",
+    "Built 2019, current rules (listing)"
+   ],
+   "util": [
+    "C",
+    "Public water, septic tank (listing)"
+   ],
+   "abroad": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ]
+  },
+  "cost": {
+   "buy": [
+    1.2,
+    1.7
+   ],
+   "fix": [
+    0.2,
+    0.8
+   ],
+   "total": [
+    21.4,
+    22.5
+   ],
+   "year": [
+    465,
+    1360
+   ],
+   "rows": [
+    [
+     "Property tax",
+     120,
+     280
+    ],
+    [
+     "Fire and storm insurance",
+     40,
+     150
+    ],
+    [
+     "Power, water and internet, even when empty",
+     100,
+     200
+    ],
+    [
+     "Monthly check while you are away",
+     60,
+     300
+    ],
+    [
+     "Small repairs, salt and storm wear",
+     100,
+     300
+    ],
+    [
+     "Resident tax and a tax contact in Japan",
+     5,
+     60
+    ],
+    [
+     "Septic tank service",
+     40,
+     70
+    ]
+   ],
+   "estate": false
+  },
+  "away": {
+   "salt": "moderate: ask how far the sea is",
+   "storm": "Typhoons can hit from August to October. Have someone check after each one.",
+   "who": "No caretaker found yet. Ask the agent to suggest one."
+  },
+  "history": [
+   [
+    "2026-12-20",
+    19.98
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 298,
+   "median": 100,
+   "n": 28
+  },
+  "hazard": {
+   "tsunami": {
+    "pin": null,
+    "near": null
+   },
+   "surge": {
+    "pin": "0.5 to 1 m",
+    "near": "3 to 5 m",
+    "covered": true
+   },
+   "flood": {
+    "pin": "0.5 to 3 m",
+    "near": "3 to 5 m"
+   },
+   "slide": {
+    "pin": [],
+    "near": []
+   },
+   "elev": 4.6,
+   "shelter": {
+    "name": "深江コミュニティセンター",
+    "m": 940
    },
    "doubt": false
   }
@@ -3059,8 +3478,8 @@
   "market": "",
   "ppm": {
    "own": 65,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -3195,8 +3614,8 @@
   "market": "",
   "ppm": {
    "own": 90,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -3338,8 +3757,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -4327,8 +4746,8 @@
   "market": "",
   "ppm": {
    "own": 32,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -4468,8 +4887,8 @@
   "market": "",
   "ppm": {
    "own": 192,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -5321,8 +5740,8 @@
   "market": "",
   "ppm": {
    "own": 658,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -12236,8 +12655,8 @@
   "market": "",
   "ppm": {
    "own": 88,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -13365,8 +13784,8 @@
   "market": "",
   "ppm": {
    "own": 97,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -13935,8 +14354,8 @@
   "market": "",
   "ppm": {
    "own": 282,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -14079,8 +14498,8 @@
   "market": "",
   "ppm": {
    "own": 48,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -14792,8 +15211,8 @@
   "market": "",
   "ppm": {
    "own": 16,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -15078,8 +15497,8 @@
   "market": "",
   "ppm": {
    "own": 27,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {
@@ -15222,8 +15641,8 @@
   "market": "",
   "ppm": {
    "own": 263,
-   "median": 90,
-   "n": 25
+   "median": 100,
+   "n": 28
   },
   "hazard": {
    "tsunami": {

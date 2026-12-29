@@ -3275,5 +3275,91 @@
    "name": "一般国道２２０号宮崎市内海地区緊急避難階段施設",
    "m": 130
   }
+ },
+ "K17": {
+  "at": [
+   33.51621,
+   130.1647
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 10.1,
+  "shelter": {
+   "name": "深江コミュニティセンター",
+   "m": 1780
+  }
+ },
+ "K18": {
+  "at": [
+   33.52127,
+   130.15415
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": "0.5 to 1 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 5.4,
+  "shelter": {
+   "name": "深江コミュニティセンター",
+   "m": 910
+  }
+ },
+ "K19": {
+  "at": [
+   33.52127,
+   130.15455
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": "0.5 to 1 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 4.6,
+  "shelter": {
+   "name": "深江コミュニティセンター",
+   "m": 940
+  }
  }
 }
