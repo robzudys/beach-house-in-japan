@@ -8,6 +8,7 @@ It also lists houses on the map that have no guide yet. A new house gets the gui
 known house (up to 20 km) by itself, so the daily update does not have to run this script.
 """
 import html, json, math, pathlib
+import crime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, OUT = ROOT / 'areas/data', ROOT / 'areas'
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
@@ -22,7 +23,7 @@ OUTLINE = (DATA / '_wa-outline.txt').read_text()
 KINDS = {'official': 'official', 'reference': 'reference', 'resident': "resident's account", 'news': 'news', 'travel': 'travel guide'}
 SECTIONS = [('houses-here', 'Houses here'), ('good-hard', 'Good and hard'), ('weather', 'Weather'), ('sea', 'Surf, dive and swim'),
             ('nature', 'Nature'), ('culture', 'Culture and history'), ('customs', 'Local customs'), ('festivals', 'Festivals'), ('food', 'Food'),
-            ('transport', 'Getting there and around'), ('daily', 'Daily life'), ('residents', 'What residents say'), ('see', 'Worth a visit'), ('sources', 'Sources')]
+            ('transport', 'Getting there and around'), ('daily', 'Daily life'), ('crime', 'Crime'), ('residents', 'What residents say'), ('see', 'Worth a visit'), ('sources', 'Sources')]
 
 for a in AREAS:
     if a['tagline'].count('.') == 1:
@@ -131,6 +132,20 @@ UNCONFIRMED = ('<h3>Not confirmed: check before you buy</h3><p>Unless this page 
                'what insurance will cost, or on which dates the lifeguards work this season. Ask the agent, the council, an insurer and Surf Life Saving WA.</p>')
 
 
+def crime_section(a):
+    """Police figures for the suburbs that have houses in this area. Information only."""
+    names = sorted({crime.suburb(h) for h in HOUSES.values() if area_of(h) is a} & set(crime.C['suburbs']))
+    rows = [(n, crime.C['suburbs'][n]) for n in names]
+    cells = lambda s: [f"{s['totals'][-1]:,}", f"{s['totals'][-2]:,}", f"{crime.rate(s['totals'][-1], s['residents']):.0f}", s['burglary'], f"{crime.rate(s['burglary'], s['residents']):.1f}", s['car_theft'], s['theft'], s['damage'], s['assault'], s['robbery']]
+    head = ['Suburb', 'All offences', 'Year before', 'Per 1,000 residents', 'Burglary', 'Burglary per 1,000', 'Stolen vehicles', 'Other theft', 'Property damage', 'Assault, not family', 'Robbery']
+    extra = [f"{n}: {crime.NOTES[s['note']].strip()}" for n, s in rows if s.get('note')]
+    return (f'<p>Offences recorded by police in the suburbs where the houses are, {E(crime.C["period"])}. The whole state has about {crime.STATE} offences and {crime.STATE_B} burglaries for every 1,000 residents.</p>'
+            '<div class="tw"><table><tr>' + ''.join(f'<th scope="col">{x}</th>' for x in head) + '</tr>'
+            + ''.join(f'<tr><th scope="row">{E(n)}</th>' + ''.join(f'<td>{c}</td>' for c in cells(s)) + '</tr>' for n, s in rows) + '</table></div>'
+            + paras(extra) + f'<p class="small muted">Source: <a href="{E(crime.C["source"])}" target="_blank" rel="noopener">WA Police crime statistics</a>, read on 29 December 2026. Residents are from the 2021 census, so the rates are approximate. '
+            'All offences also include drug, fraud and family offences. An offence counts where it happened, not where the people live. Small suburbs jump from year to year.</p>')
+
+
 def guide(i, a):
     p = a.get('photo')
     hero = (f'<figure class="hero"><img src="{E(p["thumb"])}" alt="{E(p["alt"])}"><figcaption>{E(p["alt"])}. Photo: {E(p["author"])}, {E(p["license"])}, '
@@ -144,6 +159,7 @@ def guide(i, a):
         'festivals': items(a['festivals'], True),
         'food': paras(a['food']) + items(a['dishes']),
         'daily': paras(a['daily']) + UNCONFIRMED,
+        'crime': crime_section(a),
         'see': items(a['see']),
         'sources': '<ol class="src">' + ''.join(f'<li><a href="{E(s["url"])}" target="_blank" rel="noopener">{E(s["title"])}</a> <span class="muted">({KINDS.get(s["kind"], E(s["kind"]))})</span></li>' for s in a['sources'])
                    + '</ol><p class="small muted">Written on 29 December 2026 from these pages. Nobody visited the area for this guide. A few everyday points, such as snakes, salt and parking, are general knowledge. Dates, fares and timetables change, so check them before you travel.</p>',
@@ -163,7 +179,7 @@ def guide(i, a):
 
 def index():
     dots = ''.join(f'<a href="{a["slug"]}.html" aria-label="{E(a["name"])}"><title>{E(a["name"])}</title><circle cx="{xy(a)[0]:.1f}" cy="{xy(a)[1]:.1f}" r="7" fill="transparent"/><circle class="dot" cx="{xy(a)[0]:.1f}" cy="{xy(a)[1]:.1f}" r="3.6"/></a>' for a in AREAS)
-    # ten of the guides sit close together, so this stretch gets its own larger map
+    # most of the guides sit close together, so this stretch gets its own larger map
     near, last = '', 0
     for a in AREAS:
         (x, y), name = xy(a), a['name'].split(':')[0]
@@ -185,7 +201,7 @@ def index():
 <p class="lead">{len(AREAS)} guides cover the places where the <span id="total">{sum(len(a["houses"]) for a in AREAS)}</span> houses on the map are: weather, nature, culture, customs, food, transport, daily life and what residents say.</p>
 <p>Start with <a href="basics.html">WA basics</a> if the state is new to you.</p></div>
 <svg viewBox="0 0 370 534" role="group" aria-label="Map of Western Australia with a link to each guide"><path class="jp" d="{OUTLINE}"/>{dots}</svg>
-<svg class="near" viewBox="62 430 52 58" role="group" aria-label="Perth to Dalyellup, enlarged, with a link to each guide"><path class="jp" d="{OUTLINE}"/>{near}</svg></header>
+<svg class="near" viewBox="58 430 56 64" role="group" aria-label="Perth to Dunsborough, enlarged, with a link to each guide"><path class="jp" d="{OUTLINE}"/>{near}</svg></header>
 <div class="tools"><label>Find a place<input id="q" type="search" placeholder="Town, suburb or region"></label>
 <label>Order<select id="sort"><option value="place">North to south</option><option value="winter">Warmest winter first</option><option value="rain">Least rain first</option><option value="n">Most houses first</option></select></label></div>
 <p id="unplaced" class="small" hidden></p><p id="none" hidden>No guide matches that word.</p>

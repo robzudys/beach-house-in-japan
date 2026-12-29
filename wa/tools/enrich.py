@@ -25,6 +25,9 @@ CLIMATE['Rockingham'] = CLIMATE['Mandurah'] = ('Hot, dry summers and mild, wet w
 CLIMATE['Bunbury'] = ('Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.', 'Winter storms bring strong wind and heavy rain.')
 
 
+CLIMATE['Busselton'] = ('Warm, dry summers with cool nights, and mild, wet winters. The bay is sheltered. The ocean side of the cape gets the wind.', 'Winter storms bring strong wind and heavy rain, and can push the sea into the low streets near the bay.')
+
+
 def r(x, step): return int(round(x / step) * step)
 
 

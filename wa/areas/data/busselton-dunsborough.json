@@ -1,0 +1,329 @@
+{
+ "slug": "busselton-dunsborough",
+ "name": "Busselton, Vasse and Dunsborough",
+ "local": "Wardandi Noongar country, Undalup",
+ "region": "South West",
+ "group": "Bunbury and the South West",
+ "houses": [
+  "95",
+  "96",
+  "97"
+ ],
+ "climate": {
+  "station": "Busselton Aero",
+  "high": [
+   30.4,
+   30.2,
+   27.9,
+   24.0,
+   20.5,
+   17.9,
+   16.9,
+   17.3,
+   18.5,
+   21.4,
+   25.1,
+   28.3
+  ],
+  "low": [
+   14.3,
+   14.8,
+   13.7,
+   11.1,
+   9.0,
+   7.7,
+   7.0,
+   7.3,
+   7.8,
+   8.7,
+   10.7,
+   12.5
+  ],
+  "rain": [
+   12.3,
+   6.1,
+   19.4,
+   36.9,
+   97.7,
+   122.2,
+   136.1,
+   110.3,
+   73.8,
+   32.0,
+   22.5,
+   8.9
+  ],
+  "period": "1997 to 2024",
+  "km": 10
+ },
+ "tagline": "A calm bay for children on one side and some of the best surf in the country on the other, with prices to match.",
+ "intro": [
+  "Busselton lies on Geographe Bay, a wide, shallow bay that faces north and is sheltered from the ocean swell. Dunsborough is 24 km west, at the foot of Cape Naturaliste. Vasse is a new suburb between them with its own schools and shops.",
+  "Around the cape the coast turns to open ocean at Yallingup, where the surf and wine region of Margaret River begins. Busselton had 27,233 people in 2021 and Dunsborough 7,182. Dunsborough is the holiday town. Busselton is where people work, shop and go to hospital."
+ ],
+ "facts": [
+  [
+   "Character",
+   "Beach towns, holiday and family area"
+  ],
+  [
+   "Nearest airport",
+   "Busselton Margaret River, 6.5 km from the centre"
+  ],
+  [
+   "Nearest train",
+   "Bunbury. Coaches run from here to Perth"
+  ],
+  [
+   "Nearest city",
+   "Bunbury, up the Bussell Highway"
+  ],
+  [
+   "Car",
+   "Needed. Town buses run Monday to Saturday"
+  ],
+  [
+   "Main work",
+   "Tourism, shops, health, mining by plane"
+  ]
+ ],
+ "good": [
+  "Calm, shallow water in the bay and real surf 12 to 30 minutes away.",
+  "The best diving of all the areas here: a jetty and a navy wreck.",
+  "A hospital with a 24-hour emergency department and a maternity unit in Busselton.",
+  "Direct mining charters: many people work in the north and live here.",
+  "Few crimes for each resident in Dunsborough and Vasse compared with the state."
+ ],
+ "hard": [
+  "The median house in Busselton sold for A$1,097,500 ($715k) in the June 2026 quarter, 20.6% more than a year before.",
+  "Much of Busselton and Vasse is flat and only 2 to 4 m above the sea. The state calls Busselton a high-risk place for flooding from the sea.",
+  "Mosquitoes from the wetlands can carry Ross River virus.",
+  "Dunsborough has no public high school. The nearest is in Vasse.",
+  "The towns fill up in school holidays."
+ ],
+ "weather": [
+  "The figures are from Busselton airport. Summer is dry and warm, about 30°C by day, and nights cool down to about 14°C.",
+  "Winter days reach about 17°C and nights 7°C. Three quarters of the rain falls from May to September."
+ ],
+ "sea": [
+  "Geographe Bay is flat most of the year and good for small children, paddling and learning to sail. The sea is about 22°C in February and 16°C in August.",
+  "For surf drive around the cape. Yallingup has left and right waves a short paddle from the beach. Smiths Beach has several waves of different difficulty and, at its northern end, Super Tubes, a serious wave over shallow, sharp reef. Rabbit Hill is heavy. Ask a surf school which spot suits you before your first time.",
+  "Busselton Jetty is a dive for all levels, up to 9 m deep, with schools of fish, rays and sometimes seadragons. HMAS Swan is a navy ship sunk on purpose off Dunsborough: the top is at about 8 m and the bottom at about 30 m. It needs a boat and a permit, and special training to go inside. Meelup Beach, 12 minutes from Dunsborough, is a sheltered place to snorkel.",
+  "Helicopters watch for sharks from Bunbury to Hamelin Bay, daily in school holidays. Boat fishing for bottom fish such as dhufish and pink snapper is banned on this coast until spring 2027."
+ ],
+ "nature": [
+  "Leeuwin-Naturaliste National Park starts at the cape. The Cape to Cape walking track runs 130 km from one lighthouse to the other. There are caves, among them Ngilgi, and kangaroos, possums and quendas.",
+  "Humpback whales rest in the bay with their calves from September to early December. The tuart forest north-east of Busselton has the largest wild group of western ringtail possums, with a marked night walk to see them."
+ ],
+ "culture": [
+  "This is Wadandi Boodja, the land of the Wardandi people of the Noongar nation, who have been here for at least 40,000 years. They call the area Undalup, after a warrior and leader named Undal. The old name of Dunsborough is Quedjinup, \"place of women\".",
+  "Settlers came from 1832. The jetty was begun in 1864 for the timber trade, grew until the 1960s and closed to ships in 1972. A storm in 1978 and a fire in 1999 damaged it. It is 1,841 m long, with a small train and an underwater observatory."
+ ],
+ "customs": [
+  "Life happens on the foreshore, at the surf club, in sports teams and at the weekend markets.",
+  "School leavers from all over the state celebrate in Dunsborough in late November. Residents plan around that week.",
+  "Swim between the flags where there are lifeguards, and never turn your back on the ocean side of the cape."
+ ],
+ "festivals": [
+  {
+   "when": "January",
+   "name": "Festival of Busselton",
+   "what": "A free month of markets, concerts and outdoor films in Busselton, Vasse and Dunsborough."
+  },
+  {
+   "when": "February",
+   "name": "Busselton Jetty Swim",
+   "what": "Thousands swim around the jetty."
+  },
+  {
+   "when": "Early May, 1 to 3 May in 2026",
+   "name": "Busselton Festival of Triathlon",
+   "what": "Races for ages 7 and up."
+  },
+  {
+   "when": "Late August, 28 August to 6 September in 2026",
+   "name": "CinefestOZ",
+   "what": "Australian film festival with more than 100 films and events."
+  }
+ ],
+ "food": [
+  "Dunsborough has the cafes, bakeries and small bars, Busselton the family restaurants on the foreshore. The wineries and farm shops of the Margaret River region begin behind Yallingup."
+ ],
+ "dishes": [
+  {
+   "name": "Margaret River region wine",
+   "what": "Cellar doors with lunch and a playground, a short drive away."
+  },
+  {
+   "name": "Farmers market food",
+   "what": "Vasse Village has a well-rated farmers market shop."
+  },
+  {
+   "name": "Blue swimmer crab",
+   "what": "From the bay in season. Check the rules before you catch your own."
+  }
+ ],
+ "transport": [
+  "The airport has direct flights to Melbourne with Jetstar. Flights to Sydney were stopped in 2026 and planned to return on 22 September: check. Charter flights take miners to the north. There are no regular flights to Perth.",
+  "Transwa coaches go to Perth once or twice a day, except Saturday from Perth: a little under 4 hours from Busselton and more than 4 from Dunsborough. Three town bus lines (815, 816, 817) run along the coast from Geographe to Dunsborough, Monday to Saturday.",
+  "The widening of Bussell Highway between Bunbury and Busselton was finished in 2025."
+ ],
+ "daily": [
+  "Supermarkets are in Busselton, Vasse and Dunsborough. Busselton hospital has a 24-hour emergency department and a maternity unit. Serious cases go to Bunbury or Perth.",
+  "Dunsborough has two primary schools and a small Christian college that goes to year 9. The nearest public high school is Cape Naturaliste College in Vasse. Busselton has several private schools from kindergarten to year 12. The scores are on the house cards.",
+  "Mosquitoes are worst near the wetlands and canals. The city treats the wetlands by helicopter. Cover up at dawn and dusk and use repellent.",
+  "The city spent about A$7 million ($4.6m) in 2024 and 2025 on protecting the bay shore and says this does not give full protection. Ask for the flood level of any house near the bay or the Vasse wetlands."
+ ],
+ "residents": [
+  "Dunsborough gets 4.3 of 5 on Homely from only four residents: coast, wineries, cafes and friendly people. Six residents give Busselton 2.1 of 5. They like the beach, jetty and parks and complain about parking, buses, few shops and gossip.",
+  "A person who lived in Busselton for nearly ten years wrote on a British forum in 2011 that Old Broadwater and Vasse are the newer areas with bigger houses and good for schools, and warned about seaweed smell, swamps, mosquitoes and snakes around Port Geographe and East Busselton. That is 15 years ago, so check it yourself."
+ ],
+ "see": [
+  {
+   "name": "Busselton Jetty",
+   "what": "Train ride, observatory and a dive site."
+  },
+  {
+   "name": "Meelup Beach",
+   "what": "Sheltered bay below the cape."
+  },
+  {
+   "name": "Cape Naturaliste",
+   "what": "Lighthouse, walks and whales in spring."
+  },
+  {
+   "name": "Yallingup",
+   "what": "Surf beach, reef pool and the Ngilgi cave."
+  }
+ ],
+ "photo": {
+  "file": "File:Busselton Jetty aerial.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Busselton_Jetty_aerial.jpg/1280px-Busselton_Jetty_aerial.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Busselton_Jetty_aerial.jpg",
+  "author": "Hossen27",
+  "license": "public domain",
+  "alt": "Busselton Jetty from the air"
+ },
+ "sources": [
+  {
+   "title": "Busselton (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Busselton",
+   "kind": "reference"
+  },
+  {
+   "title": "Dunsborough (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dunsborough,_Western_Australia",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf breaks, a local guide (margaretriver.com)",
+   "url": "https://www.margaretriver.com/things-to-do/attractions/surfing/the-margaret-river-regions-surf-breaks-a-locals-guide/",
+   "kind": "travel"
+  },
+  {
+   "title": "Whale watching (margaretriver.com)",
+   "url": "https://www.margaretriver.com/things-to-do/attractions/whale-watching/",
+   "kind": "travel"
+  },
+  {
+   "title": "HMAS Swan wreck (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/site/hmas-swan-wreck",
+   "kind": "official"
+  },
+  {
+   "title": "Busselton Jetty (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/site/busselton-jetty",
+   "kind": "official"
+  },
+  {
+   "title": "Leeuwin-Naturaliste National Park (Parks and Wildlife)",
+   "url": "https://exploreparks.dbca.wa.gov.au/park/leeuwin-naturaliste-national-park",
+   "kind": "official"
+  },
+  {
+   "title": "Tuart Forest National Park (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tuart_Forest_National_Park",
+   "kind": "reference"
+  },
+  {
+   "title": "Sea temperature at Busselton",
+   "url": "https://seatemperature.info/busselton-water-temperature.html",
+   "kind": "reference"
+  },
+  {
+   "title": "Helicopter beach patrols 2026-27 (WA Government)",
+   "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Helicopter-patrols-keeping-an-eye-on-WA-beaches-20260911",
+   "kind": "official"
+  },
+  {
+   "title": "Ban on boat fishing for bottom fish until spring 2027 (DPIRD)",
+   "url": "https://www.dpird.wa.gov.au/environment-and-sustainability/sustainable-fisheries/west-coast-demersal-scalefish-resource/west-coast-demersal-scalefish--information-for-recreational-fishers",
+   "kind": "official"
+  },
+  {
+   "title": "Busselton Margaret River Airport (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Busselton_Margaret_River_Airport",
+   "kind": "reference"
+  },
+  {
+   "title": "Coach SW1 Perth to Augusta (Transwa)",
+   "url": "https://transwa.wa.gov.au/Plan-your-Journey/Coach-lines/SW1",
+   "kind": "official"
+  },
+  {
+   "title": "TransBusselton buses",
+   "url": "https://www.transregional.wa.gov.au/Regions/TransBusselton",
+   "kind": "official"
+  },
+  {
+   "title": "House prices, June 2026 quarter (REIWA)",
+   "url": "https://reiwa.com.au/news/kalgoorlie-boulder-led-regional-house-price-growth-in-june-2026-quarter",
+   "kind": "reference"
+  },
+  {
+   "title": "Coastal protection (City of Busselton)",
+   "url": "https://www.busselton.wa.gov.au/documents/13689/position-paper-5-coastal-protection",
+   "kind": "official"
+  },
+  {
+   "title": "Ross River virus, 2020 (City of Busselton)",
+   "url": "https://www.busselton.wa.gov.au/news/ross-river-virus-detected-in-the-south-west/68",
+   "kind": "official"
+  },
+  {
+   "title": "Busselton Health Campus (WA Country Health)",
+   "url": "https://wacountry.health.wa.gov.au/Our-services/South-West/South-West-health-services/Busselton-Health-Campus",
+   "kind": "official"
+  },
+  {
+   "title": "Festival of Busselton",
+   "url": "https://www.busselton.wa.gov.au/events/festival-of-busselton-2026/11608",
+   "kind": "official"
+  },
+  {
+   "title": "CinefestOZ 2026",
+   "url": "https://www.busselton.wa.gov.au/events/cinefestoz-film-festival-2026/11799",
+   "kind": "official"
+  },
+  {
+   "title": "Festival of Triathlon 2026",
+   "url": "https://www.busselton.wa.gov.au/events/busselton-festival-of-triathlon/11679",
+   "kind": "official"
+  },
+  {
+   "title": "Residents on Dunsborough (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/dunsborough-wa-6281",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Busselton (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/busselton-wa-6280",
+   "kind": "resident"
+  },
+  {
+   "title": "Best suburbs in Busselton, 2011 (British Expats)",
+   "url": "https://britishexpats.com/forum/australia-54/best-suburbs-busselton-727642/",
+   "kind": "resident"
+  }
+ ]
+}

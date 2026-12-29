@@ -1,6 +1,6 @@
 {
  "slug": "clarkson-butler",
- "name": "Clarkson, Merriwa and Butler",
+ "name": "Clarkson, Butler, Mindarie and Iluka",
  "local": "Noongar country, Whadjuk",
  "region": "Perth, north",
  "group": "Perth north coast",
@@ -10,7 +10,12 @@
   "53",
   "54",
   "55",
-  "56"
+  "56",
+  "87",
+  "88",
+  "89",
+  "90",
+  "91"
  ],
  "climate": {
   "station": "Swanbourne",
@@ -62,7 +67,8 @@
  "tagline": "Practical family suburbs near Quinns Beach, with a train, a big shopping centre and the city within reach.",
  "intro": [
   "These suburbs are 34 to 41 km north of central Perth, a few minutes inland from Quinns Beach. Clarkson is the local centre, with over 100 shops. Merriwa is older and quiet. Butler is newer.",
-  "It is ordinary suburban Perth, not a seaside village: single-storey houses, wide roads, parks and a lot of families. You get more house for the money and drive five to ten minutes to the sand."
+  "It is ordinary suburban Perth, not a seaside village: single-storey houses, wide roads, parks and a lot of families. You get more house for the money and drive five to ten minutes to the sand.",
+  "The higher-budget houses here are in the beach suburbs next door: Alkimos to the north, and Mindarie, Kinross, Burns Beach and Iluka to the south, towards Joondalup. They are dearer, closer to the sea and to the hospital in Joondalup. Residents rate Mindarie 4.5, Kinross 4.4, Iluka 4.3, Alkimos 3.9 and Burns Beach 3.6 of 5."
  ],
  "facts": [
   [
@@ -282,6 +288,31 @@
   {
    "title": "Residents on Butler (Homely)",
    "url": "https://www.homely.com.au/suburb-profile/butler-wa-6036",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Mindarie (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/mindarie-wa-6030",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Kinross (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/kinross-wa-6028",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Iluka (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/iluka-wa-6028",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Burns Beach (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/burns-beach-wa-6028",
+   "kind": "resident"
+  },
+  {
+   "title": "Residents on Alkimos (Homely)",
+   "url": "https://www.homely.com.au/suburb-profile/alkimos-wa-6038",
    "kind": "resident"
   }
  ]

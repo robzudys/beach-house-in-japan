@@ -124,9 +124,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 <main>
   <aside>
     <div class="controls">
-      <select id="cat" aria-label="Budget"><option value="">Any price</option><option value="b1">All-in under A$850k ($554k)</option><option value="b2">All-in A$850k to A$925k ($554k to $603k)</option><option value="b3">All-in over A$925k ($603k)</option><option value="np">No price given</option></select>
+      <select id="cat" aria-label="All-in price"><option value="">Any price</option><option value="b1">All-in under A$850k ($554k)</option><option value="b2">All-in A$850k to A$925k ($554k to $603k)</option><option value="b3">All-in A$925k to A$985k ($603k to $642k)</option><option value="high">Higher budget: A$985k to A$1.53m ($642k to $1m)</option><option value="np">No price given</option></select>
       <select id="sea" aria-label="Sea"><option value="">Sea: any</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachwalk">Beach on foot, no sea view</option><option value="anysea">Any of these</option></select>
-      <select id="region" aria-label="Area"><option value="">All areas</option><option>Geraldton</option><option>Perth north coast</option><option>Rockingham</option><option>Mandurah</option><option>Bunbury</option><option>Broome</option></select>
+      <select id="region" aria-label="Area"><option value="">All areas</option><option>Geraldton</option><option>Perth north coast</option><option>Rockingham</option><option>Mandurah</option><option>Bunbury</option><option>Busselton</option><option>Broome</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Map number</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <select id="pfilter" aria-label="My progress"><option value="">My progress: all</option><option value="any">Any progress</option></select>
       <label style="display:flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="hidegone" checked style="min-height:auto">Hide sold</label>
@@ -135,7 +135,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
       <div id="delbar" aria-live="polite"></div>
     </div>
     <div id="list"></div>
-    <p class="note">Pins sit on the plot itself, checked against the state land map. All-in = price + transfer duty for a local buyer + A$4,000 ($2,610) for settlement agent, registration and inspections. US dollars are shown in brackets at <span id="fxnote">$0.65</span> per Australian dollar. The budget is A$984,720 ($642k) all-in.</p>
+    <p class="note">Pins sit on the plot itself, checked against the state land map. All-in = price + transfer duty for a local buyer + A$4,000 ($2,610) for settlement agent, registration and inspections. US dollars are shown in brackets at <span id="fxnote">$0.65</span> per Australian dollar. The limit is A$1,534,448 ($1m) all-in. Houses above A$984,720 ($642k) all-in are in the “Higher budget” group.</p>
   </aside>
   <div id="mapwrap">
     <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list on the left still works.</div></div>
@@ -160,26 +160,28 @@ const GROUPS=[
   ['seaview','#0077b6','Sea view, open'],
   ['seaview_partial','#ffe100','Sea view, partial'],
   ['beachwalk','#ec4899','Beach on foot, no sea view'],
-  ['over','#8e24aa','Over budget, standout'],
+  ['high','#8e24aa','Higher budget: all-in A$985k to A$1.53m ($642k to $1m)'],
   ['b1','#11875d','All-in under A$850k ($554k)'],
   ['b2','#c27a00','All-in A$850k to A$925k ($554k to $603k)'],
-  ['b3','#5b5f97','All-in over A$925k ($603k), near the limit'],
+  ['b3','#5b5f97','All-in A$925k to A$985k ($603k to $642k)'],
   ['np','#795548','No price given']];
 const GC=Object.fromEntries(GROUPS.map(g=>[g[0],g]));
-const budget=d=>!d.allin_aud?'np':d.allin_aud<850000?'b1':d.allin_aud<=925000?'b2':'b3';
-const group=d=>d.status_code==='gone'?'gone':d.category||budget(d);
+// Everything above the first budget is one group of its own, whatever it shows of the sea
+const FIRST=()=>(metaInfo&&metaInfo.budget1_aud_allin)||984720;
+const budget=d=>!d.allin_aud?'np':d.allin_aud<850000?'b1':d.allin_aud<=925000?'b2':d.allin_aud<=FIRST()?'b3':'high';
+const group=d=>d.status_code==='gone'?'gone':budget(d)==='high'?'high':d.category||budget(d);
 const colour=d=>(GC[group(d)]||[0,'#666'])[1];
 const glyphColour=d=>group(d)==='seaview_partial'?'#06222e':'#fff';
 // what the listing photos show about the sea (checked photo by photo)
 const SEA={beachfront:['#d62828','Beachfront'],seaview:['#0077b6','Sea view, open'],seaview_partial:['#ffe100','Sea view, partial'],beachwalk:['#ec4899','Beach on foot, no sea view']};
 const fx=()=>(metaInfo&&metaInfo.fx_usd_per_aud)||0.6517;
 const aud0=n=>'A$'+Math.round(n).toLocaleString('en-AU');
-const usd=n=>{const v=n*fx();return v>=10000?'$'+Math.round(v/1000)+'k':'$'+(Math.round(v/10)*10).toLocaleString('en-US')};
+const usd=n=>{const v=n*fx();return v>=999500?'$'+String(+(v/1e6).toFixed(2))+'m':v>=10000?'$'+Math.round(v/1000)+'k':'$'+(Math.round(v/10)*10).toLocaleString('en-US')};
 const aud=n=>`${aud0(n)} (${usd(n)})`;
 const priceOf=d=>d.price_aud?aud(d.price_aud):'No price given';
 const allin=d=>d.allin_aud?`All-in ≈${aud(d.allin_aud)}`:'All-in not known';
 let leg='';
-const SHOW=['Verdict','Building','Pool','Beach','Sea view','Living there','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
+const SHOW=['Verdict','Building','Pool','Beach','Sea view','Living there','Crime','School','Hospital','Shops','Surf','Dive','Water','Visibility','Best dive months','Dive shops','Rental','Risk','Agent','Seller'];
 let data=[],map,markers={},sel=null,guides=[];
 // Houses the owner deleted in this browser. The daily update reads this list and removes them from listings.json for good.
 const DK='wam_deleted';
@@ -230,7 +232,7 @@ const CHECKS={
   tenant:['Sold empty','Is the house vacant at settlement? If there is a tenant, when does the lease end and what is the rent?'],
   ins:['Insurance at a fair price','What does the owner pay for building insurance, and have there been any storm, flood or fire claims?'],
   buyer:['You are allowed to buy','For the settlement agent: do any foreign-buyer rules or taxes apply to me?']};
-const LIMIT=()=>(metaInfo&&metaInfo.budget_aud_allin)||984720;
+const LIMIT=()=>(metaInfo&&metaInfo.budget_aud_allin)||1534448;
 const ST={C:'Confirmed',P:'Problem',A:'Ask'};
 const mrange=a=>`${aud0(a[0])} to ${aud0(a[1])} (${usd(a[0])} to ${usd(a[1])})`;
 const yk=v=>aud(v);
@@ -267,7 +269,7 @@ function plusBlocks(d){
    ${row('Price',priceOf(d))}${c.buy?row('Cost to buy',mrange(c.buy)):''}${row('First repairs',mrange(c.fix))}
    ${c.total?row('All-in with first repairs',mrange(c.total),1):''}
    ${row('Every year after that',yrange(c.year),1)}</table>
-   ${!c.total?'<p>The agent gives no price, so the total is not known.</p>':c.total[0]>LIMIT()?`<p><b>Over the ${aud(LIMIT())} budget.</b> It only fits if the price comes down.</p>`:c.total[1]>LIMIT()?`<p><b>The high end is over the ${aud(LIMIT())} budget.</b> It fits if little needs repair.</p>`:''}
+   ${!c.total?'<p>The agent gives no price, so the total is not known.</p>':c.total[0]>LIMIT()?`<p><b>Over the ${aud(LIMIT())} limit.</b> It only fits if the price comes down.</p>`:c.total[1]>LIMIT()?`<p><b>The high end is over the ${aud(LIMIT())} limit.</b> It fits if little needs repair.</p>`:''}
    <details><summary>What is in the yearly cost</summary><table>${c.rows.map(r=>row(esc(r[0]),yrange([r[1],r[2]]))).join('')}</table></details>
    <p class="small">These are my estimates, not quotes. Mortgage costs, furniture and moving are not included.</p></div>`;
   const haz=`<div class="blk"><h3>Fire, flood and sea hazards</h3>${h?`<p>${h.join('<br>')}</p><p class="small">Read from the state's official maps at the exact plot, and the state's <a href="https://www.transport.wa.gov.au/getmedia/DC6951B6-1A10-48FE-B03A-FED19DB3692C/mac_p_coastalerosionhotspotsinformationsheet.pdf" target="_blank" rel="noopener">coastal erosion hotspot list</a>. Ask the council before an offer.</p>`:'<p>Not looked up yet for this house.</p>'}</div>`;
@@ -306,6 +308,7 @@ function openCmp(){
    ['Beach',d=>md((d.fields||{}).Beach||'')],
    ['School',d=>md((d.fields||{}).School||'')],
    ['Hospital',d=>md((d.fields||{}).Hospital||'')],
+   ['Crime',d=>md((d.fields||{}).Crime||'')],
    ['Building',d=>md((d.fields||{}).Building||'')],
    ['Sea view',d=>md((d.fields||{})['Sea view']||'')],
    ['Hazards',d=>P(d,p=>(hazText(p.hazard)||['Not looked up yet']).join('<br>'))],
@@ -368,8 +371,8 @@ function popup(d){
   const links=(d.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ');
   const ph=d.photo?`<a href="${esc((d.links[0]||{}).url||d.photo)}" target="_blank" rel="noopener"><img class="ph" src="${esc(d.photo)}" alt="Listing photo of ${esc(d.title)}" referrerpolicy="no-referrer" loading="lazy"></a>`:'<p class="price">No photo on the listing.</p>';
   const g=GC[group(d)];
-  const bg=d.category&&d.status_code!=='gone'?GC[budget(d)]:null;
-  const cat=`<div class="catline"><i class="dot" style="background:${g?g[1]:'#666'}"></i><b>${esc(g?g[2]:'Sold or removed')}</b>${bg&&d.category!=='over'?` · ${esc(bg[2])}`:''}</div>`;
+  const bg=d.category&&d.status_code!=='gone'?GC[budget(d)==='high'?d.category:budget(d)]:null;
+  const cat=`<div class="catline"><i class="dot" style="background:${g?g[1]:'#666'}"></i><b>${esc(g?g[2]:'Sold or removed')}</b>${bg?` · ${esc(bg[2])}`:''}</div>`;
   const ar=guides.length?areaOf(guides,d):null;
   const guide=ar?`<p class="guide"><a href="areas/${esc(ar.slug)}.html">Area guide: ${esc(ar.name)}</a></p>`:'';
   return `<div class="iw">${cat}${ph}${guide}${progBlock(d)}
@@ -389,7 +392,7 @@ function render(){
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isInt(d)?'<span class="tag int">Interesting</span>':''}${(prog[d.id]||{}).s?`<span class="tag pr">${esc(prog[d.id].s)}</span>`:''}${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>${priceOf(d)}</span><span>${d.allin_aud?allin(d):''}</span></div>
-    <div class="price">${d.category&&GC[d.category]?`<b>${GC[d.category][2]}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
+    <div class="price">${budget(d)==='high'&&d.status_code!=='gone'?'<b>Higher budget</b> · ':''}${d.category&&GC[d.category]?`<b>${GC[d.category][2]}</b> · `:''}${esc(d.region)}${d.area?' · '+esc(d.area.split(':')[0]):''}</div>
     <div class="price">${esc(foundText(d))}</div></div></button>`).join('');
   const ids=new Set(v.map(d=>d.id));
   for(const [id,m] of Object.entries(markers)) m.map=ids.has(id)?map:null;
@@ -400,7 +403,7 @@ function render(){
 }
 function renderDel(){
   const bar=document.getElementById('delbar'),gone=data.filter(d=>del.has(d.id));
-  if(metaInfo){const live=data.filter(d=>!del.has(d.id)&&d.status_code!=='gone').length;document.getElementById('meta').textContent=`${live} houses on the market · last checked ${metaInfo.updated} · budget ${aud(metaInfo.budget_aud_allin)} all-in`;document.getElementById('fxnote').textContent='$'+fx()}
+  if(metaInfo){const live=data.filter(d=>!del.has(d.id)&&d.status_code!=='gone').length;document.getElementById('meta').textContent=`${live} houses on the market · last checked ${metaInfo.updated} · limit ${aud(metaInfo.budget_aud_allin)} all-in`;document.getElementById('fxnote').textContent='$'+fx()}
   if(!gone.length){bar.style.display='none';bar.innerHTML='';delOpen=false;return}
   bar.style.display='block';
   bar.innerHTML=`<button type="button" id="deltoggle" aria-expanded="${delOpen}">Deleted by you (${gone.length}): ${delOpen?'hide':'show'}</button>`+(delOpen?`<ul>${gone.map(d=>`<li><span>${esc(d.id)}. ${esc(d.title)}</span><button type="button" data-restore="${esc(d.id)}">Restore</button></li>`).join('')}</ul><div class="price">These are removed from the shared map at the next daily update. Until then you can restore them here.</div>`:'');

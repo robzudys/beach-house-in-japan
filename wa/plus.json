@@ -115,8 +115,8 @@
   "market": "The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
   "ppm": {
    "own": 4083,
-   "median": 4105,
-   "n": 3
+   "median": 4733,
+   "n": 6
   },
   "hazard": {
    "bush": false,
@@ -1157,7 +1157,11 @@
    ]
   ],
   "market": "",
-  "ppm": null,
+  "ppm": {
+   "own": 4381,
+   "median": 5568,
+   "n": 6
+  },
   "hazard": {
    "bush": false,
    "flood": false,
@@ -1684,7 +1688,7 @@
   }
  },
  "14": {
-  "why": "Renovated bathrooms and 200 m² push it to the top of the budget.",
+  "why": "Renovated bathrooms and 200 m² push it to the top of the first budget.",
   "trade": "Renovated, large and a 9 minute walk to the beach, but almost nothing is left for anything else.",
   "notfor": "you want a reserve for surprises.",
   "traffic": "Fine locally. The Kwinana Freeway to Perth is one of the worst queues in the state at peak hours, and widening work is due to start in 2026/27.",
@@ -2077,8 +2081,8 @@
  },
  "17": {
   "why": "It was built in 2024, so you pay for new.",
-  "trade": "The newest and largest house, 6 minutes from surf, but slightly over budget and 21 minutes from hospital.",
-  "notfor": "you will not negotiate: it fits only at about A$940,000 ($613k) or less.",
+  "trade": "The newest and largest house, 6 minutes from surf, but slightly over the first budget and 21 minutes from hospital.",
+  "notfor": "you will not negotiate: it fits the first budget only at about A$940,000 ($613k) or less.",
   "traffic": "Old Coast Road is the only way to Mandurah and slows down on summer weekends and holidays.",
   "car": "need",
   "checks": {
@@ -2191,8 +2195,8 @@
   "market": "",
   "ppm": {
    "own": 3740,
-   "median": 3740,
-   "n": 3
+   "median": 4032,
+   "n": 4
   },
   "hazard": {
    "bush": false,
@@ -2209,7 +2213,7 @@
  },
  "18": {
   "why": "A quiet village about 20 minutes from supermarkets, and a timber house that needs regular care.",
-  "trade": "The only open sea view with a pool in budget, but school, hospital and shopping are all a drive away.",
+  "trade": "The only open sea view with a pool in the first budget, but school, hospital and shopping are all a drive away.",
   "notfor": "you want to walk to school or shops, or do not want to paint timber near the sea.",
   "traffic": "Almost no traffic in the village. Every school, shop and doctor means a drive on Forrest Highway.",
   "car": "need",
@@ -2323,8 +2327,8 @@
   "market": "On the market since 2 December 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
   "ppm": {
    "own": 5320,
-   "median": 4105,
-   "n": 3
+   "median": 4733,
+   "n": 6
   },
   "hazard": {
    "bush": true,
@@ -2463,7 +2467,7 @@
  },
  "20": {
   "why": "On the market since March, at the top of the Geraldton price range.",
-  "trade": "High ground, newish pool, big shed and some sea, but it leaves almost nothing of the budget.",
+  "trade": "High ground, newish pool, big shed and some sea, but it leaves almost nothing of the first budget.",
   "notfor": "you want money left for changes, or an open sea view.",
   "traffic": "Hardly any traffic: everything in town is within about 10 minutes. Trucks use the highway and the port road.",
   "car": "need",
@@ -3743,7 +3747,7 @@
  },
  "30": {
   "why": "It is 4 km from the sea and was built in 1994.",
-  "trade": "Five bedrooms, the best school found 8 minutes away and the hospital 6, with about A$250,000 ($163k) of the budget left, but you drive to the beach.",
+  "trade": "Five bedrooms, the best school found 8 minutes away and the hospital 6, with about A$250,000 ($163k) of the first budget left, but you drive to the beach.",
   "notfor": "you want to walk to the beach.",
   "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
   "car": "ok",
@@ -3871,7 +3875,7 @@
  },
  "31": {
   "why": "Withers has a mixed reputation, though this is its better pocket (Ocean Close Estate).",
-  "trade": "Five bedrooms on high ground, 4 minutes from surf, but at the top of the budget in a suburb people judge.",
+  "trade": "Five bedrooms on high ground, 4 minutes from surf, but at the top of the first budget in a suburb people judge.",
   "notfor": "resale value and the suburb's name matter a lot to you.",
   "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
   "car": "ok",
@@ -6647,7 +6651,11 @@
    ]
   ],
   "market": "On the market since 5 November 2026.",
-  "ppm": null,
+  "ppm": {
+   "own": 5193,
+   "median": 5568,
+   "n": 6
+  },
   "hazard": {
    "bush": false,
    "flood": false,
@@ -6791,7 +6799,7 @@
  },
  "54": {
   "why": "For sale since May at the top of the suburb's range.",
-  "trade": "A large family house near the train and two good colleges, but it uses almost the whole budget without the sea.",
+  "trade": "A large family house near the train and two good colleges, but it uses almost the whole first budget without the sea.",
   "notfor": "you want to walk to the beach.",
   "traffic": "Marmion Avenue and the Mitchell Freeway to Perth are slow at peak hours. The train from Clarkson avoids it.",
   "car": "need",
@@ -7424,8 +7432,8 @@
   }
  },
  "59": {
-  "why": "Sea view, pool and beach on foot together are rare, so it costs more than the budget.",
-  "trade": "The best mix of sea view, pool and beach we found, but over budget and beside an eroding coast.",
+  "why": "Sea view, pool and beach on foot together are rare, so it costs more than the first budget.",
+  "trade": "The best mix of sea view, pool and beach we found, but over the first budget and beside an eroding coast.",
   "notfor": "you will not go over A$985,000 ($642k) in total.",
   "traffic": "Hardly any traffic. North West Coastal Highway carries heavy trucks.",
   "car": "need",
@@ -7792,8 +7800,8 @@
   "market": "On the market since 15 September 2026.",
   "ppm": {
    "own": 3396,
-   "median": 3740,
-   "n": 3
+   "median": 4032,
+   "n": 4
   },
   "hazard": {
    "bush": false,
@@ -7810,7 +7818,7 @@
  },
  "62": {
   "why": "The agent gives no price for a freshly renovated house one street from the beach.",
-  "trade": "Beach on foot in minutes, some sea view and a new pool, but it may well be over budget.",
+  "trade": "Beach on foot in minutes, some sea view and a new pool, but it may well be over the first budget.",
   "notfor": "you want a clear price before viewing.",
   "traffic": "Old Coast Road is slow on summer weekends and holidays, and quiet the rest of the year.",
   "car": "need",
@@ -8046,8 +8054,8 @@
   "market": "On the market since 28 October 2026.",
   "ppm": {
    "own": 5169,
-   "median": 3740,
-   "n": 3
+   "median": 4032,
+   "n": 4
   },
   "hazard": {
    "bush": false,
@@ -8306,8 +8314,8 @@
   "market": "On the market since 14 December 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
   "ppm": {
    "own": 4105,
-   "median": 4105,
-   "n": 3
+   "median": 4733,
+   "n": 6
   },
   "hazard": {
    "bush": true,
@@ -8446,7 +8454,7 @@
  },
  "67": {
   "why": "An inland suburb near the industrial side of Bunbury, 5 km from the nearest beach.",
-  "trade": "Renovated, two schools within 2 minutes and about A$250,000 ($163k) of the budget left, but you drive to the beach.",
+  "trade": "Renovated, two schools within 2 minutes and about A$250,000 ($163k) of the first budget left, but you drive to the beach.",
   "notfor": "you want to walk to the beach.",
   "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
   "car": "ok",
@@ -8569,6 +8577,3872 @@
    ],
    "tide_m": 2325,
    "tide": "estuary",
+   "erosion": null
+  }
+ },
+ "68": {
+  "why": "Five bedrooms on 915 m², 300 m from the sea in the old centre of Bunbury.",
+  "trade": "Some sea view, a 6 minute walk to the surf beach and the best primary school 4 minutes away, but more than 30 years old.",
+  "notfor": "you want a modern house without upkeep.",
+  "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 1994: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    63600,
+    68100
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1419000,
+    1438000
+   ],
+   "year": [
+    14700,
+    31150
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3600,
+     3600
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5400,
+     13500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1350000
+   ]
+  ],
+  "market": "On the market since 7 October 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    16,
+    24
+   ],
+   "tide_m": 293,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "69": {
+  "why": "It is the largest beach-side plot here, 193 m from the high-tide line.",
+  "trade": "A big plot by the dunes, a strip of sea and surf 2 minutes away, but it can cost almost the full limit and has three real bedrooms.",
+  "notfor": "you need four proper bedrooms or want money left over.",
+  "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 1992: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    68800,
+    73300
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1524000,
+    1543000
+   ],
+   "year": [
+    15100,
+    31800
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3750,
+     3750
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1350,
+     1350
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5800,
+     14500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1450000
+   ]
+  ],
+  "market": "On the market since 19 October 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    10,
+    18
+   ],
+   "tide_m": 193,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "70": {
+  "why": "It is a 1980 house, and that keeps it just above the first budget.",
+  "trade": "Surf beach on foot, high ground and a big workshop for little more than the first budget, but an older house.",
+  "notfor": "you do not want to deal with a 1980 building.",
+  "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 1980: ask about asbestos, wiring, roof and the concrete pool"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    44300,
+    48800
+   ],
+   "fix": [
+    10000,
+    40000
+   ],
+   "total": [
+    1029000,
+    1064000
+   ],
+   "year": [
+    12700,
+    26550
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3250,
+     3250
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1350,
+     1350
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     3900,
+     9750
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    975000
+   ]
+  ],
+  "market": "On the market since 15 October 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    22,
+    28
+   ],
+   "tide_m": 522,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "71": {
+  "why": "270 m² with a workshop on 910 m², but the low ground should count against the price.",
+  "trade": "The largest confirmed house in Bunbury here, with shops and schools within 5 minutes, but in a flood layer and not beside the beach.",
+  "notfor": "flood risk or insurance worries would keep you awake.",
+  "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside a mapped floodplain layer at about 4 m: ask the council, and get an insurance quote before any offer"
+   ],
+   "struct": [
+    "A",
+    "Built 2007: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    63600,
+    68100
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1416000,
+    1428000
+   ],
+   "year": [
+    12600,
+    31450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5400,
+     13500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1350000
+   ]
+  ],
+  "market": "On the market since 8 September 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": {
+   "own": 5000,
+   "median": 4733,
+   "n": 6
+  },
+  "hazard": {
+   "bush": false,
+   "flood": true,
+   "noise": false,
+   "elev": [
+    4,
+    4
+   ],
+   "tide_m": 1645,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "72": {
+  "why": "It is 158 m from the high-tide line, with a heated pool and a separate studio.",
+  "trade": "A 5 minute walk to a surf beach, 245 m², a heated pool and a guest studio, but no sea view and unclear plot size.",
+  "notfor": "you expect to see the sea from the living room.",
+  "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    "Plot is 778 m² in the advert and 1,053 m² on the plan: check the title"
+   ],
+   "appr": [
+    "A",
+    "Ask for the council approval of the studio"
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 1992: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    63600,
+    68100
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1419000,
+    1438000
+   ],
+   "year": [
+    14750,
+    30850
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3800,
+     3800
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1350,
+     1350
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5400,
+     13500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1350000
+   ]
+  ],
+  "market": "On the market since 25 November 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": {
+   "own": 5510,
+   "median": 4733,
+   "n": 6
+  },
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    12,
+    18
+   ],
+   "tide_m": 158,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "73": {
+  "why": "A plot over 1,000 m² between the centre and the beach.",
+  "trade": "Large sloping plot with a pool, schools and shops within 5 minutes, but size and age are missing.",
+  "notfor": "you want the facts on paper before viewing.",
+  "traffic": "Short drives inside the city. Slow spots are around the Eelup roundabout and the highways in holiday weeks.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Build year not given and the plot is steep: ask about retaining walls"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    50800,
+    55300
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1156000,
+    1180000
+   ],
+   "year": [
+    12600,
+    30450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     4400,
+     11000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1100000
+   ]
+  ],
+  "market": "On the market since 1 December 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    6,
+    22
+   ],
+   "tide_m": 892,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "74": {
+  "why": "Nine months on the market, only a little above the first budget: there may be room to negotiate.",
+  "trade": "217 m², a new pool and the best-scoring grammar school 6 minutes away, but a 26 minute walk to the beach.",
+  "notfor": "you want the beach on foot every day.",
+  "traffic": "Light traffic by city standards. Bussell Highway and Forrest Highway carry the holiday traffic on Fridays, Sundays and school holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "New pool: ask for the permit and the barrier certificate"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2009: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    44000,
+    48500
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1015000,
+    1028000
+   ],
+   "year": [
+    11600,
+    27650
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     3900,
+     9700
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    969000
+   ]
+  ],
+  "market": "On the market since 26 March 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": {
+   "own": 4465,
+   "median": 4733,
+   "n": 6
+  },
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    18,
+    24
+   ],
+   "tide_m": 1657,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "75": {
+  "why": "A big plot for Dalyellup, on the sea side.",
+  "trade": "A 13 minute walk to the beach and 2 minutes to primary school, but the pool is narrow.",
+  "notfor": "you want a wide pool for playing.",
+  "traffic": "Light traffic by city standards. Bussell Highway and Forrest Highway carry the holiday traffic on Fridays, Sundays and school holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 2010: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    55900,
+    60400
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1258000,
+    1270000
+   ],
+   "year": [
+    14800,
+    30500
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3550,
+     3550
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1250,
+     1250
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     4800,
+     12000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1200000
+   ]
+  ],
+  "market": "On the market since 15 September 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    12,
+    18
+   ],
+   "tide_m": 785,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "76": {
+  "why": "A fixed price, but the advert leaves out size, age and the pool.",
+  "trade": "Surf 3 minutes and grammar school 6 minutes by car, but on the main road and with facts missing.",
+  "notfor": "you want a quiet side street.",
+  "traffic": "Light traffic by city standards. Bussell Highway and Forrest Highway carry the holiday traffic on Fridays, Sundays and school holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    50800,
+    55300
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1156000,
+    1180000
+   ],
+   "year": [
+    12100,
+    28950
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     4400,
+     11000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1100000
+   ]
+  ],
+  "market": "On the market since 16 November 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    10,
+    20
+   ],
+   "tide_m": 1166,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "77": {
+  "why": "A newer house on high ground, 536 m from the sea.",
+  "trade": "A 9 minute walk to the beach, no mapped hazard, study, theatre and games room, but no floor area in the advert.",
+  "notfor": "you want a restaurant or city life nearby.",
+  "traffic": "Light traffic by city standards. Bussell Highway and Forrest Highway carry the holiday traffic on Fridays, Sundays and school holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2011: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    48200,
+    52700
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1100000,
+    1113000
+   ],
+   "year": [
+    12700,
+    26000
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3550,
+     3550
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1250,
+     1250
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4200,
+     10500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1050000
+   ]
+  ],
+  "market": "On the market since 23 November 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    20,
+    30
+   ],
+   "tide_m": 536,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "78": {
+  "why": "Eight months on the market, in a village without shops.",
+  "trade": "A year-round indoor pool, 1,071 m² and a quiet beach on foot, but hospital is half an hour away and every shop is a drive.",
+  "notfor": "you want school, shops or a hospital close by.",
+  "traffic": "Almost no traffic in the village. Every school, shop and doctor means a drive.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Indoor pool building: check damp, ventilation and rust"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    "Ask whether the house has mains sewer or a septic tank"
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    45600,
+    50100
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1048000,
+    1060000
+   ],
+   "year": [
+    11700,
+    27950
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     4000,
+     10000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers a little cooler than Perth, and the wettest winters of the areas on this map. You will want heating.",
+   "storm": "Winter storms bring strong wind and heavy rain.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1000000
+   ]
+  ],
+  "market": "On the market since 1 May 2026. The median house in Bunbury sold for A$660,000 ($430k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    10,
+    22
+   ],
+   "tide_m": 280,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "79": {
+  "why": "Built in 2018 and close to the beach, just above the first budget.",
+  "trade": "A modern house 10 minutes on foot from the beach and 2 minutes from school, but the hospital is 21 minutes away.",
+  "notfor": "you want a hospital or secondary school close by.",
+  "traffic": "Old Coast Road is the only way to Mandurah and slows down on summer weekends and holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 2018: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    44500,
+    49000
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1026000,
+    1038000
+   ],
+   "year": [
+    12100,
+    29250
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     3900,
+     9800
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    979000
+   ]
+  ],
+  "market": "On the market since 3 November 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    10,
+    12
+   ],
+   "tide_m": 551,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "80": {
+  "why": "231 m² plus an attic room between two surf spots and the channel.",
+  "trade": "A large house 9 minutes on foot from the beach and 4 minutes by car from surf, but a road-noise zone.",
+  "notfor": "you need silence.",
+  "traffic": "Old Coast Road is the only way to Mandurah and slows down on summer weekends and holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    "Ask for the council approval of the attic room"
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2012: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    45600,
+    50100
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1047000,
+    1059000
+   ],
+   "year": [
+    10700,
+    26450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4000,
+     10000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    999000
+   ]
+  ],
+  "market": "On the market since 17 July 2026.",
+  "ppm": {
+   "own": 4325,
+   "median": 4032,
+   "n": 4
+  },
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": true,
+   "elev": [
+    4,
+    10
+   ],
+   "tide_m": 430,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "81": {
+  "why": "A two-storey house beside bushland, 531 m from the sea.",
+  "trade": "Heated pool, theatre and beach on foot, but the views are only claimed and bushfire rules apply.",
+  "notfor": "you are paying for a sea view.",
+  "traffic": "Old Coast Road is the only way to Mandurah and slows down on summer weekends and holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    55400,
+    59900
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1250000,
+    1275000
+   ],
+   "year": [
+    11950,
+    29850
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4750,
+     11900
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1190000
+   ]
+  ],
+  "market": "On the market since 24 September 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    14,
+    16
+   ],
+   "tide_m": 531,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "82": {
+  "why": "Heated pool and spa in a sought-after beach suburb.",
+  "trade": "Beach on foot, a good primary 2 minutes away and a kindergarten to year 12 school 9 minutes away, but no surf nearby and a road-noise zone.",
+  "notfor": "you want to surf before work.",
+  "traffic": "Little local traffic. Mandurah Road is busy at school and office hours, and the freeway to Perth queues north of Mortimer Road.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    57900,
+    62400
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1302000,
+    1326000
+   ],
+   "year": [
+    11650,
+    28850
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4950,
+     12400
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1239000
+   ]
+  ],
+  "market": "On the market since 16 November 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": true,
+   "elev": [
+    6,
+    6
+   ],
+   "tide_m": 709,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "83": {
+  "why": "Golf course outlook and a heated pool, sold by the owner.",
+  "trade": "A kindergarten to year 12 school 4 minutes away and the beach on foot, but low ground and no surf nearby.",
+  "notfor": "you want an agent between you and the owner.",
+  "traffic": "Little local traffic. Mandurah Road is busy at school and office hours, and the freeway to Perth queues north of Mortimer Road.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2005: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    50800,
+    55300
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1156000,
+    1175000
+   ],
+   "year": [
+    11100,
+    27450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4400,
+     11000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1100000
+   ]
+  ],
+  "market": "On the market since 16 December 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": true,
+   "elev": [
+    2,
+    4
+   ],
+   "tide_m": 684,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "84": {
+  "why": "Well equipped, but five months on the market at a price above its neighbours.",
+  "trade": "School 2 minutes and a patrolled surf beach 6 minutes by car, but cheaper houses in Secret Harbour offer much the same.",
+  "notfor": "you want the beach on foot.",
+  "traffic": "Fine locally. The Kwinana Freeway to Perth is one of the worst queues in the state at peak hours, and widening work is due to start in 2026/27.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2003: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    50700,
+    55200
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1155000,
+    1174000
+   ],
+   "year": [
+    11100,
+    27450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4400,
+     11000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1099000
+   ]
+  ],
+  "market": "On the market since 20 July 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    8,
+    14
+   ],
+   "tide_m": 2393,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "85": {
+  "why": "Solar with batteries and a large pool, near the calm bays of Rockingham.",
+  "trade": "The closest of the higher-budget houses to good shore diving, 9 to 12 minutes, but surf is 21 minutes away.",
+  "notfor": "surfing matters more than diving.",
+  "traffic": "Fine locally. The Kwinana Freeway to Perth is one of the worst queues in the state at peak hours, and widening work is due to start in 2026/27.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    45600,
+    50100
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1050000,
+    1074000
+   ],
+   "year": [
+    10700,
+    26450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4000,
+     10000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    999000
+   ]
+  ],
+  "market": "On the market since 2 December 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    4,
+    4
+   ],
+   "tide_m": 1502,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "86": {
+  "why": "The largest confirmed house of the higher-budget group, far north of Perth.",
+  "trade": "Six bedrooms, 278 m² and a heated pool on high ground, but schools are average and hospital is 37 minutes away.",
+  "notfor": "you want a top school or a hospital nearby.",
+  "traffic": "Quiet locally. Everything to the south goes over one road, which slows down at peak hours.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    "Ask for the council approval of the studio"
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 2015: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    53300,
+    57800
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1205000,
+    1218000
+   ],
+   "year": [
+    12800,
+    30950
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     4600,
+     11500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons and is strong right by the coast.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1150000
+   ]
+  ],
+  "market": "On the market since 6 August 2026.",
+  "ppm": {
+   "own": 4137,
+   "median": 5568,
+   "n": 6
+  },
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    30,
+    32
+   ],
+   "tide_m": 1166,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "87": {
+  "why": "The finish is high, and so is the price for a suburb still being built.",
+  "trade": "A show house with two kindergarten to year 12 schools within 6 minutes, but almost the full limit on a 535 m² plot.",
+  "notfor": "you want land or value for money.",
+  "traffic": "Marmion Avenue and the Mitchell Freeway to Perth are slow at peak hours. The train avoids it.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2014: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    68800,
+    73300
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1521000,
+    1533000
+   ],
+   "year": [
+    12500,
+    30950
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5800,
+     14500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons and is strong right by the coast.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1450000
+   ]
+  ],
+  "market": "On the market since 27 October 2026.",
+  "ppm": {
+   "own": 5943,
+   "median": 5568,
+   "n": 6
+  },
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    28,
+    32
+   ],
+   "tide_m": 1716,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "88": {
+  "why": "Seven months on the market: there may be room to negotiate.",
+  "trade": "Beach on foot, marina with a dive shop and boats 8 minutes away and good schools, but the sea shows only from a platform.",
+  "notfor": "you want to see the sea from the sofa.",
+  "traffic": "Marmion Avenue and the Mitchell Freeway to Perth are slow at peak hours. The train avoids it.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    "Ask for the council approval of the viewing platform"
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2002: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    61100,
+    65600
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1366000,
+    1386000
+   ],
+   "year": [
+    11900,
+    29450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5200,
+     13000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons and is strong right by the coast.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1299999
+   ]
+  ],
+  "market": "On the market since 13 May 2026.",
+  "ppm": {
+   "own": 6500,
+   "median": 5568,
+   "n": 6
+  },
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    22,
+    32
+   ],
+   "tide_m": 603,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "89": {
+  "why": "Seven months on the market in a suburb with good schools and little crime.",
+  "trade": "Good schools at every age within 10 minutes and the hospital 11, but the beach is a drive and the house is in a mapped road-noise zone.",
+  "notfor": "you want the sea on foot.",
+  "traffic": "Marmion Avenue and the Mitchell Freeway to Perth are slow at peak hours. The train avoids it.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 1998: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    58200,
+    62700
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1308000,
+    1328000
+   ],
+   "year": [
+    12700,
+    30400
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5000,
+     12450
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons and is strong right by the coast.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1245000
+   ]
+  ],
+  "market": "On the market since 12 May 2026.",
+  "ppm": {
+   "own": 6133,
+   "median": 5568,
+   "n": 6
+  },
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": true,
+   "elev": [
+    14,
+    22
+   ],
+   "tide_m": 2263,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "90": {
+  "why": "You pay for the suburb: few crimes, good schools and the coast path.",
+  "trade": "Strong schools within 8 minutes in one of the safest suburbs here, but three real bedrooms and a 20 minute walk to the sea.",
+  "notfor": "you need four proper bedrooms.",
+  "traffic": "Marmion Avenue and the Mitchell Freeway to Perth are slow at peak hours. The train avoids it.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2010: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    64900,
+    69400
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1442000,
+    1454000
+   ],
+   "year": [
+    13200,
+    31700
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5500,
+     13750
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons and is strong right by the coast.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1375000
+   ]
+  ],
+  "market": "On the market since 22 October 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": true,
+   "elev": [
+    28,
+    34
+   ],
+   "tide_m": 1524,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "91": {
+  "why": "The suburb with the fewest crimes per resident on this map, 476 m from the sea.",
+  "trade": "Beach on foot, shop at the door, good schools and some sea, but almost the full limit for 529 m².",
+  "notfor": "you want land, or money left for works.",
+  "traffic": "Marmion Avenue and the Mitchell Freeway to Perth are slow at peak hours. The train avoids it.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2013: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    68800,
+    73300
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1521000,
+    1533000
+   ],
+   "year": [
+    13500,
+    32450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5800,
+     14500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons and is strong right by the coast.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1450000
+   ]
+  ],
+  "market": "On the market since 13 November 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    8,
+    14
+   ],
+   "tide_m": 476,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "92": {
+  "why": "About twice the usual Geraldton price for the central hill.",
+  "trade": "Everything in town within 5 minutes and the beach on foot, but the centre has many burglaries and the price is high for Geraldton.",
+  "notfor": "safety around the house is your first concern.",
+  "traffic": "Hardly any traffic: everything in town is within about 10 minutes. Trucks use the highway and the port road.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    50800,
+    55300
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1156000,
+    1180000
+   ],
+   "year": [
+    11100,
+    27450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     4400,
+     11000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Sunny almost all year and warm, with mild winters. The strong afternoon south wind from about October to March is what residents complain about most.",
+   "storm": "Winter fronts bring wind and rain. Tropical cyclones rarely come this far south, but it has happened.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1100000
+   ]
+  ],
+  "market": "On the market since 22 December 2026. The median house in Geraldton sold for A$550,000 ($358k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    20,
+    22
+   ],
+   "tide_m": 505,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "93": {
+  "why": "Two hectares on a ridge at 92 m, for sale since March.",
+  "trade": "Land, stables, a huge shed and a far sea view, but two hectares are work and the beach is 8 minutes by car.",
+  "notfor": "you want a small garden and neighbours close by.",
+  "traffic": "Hardly any traffic: everything in town is within about 10 minutes. Trucks use the highway and the port road.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    "Ask whether mains water, power and sewer are connected"
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    58500,
+    63000
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1313000,
+    1338000
+   ],
+   "year": [
+    13800,
+    29800
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3300,
+     3300
+    ],
+    [
+     "Water and sewer (from the advert)",
+     300,
+     300
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5000,
+     12500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Sunny almost all year and warm, with mild winters. The strong afternoon south wind from about October to March is what residents complain about most.",
+   "storm": "Winter fronts bring wind and rain. Tropical cyclones rarely come this far south, but it has happened.",
+   "salt": "lower at this distance from the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1250000
+   ]
+  ],
+  "market": "On the market since 20 March 2026. The median house in Geraldton sold for A$550,000 ($358k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    92,
+    96
+   ],
+   "tide_m": 4243,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "94": {
+  "why": "Two homes on one plot in the dearest rental town of the state.",
+  "trade": "Room for a large family and a guest unit, a good primary 2 minutes away and Cable Beach 4 minutes, but heat, cyclones, crime and dear insurance.",
+  "notfor": "you want surf, or cool nights all year.",
+  "traffic": "Almost no traffic. In the wet season roads out of town can close.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    "Ask for the approval of the separate unit"
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Built 2012: fairly new, but still have a building inspection"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    58500,
+    63000
+   ],
+   "fix": [
+    2000,
+    10000
+   ],
+   "total": [
+    1310000,
+    1323000
+   ],
+   "year": [
+    19600,
+    39800
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     5000,
+     5000
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1600,
+     1600
+    ],
+    [
+     "Home insurance",
+     5000,
+     12000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5000,
+     12500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Tropical: warm all year. May to October is dry and pleasant. December to April is very humid, 30 to 40°C, with heavy rain.",
+   "storm": "Cyclone area from about November to April: check the cyclone rating of the house and shutters, and expect much dearer insurance.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1250000
+   ]
+  ],
+  "market": "On the market since 19 May 2026. The median house in Broome sold for A$765,000 ($499k) in the year to September 2025.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": null,
+   "tide_m": 1596,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "95": {
+  "why": "Dunsborough is a holiday town, and you pay for the name.",
+  "trade": "Best surf and dive area of the whole map, five bedrooms and little crime, but a small pool and secondary school 20 minutes away.",
+  "notfor": "you want a real swimming pool or a hospital close by.",
+  "traffic": "Light most of the year. Bussell Highway and the town centres fill up in school holidays, at long weekends and in late November.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    66200,
+    70700
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1470000,
+    1495000
+   ],
+   "year": [
+    13300,
+    31950
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5600,
+     14000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers with cool nights, and mild, wet winters. The bay is sheltered. The ocean side of the cape gets the wind.",
+   "storm": "Winter storms bring strong wind and heavy rain, and can push the sea into the low streets near the bay.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1399000
+   ]
+  ],
+  "market": "On the market since 2 November 2026. The median house in Busselton sold for A$1,097,500 ($715k) in the June 2026 quarter (REIWA).",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": null,
+   "tide_m": 1465,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "96": {
+  "why": "Six bedrooms after adding a floor, but nine months on the market and on low ground.",
+  "trade": "Six bedrooms, a good Catholic college 6 minutes and the hospital 5 minutes away, but only 2 m above the sea and half an hour from surf.",
+  "notfor": "flood risk or insurance worries would keep you awake.",
+  "traffic": "Light most of the year. Bussell Highway and the town centres fill up in school holidays, at long weekends and in late November.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    "Ask for the council approval and warranty of the second floor"
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside a mapped floodplain layer at about 2 m: ask the council, and get an insurance quote before any offer"
+   ],
+   "struct": [
+    "A",
+    "Built 1995: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    66200,
+    70700
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    1471000,
+    1491000
+   ],
+   "year": [
+    13800,
+    33450
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     5600,
+     14000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers with cool nights, and mild, wet winters. The bay is sheltered. The ocean side of the cape gets the wind.",
+   "storm": "Winter storms bring strong wind and heavy rain, and can push the sea into the low streets near the bay.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1400000
+   ]
+  ],
+  "market": "On the market since 1 April 2026. The median house in Busselton sold for A$1,097,500 ($715k) in the June 2026 quarter (REIWA).",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": true,
+   "noise": false,
+   "elev": [
+    2,
+    2
+   ],
+   "tide_m": 957,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "97": {
+  "why": "243 m² with a new lap pool in a modern estate, near the top of the limit.",
+  "trade": "A modern family house 3 minutes from school and shops, but in a flood layer, and the beach is a drive.",
+  "notfor": "you want the beach on foot.",
+  "traffic": "Light most of the year. Bussell Highway and the town centres fill up in school holidays, at long weekends and in late November.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "C",
+    "Built 2024, says the advert: ask for the barrier certificate"
+   ],
+   "zone": [
+    "P",
+    "Inside a mapped floodplain layer at about 4 m: ask the council, and get an insurance quote before any offer"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    66200,
+    70700
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1471000,
+    1496000
+   ],
+   "year": [
+    12800,
+    31950
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5600,
+     14000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Warm, dry summers with cool nights, and mild, wet winters. The bay is sheltered. The ocean side of the cape gets the wind.",
+   "storm": "Winter storms bring strong wind and heavy rain, and can push the sea into the low streets near the bay.",
+   "salt": "moderate: the sea wind still carries salt"
+  },
+  "history": [
+   [
+    "2026-12-29",
+    1400000
+   ]
+  ],
+  "market": "On the market since 12 October 2026. The median house in Busselton sold for A$1,097,500 ($715k) in the June 2026 quarter (REIWA).",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": true,
+   "noise": false,
+   "elev": [
+    4,
+    4
+   ],
+   "tide_m": 2268,
+   "tide": "sea",
    "erosion": null
   }
  }

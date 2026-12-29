@@ -6,7 +6,12 @@
  "group": "Bunbury and the South West",
  "houses": [
   "1",
-  "34"
+  "34",
+  "74",
+  "75",
+  "76",
+  "77",
+  "78"
  ],
  "climate": {
   "station": "Bunbury",
@@ -58,7 +63,8 @@
  "tagline": "A modern suburb between forest and ocean, with schools, shops and beach together, ten minutes from Bunbury.",
  "intro": [
   "Dalyellup (say dal-YEL-up) is on the coast just south of Bunbury. It was planned as one estate from 1999, sold as \"a village in the forest by the sea\". The houses are newer than in Bunbury and many are large, with pools.",
-  "It has its own supermarkets, three state schools, a private school, a surf club and a park of old tuart trees. It belongs to the Shire of Capel, not to the City of Bunbury."
+  "It has its own supermarkets, three state schools, a private school, a surf club and a park of old tuart trees. It belongs to the Shire of Capel, not to the City of Bunbury.",
+  "One house on the map is in Peppermint Grove Beach, a village of 518 people about 27 km south by road. It has a quiet beach but no shops or schools: those are in Capel, 9 km away."
  ],
  "facts": [
   [

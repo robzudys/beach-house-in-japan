@@ -1,0 +1,703 @@
+{
+ "period": "July 2025 to June 2026",
+ "years": [
+  "2022-23",
+  "2023-24",
+  "2024-25",
+  "2025-26"
+ ],
+ "read": "2026-12-29",
+ "source": "https://www.wa.gov.au/organisation/western-australia-police-force/crime-statistics",
+ "state": {
+  "residents": 2660026,
+  "total": 289141,
+  "burglary": 12599
+ },
+ "suburbs": {
+  "Alkimos": {
+   "residents": 10203,
+   "totals": [
+    515,
+    512,
+    714,
+    663
+   ],
+   "burglary": 17,
+   "car_theft": 10,
+   "theft": 125,
+   "damage": 91,
+   "assault": 65,
+   "robbery": 5,
+   "note": "growing"
+  },
+  "Australind": {
+   "residents": 15988,
+   "totals": [
+    891,
+    962,
+    1077,
+    1025
+   ],
+   "burglary": 41,
+   "car_theft": 15,
+   "theft": 231,
+   "damage": 113,
+   "assault": 63,
+   "robbery": 4
+  },
+  "Binningup": {
+   "residents": 1271,
+   "totals": [
+    55,
+    45,
+    39,
+    42
+   ],
+   "burglary": 1,
+   "car_theft": 0,
+   "theft": 6,
+   "damage": 3,
+   "assault": 1,
+   "robbery": 0
+  },
+  "Bunbury": {
+   "residents": 3948,
+   "totals": [
+    1799,
+    1792,
+    2266,
+    1882
+   ],
+   "burglary": 54,
+   "car_theft": 19,
+   "theft": 592,
+   "damage": 159,
+   "assault": 133,
+   "robbery": 5,
+   "note": "centre"
+  },
+  "Burns Beach": {
+   "residents": 4071,
+   "totals": [
+    59,
+    64,
+    59,
+    87
+   ],
+   "burglary": 3,
+   "car_theft": 3,
+   "theft": 11,
+   "damage": 7,
+   "assault": 4,
+   "robbery": 1,
+   "note": "growing"
+  },
+  "Butler": {
+   "residents": 13473,
+   "totals": [
+    1198,
+    1423,
+    1261,
+    1141
+   ],
+   "burglary": 32,
+   "car_theft": 9,
+   "theft": 330,
+   "damage": 128,
+   "assault": 77,
+   "robbery": 5
+  },
+  "Cable Beach": {
+   "residents": 5730,
+   "totals": [
+    1691,
+    1787,
+    1728,
+    1549
+   ],
+   "burglary": 90,
+   "car_theft": 39,
+   "theft": 154,
+   "damage": 141,
+   "assault": 93,
+   "robbery": 1
+  },
+  "Clarkson": {
+   "residents": 13904,
+   "totals": [
+    999,
+    1180,
+    1260,
+    1244
+   ],
+   "burglary": 63,
+   "car_theft": 21,
+   "theft": 381,
+   "damage": 132,
+   "assault": 89,
+   "robbery": 7
+  },
+  "College Grove": {
+   "residents": 1821,
+   "totals": [
+    126,
+    167,
+    183,
+    132
+   ],
+   "burglary": 3,
+   "car_theft": 1,
+   "theft": 15,
+   "damage": 8,
+   "assault": 16,
+   "robbery": 0
+  },
+  "Cooloongup": {
+   "residents": 6696,
+   "totals": [
+    733,
+    675,
+    823,
+    751
+   ],
+   "burglary": 19,
+   "car_theft": 14,
+   "theft": 110,
+   "damage": 89,
+   "assault": 63,
+   "robbery": 2
+  },
+  "Dalyellup": {
+   "residents": 9770,
+   "totals": [
+    527,
+    634,
+    720,
+    812
+   ],
+   "burglary": 37,
+   "car_theft": 15,
+   "theft": 251,
+   "damage": 105,
+   "assault": 64,
+   "robbery": 4
+  },
+  "Dawesville": {
+   "residents": 7143,
+   "totals": [
+    313,
+    303,
+    527,
+    462
+   ],
+   "burglary": 16,
+   "car_theft": 4,
+   "theft": 86,
+   "damage": 67,
+   "assault": 22,
+   "robbery": 3
+  },
+  "Djugun": {
+   "residents": 3291,
+   "totals": [
+    211,
+    305,
+    401,
+    324
+   ],
+   "burglary": 7,
+   "car_theft": 8,
+   "theft": 59,
+   "damage": 33,
+   "assault": 21,
+   "robbery": 2
+  },
+  "Drummond Cove": {
+   "residents": 1605,
+   "totals": [
+    51,
+    97,
+    102,
+    60
+   ],
+   "burglary": 5,
+   "car_theft": 3,
+   "theft": 7,
+   "damage": 10,
+   "assault": 6,
+   "robbery": 0
+  },
+  "Dudley Park": {
+   "residents": 6957,
+   "totals": [
+    332,
+    339,
+    472,
+    465
+   ],
+   "burglary": 32,
+   "car_theft": 8,
+   "theft": 38,
+   "damage": 46,
+   "assault": 18,
+   "robbery": 0
+  },
+  "Dunsborough": {
+   "residents": 6413,
+   "totals": [
+    246,
+    266,
+    332,
+    239
+   ],
+   "burglary": 10,
+   "car_theft": 1,
+   "theft": 80,
+   "damage": 19,
+   "assault": 15,
+   "robbery": 3
+  },
+  "Falcon": {
+   "residents": 5531,
+   "totals": [
+    307,
+    353,
+    397,
+    401
+   ],
+   "burglary": 31,
+   "car_theft": 5,
+   "theft": 133,
+   "damage": 48,
+   "assault": 21,
+   "robbery": 1
+  },
+  "Geraldton": {
+   "residents": 3246,
+   "totals": [
+    1962,
+    2271,
+    2810,
+    2420
+   ],
+   "burglary": 108,
+   "car_theft": 21,
+   "theft": 888,
+   "damage": 226,
+   "assault": 195,
+   "robbery": 12,
+   "note": "centre"
+  },
+  "Glen Iris": {
+   "residents": 3143,
+   "totals": [
+    206,
+    230,
+    349,
+    307
+   ],
+   "burglary": 11,
+   "car_theft": 6,
+   "theft": 37,
+   "damage": 42,
+   "assault": 9,
+   "robbery": 2
+  },
+  "Halls Head": {
+   "residents": 14474,
+   "totals": [
+    708,
+    686,
+    812,
+    922
+   ],
+   "burglary": 33,
+   "car_theft": 17,
+   "theft": 260,
+   "damage": 97,
+   "assault": 47,
+   "robbery": 3
+  },
+  "Iluka": {
+   "residents": 5669,
+   "totals": [
+    86,
+    76,
+    87,
+    87
+   ],
+   "burglary": 10,
+   "car_theft": 1,
+   "theft": 20,
+   "damage": 13,
+   "assault": 11,
+   "robbery": 1
+  },
+  "Kinross": {
+   "residents": 6988,
+   "totals": [
+    190,
+    171,
+    164,
+    179
+   ],
+   "burglary": 2,
+   "car_theft": 1,
+   "theft": 22,
+   "damage": 22,
+   "assault": 13,
+   "robbery": 1
+  },
+  "Lakelands": {
+   "residents": 6171,
+   "totals": [
+    402,
+    390,
+    453,
+    562
+   ],
+   "burglary": 34,
+   "car_theft": 4,
+   "theft": 137,
+   "damage": 67,
+   "assault": 54,
+   "robbery": 5,
+   "note": "growing"
+  },
+  "Madora Bay": {
+   "residents": 3830,
+   "totals": [
+    193,
+    185,
+    157,
+    229
+   ],
+   "burglary": 20,
+   "car_theft": 2,
+   "theft": 57,
+   "damage": 34,
+   "assault": 10,
+   "robbery": 2,
+   "note": "growing"
+  },
+  "Mahomets Flats": {
+   "residents": 806,
+   "totals": [
+    100,
+    150,
+    183,
+    175
+   ],
+   "burglary": 15,
+   "car_theft": 2,
+   "theft": 49,
+   "damage": 23,
+   "assault": 9,
+   "robbery": 6
+  },
+  "Mandurah": {
+   "residents": 8804,
+   "totals": [
+    3390,
+    3437,
+    3804,
+    4117
+   ],
+   "burglary": 167,
+   "car_theft": 58,
+   "theft": 1136,
+   "damage": 358,
+   "assault": 304,
+   "robbery": 28,
+   "note": "centre"
+  },
+  "Meadow Springs": {
+   "residents": 9160,
+   "totals": [
+    408,
+    299,
+    698,
+    483
+   ],
+   "burglary": 18,
+   "car_theft": 5,
+   "theft": 109,
+   "damage": 27,
+   "assault": 20,
+   "robbery": 2
+  },
+  "Merriwa": {
+   "residents": 5587,
+   "totals": [
+    453,
+    386,
+    334,
+    381
+   ],
+   "burglary": 15,
+   "car_theft": 6,
+   "theft": 49,
+   "damage": 48,
+   "assault": 21,
+   "robbery": 1
+  },
+  "Mindarie": {
+   "residents": 7867,
+   "totals": [
+    284,
+    333,
+    304,
+    248
+   ],
+   "burglary": 9,
+   "car_theft": 5,
+   "theft": 47,
+   "damage": 25,
+   "assault": 43,
+   "robbery": 1
+  },
+  "Peppermint Grove Beach": {
+   "residents": 518,
+   "totals": [
+    13,
+    5,
+    8,
+    16
+   ],
+   "burglary": 0,
+   "car_theft": 0,
+   "theft": 4,
+   "damage": 1,
+   "assault": 1,
+   "robbery": 0
+  },
+  "Port Kennedy": {
+   "residents": 13477,
+   "totals": [
+    921,
+    895,
+    826,
+    1074
+   ],
+   "burglary": 52,
+   "car_theft": 11,
+   "theft": 155,
+   "damage": 100,
+   "assault": 39,
+   "robbery": 5
+  },
+  "Safety Bay": {
+   "residents": 7662,
+   "totals": [
+    419,
+    517,
+    427,
+    465
+   ],
+   "burglary": 43,
+   "car_theft": 6,
+   "theft": 87,
+   "damage": 42,
+   "assault": 25,
+   "robbery": 2
+  },
+  "Secret Harbour": {
+   "residents": 12474,
+   "totals": [
+    604,
+    604,
+    624,
+    677
+   ],
+   "burglary": 29,
+   "car_theft": 11,
+   "theft": 246,
+   "damage": 69,
+   "assault": 40,
+   "robbery": 3
+  },
+  "South Bunbury": {
+   "residents": 8810,
+   "totals": [
+    622,
+    635,
+    779,
+    633
+   ],
+   "burglary": 37,
+   "car_theft": 8,
+   "theft": 149,
+   "damage": 60,
+   "assault": 19,
+   "robbery": 2
+  },
+  "Tarcoola Beach": {
+   "residents": 1360,
+   "totals": [
+    139,
+    94,
+    144,
+    128
+   ],
+   "burglary": 12,
+   "car_theft": 4,
+   "theft": 38,
+   "damage": 10,
+   "assault": 2,
+   "robbery": 1
+  },
+  "Two Rocks": {
+   "residents": 3822,
+   "totals": [
+    177,
+    205,
+    261,
+    480
+   ],
+   "burglary": 31,
+   "car_theft": 8,
+   "theft": 78,
+   "damage": 63,
+   "assault": 21,
+   "robbery": 0,
+   "note": "growing"
+  },
+  "Vasse": {
+   "residents": 2853,
+   "totals": [
+    71,
+    126,
+    109,
+    163
+   ],
+   "burglary": 6,
+   "car_theft": 2,
+   "theft": 22,
+   "damage": 17,
+   "assault": 11,
+   "robbery": 0,
+   "note": "growing"
+  },
+  "Waggrakine": {
+   "residents": 2679,
+   "totals": [
+    344,
+    399,
+    443,
+    376
+   ],
+   "burglary": 14,
+   "car_theft": 13,
+   "theft": 32,
+   "damage": 51,
+   "assault": 16,
+   "robbery": 1
+  },
+  "Waikiki": {
+   "residents": 12453,
+   "totals": [
+    947,
+    954,
+    891,
+    1085
+   ],
+   "burglary": 37,
+   "car_theft": 15,
+   "theft": 230,
+   "damage": 105,
+   "assault": 52,
+   "robbery": 8
+  },
+  "Wandina": {
+   "residents": 4375,
+   "totals": [
+    365,
+    330,
+    456,
+    420
+   ],
+   "burglary": 32,
+   "car_theft": 5,
+   "theft": 118,
+   "damage": 44,
+   "assault": 25,
+   "robbery": 2
+  },
+  "Wannanup": {
+   "residents": 4142,
+   "totals": [
+    111,
+    153,
+    189,
+    135
+   ],
+   "burglary": 10,
+   "car_theft": 2,
+   "theft": 29,
+   "damage": 16,
+   "assault": 8,
+   "robbery": 0
+  },
+  "Warnbro": {
+   "residents": 10828,
+   "totals": [
+    1038,
+    1453,
+    1213,
+    1283
+   ],
+   "burglary": 32,
+   "car_theft": 21,
+   "theft": 347,
+   "damage": 128,
+   "assault": 94,
+   "robbery": 11
+  },
+  "West Busselton": {
+   "residents": 8869,
+   "totals": [
+    424,
+    601,
+    688,
+    654
+   ],
+   "burglary": 23,
+   "car_theft": 5,
+   "theft": 166,
+   "damage": 42,
+   "assault": 20,
+   "robbery": 4
+  },
+  "Withers": {
+   "residents": 2979,
+   "totals": [
+    675,
+    646,
+    663,
+    609
+   ],
+   "burglary": 18,
+   "car_theft": 4,
+   "theft": 117,
+   "damage": 94,
+   "assault": 32,
+   "robbery": 1
+  },
+  "Yanchep": {
+   "residents": 11022,
+   "totals": [
+    635,
+    790,
+    942,
+    954
+   ],
+   "burglary": 37,
+   "car_theft": 15,
+   "theft": 174,
+   "damage": 118,
+   "assault": 59,
+   "robbery": 1,
+   "note": "growing"
+  }
+ }
+}
