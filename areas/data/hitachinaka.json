@@ -1,0 +1,302 @@
+{
+ "slug": "hitachinaka",
+ "name": "Hitachinaka coast (Nakaminato, Hiraiso, Ajigaura)",
+ "ja": "ひたちなか市 那珂湊・平磯・阿字ヶ浦",
+ "prefecture": "Ibaraki",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S52"
+ ],
+ "climate": {
+  "station": "Mito",
+  "km": 13,
+  "high": [
+   9.2,
+   9.8,
+   13.0,
+   17.8,
+   22.0,
+   24.5,
+   28.5,
+   30.0,
+   26.4,
+   21.2,
+   16.3,
+   11.4
+  ],
+  "low": [
+   -1.8,
+   -1.2,
+   2.1,
+   7.0,
+   12.5,
+   17.0,
+   21.0,
+   22.2,
+   18.6,
+   12.5,
+   5.9,
+   0.5
+  ],
+  "rain": [
+   54.5,
+   53.8,
+   102.8,
+   116.7,
+   144.5,
+   135.7,
+   141.8,
+   116.9,
+   186.3,
+   185.4,
+   79.7,
+   49.6
+  ],
+  "sun": [
+   195.4,
+   174.3,
+   182.7,
+   183.5,
+   186.1,
+   137.8,
+   150.8,
+   179.4,
+   138.7,
+   140.6,
+   153.7,
+   178.0
+  ]
+ },
+ "tagline": "A working city of 150,000 with an old fishing port, a one-track local railway and three guarded summer beaches.",
+ "intro": [
+  "Hitachinaka (ひたちなか) is a city on the Pacific coast of Ibaraki prefecture, north-east of Tokyo and next to the prefectural capital Mito. It was made in 1994 by joining two very different towns. Katsuta, inland, grew as a factory town of the Hitachi company and as a commuter town for Mito. Nakaminato (那珂湊), at the mouth of the Naka river, is an old fishing port. This guide is about the Nakaminato side: the port, and the coast running north from it through Tonoyama, Hiraiso and Isozaki to Ajigaura.",
+  "It does not feel like a remote village. The city had 151,409 people in July 2026, shopping centres and cinemas stand near the seaside park, and Tokyo is about 80 minutes away by express train. The coast itself is quieter: low houses, small harbours, a rocky shore with a few sand beaches, and a small diesel train that runs past the back gardens. Visitors come in large numbers in spring for the flower park, in summer for the beaches and at weekends for the fish market. Outside those times the Ajigaura beach front is described as very quiet."
+ ],
+ "facts": [
+  [
+   "Population",
+   "151,409 in the whole city (July 2026)"
+  ],
+  [
+   "Nearest airport",
+   "Ibaraki Airport in Omitama, shared with the air force; few routes"
+  ],
+  [
+   "Nearest station",
+   "Tonoyama (殿山) and Hiraiso (平磯) on the Minato line; Katsuta (勝田) for JR trains"
+  ],
+  [
+   "Nearest city",
+   "Mito (水戸), the next city inland"
+  ],
+  [
+   "Car",
+   "Useful. The local train covers the coast, but shops and hospitals are spread out"
+  ],
+  [
+   "Main work",
+   "Factories (Hitachi group) and services; fishing and dried sweet potato on the coast"
+  ]
+ ],
+ "good": [
+  "A real city with year-round shops, a general hospital and work, not a holiday village that closes in winter.",
+  "Three guarded places to swim within a few kilometres of each other: Hiraiso, Ajigaura and the Oarai beaches across the river.",
+  "Fast link to Tokyo: all Hitachi and Tokiwa limited express trains stop at Katsuta.",
+  "Winter is dry and sunny, with 170 to 195 hours of sun a month from December to February.",
+  "Fresh fish at the Nakaminato market and a strong local food habit, from monkfish hot pot to dried sweet potato."
+ ],
+ "hard": [
+  "The sea is cold for much of the year and the official beach season is only about five weeks, from mid July to late August.",
+  "Tsunami risk is real on low ground. In March 2011 the city shook at lower 6 on the Japanese scale and the tsunami reached up to 4.0 m; the public fish market was flooded.",
+  "The Tokai No. 2 nuclear power station stands in Tokai village, next to the city. It has been stopped since 2011 and a restart is planned by its owner.",
+  "Weekend and holiday mornings bring long queues of cars at the Hitachinaka and Mito-Oarai interchanges, and around the fish market and the park.",
+  "Winter nights are below zero and the wind in winter comes from the north-north-west, so an old timber house needs heating.",
+  "Ajigaura beach lost much of its sand after the large Hitachinaka port was built beside it; breakwaters and added sand have brought part of it back."
+ ],
+ "weather": [
+  "The numbers are from Mito, 13 km inland, so the coast is likely a little milder at night in winter and cooler on summer afternoons. Winter (December to February) is the driest and sunniest season: about 50 mm of rain a month, daytime highs of 9 to 11 °C, and night lows of about -2 to 0 °C. Snow is rare; the city's own guide for newcomers says there is little snow.",
+  "Spring warms slowly, with highs near 18 °C in April and 22 °C in May. June is the rainy season and has the least sun of the year. July and August reach 28 to 30 °C by day and about 21 to 22 °C at night. September and October are the wettest months, about 185 mm each, because of typhoons and autumn rain fronts. For the beach, late July and August are the only reliably warm weeks; surf guides name September to November as the best wave season."
+ ],
+ "nature": [
+  "The coast changes character every few kilometres. Ajigaura is a long sand beach, about 1.2 to 1.5 km. South of it, from Isozaki to Hiraiso, the shore is tilted rock of Cretaceous age, protected by the prefecture as a natural monument, with a small sand beach at Hiraiso behind breakwaters. The Naka river meets the sea at Nakaminato, and Oarai lies on the other bank.",
+  "Behind Ajigaura is Hitachi Seaside Park, 350 hectares of dunes, pine wood and flower fields on land that was an army airfield and then a US bombing range until 1973. The approach to Sakatsura Isosaki shrine runs through an old wood of camellia and evergreen trees that is also protected."
+ ],
+ "sea": [
+  "Swimming: in 2026 Hiraiso and Ajigaura beaches were open from 18 July to 23 August with lifeguards from 8:00 to 16:00. Hiraiso is small and shallow behind breakwaters and has a floating whale-shaped slide for children. Ajigaura is the big beach, with a lifeguard base and two towers. Oarai Sun Beach across the river opened from 18 July to 16 August with six lifeguard stations. Outside these weeks nobody watches the water.",
+  "Surfing: a national surf point list gives Ajigaura as a sand-bottom spot for all levels that works on north-east to south-east swell with south-west or west wind, best from September to November, with parking, toilets and showers. The next listed spots are at Oarai, about 7 km away. Diving: no dive centre or dive site in the city was confirmed for this guide; see the house cards for the nearest ones."
+ ],
+ "culture": [
+  "Nakaminato was the outer port of the Mito domain in the Edo period, and the city still has two faces: port people on the coast and factory families inland. A great fire in 1947 destroyed 1,210 homes in Nakaminato, so much of the old town is post-war. Older than both is the Torazuka burial mound from the early 7th century, one of the best known painted tombs of eastern Japan; its chamber is opened to the public only in spring and autumn.",
+  "Sakatsura Isosaki shrine, on the headland above Isozaki, is paired with Oarai Isosaki shrine across the river; the two are said to have been founded together after a god appeared on the Oarai shore in 856. The Mito lords rebuilt it in the Edo period.",
+  "People are proud of the Minato line, the 14.3 km local railway from Katsuta to Ajigaura. It was close to being shut, was saved in 2008 as the Hitachinaka Seaside Railway owned partly by the city, and carried over one million riders in 2017. An extension towards the seaside park was licensed in 2021."
+ ],
+ "customs": [
+  "Each district has a neighbourhood association (自治会, jichikai). The city federation's newsletter of August 2026 lists what they do: watching over old people living alone, cleaning days, disaster drills, paying for street lights at night, and local festivals. New residents are asked to join through the block leader living nearby. The same newsletter says that falling membership is a worry. Fees were not confirmed.",
+  "This is a fishing coast. As in most of Japan, taking shellfish, sea urchin or seaweed from the rocks without a right to do so is treated as poaching, so ask before collecting anything."
+ ],
+ "festivals": [
+  {
+   "when": "Late April to May",
+   "name": "Nemophila season, Hitachi Seaside Park (ネモフィラ)",
+   "what": "Blue nemophila flowers cover a hill in the park; this is the busiest time of the year for roads and trains. In October the same hill turns red with kochia bushes."
+  },
+  {
+   "when": "August",
+   "name": "Hitachinaka Festival (ひたちなか祭り)",
+   "what": "The city festival, held on 22 and 23 August in 2026, with fireworks in earlier years."
+  },
+  {
+   "when": "Late August",
+   "name": "Minato Hassaku Matsuri YOI Matsuri (みなと八朔まつり)",
+   "what": "Held in Nakaminato on 30 August 2026; the city newsletter calls it the first under this name. How it relates to the older Hassaku festival of the port was not confirmed."
+  },
+  {
+   "when": "Late October",
+   "name": "Nakaminato sea fireworks (那珂湊海上花火大会)",
+   "what": "About 800 shells fired at the fishing port, on 31 October in 2026; the Minato line has run extra trains and there is no general parking."
+  },
+  {
+   "when": "Late January",
+   "name": "Katsuta marathon (勝田全国マラソン)",
+   "what": "A long-running city marathon; the 74th is set for 31 January 2027."
+  }
+ ],
+ "food": [
+  "Food here starts at the port. The Nakaminato fish market (那珂湊おさかな市場) sells the day's catch to the public and is crowded at weekends. In winter the dish of the coast is monkfish hot pot, in season from November to March. Farmers on the sandy fields dry sweet potato in winter; Ibaraki makes about 90 percent of Japan's dried sweet potato and the craft reached Nakaminato about 1908. Large supermarkets and warehouse stores are on the Katsuta side and near the seaside park."
+ ],
+ "dishes": [
+  {
+   "name": "Monkfish hot pot (あんこう鍋)",
+   "what": "A winter pot of monkfish in a miso stock that uses seven parts of the fish; the liver is richest from December to February."
+  },
+  {
+   "name": "Nakaminato yakisoba (那珂湊焼きそば)",
+   "what": "Fried noodles made only with hand-loosened steamed noodles from one local maker; each shop seasons them its own way."
+  },
+  {
+   "name": "Dried sweet potato (ほしいも)",
+   "what": "Steamed, sliced and wind-dried sweet potato, chewy and sweet with nothing added."
+  },
+  {
+   "name": "Market sushi and rice bowls (海鮮丼)",
+   "what": "Raw fish from the port served at the market's own restaurants."
+  },
+  {
+   "name": "Whitebait and clams from Oarai (しらす, はまぐり)",
+   "what": "The catch the town across the river is known for."
+  }
+ ],
+ "transport": [
+  "From Tokyo, all Hitachi and Tokiwa limited express trains stop at Katsuta. The city's guide for newcomers (2022) gives about 80 minutes from Katsuta to Tokyo station, and about 120 minutes by highway bus. At Katsuta you change to the Minato line: one track, diesel cars, 11 stations, and no IC cards, so you pay in cash or buy a paper ticket. Tonoyama, Hiraiso, Isozaki and Ajigaura are its last stops.",
+  "By car, the Higashi-Mito road and the Hitachinaka toll road join the Kita-Kanto expressway and end at the Hitachinaka interchange. On weekend and holiday mornings traffic backs up for several kilometres from the Mito-Oarai and Hitachinaka exits. Ibaraki Airport in Omitama is the nearest airport; it is a shared air force base with a small number of routes. A ferry to Tomakomai in Hokkaido leaves from Oarai."
+ ],
+ "daily": [
+  "Daily needs are easy by Japanese country standards: malls, a cinema, a large home centre and warehouse stores near the seaside park, a general hospital in central Katsuta, and six maternity clinics in the city according to the city guide. On the Nakaminato coast itself shops are small, and most people drive inland for a big shop.",
+  "English is not commonly used. The 2011 earthquake damaged stations and the market, and the Minato line took until July 2011 to reopen, so a house on higher ground and a stock of water and food are sensible. Tourism pressure is seasonal and short: the park in flower weeks, the beaches in August, the market every weekend."
+ ],
+ "residents": [
+  "The city's own booklet for newcomers carries an interview with a woman from Saitama, born in 1991, who moved to Nakaminato and runs a guesthouse and food stall there while doing web work. She says the sea is close, the town is good for children, and local people helped her; she was afraid to leave Tokyo but felt she could go back easily. This is a text chosen by the city, so it shows the good side.",
+  "The same booklet admits that daily commuting to Tokyo is hard from here. No independent account by a resident of Tonoyama or Hiraiso was found."
+ ],
+ "see": [
+  {
+   "name": "Nakaminato fish market (那珂湊おさかな市場)",
+   "what": "Fish stalls and sushi counters beside the fishing port, ten minutes on foot from Nakaminato station."
+  },
+  {
+   "name": "Hitachi Seaside Park (国営ひたち海浜公園)",
+   "what": "A 350 hectare national park of flower hills, dunes and pine wood behind Ajigaura."
+  },
+  {
+   "name": "Sakatsura Isosaki shrine (酒列磯前神社)",
+   "what": "A headland shrine reached through a tunnel of old evergreen trees, 15 minutes on foot from Ajigaura station."
+  },
+  {
+   "name": "Hiraiso coast (平磯海岸)",
+   "what": "Tilted Cretaceous rock beds along the shore, a protected natural monument."
+  },
+  {
+   "name": "Torazuka burial mound (虎塚古墳)",
+   "what": "A 7th century keyhole tomb with red wall paintings, open inside only in spring and autumn."
+  },
+  {
+   "name": "Oarai (大洗)",
+   "what": "The town across the river, with a large aquarium, Oarai Isosaki shrine and Sun Beach, the largest beach in the prefecture."
+  }
+ ],
+ "photo": {
+  "file": "File:平磯海水浴場 くじらの大ちゃん (7549284918).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%E5%B9%B3%E7%A3%AF%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4_%E3%81%8F%E3%81%98%E3%82%89%E3%81%AE%E5%A4%A7%E3%81%A1%E3%82%83%E3%82%93_%287549284918%29.jpg/1280px-%E5%B9%B3%E7%A3%AF%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4_%E3%81%8F%E3%81%98%E3%82%89%E3%81%AE%E5%A4%A7%E3%81%A1%E3%82%83%E3%82%93_%287549284918%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E7%A3%AF%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%A0%B4_%E3%81%8F%E3%81%98%E3%82%89%E3%81%AE%E5%A4%A7%E3%81%A1%E3%82%83%E3%82%93_(7549284918).jpg",
+  "author": "Hiroshi Ishii",
+  "license": "CC BY 2.0",
+  "alt": "The whale-shaped water slide floating off Hiraiso beach in Hitachinaka in summer"
+ },
+ "sources": [
+  {
+   "title": "ひたちなか市 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/ひたちなか市",
+   "kind": "reference"
+  },
+  {
+   "title": "ひたちなか海浜鉄道湊線 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/ひたちなか海浜鉄道湊線",
+   "kind": "reference"
+  },
+  {
+   "title": "阿字ヶ浦海水浴場 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/阿字ヶ浦海水浴場",
+   "kind": "reference"
+  },
+  {
+   "title": "国営ひたち海浜公園, 酒列磯前神社, 虎塚古墳, 勝田駅, 東水戸道路, 那珂湊焼きそば, ほしいも, 大洗町 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/酒列磯前神社",
+   "kind": "reference"
+  },
+  {
+   "title": "Ibaraki prefecture: Hitachinaka city in figures (population July 2026)",
+   "url": "https://www.pref.ibaraki.jp/kikaku/tokei/fukyu/tokei/sugata/local/hitachinaka.html",
+   "kind": "official"
+  },
+  {
+   "title": "Hitachinaka city guidebook for people moving in (2022)",
+   "url": "https://www-source.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/009/538/ijyuguidebook3.pdf",
+   "kind": "resident"
+  },
+  {
+   "title": "Koho Hitachinaka, city newsletter No. 762, 10 September 2026",
+   "url": "https://www-source.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/017/417/20260910.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Hitachinaka neighbourhood association federation newsletter No. 80, August 2026",
+   "url": "https://www.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/017/370/80.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "Rurubu: Ibaraki beaches, 2026 opening dates",
+   "url": "https://rurubu.jp/andmore/article/3293?page=3",
+   "kind": "travel"
+  },
+  {
+   "title": "Surf Life: Ajigaura surf point",
+   "url": "https://www.surf-life.blue/surf/spots/茨城県/94/",
+   "kind": "travel"
+  },
+  {
+   "title": "Matcha: Nakaminato sea fireworks 2026",
+   "url": "https://matcha-jp.com/jp/21456",
+   "kind": "travel"
+  },
+  {
+   "title": "Shutoko drive blog: monkfish hot pot and Nakaminato yakisoba (2017)",
+   "url": "https://www.shutoko.jp/ss/shutokodeikou/blog/2017/01/post-236.html",
+   "kind": "travel"
+  },
+  {
+   "title": "Japan Meteorological Agency: Mito normals 1991-2020",
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=40&block_no=47629",
+   "kind": "official"
+  }
+ ]
+}
