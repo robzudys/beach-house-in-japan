@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Japan beach house map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -110,10 +110,52 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
 #cmp img{width:100%;height:110px;object-fit:cover;border-radius:6px;display:block;margin-bottom:6px}
 .note{padding:12px 14px;font-size:13px;color:var(--muted)}
 #nokey{display:none;padding:24px;font-size:15px}
-@media(max-width:800px){.card{position:fixed;top:10px;right:10px;left:10px;width:auto;max-height:calc(100dvh - 20px);z-index:15}.card .hd{flex-wrap:wrap}.card .hd h2{flex-basis:100%;order:1}.card .int{margin-left:0;margin-right:auto}main{grid-template-columns:1fr;grid-template-rows:55vh auto}aside{order:2;border-right:0}#mapwrap{order:1;min-height:0}.card{top:6px;right:6px;width:calc(100% - 12px);max-height:calc(100% - 12px)}}
+.mtabs{display:none}
+@media(max-width:800px),(max-height:500px){
+body{height:100dvh;overflow:hidden}
+header{padding:8px 12px 6px;padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right));gap:2px 14px}
+h1{font-size:18px;flex-basis:100%}
+.site{gap:14px}.site a{font-size:14px;padding:8px 0 4px}
+.meta{font-size:12px;flex-basis:100%}
+.legend{flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:2px -12px 0;padding:2px 12px 4px}
+.legend::-webkit-scrollbar{display:none}
+.legend button{flex:none;min-height:40px;white-space:nowrap}
+main{display:flex;flex-direction:column;min-height:0}
+.mtabs{display:grid;grid-template-columns:1fr 1fr;flex:none;border-bottom:1px solid var(--line)}
+.mtabs button{border:0;border-radius:0;background:transparent;min-height:46px;font-weight:600;border-bottom:3px solid transparent}
+.mtabs button[aria-pressed=true]{border-bottom-color:var(--acc);background:#fff}
+aside{flex:1;min-height:0;border-right:0;padding-bottom:env(safe-area-inset-bottom)}
+#mapwrap{flex:1;min-height:0}
+body[data-v=map] aside{display:none}
+body[data-v=list] #mapwrap{display:none}
+.controls{position:static;display:grid;grid-template-columns:1fr 1fr;padding:10px 12px}
+.controls select{width:100%;min-height:44px}
+.controls label{min-height:44px}
+.controls input[type=checkbox]{width:22px;height:22px}
+#delbar{grid-column:1/-1}
+.item{padding:12px}
+.card{position:fixed;inset:0;width:auto;max-height:none;border-radius:0;z-index:15;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.card .hd{flex-wrap:wrap;padding:8px 10px 8px 12px}
+.card .hd h2{flex-basis:100%;order:1;font-size:17px;margin:4px 0 0}
+.card .int{margin-left:0;margin-right:auto}
+.card .bd{padding:12px 12px 16px;-webkit-overflow-scrolling:touch}
+.iw{font-size:15px}
+.iw dl,.ck li{grid-template-columns:1fr;gap:0 0}
+.iw dd{margin:0 0 8px}
+.ck .st{justify-self:start;padding:2px 10px}
+.iw a{display:inline-block;padding:4px 0;overflow-wrap:anywhere}
+.blk{overflow-wrap:anywhere}
+.prog{grid-template-columns:1fr}
+#haz{left:8px;bottom:calc(22px + env(safe-area-inset-bottom));max-width:calc(100% - 70px)}
+#haz .in{max-height:50dvh}
+#cmp{width:100%;max-width:100%;max-height:100dvh;height:100dvh;margin:0;border-radius:0}
+#cmp th,#cmp td{min-width:160px;padding:8px}
+#cmp th:first-child{min-width:84px;width:84px}
+}
+@media(max-height:500px){h1,.meta{display:none}.legend button{min-height:34px}.mtabs button{min-height:38px}}
 </style>
 </head>
-<body>
+<body data-v="map">
 <header>
   <h1>Japan surf and dive houses</h1>
   <nav class="site" aria-label="Site"><a href="./" aria-current="page">House map</a><a href="areas/">Area guides</a><a href="areas/basics.html">Japan basics</a></nav>
@@ -121,6 +163,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
   <div class="legend" id="legend" role="group" aria-label="Colour legend: click a colour to show only those houses"></div>
 </header>
 <main>
+  <div class="mtabs" id="mtabs" role="group" aria-label="Show the map or the list"><button type="button" data-v="map" aria-pressed="true">Map</button><button type="button" data-v="list" aria-pressed="false" id="mtlist">List</button></div>
   <aside>
     <div class="controls">
       <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachwalk">Beach on foot, no sea view</option><option value="beachfront_over">Beachfront, over $200k</option></select>
@@ -136,7 +179,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.item:focus-visibl
     <p class="note">Pins sit at the village or district named on the listing, not the exact house: portals don't publish street addresses. All-in = price + about 8% buying costs + renovation estimate, at ¥162 per US$. Budget is $150k all-in for surf and dive houses, $200k for beachfront and sea view.</p>
   </aside>
   <div id="mapwrap">
-    <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list on the left still works.</div></div>
+    <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list still works.</div></div>
     <section class="card" id="card" hidden aria-live="polite">
       <div class="hd"><h2 id="cardtitle"></h2><button class="int" id="cardint" type="button" aria-pressed="false" title="Mark this house as interesting">Interesting</button><button class="del" id="carddel" type="button" title="Remove this house from the map">Delete</button><button class="x" id="cardx" type="button" aria-label="Close" title="Close (Esc)">×</button></div>
       <div class="bd" id="cardbody"></div>
@@ -370,6 +413,7 @@ function render(){
   let v=data.filter(d=>!del.has(d.id)&&(!inw||isInt(d)||isNew(d))&&(!pf||(pf==='any'?!!(prog[d.id]||{}).s:(prog[d.id]||{}).s===pf))&&(!leg||group(d)===leg)&&(!c||(d.category||'surfdive')===c)&&(!r||d.region===r)&&!(hg&&d.status_code==='gone'));
   if(s==='allin')v=[...v].sort((a,b)=>a.allin_usd_k-b.allin_usd_k);
   if(s==='new')v=[...v].sort((a,b)=>(b.found||'').localeCompare(a.found||''));
+  document.getElementById('mtlist').textContent=`List (${v.length})`;
   document.getElementById('list').innerHTML=v.map(d=>`<button class="item${sel===d.id?' sel':''}" data-id="${esc(d.id)}">${d.photo?`<img class="th" src="${esc(d.photo)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:'<span class="th nop">No photo</span>'}<div>
     <div class="row"><b>${esc(d.id)}. ${esc(d.title)}</b>${isInt(d)?'<span class="tag int">Interesting</span>':''}${(prog[d.id]||{}).s?`<span class="tag pr">${esc(prog[d.id].s)}</span>`:''}${isNew(d)?'<span class="tag new">New</span>':''}${d.status_code==='gone'?'<span class="tag gone">Sold</span>':''}</div>
     <div class="row price"><span><i class="dot" style="background:${colour(d)}"></i>¥${d.price_yen_m}M ($${d.price_usd_k}k)</span><span>all-in ≈¥${d.allin_yen_m}M ($${d.allin_usd_k}k)</span></div>
@@ -455,14 +499,16 @@ function closeCard(){
 }
 document.getElementById('cardx').addEventListener('click',closeCard);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard()});
-document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b)choose(b.dataset.id,true)});
+function setView(v){document.body.dataset.v=v;document.querySelectorAll('#mtabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))}
+document.getElementById('mtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setView(b.dataset.v);if(b.dataset.v==='list')closeCard()});
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b){setView('map');choose(b.dataset.id,true)}});
 document.getElementById('cat').addEventListener('change',()=>{leg=''});
 ['cat','region','sort','hidegone','intnew','pfilter'].forEach(i=>document.getElementById(i).addEventListener('change',render));
 
 async function initMap(){
   const {Map}=await google.maps.importLibrary('maps');
   const {AdvancedMarkerElement,PinElement}=await google.maps.importLibrary('marker');
-  map=new Map(document.getElementById('map'),{center:{lat:31.5,lng:132},zoom:5,mapId:(window.SITE_CONFIG&&SITE_CONFIG.mapId)||'DEMO_MAP_ID',mapTypeControl:true});
+  map=new Map(document.getElementById('map'),{center:{lat:31.5,lng:132},zoom:5,mapId:(window.SITE_CONFIG&&SITE_CONFIG.mapId)||'DEMO_MAP_ID',mapTypeControl:true,gestureHandling:'greedy',fullscreenControl:false});
   map.addListener('click',closeCard);initHaz();
   for(const d of data){
     const pin=new PinElement({background:colour(d),borderColor:'#06222e',glyphColor:glyphColour(d),glyph:d.id});
