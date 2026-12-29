@@ -1375,16 +1375,16 @@
  },
  "S9": {
   "at": [
-   34.71611,
-   136.90703
+   34.71498,
+   136.90958
   ],
   "tsunami": {
    "pin": "3 to 5 m",
-   "near": "5 to 10 m"
+   "near": "3 to 5 m"
   },
   "surge": {
-   "pin": "under 0.5 m",
-   "near": "3 to 5 m",
+   "pin": "under 0.3 m",
+   "near": "0.5 to 3 m",
    "covered": true
   },
   "flood": {
@@ -1392,15 +1392,18 @@
    "near": null
   },
   "slide": {
-   "pin": [],
+   "pin": [
+    "steep slope"
+   ],
    "near": [
+    "debris flow",
     "steep slope"
    ]
   },
-  "elev": 3.2,
+  "elev": 3.1,
   "shelter": {
    "name": "総合体育館",
-   "m": 2620
+   "m": 2400
   }
  },
  "S10": {

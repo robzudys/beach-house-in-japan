@@ -71,7 +71,7 @@
  "intro": [
   "Minamichita (南知多町) is the southern tip of the Chita peninsula in Aichi Prefecture. It looks west over Ise Bay and east over Mikawa Bay, and two islands, Himakajima (日間賀島) and Shinojima (篠島), belong to it. People from Nagoya come here to swim, eat fish and sleep one night in a hot spring inn.",
   "The house in this guide is in Yamami (山海), on the coast road between Utsumi (内海) and the fishing port of Toyohama (豊浜). Utsumi beach is one of the biggest in the Tokai region, about 2 km long. Yamami beach next to it is smaller and calmer.",
-  "It is a good area for a person who wants short trips, simple beaches and a big city nearby. It is not a place for clear water, coral or strong waves. Behind the beaches the town is ageing, and it lost 13 percent of its people between 2020 and 2025."
+  "It is a good area for a person who wants short trips, simple beaches and a big city nearby. It is not a place for clear water or coral. It has real surf, but only on some days. Behind the beaches the town is ageing, and it lost 13 percent of its people between 2020 and 2025."
  ],
  "facts": [
   [
@@ -108,7 +108,7 @@
  ],
  "hard": [
   "A house on the coast road is close to sea level. The prefecture's model for the largest past earthquakes shows a tsunami of up to 4.9 metres, with the first rise after about 21 minutes. Storm surge is a second danger.",
-  "There is only small and unreliable surf, and it is not a diving area.",
+  "Surf comes mainly with typhoons and strong south swell, so many weeks are flat. It is not a diving area.",
   "July and August weekends are crowded and noisy, and the coast road is busy.",
   "The cold west wind of winter hits this side of the peninsula directly and brings salt.",
   "The town is shrinking quickly. Four junior high schools were joined into one in 2023, and buses are kept alive with subsidies."
@@ -124,7 +124,7 @@
  ],
  "sea": [
   "Utsumi and Yamami beaches were open for swimming from 1 July to 31 August 2026. A beach site that uses the environment ministry's 2026 survey gives both beaches water grade B, not the top grade. Utsumi had lifeguards from 9:00 to 17:00. On Yamami beach the western part is kept for surfers, and swimmers use the rest.",
-  "Those waves come from wind, not from ocean swell, so they are short and not reliable. A shop in Utsumi teaches surfing and SUP, and it takes surf customers to the Atsumi peninsula or to Shizuoka too. For diving, people travel to Mie or Izu."
+  "Utsumi and Yamami are both listed surf spots. They wake up when a typhoon or a strong low sends south swell into Ise Bay, and then surfers from Irago come here too, so it gets crowded. Winter north-west wind also makes short, choppy waves. From four years of modelled wave data we estimate roughly 45 to 70 mornings a year with a rideable wave, most of them from August to October and in April. In a forum post of 2011 a visitor was told off by locals at the main peak in Yamami, so greet people, wait your turn and do not take the best spot. SURFER'S TOY in Yamami is a surf shop and school. A shop in Utsumi teaches surfing and SUP, and it takes surf customers to the Atsumi peninsula or to Shizuoka too. For diving, people travel to Mie or Izu."
  ],
  "culture": [
   "In the 1800s this was a rich shipping coast. Utsumi's captains bought goods in one port and sold them in another, and in 1857 their shipping group had 250 ships. The large house of one owner, the Uchida family (内田家), is a nationally protected building and is open to visitors.",
@@ -299,6 +299,31 @@
   {
    "title": "Surf life: Yamami beach",
    "url": "https://www.surf-life.blue/beach/aichi/356/",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf spot guide: Yamami",
+   "url": "https://japan.surfride.net/west-japan/aiti/yamami",
+   "kind": "reference"
+  },
+  {
+   "title": "Surf spot guide: Utsumi",
+   "url": "https://japan.surfride.net/west-japan/aiti/utumi",
+   "kind": "reference"
+  },
+  {
+   "title": "Surfing in Aichi, area guide",
+   "url": "https://liltrip77.com/aichi-surfin/",
+   "kind": "reference"
+  },
+  {
+   "title": "SURFER'S TOY, surf shop in Yamami",
+   "url": "https://www.surferstoy.com/",
+   "kind": "reference"
+  },
+  {
+   "title": "Yahoo Chiebukuro: surfing Yamami after a typhoon, 2011",
+   "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1470337619",
    "kind": "reference"
   },
   {
