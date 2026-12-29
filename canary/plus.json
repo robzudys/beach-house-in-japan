@@ -103,8 +103,8 @@
   "market": "The advert photos date from 16 December 2026: a new listing.",
   "ppm": {
    "own": 1393,
-   "median": 1715,
-   "n": 6
+   "median": 1833,
+   "n": 11
   },
   "hazard": {
    "elev": 231,
@@ -876,8 +876,8 @@
   "market": "Advert last edited 21 December 2026.",
   "ppm": {
    "own": 1597,
-   "median": 1715,
-   "n": 6
+   "median": 1833,
+   "n": 11
   },
   "hazard": {
    "elev": 468,
@@ -1498,8 +1498,8 @@
   "market": "Advert last edited 21 December 2026.",
   "ppm": {
    "own": 1209,
-   "median": 1715,
-   "n": 6
+   "median": 1833,
+   "n": 11
   },
   "hazard": {
    "elev": 337,
@@ -1810,7 +1810,11 @@
    ]
   ],
   "market": "The advert photos date from September 2026.",
-  "ppm": null,
+  "ppm": {
+   "own": 2169,
+   "median": 1568,
+   "n": 2
+  },
   "hazard": {
    "elev": 217,
    "volcano": {
@@ -1963,8 +1967,8 @@
   "market": "The advert was last edited in November 2026 and the photos look several years old, so it has probably been for sale a long time.",
   "ppm": {
    "own": 2495,
-   "median": 1715,
-   "n": 6
+   "median": 1833,
+   "n": 11
   },
   "hazard": {
    "elev": 292,
@@ -3188,8 +3192,8 @@
   "market": "",
   "ppm": {
    "own": 1905,
-   "median": 1715,
-   "n": 6
+   "median": 1833,
+   "n": 11
   },
   "hazard": {
    "elev": 695,
@@ -3338,8 +3342,8 @@
   "market": "",
   "ppm": {
    "own": 1833,
-   "median": 1715,
-   "n": 6
+   "median": 1833,
+   "n": 11
   },
   "hazard": {
    "elev": 485,
@@ -3359,6 +3363,926 @@
    "slope": {
     "pin": null,
     "near": []
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "23": {
+  "why": "It has no pool, it sits in a farming hamlet in the hills, and the upper floors are timber. The advert has run since at least November without a price cut.",
+  "trade": "A characterful house on a large orchard plot with money left to build a pool, but no pool today and 25 minutes to schools.",
+  "notfor": "you want a pool on day one, or a conventional concrete house.",
+  "traffic": "The lane down from Lomo Magullo to Telde is narrow and winding; from Telde the GC-1 queues towards Las Palmas in the morning.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Rural land: ask the town hall whether a pool may be built"
+   ],
+   "struct": [
+    "A",
+    "Timber upper floors: specialist survey, termites and damp"
+   ],
+   "util": [
+    "A",
+    "Ask about mains water and sewer and the irrigation tank"
+   ],
+   "pool": [
+    "P",
+    "No pool, only a jacuzzi; the advert's pool tick is wrong"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    37700,
+    43200
+   ],
+   "fix": [
+    44000,
+    82000
+   ],
+   "total": [
+    567000,
+    610000
+   ],
+   "year": [
+    6550,
+    15800
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     600,
+     1900
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2400,
+     5800
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 401 m above the sea. East side: more sun than the north, more wind than the south-west, mild all year.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-28",
+    485000
+   ]
+  ],
+  "market": "Advert last edited 14 November 2026.",
+  "ppm": {
+   "own": 2553,
+   "median": 1833,
+   "n": 11
+  },
+  "hazard": {
+   "elev": 401,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "fire": {
+    "pin": "Medio",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "slope": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": true
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "24": {
+  "why": "There is no pool, the house is modest, and the spot is flat, dry and very windy near the airport. The price was raised from €465,000 to €470,000 ($503k).",
+  "trade": "A house with a separate studio a kilometre from the sea and close to the best shore diving, but no pool yet, strong wind and half an hour to schools.",
+  "notfor": "you dislike wind, or want a pool and a large house on day one.",
+  "traffic": "The GC-1 is the busiest road on the island: mornings north to Las Palmas and afternoons south both queue.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Ask the town hall whether a pool may be built on the plot"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "util": [
+    "A",
+    "Ask about mains water and sewer"
+   ],
+   "pool": [
+    "P",
+    "No pool; the advert says only that there is space for one"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "The studio has been let long term: ask whether a tenant is still there"
+   ]
+  },
+  "cost": {
+   "buy": [
+    36600,
+    42000
+   ],
+   "fix": [
+    48000,
+    90000
+   ],
+   "total": [
+    555000,
+    602000
+   ],
+   "year": [
+    6450,
+    15600
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     550,
+     1850
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2350,
+     5650
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 31 m above the sea. East side: more sun than the north, more wind than the south-west, mild all year.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "earlier",
+    465000
+   ],
+   [
+    "2026-12-28",
+    470000
+   ]
+  ],
+  "market": "Advert last edited 16 September 2026; the price was raised, not cut.",
+  "ppm": {
+   "own": 2866,
+   "median": 1833,
+   "n": 11
+  },
+  "hazard": {
+   "elev": 31,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "fire": {
+    "pin": null,
+    "near": [
+     "Muy bajo"
+    ]
+   },
+   "slope": {
+    "pin": null,
+    "near": [
+     "Bajo",
+     "Medio"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "25": {
+  "why": "Nine bedrooms and 695 m² suit few buyers, the house is from 1985 with the worst energy label, and the price has already been cut from €720,000 to €510,000 ($546k).",
+  "trade": "More space than any other house on the map, with a shared pool and sports courts, but no pool of your own and a huge house to heat and maintain.",
+  "notfor": "a private pool is a must, or you do not want a house this big.",
+  "traffic": "The GC-41 down to Telde is a winding two-lane road; from Telde the GC-1 queues towards Las Palmas in the morning.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Confirm the land class and that all 695 m² are registered"
+   ],
+   "struct": [
+    "A",
+    "Built 1985: survey the roof, wiring and plumbing"
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "P",
+    "Shared estate pool only, no private pool"
+   ],
+   "debts": [
+    "A",
+    "Ask for the community minutes, the €110 ($120) monthly fee and any unpaid fees"
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    39500,
+    45100
+   ],
+   "fix": [
+    24000,
+    45000
+   ],
+   "total": [
+    574000,
+    600000
+   ],
+   "year": [
+    6700,
+    16200
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     600,
+     2000
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2550,
+     6100
+    ]
+   ],
+   "estate": true
+  },
+  "climate": {
+   "weather": "About 485 m above the sea. East side: more sun than the north, more wind than the south-west, mild all year.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "earlier",
+    720000
+   ],
+   [
+    "2026-12-28",
+    510000
+   ]
+  ],
+  "market": "Advert last edited 6 November 2026.",
+  "ppm": {
+   "own": 734,
+   "median": 1833,
+   "n": 11
+  },
+  "hazard": {
+   "elev": 485,
+   "volcano": {
+    "pin": "Bajo",
+    "near": [
+     "Muy bajo"
+    ]
+   },
+   "fire": {
+    "pin": "Alto",
+    "near": [
+     "Medio"
+    ]
+   },
+   "slope": {
+    "pin": null,
+    "near": []
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "26": {
+  "why": "It is sold to renovate, the living space is only 140 m², the garden is bare and the pool neglected. The price has been cut from €750,000 to €449,000 ($480k).",
+  "trade": "A private pool three minutes from Oakley College and seven from the British School, but a 1965 house that needs a full renovation and is small until the ground floor is finished.",
+  "notfor": "you want to move straight in, or cannot take on a building project.",
+  "traffic": "The GC-4 and GC-110 between Tafira and Las Palmas are slow at school and office hours, but the school run itself is 3 to 7 minutes.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Ask whether the open ground floor may become living space"
+   ],
+   "struct": [
+    "P",
+    "Built 1965 and sold to renovate: full structural, wiring and damp survey"
+   ],
+   "util": [
+    "A",
+    "Ask about mains water and sewer"
+   ],
+   "pool": [
+    "C",
+    "Private pool in the advert photos, filled in one and half empty in others; ask whether it is registered and whether it leaks"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    35100,
+    40300
+   ],
+   "fix": [
+    56000,
+    105000
+   ],
+   "total": [
+    540000,
+    594000
+   ],
+   "year": [
+    6350,
+    15250
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     550,
+     1750
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2250,
+     5400
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 353 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "earlier",
+    750000
+   ],
+   [
+    "2026-12-28",
+    449000
+   ]
+  ],
+  "market": "Advert last edited 25 November 2026.",
+  "ppm": {
+   "own": 3207,
+   "median": 1833,
+   "n": 11
+  },
+  "hazard": {
+   "elev": 353,
+   "volcano": {
+    "pin": "Bajo",
+    "near": [
+     "Muy bajo"
+    ]
+   },
+   "fire": {
+    "pin": "Alto",
+    "near": [
+     "Medio"
+    ]
+   },
+   "slope": {
+    "pin": null,
+    "near": [
+     "Bajo",
+     "Muy bajo"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": true
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "27": {
+  "why": "It is let to a foundation and cannot be viewed, which puts off most buyers. No price cut is recorded.",
+  "trade": "A large house with a working pool and bar near Canterbury School for well under the budget, but you cannot see it now and may not be able to move in until the tenancy ends.",
+  "notfor": "you need to move in soon, or will not buy what you cannot inspect.",
+  "traffic": "The GC-3 ring road and the GC-2 into Las Palmas queue on weekday mornings and from about 2 PM to 7 PM.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Confirm the land class"
+   ],
+   "struct": [
+    "A",
+    "Build year not given, and no viewing is possible yet"
+   ],
+   "util": [
+    "A",
+    "Ask about mains water and sewer"
+   ],
+   "pool": [
+    "C",
+    "Filled pool with a bar in the advert photos"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "P",
+    "Let to a tenant: get the contract and its end date before any offer"
+   ]
+  },
+  "cost": {
+   "buy": [
+    37000,
+    42400
+   ],
+   "fix": [
+    12000,
+    25000
+   ],
+   "total": [
+    524000,
+    542000
+   ],
+   "year": [
+    6500,
+    15650
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     550,
+     1850
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2400,
+     5700
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 139 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-28",
+    475000
+   ]
+  ],
+  "market": "Advert last edited 5 November 2026.",
+  "ppm": {
+   "own": 1827,
+   "median": 1833,
+   "n": 11
+  },
+  "hazard": {
+   "elev": 139,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "fire": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "slope": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "28": {
+  "why": "It is inland in a quiet farming village, far from the resorts, and has no pool. No price cut is recorded.",
+  "trade": "A modern single-storey house on a corner plot with the biggest money margin on the map, but no pool yet, no confirmed international school on the island and a dry, windy plain around.",
+  "notfor": "you need an international school, or want the sea close by.",
+  "traffic": "Little traffic. The FV-20 to Puerto del Rosario is a two-lane road with slow lorries.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    "Ask the town hall whether a pool may be built on the plot"
+   ],
+   "struct": [
+    "A",
+    "Built 2004; the advert's built area looks wrong, so check the registered figure"
+   ],
+   "util": [
+    "A",
+    "Fuerteventura water is desalinated and cuts happen: ask about a cistern"
+   ],
+   "pool": [
+    "P",
+    "No pool; the advert says there is room for one"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    30000,
+    34900
+   ],
+   "fix": [
+    40000,
+    75000
+   ],
+   "total": [
+    449000,
+    489000
+   ],
+   "year": [
+    5900,
+    14200
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     450,
+     1550
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     1900,
+     4550
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 249 m above the sea. Dry and sunny all year with almost no rain, but windy: the trade wind blows hard from May to September. Very little shade or greenery, and gardens need watering.",
+   "storm": "Strong trade wind much of the summer. Calima (Saharan dust and heat) several times a year. Rain is rare but can flood roads when it comes.",
+   "salt": "moderate: the wind carries salt and sand inland"
+  },
+  "history": [
+   [
+    "2026-12-28",
+    379000
+   ]
+  ],
+  "market": "",
+  "ppm": {
+   "own": 967,
+   "median": 1568,
+   "n": 2
+  },
+  "hazard": {
+   "elev": 249,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "fire": {
+    "pin": null,
+    "near": []
+   },
+   "slope": {
+    "pin": null,
+    "near": [
+     "Bajo"
+    ]
    },
    "zari": {
     "pin": false,

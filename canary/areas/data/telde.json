@@ -5,7 +5,9 @@
  "island": "Gran Canaria",
  "group": "Gran Canaria",
  "houses": [
-  "13"
+  "13",
+  "23",
+  "24"
  ],
  "climate": {
   "station": "Gran Canaria Aeropuerto (Gando)",

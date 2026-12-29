@@ -14,15 +14,15 @@ HAZ = os.path.join(HERE, 'data', 'hazard.json')
 
 KEYS = ['land', 'licence', 'zone', 'struct', 'util', 'pool', 'debts', 'ref', 'buyer']
 REF = {'6': 573000}                                # official tax reference value, where it is known and above the price
-ESTATE = {'9', '16', '20', '21'}                         # in a resort urbanisation: a community fee is likely, amount unknown
+ESTATE = {'9', '16', '20', '21', '25'}                         # in a resort urbanisation: a community fee is likely, amount unknown
 MARKET = {'2': 'An older advert on another portal for what looks like the same house asks €575,000. The advert photos date from November 2026.', '1': 'The advert photos date from 16 December 2026: a new listing.', '12': 'The advert photos date from September 2026.', '14': 'The advert photos date from November 2026.', '19': 'The advert photos date from October 2026.',
           '4': 'Two price cuts so far: the seller is moving.', '9': 'On Kyero since early December 2026.', '3': 'Advert last edited 11 December 2026.', '5': 'Advert last edited 23 December 2026.', '6': 'Advert last edited 21 December 2026.', '10': 'Advert last edited 21 December 2026.', '11': 'Advert last edited 15 December 2026.',
           '13': 'The advert was last edited in November 2026 and the photos look several years old, so it has probably been for sale a long time.', '15': 'The advert photos date from August 2025, so it has probably been for sale since then.',
           '16': 'Advertised for about six months.', '17': 'The advert photos date from August 2025, so it has probably been for sale since then.',
-          '20': 'The advert photos date from April 2026.', '8': 'The advert photos date from July 2026.'}
-HISTORY = {'4': [['earlier', 499500], ['2026-12-26', 488700], ['2026-12-28', 484500]], '13': [['2026-12-26', 549000], ['2026-12-28', 499000]], '21': [['earlier', 410000], ['2026-12-28', 400000]]}
+          '20': 'The advert photos date from April 2026.', '23': 'Advert last edited 14 November 2026.', '24': 'Advert last edited 16 September 2026; the price was raised, not cut.', '25': 'Advert last edited 6 November 2026.', '26': 'Advert last edited 25 November 2026.', '27': 'Advert last edited 5 November 2026.', '8': 'The advert photos date from July 2026.'}
+HISTORY = {'4': [['earlier', 499500], ['2026-12-26', 488700], ['2026-12-28', 484500]], '13': [['2026-12-26', 549000], ['2026-12-28', 499000]], '21': [['earlier', 410000], ['2026-12-28', 400000]], '24': [['earlier', 465000], ['2026-12-28', 470000]], '25': [['earlier', 720000], ['2026-12-28', 510000]], '26': [['earlier', 750000], ['2026-12-28', 449000]]}
 # which side of the island the house is on: n = cloudy trade-wind side, s = dry lee side, e = east coast, dry = Lanzarote and Fuerteventura
-SIDE = {'1': 'n', '3': 'n', '4': 'n', '6': 'n', '10': 'n', '14': 'n', '18': 'n', '5': 's', '9': 's', '17': 's', '19': 's', '11': 'e', '13': 'e', '21': 'e', '22': 'e'}
+SIDE = {'1': 'n', '3': 'n', '4': 'n', '6': 'n', '10': 'n', '14': 'n', '18': 'n', '5': 's', '9': 's', '17': 's', '19': 's', '11': 'e', '13': 'e', '21': 'e', '22': 'e', '23': 'e', '24': 'e', '25': 'e', '26': 'n', '27': 'n'}
 COAST = {'9', '16', '20'}                          # within about 1 km of the sea
 
 
