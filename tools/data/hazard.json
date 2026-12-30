@@ -3454,5 +3454,98 @@
    "name": "田場児童公園",
    "m": 1440
   }
+ },
+ "W13": {
+  "at": [
+   34.254948,
+   133.58873
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "0.5 to 1 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 2.4,
+  "shelter": {
+   "name": "（旧）箱浦小学校",
+   "m": 170
+  }
+ },
+ "S54": {
+  "at": [
+   33.68296,
+   135.3653
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": "under 0.5 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 2.5,
+  "shelter": {
+   "name": "東白浜地区２０",
+   "m": 520
+  }
+ },
+ "S55": {
+  "at": [
+   32.42237,
+   130.21314
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 3.1,
+  "shelter": {
+   "name": "松﨑区自治公民館",
+   "m": 1420
+  }
  }
 }
