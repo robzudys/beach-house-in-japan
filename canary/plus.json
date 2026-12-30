@@ -410,7 +410,7 @@
   "ppm": {
    "own": 1520,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 309,
@@ -571,7 +571,7 @@
   "ppm": {
    "own": 1938,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 642,
@@ -728,7 +728,7 @@
   "ppm": {
    "own": 2938,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 427,
@@ -1347,7 +1347,7 @@
   "ppm": {
    "own": 2381,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 42,
@@ -1652,7 +1652,7 @@
   "ppm": {
    "own": 1666,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 231,
@@ -2131,7 +2131,7 @@
   "ppm": {
    "own": 2933,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 193,
@@ -2584,7 +2584,7 @@
   "ppm": {
    "own": 2278,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 652,
@@ -2738,7 +2738,7 @@
   "ppm": {
    "own": 1183,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 877,
@@ -2901,7 +2901,7 @@
   "ppm": {
    "own": 1959,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 241,
@@ -4360,26 +4360,26 @@
   },
   "cost": {
    "buy": [
-    38000,
-    43500
+    37000,
+    42400
    ],
    "fix": [
     20000,
     38000
    ],
    "total": [
-    547000,
-    570000
+    532000,
+    555000
    ],
    "year": [
-    6600,
-    15850
+    6500,
+    15650
    ],
    "rows": [
     [
      "Property tax (IBI) and rubbish tax",
-     600,
-     1900
+     550,
+     1850
     ],
     [
      "Home insurance",
@@ -4398,8 +4398,8 @@
     ],
     [
      "Repairs and upkeep",
-     2450,
-     5850
+     2400,
+     5700
     ]
    ],
    "estate": false
@@ -4413,11 +4413,15 @@
    [
     "2026-12-29",
     489000
+   ],
+   [
+    "2026-12-30",
+    475000
    ]
   ],
-  "market": "New on thinkSPAIN on 27 December 2026; other portals have carried it longer.",
+  "market": "New on thinkSPAIN on 27 December 2026; other portals have carried it longer. A second agent advertises it on yaencontre at €475,000 ($508k) (last edited 29 December 2026); thinkSPAIN still shows €489,000 ($523k).",
   "ppm": {
-   "own": 1229,
+   "own": 1193,
    "median": 1678,
    "n": 6
   },
@@ -4568,7 +4572,7 @@
   "ppm": {
    "own": 2063,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 488,
@@ -4722,7 +4726,7 @@
   "ppm": {
    "own": 1679,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 235,
@@ -5174,7 +5178,7 @@
   "ppm": {
    "own": 2037,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 302,
@@ -6374,7 +6378,7 @@
   "ppm": {
    "own": 1263,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 585,
@@ -6521,7 +6525,7 @@
   "ppm": {
    "own": 2284,
    "median": 1998,
-   "n": 14
+   "n": 16
   },
   "hazard": {
    "elev": 442,
@@ -6831,6 +6835,457 @@
    "zari": {
     "pin": false,
     "near": true
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "46": {
+  "why": "It is a mid-sized village house with no built pool, and the advert is new, so the price has not been tested.",
+  "trade": "A well-kept house close to the British School and both hospitals, with an above-ground pool in a small yard in place of a real one.",
+  "notfor": "a built pool or a large house is a must.",
+  "traffic": "The TF-5 north motorway to La Laguna and Santa Cruz is the worst road in the Canaries at rush hour: allow extra time on weekday mornings.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "struct": [
+    "A",
+    "Build year not given: survey before any offer"
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "P",
+    "Above-ground pool only; ask whether a built pool fits the yard and can be licensed"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "No agent reference, build year or plot size: ask for the registry extract"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    35900,
+    41200
+   ],
+   "fix": [
+    36000,
+    68000
+   ],
+   "total": [
+    532000,
+    569000
+   ],
+   "year": [
+    6400,
+    15400
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     550,
+     1800
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2300,
+     5500
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 248 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-30",
+    460000
+   ]
+  ],
+  "market": "New advert, last edited 29 December 2026.",
+  "ppm": {
+   "own": 2840,
+   "median": 1998,
+   "n": 16
+  },
+  "hazard": {
+   "elev": 248,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "fire": {
+    "pin": "Muy bajo",
+    "near": [
+     "Medio"
+    ]
+   },
+   "slope": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "47": {
+  "why": "It is rural land with buildings that look to be legal by age, not by licence, the energy label is the worst, and there is no built pool.",
+  "trade": "Three dwellings, solar power and a big plot near Granadilla for most of the budget, with a pool still to build.",
+  "notfor": "you want a built pool from day one, or will not take on rural paperwork.",
+  "traffic": "Little traffic on the country roads. The TF-1 to the south resorts is busy but moves outside rush hour.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    "Rural land of 3,014 m²: check the land class"
+   ],
+   "licence": [
+    "A",
+    "'Antiquity certificate' in the photos: ask what is registered and licensed, guest houses and caves included"
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "util": [
+    "C",
+    "Solar panels with batteries and a mains connection, the advert says"
+   ],
+   "pool": [
+    "P",
+    "Above-ground pool only; a licence to build one on rural land is not certain"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    38400,
+    44000
+   ],
+   "fix": [
+    36000,
+    68000
+   ],
+   "total": [
+    569000,
+    607000
+   ],
+   "year": [
+    6650,
+    16000
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     600,
+     1950
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2500,
+     5950
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 542 m above the sea. On the dry side: sunny most days of the year and warm in winter. Hot in summer, and gardens need watering.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-30",
+    495000
+   ]
+  ],
+  "market": "On Kyero for about two months.",
+  "ppm": null,
+  "hazard": {
+   "elev": 542,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "fire": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "slope": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "48": {
+  "why": "It is high up in the cloudy north-west, far from the international schools of the south, the pool is small, and some works are unfinished.",
+  "trade": "A renovated house with a built pool and an open sea view for less than half the budget, in a cool hillside village 25 minutes from the British School.",
+  "notfor": "you want year-round sun, a full-size pool or a short school run.",
+  "traffic": "Little traffic in Icod. The TF-5 towards Puerto de la Cruz and La Laguna is slow at rush hour.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    "Ask whether the pool, the studio and the renovation are licensed and registered"
+   ],
+   "zone": [
+    "A",
+    "High wildfire risk mapped within 200 m: ask about insurance"
+   ],
+   "struct": [
+    "A",
+    "Built 1980: survey, and ask which works are unfinished"
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "C",
+    "Small built pool, filled in the advert photos"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Ask for the official reference value before any offer: tax is charged on it when it is above the price"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    20900,
+    25100
+   ],
+   "fix": [
+    24000,
+    45000
+   ],
+   "total": [
+    300000,
+    325000
+   ],
+   "year": [
+    5300,
+    12250
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     450,
+     1100
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     1300,
+     3050
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 579 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-30",
+    255000
+   ]
+  ],
+  "market": "On Kyero for about two months.",
+  "ppm": {
+   "own": 1192,
+   "median": 1998,
+   "n": 16
+  },
+  "hazard": {
+   "elev": 579,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "fire": {
+    "pin": null,
+    "near": [
+     "Muy bajo",
+     "Medio",
+     "Alto"
+    ]
+   },
+   "slope": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": false
    },
    "seaflood": {
     "t100": {
