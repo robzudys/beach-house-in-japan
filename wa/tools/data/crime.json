@@ -698,6 +698,21 @@
    "assault": 59,
    "robbery": 1,
    "note": "growing"
+  },
+  "San Remo": {
+   "residents": 1022,
+   "totals": [
+    62,
+    33,
+    57,
+    81
+   ],
+   "burglary": 7,
+   "car_theft": 2,
+   "theft": 10,
+   "damage": 5,
+   "assault": 0,
+   "robbery": 0
   }
  }
 }

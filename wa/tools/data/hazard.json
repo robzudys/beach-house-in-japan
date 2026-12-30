@@ -1541,5 +1541,21 @@
 "tide_m": 2268,
 "tide": "sea",
 "erosion": null
+},
+"98": {
+"at": [
+-32.491687,
+115.745582
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+8,
+12
+],
+"tide_m": 355,
+"tide": "sea",
+"erosion": null
 }
 }

@@ -5837,20 +5837,20 @@
   },
   "cost": {
    "buy": [
-    36800,
-    41300
+    34700,
+    39200
    ],
    "fix": [
     5000,
     20000
    ],
    "total": [
-    871000,
-    890000
+    829000,
+    848000
    ],
    "year": [
-    10000,
-    24750
+    9850,
+    24350
    ],
    "rows": [
     [
@@ -5880,8 +5880,8 @@
     ],
     [
      "Repairs and upkeep",
-     3300,
-     8300
+     3150,
+     7900
     ]
    ]
   },
@@ -5894,6 +5894,10 @@
    [
     "2026-12-28",
     829000
+   ],
+   [
+    "2026-12-30",
+    789000
    ]
   ],
   "market": "On the market since 14 December 2026.",
@@ -12442,6 +12446,134 @@
     4
    ],
    "tide_m": 2268,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "98": {
+  "why": "A renovated two-storey house with a new pool, five minutes on foot from the beach.",
+  "trade": "The beach on foot, a strip of sea from upstairs, three bedrooms with their own bathroom and Coles 3 minutes away, but it is at the very top of the limit and good surf is 17 minutes away.",
+  "notfor": "you want room to pay for repairs or furniture inside the limit.",
+  "traffic": "Little local traffic: it is a cul-de-sac. Mandurah Road is busy at school and office hours, and the freeway to Perth queues north of Mortimer Road.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "New, says the advert: ask for the approval and the barrier certificate"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    68700,
+    73200
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1523000,
+    1547000
+   ],
+   "year": [
+    14150,
+    29850
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     3000,
+     3000
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1650,
+     1650
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     5800,
+     14500
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2026-12-30",
+    1449000
+   ]
+  ],
+  "market": "On the market since 5 October 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": true,
+   "elev": [
+    8,
+    12
+   ],
+   "tide_m": 355,
    "tide": "sea",
    "erosion": null
   }
