@@ -109,8 +109,8 @@
   "market": "On sale since September 2026.",
   "ppm": {
    "own": 210,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -248,8 +248,8 @@
   "market": "",
   "ppm": {
    "own": 148,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -389,8 +389,8 @@
   "market": "",
   "ppm": {
    "own": 80,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -420,145 +420,6 @@
    "shelter": {
     "name": "仲伊保団地集会場",
     "m": 720
-   },
-   "doubt": false
-  }
- },
- "4": {
-  "why": "The house needs major work and sits in remote farm country.",
-  "trade": "Huge plot and quiet near world-class diving, but few builders and a windy winter coast.",
-  "notfor": "you are uneasy living far from neighbours and shops.",
-  "traffic": "Almost no traffic.",
-  "car": "need",
-  "checks": {
-   "land": [
-    "A",
-    ""
-   ],
-   "rebuild": [
-    "A",
-    ""
-   ],
-   "reg": [
-    "A",
-    ""
-   ],
-   "zone": [
-    "A",
-    "Confirm the land is residential, not farmland"
-   ],
-   "quake": [
-    "P",
-    "Built 1974, before the June 1981 earthquake rules"
-   ],
-   "util": [
-    "A",
-    ""
-   ],
-   "abroad": [
-    "A",
-    ""
-   ],
-   "ins": [
-    "A",
-    ""
-   ]
-  },
-  "cost": {
-   "buy": [
-    0.9,
-    1.4
-   ],
-   "fix": [
-    4.8,
-    8.9
-   ],
-   "total": [
-    20.0,
-    24.6
-   ],
-   "year": [
-    380,
-    1220
-   ],
-   "rows": [
-    [
-     "Property tax",
-     85,
-     200
-    ],
-    [
-     "Fire and storm insurance",
-     30,
-     90
-    ],
-    [
-     "Power, water and internet, even when empty",
-     100,
-     200
-    ],
-    [
-     "Monthly check while you are away",
-     60,
-     300
-    ],
-    [
-     "Small repairs, salt and storm wear",
-     100,
-     300
-    ],
-    [
-     "Resident tax and a tax contact in Japan",
-     5,
-     60
-    ],
-    [
-     "Septic tank service, if it has one",
-     0,
-     70
-    ]
-   ],
-   "estate": false
-  },
-  "away": {
-   "salt": "moderate: ask how far the sea is",
-   "storm": "Direct typhoon hits from July to October. Someone must close the shutters and check afterwards.",
-   "who": "No caretaker found yet. Ask the agent to suggest one."
-  },
-  "history": [
-   [
-    "2026-12-20",
-    14.3
-   ]
-  ],
-  "market": "",
-  "ppm": {
-   "own": 199,
-   "median": 210,
-   "n": 17
-  },
-  "hazard": {
-   "tsunami": {
-    "pin": "over 20 m",
-    "near": "over 20 m"
-   },
-   "surge": {
-    "pin": null,
-    "near": null,
-    "covered": false
-   },
-   "flood": {
-    "pin": null,
-    "near": null
-   },
-   "slide": {
-    "pin": [],
-    "near": []
-   },
-   "elev": 3.2,
-   "shelter": {
-    "name": "金比羅",
-    "m": 1200
    },
    "doubt": false
   }
@@ -673,8 +534,8 @@
   "market": "",
   "ppm": {
    "own": 185,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -812,8 +673,8 @@
   "market": "",
   "ppm": {
    "own": 302,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -951,8 +812,8 @@
   "market": "",
   "ppm": {
    "own": 112,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -1092,8 +953,8 @@
   "market": "",
   "ppm": {
    "own": 300,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -1231,8 +1092,8 @@
   "market": "",
   "ppm": {
    "own": 173,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -6585,8 +6446,8 @@
   "market": "",
   "ppm": {
    "own": 593,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -6726,8 +6587,8 @@
   "market": "",
   "ppm": {
    "own": 345,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -7582,8 +7443,8 @@
   "market": "",
   "ppm": {
    "own": 273,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -9708,8 +9569,8 @@
   "market": "",
   "ppm": {
    "own": 148,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -10979,8 +10840,8 @@
   "market": "",
   "ppm": {
    "own": 212,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -11257,8 +11118,8 @@
   "market": "",
   "ppm": {
    "own": 248,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -11676,8 +11537,8 @@
   "market": "",
   "ppm": {
    "own": 515,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
@@ -16208,8 +16069,8 @@
   "market": "",
   "ppm": {
    "own": 116,
-   "median": 210,
-   "n": 17
+   "median": 211,
+   "n": 16
   },
   "hazard": {
    "tsunami": {
