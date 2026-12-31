@@ -7309,7 +7309,7 @@
  },
  "58": {
   "why": "An inland suburb of a town far from Perth.",
-  "trade": "The best value in this list: a 2003 house with pool for A$629,000 ($410k) and more than A$300,000 ($196k) left for a boat or a business, but not walkable to the beach.",
+  "trade": "The best value in this list: a 2003 house with pool from A$599,000 ($390k) and more than A$300,000 ($196k) left for a boat or a business, but not walkable to the beach.",
   "notfor": "you want the sea on foot, or Perth within an hour.",
   "traffic": "Hardly any traffic. North West Coastal Highway carries heavy trucks.",
   "car": "need",
@@ -7361,20 +7361,20 @@
   },
   "cost": {
    "buy": [
-    26900,
-    31400
+    25500,
+    30000
    ],
    "fix": [
     5000,
     20000
    ],
    "total": [
-    661000,
-    680000
+    629000,
+    649000
    ],
    "year": [
-    12600,
-    23900
+    12500,
+    23600
    ],
    "rows": [
     [
@@ -7404,8 +7404,8 @@
     ],
     [
      "Repairs and upkeep",
-     2500,
-     6300
+     2400,
+     6000
     ]
    ]
   },
@@ -7418,6 +7418,10 @@
    [
     "2026-12-28",
     629000
+   ],
+   [
+    "2026-12-31",
+    599000
    ]
   ],
   "market": "On the market since 28 October 2026. The median house in Geraldton sold for A$550,000 ($358k) in the year to September 2025.",
