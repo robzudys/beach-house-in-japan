@@ -459,7 +459,7 @@
   }
  },
  "4": {
-  "why": "It sits about 5 minutes from Tenerife North airport, in a cool and damp area. The price has been cut twice, from €499,500 to €484,500 ($518k).",
+  "why": "It sits about 5 minutes from Tenerife North airport, in a cool and damp area. The price has been cut three times, from €499,500 to €475,000 ($508k).",
   "trade": "Five bedrooms and central for two school areas, but aircraft noise and jumper weather for much of the year.",
   "notfor": "aircraft noise bothers you or you moved for the sun.",
   "traffic": "The TF-5 beside the airport and La Laguna queues daily at rush hour in both directions.",
@@ -504,26 +504,26 @@
   },
   "cost": {
    "buy": [
-    37700,
-    43100
+    37000,
+    42400
    ],
    "fix": [
     24000,
     45000
    ],
    "total": [
-    546000,
-    573000
+    536000,
+    562000
    ],
    "year": [
-    6550,
-    15800
+    6500,
+    15650
    ],
    "rows": [
     [
      "Property tax (IBI) and rubbish tax",
-     600,
-     1900
+     550,
+     1850
     ],
     [
      "Home insurance",
@@ -543,7 +543,7 @@
     [
      "Repairs and upkeep",
      2400,
-     5800
+     5700
     ]
    ],
    "estate": false
@@ -565,11 +565,15 @@
    [
     "2026-12-28",
     484500
+   ],
+   [
+    "2026-12-31",
+    475000
    ]
   ],
-  "market": "Two price cuts so far: the seller is moving.",
+  "market": "Three price cuts so far, the last on 30 December 2026 to €475,000 ($508k): the seller is moving.",
   "ppm": {
-   "own": 1938,
+   "own": 1900,
    "median": 1998,
    "n": 16
   },
@@ -7281,6 +7285,156 @@
     "pin": "Muy bajo",
     "near": [
      "Bajo"
+    ]
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "49": {
+  "why": "The advert is one day old, so nothing is known about how firm the price is; the energy label is F and part of the original design was never built.",
+  "trade": "A modern house with a pool next to the German and Canterbury schools and close to the city, with hill views in place of sea views and the cooler, cloudier weather of this side.",
+  "notfor": "a sea view or all-year sun matters most, or you will not check building papers.",
+  "traffic": "The GC-3 ring road and the roads into Las Palmas queue on weekday mornings and from about 2 PM to 7 PM, but the two nearest schools are 3 minutes away on local roads.",
+  "car": "ok",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    "An upper floor in the plans was not built: ask for the licence and final-works certificate"
+   ],
+   "zone": [
+    "A",
+    "Medium wildfire risk mapped at the pin, High nearby: ask about insurance"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "C",
+    "Built pool, filled in the advert photos"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "Build year and plot size not given: ask for the registry extract and cadastral reference"
+   ],
+   "buyer": [
+    "A",
+    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
+   ]
+  },
+  "cost": {
+   "buy": [
+    39900,
+    45500
+   ],
+   "fix": [
+    8000,
+    20000
+   ],
+   "total": [
+    563000,
+    580000
+   ],
+   "year": [
+    6750,
+    16300
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     600,
+     2000
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2600,
+     6200
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 297 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
+   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
+   "salt": "low to moderate at this distance from the sea"
+  },
+  "history": [
+   [
+    "2026-12-31",
+    515000
+   ]
+  ],
+  "market": "New advert, last edited 30 December 2026.",
+  "ppm": null,
+  "hazard": {
+   "elev": 297,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "fire": {
+    "pin": "Medio",
+    "near": [
+     "Alto"
+    ]
+   },
+   "slope": {
+    "pin": null,
+    "near": [
+     "Bajo",
+     "Muy bajo"
     ]
    },
    "zari": {
