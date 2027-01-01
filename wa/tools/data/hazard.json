@@ -1557,5 +1557,98 @@
 "tide_m": 355,
 "tide": "sea",
 "erosion": null
+},
+"99": {
+"at": [
+-28.791917,
+114.621044
+],
+"bush": false,
+"flood": false,
+"noise": true,
+"elev": [
+28,
+30
+],
+"tide_m": 941,
+"tide": "sea",
+"erosion": null
+},
+"100": {
+"at": [
+-32.478564,
+115.749952
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+12
+],
+"tide_m": 404,
+"tide": "sea",
+"erosion": null
+},
+"101": {
+"at": [
+-28.771646,
+114.617339
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+22,
+22
+],
+"tide_m": 646,
+"tide": "sea",
+"erosion": null
+},
+"102": {
+"at": [
+-31.598085,
+115.657038
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": null,
+"tide_m": 468,
+"tide": "sea",
+"erosion": null
+},
+"103": {
+"at": [
+-33.637894,
+115.113742
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+10,
+10
+],
+"tide_m": 1835,
+"tide": "sea",
+"erosion": null
+},
+"104": {
+"at": [
+-32.452549,
+115.755114
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+4,
+8
+],
+"tide_m": 698,
+"tide": "sea",
+"erosion": null
 }
 }

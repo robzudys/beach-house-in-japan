@@ -713,6 +713,52 @@
    "damage": 5,
    "assault": 0,
    "robbery": 0
+  },
+  "Singleton": {
+   "residents": 4021,
+   "totals": [
+    156,
+    170,
+    178,
+    136
+   ],
+   "burglary": 14,
+   "car_theft": 0,
+   "theft": 22,
+   "damage": 10,
+   "assault": 2,
+   "robbery": 0
+  },
+  "Eglinton": {
+   "residents": 3705,
+   "totals": [
+    155,
+    196,
+    271,
+    307
+   ],
+   "burglary": 14,
+   "car_theft": 6,
+   "theft": 49,
+   "damage": 44,
+   "assault": 24,
+   "robbery": 3,
+   "note": "growing"
+  },
+  "Mount Tarcoola": {
+   "residents": 3257,
+   "totals": [
+    245,
+    289,
+    219,
+    212
+   ],
+   "burglary": 24,
+   "car_theft": 11,
+   "theft": 42,
+   "damage": 26,
+   "assault": 9,
+   "robbery": 0
   }
  }
 }
