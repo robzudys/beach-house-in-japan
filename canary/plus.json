@@ -103,8 +103,8 @@
   "market": "The advert photos date from 16 December 2026: a new listing.",
   "ppm": {
    "own": 1393,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 231,
@@ -776,160 +776,6 @@
    }
   }
  },
- "6": {
-  "why": "Built in 1967 and dated inside. The official tax value (€573,000 ($613k)) is above the asking price, which costs a buyer about €7,300 ($7,810) more tax.",
-  "trade": "Five minutes from two British schools on an urban plot, but a renovation and, as far as the photos show, no pool.",
-  "notfor": "a pool on day one is a must, or you want to move in without building work.",
-  "traffic": "The GC-4 and the Tafira road fill with school and commuter traffic around 8 AM and 2 PM.",
-  "car": "ok",
-  "checks": {
-   "land": [
-    "A",
-    ""
-   ],
-   "licence": [
-    "A",
-    ""
-   ],
-   "zone": [
-    "A",
-    ""
-   ],
-   "struct": [
-    "A",
-    "Built 1967: ask for a structural and wiring survey"
-   ],
-   "util": [
-    "A",
-    ""
-   ],
-   "pool": [
-    "P",
-    "The portal ticks pool, but no photo shows one and the text only proposes one: ask if a pool exists and if one can be licensed"
-   ],
-   "debts": [
-    "A",
-    ""
-   ],
-   "ref": [
-    "P",
-    "Tax is charged on the €573,000 ($613k) reference value, not the price"
-   ],
-   "buyer": [
-    "A",
-    "In October 2026 the Canary government proposed limiting purchases to people with 10 years of residence. We found no sign that it is in force: have a lawyer confirm before any deposit"
-   ]
-  },
-  "cost": {
-   "buy": [
-    43200,
-    48600
-   ],
-   "fix": [
-    92000,
-    172000
-   ],
-   "total": [
-    595000,
-    681000
-   ],
-   "year": [
-    6400,
-    15400
-   ],
-   "rows": [
-    [
-     "Property tax (IBI) and rubbish tax",
-     550,
-     1800
-    ],
-    [
-     "Home insurance",
-     350,
-     900
-    ],
-    [
-     "Power, water and internet",
-     2400,
-     4800
-    ],
-    [
-     "Pool upkeep",
-     800,
-     2400
-    ],
-    [
-     "Repairs and upkeep",
-     2300,
-     5500
-    ]
-   ],
-   "estate": false
-  },
-  "climate": {
-   "weather": "About 468 m above the sea. On the trade-wind side: mild all year and green, but often under cloud, mostly in summer mornings and in winter. Some damp indoors: plan for dehumidifiers.",
-   "storm": "Calima (Saharan dust and heat) comes several times a year. Winter Atlantic storms now and then bring a day or two of heavy rain and wind, and ravines can run.",
-   "salt": "low to moderate at this distance from the sea"
-  },
-  "history": [
-   [
-    "2026-12-26",
-    460000
-   ]
-  ],
-  "market": "Advert last edited 21 December 2026.",
-  "ppm": {
-   "own": 1597,
-   "median": 1833,
-   "n": 11
-  },
-  "hazard": {
-   "elev": 468,
-   "volcano": {
-    "pin": "Bajo",
-    "near": [
-     "Muy bajo"
-    ]
-   },
-   "fire": {
-    "pin": "Alto",
-    "near": [
-     "Medio"
-    ]
-   },
-   "slope": {
-    "pin": null,
-    "near": [
-     "Bajo",
-     "Muy bajo"
-    ]
-   },
-   "zari": {
-    "pin": false,
-    "near": true
-   },
-   "seaflood": {
-    "t100": {
-     "pin": false,
-     "near": false
-    },
-    "t500": {
-     "pin": false,
-     "near": false
-    }
-   },
-   "riverflood": {
-    "t100": {
-     "pin": false,
-     "near": false
-    },
-    "t500": {
-     "pin": false,
-     "near": false
-    }
-   }
-  }
- },
  "7": {
   "why": "Two small linked houses in a quiet farming village, with only 133 m² of usable area.",
   "trade": "A home plus a second unit near the best surf on the island, but small rooms, wind and a 24 minute school run.",
@@ -1502,8 +1348,8 @@
   "market": "Advert last edited 21 December 2026.",
   "ppm": {
    "own": 1209,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 337,
@@ -1975,8 +1821,8 @@
   "market": "The advert was last edited in November 2026 and the photos look several years old, so it has probably been for sale a long time.",
   "ppm": {
    "own": 2495,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 292,
@@ -3200,8 +3046,8 @@
   "market": "",
   "ppm": {
    "own": 1905,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 695,
@@ -3350,8 +3196,8 @@
   "market": "",
   "ppm": {
    "own": 1833,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 485,
@@ -3502,8 +3348,8 @@
   "market": "Advert last edited 14 November 2026.",
   "ppm": {
    "own": 2553,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 401,
@@ -3657,8 +3503,8 @@
   "market": "Advert last edited 16 September 2026; the price was raised, not cut.",
   "ppm": {
    "own": 2866,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 31,
@@ -3813,8 +3659,8 @@
   "market": "Advert last edited 6 November 2026.",
   "ppm": {
    "own": 734,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 485,
@@ -3968,8 +3814,8 @@
   "market": "Advert last edited 25 November 2026.",
   "ppm": {
    "own": 3207,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 353,
@@ -4122,8 +3968,8 @@
   "market": "Advert last edited 5 November 2026.",
   "ppm": {
    "own": 1827,
-   "median": 1833,
-   "n": 11
+   "median": 1869,
+   "n": 10
   },
   "hazard": {
    "elev": 139,
