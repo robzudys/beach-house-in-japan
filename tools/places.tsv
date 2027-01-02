@@ -527,3 +527,25 @@ M11	jhs	Shimoda Junior High	34.68177	138.92953
 M11	hospital	Shimoda Medical Center	34.674167	138.938059	2.7	81
 M11	shop	MaxValu Express Shimoda Ginza	34.67285	138.94209	3.7	305
 M11	shop	MaxValu Izu Shimoda	34.6817932	138.9438171	3.7	487
+K20	elem	Udo Elementary and Junior High	31.66921	131.44917		
+K21	elem	Uchiumi Elementary	31.75974	131.47214		
+K21	hospital	University of Miyazaki Hospital	31.84030	131.39841	3.1	171
+K22	elem	Kibana Elementary	31.83218	131.43465		
+K22	hospital	University of Miyazaki Hospital	31.84030	131.39841	3.1	171
+K22	shop	A Coop Kibana	31.82856	131.43643	3.7	229
+K23	elem	Hiraiwa Elementary and Junior High	32.37338	131.63374		
+K23	hospital	Imakiire Clinic	32.39999	131.62516	3.8	16
+K23	shop	Maruichi Zaikoji	32.40468	131.62426	3.9	82
+K24	elem	Udo Elementary and Junior High	31.66921	131.44917		
+K25	elem	Takanabe Higashi Elementary	32.12923	131.51788		
+K25	jhs	Takanabe Higashi Junior High	32.12661	131.51783		
+K25	shop	Naganoya Takanabe	32.12117	131.51752	3.5	266
+K26	elem	Takanabe Higashi Elementary	32.12923	131.51788		
+K26	jhs	Takanabe Higashi Junior High	32.12661	131.51783		
+K26	hospital	Uchida Clinic	32.13122	131.50911	3.9	12
+K26	shop	Naganoya Takanabe	32.12117	131.51752	3.5	266
+K27	elem	Nango Elementary	31.53686	131.37205		
+K27	jhs	Nango Junior High	31.53772	131.36747		
+K28	elem	Kibana Elementary	31.83218	131.43465		
+K28	hospital	University of Miyazaki Hospital	31.84030	131.39841	3.1	171
+K28	shop	A Coop Kibana	31.82856	131.43643	3.7	229

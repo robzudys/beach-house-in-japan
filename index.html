@@ -166,7 +166,7 @@ body[data-v=list] #mapwrap{display:none}
   <div class="mtabs" id="mtabs" role="group" aria-label="Show the map or the list"><button type="button" data-v="map" aria-pressed="true">Map</button><button type="button" data-v="list" aria-pressed="false" id="mtlist">List</button></div>
   <aside>
     <div class="controls">
-      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachwalk">Beach on foot, no sea view</option><option value="beachfront_over">Beachfront, over $200k</option></select>
+      <select id="cat" aria-label="Category"><option value="">All houses</option><option value="surfdive">Surf and dive</option><option value="beachfront">Beachfront</option><option value="seaview">Sea view, open</option><option value="seaview_partial">Sea view, partial</option><option value="beachwalk">Beach on foot, no sea view</option><option value="beachfront_over">Beachfront, over $200k</option><option value="miyazaki">Miyazaki and around</option></select>
       <select id="region" aria-label="Region"><option value="">All regions</option><option>Okinawa</option><option>Kyushu</option><option>Mainland</option><option>Hokkaido</option></select>
       <select id="sort" aria-label="Sort"><option value="rank">Report order</option><option value="allin">All-in, cheapest first</option><option value="new">Newest first</option></select>
       <select id="pfilter" aria-label="My progress"><option value="">My progress: all</option><option value="any">Any progress</option></select>
@@ -176,7 +176,7 @@ body[data-v=list] #mapwrap{display:none}
       <div id="delbar" aria-live="polite"></div>
     </div>
     <div id="list"></div>
-    <p class="note">Pins sit at the village or district named on the listing, not the exact house: portals don't publish street addresses. All-in = price + about 8% buying costs + renovation estimate, at ¥162 per US$. Budget is $150k all-in for surf and dive houses, $200k for beachfront and sea view.</p>
+    <p class="note">Pins sit at the village or district named on the listing, not the exact house: portals don't publish street addresses. All-in = price + about 8% buying costs + renovation estimate, at ¥162 per US$. Budget is $150k all-in for surf and dive houses, $200k for beachfront and sea view. Miyazaki and around groups every house in and near Miyazaki City, whatever its type.</p>
   </aside>
   <div id="mapwrap">
     <div id="map"><div id="nokey">The map needs a Google Maps API key in <code>config.js</code>. The list still works.</div></div>
@@ -204,7 +204,8 @@ const GROUPS=[
   ['beachfront_over','#8e24aa','Beachfront, over $200k'],
   ['seaview','#0077b6','Sea view, open'],
   ['seaview_partial','#ffe100','Sea view, partial'],
-  ['beachwalk','#ec4899','Beach on foot, no sea view']];
+  ['beachwalk','#ec4899','Beach on foot, no sea view'],
+  ['miyazaki','#6b3410','Miyazaki and around']];
 const GC=Object.fromEntries(GROUPS.map(g=>[g[0],g]));
 const group=d=>d.status_code==='gone'?'gone':GC[d.category]?d.category:d.allin_usd_k<100?'sd1':d.allin_usd_k<=150?'sd2':'sd3';
 const colour=d=>(GC[group(d)]||[0,'#666'])[1];

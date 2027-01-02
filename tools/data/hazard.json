@@ -3665,5 +3665,276 @@
    "name": "天理教下田分教会",
    "m": 760
   }
+ },
+ "K20": {
+  "at": [
+   31.70985,
+   131.457055
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow",
+    "landslip"
+   ],
+   "near": [
+    "debris flow",
+    "steep slope",
+    "landslip"
+   ]
+  },
+  "elev": 8.2,
+  "shelter": {
+   "name": "伊比井裏山・北",
+   "m": 220
+  }
+ },
+ "K21": {
+  "at": [
+   31.759281,
+   131.470565
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "under 0.3 m",
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 3.6,
+  "shelter": {
+   "name": "一般国道２２０号宮崎市内海地区緊急避難階段施設",
+   "m": 170
+  }
+ },
+ "K22": {
+  "at": [
+   31.829959,
+   131.440032
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 5.2,
+  "shelter": {
+   "name": "ホワイトスクエア",
+   "m": 170
+  }
+ },
+ "K23": {
+  "at": [
+   32.3742176,
+   131.6331783
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 10.8,
+  "shelter": {
+   "name": "平岩小中学校グラウンド",
+   "m": 180
+  }
+ },
+ "K24": {
+  "at": [
+   31.698107,
+   131.455088
+  ],
+  "tsunami": {
+   "pin": "5 to 10 m",
+   "near": "10 to 20 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [
+    "debris flow"
+   ],
+   "near": [
+    "debris flow",
+    "landslip"
+   ]
+  },
+  "elev": 4.3,
+  "shelter": {
+   "name": "富土裏山１",
+   "m": 200
+  }
+ },
+ "K25": {
+  "at": [
+   32.124321,
+   131.526257
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": "0.5 to 3 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": "3 to 5 m",
+   "near": "3 to 5 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 3.2,
+  "shelter": {
+   "name": "蚊口西の二地区津波避難タワー",
+   "m": 120
+  }
+ },
+ "K26": {
+  "at": [
+   32.121692,
+   131.530504
+  ],
+  "tsunami": {
+   "pin": "0.5 to 1 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": "0.5 to 1 m",
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": "0.5 to 3 m",
+   "near": "5 to 10 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 4.8,
+  "shelter": {
+   "name": "宇都宮ビル",
+   "m": 170
+  }
+ },
+ "K27": {
+  "at": [
+   31.539612,
+   131.371682
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 1 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "under 0.5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 17.2,
+  "shelter": {
+   "name": "南郷中学校駐車場",
+   "m": 430
+  }
+ },
+ "K28": {
+  "at": [
+   31.828382,
+   131.434387
+  ],
+  "tsunami": {
+   "pin": "0.5 to 1 m",
+   "near": "3 to 5 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 4.0,
+  "shelter": {
+   "name": "ドムス澤田Ⅱ",
+   "m": 50
+  }
  }
 }
