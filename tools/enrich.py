@@ -13,7 +13,7 @@ OUT = os.path.join(HERE, '..', 'plus.json')
 HAZ = os.path.join(HERE, 'data', 'hazard.json')
 
 KEYS = ['land', 'rebuild', 'reg', 'zone', 'quake', 'util', 'abroad', 'ins']
-NO_FEE = {'6', 'M3', 'K11', 'B4', 'X1', 'S25', 'K25'}                    # the seller sells directly
+NO_FEE = {'6', 'M3', 'K11', 'B4', 'X1', 'S25', 'K25', 'K35'}                    # the seller sells directly
 HALF_FEE = {'S8', 'S10', 'S11', 'S32', 'S36', 'S38'}              # owner sales through the Ieichiba board
 FIXED = {'B2': (36, 'common fee ¥3,000 a month'), 'S22': (24, 'parking ¥2,000 a month'),
          'S38': (60, 'parking ¥5,000 a month'), 'W1': (120, 'parking about ¥10,000 a month')}
@@ -27,7 +27,7 @@ PIN_DOUBT = {'K4', 'K7a', 'K12b', 'K13', 'M2', 'M3', 'M9', 'S10', 'S43', 'X1'}
 SNOW = {'S11', 'S42'}
 CALM = {'B2', 'B7', 'B8', 'S12', 'S31', 'W5', 'W1', 'W6', 'S23', 'S29', 'S41', 'S43', 'S44'}
 # houses in the mixed 'miyazaki' category that stand near the sea (the category alone does not say so)
-NEAR_SEA = {'K20', 'K21', 'K23', 'K24', 'K25', 'K26'}
+NEAR_SEA = {'K20', 'K21', 'K23', 'K24', 'K25', 'K26', 'K29'}
 CARETAKER = {'B4': 'The agency says a local cleaner can be introduced once a contract is being made.'}
 
 
