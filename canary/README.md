@@ -89,3 +89,12 @@ This repository is public: no personal details go in these files.
 - Leads still unopened: Güime €395,000 (no advert number), Valsequillo Home Team S0305 and Arucas RE/MAX 3132-15313: a web search for the two references found no page; they need the agents' own sites, which refuse the reader.
 - Not read on 1 Jan: Kyero for Lanzarote and Fuerteventura and Tenerife villa pages 17 to 43; fotocasa; idealista's search pages; the agents' sites named in the 29 Dec section.
 
+## Run of 2 Jan 2027 (Rob asked for it early, at midday Manila time)
+
+- Rob's marks not read: his Chrome could not be reached. Every live advert rechecked: none gone, no price changes. Houses 16 and 48 still carry Kyero's "Availability may have changed" note.
+- Added: 50 Playa Blanca (Kyero 21516176, Elite House Lanzarote 073/9345, €499,000, 160 m², one floor, filled pool). Kyero gives no map point: the pin is a guess inside Playa Blanca.
+- Read: the newest 126 yaencontre pool chalets on each island (nothing new since 1 Jan); the thinkSPAIN price bands on all four islands (66, none new); Kyero villas for Lanzarote in full (213 adverts, 11 pages; pages 1, 2, 4, 7, 8 and 9 came back as stored copies of 30 Nov 2026, the rest current).
+- Kyero duplicates of houses already on the map: Tahiche 21660421 is house 2 (the advert says the pool is empty and the pool photos are computer-edited); Nazaret 19747521 is house 15.
+- Opened and left off: Mácher Kyero 21581655 (a villa 20 to 25% built); Playa Blanca 13114345 and Las Breñas 19861390 (plots with building projects); Tahiche 21383181 (€520,000, 200 m², no pool: over budget once a pool is built, though 2 km from the British School); Playa Blanca 21681888 (€549,000, 2 bedrooms, 229 m², pool: the total reaches the limit). Not opened: Güime 21644876 (€499,000, probably house 8), Yaiza 15974842 (€295,000, 2 bed, 160 m²), Caleta de Famara 20959225 (€220,000, 6 bed: price looks wrong), Soo 17160614 (€490,000, 8 bed, no pool), Tahiche 21532888 (135 m²).
+- Not read: Kyero for Fuerteventura and Tenerife villa pages 17 to 43; fotocasa; idealista's search pages; the agents' sites named in the 29 Dec section; the three leads left from 29 Dec.
+

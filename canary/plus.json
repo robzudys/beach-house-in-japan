@@ -256,8 +256,8 @@
   "market": "An older advert on another portal for what looks like the same house asks €575,000 ($615k). The advert photos date from November 2026.",
   "ppm": {
    "own": 1452,
-   "median": 1678,
-   "n": 6
+   "median": 1904,
+   "n": 7
   },
   "hazard": {
    "elev": 154,
@@ -880,8 +880,8 @@
   "market": "",
   "ppm": {
    "own": 1904,
-   "median": 1678,
-   "n": 6
+   "median": 1904,
+   "n": 7
   },
   "hazard": {
    "elev": 214,
@@ -1043,8 +1043,8 @@
   "market": "The advert photos date from July 2026.",
   "ppm": {
    "own": 1352,
-   "median": 1678,
-   "n": 6
+   "median": 1904,
+   "n": 7
   },
   "hazard": {
    "elev": 169,
@@ -2272,8 +2272,8 @@
   "market": "Advertised for about six months.",
   "ppm": {
    "own": 2818,
-   "median": 1678,
-   "n": 6
+   "median": 1904,
+   "n": 7
   },
   "hazard": {
    "elev": 19,
@@ -4272,8 +4272,8 @@
   "market": "New on thinkSPAIN on 27 December 2026; other portals have carried it longer. A second agent advertises it on yaencontre at €475,000 ($508k) (last edited 29 December 2026); thinkSPAIN still shows €489,000 ($523k).",
   "ppm": {
    "own": 1193,
-   "median": 1678,
-   "n": 6
+   "median": 1904,
+   "n": 7
   },
   "hazard": {
    "elev": 322,
@@ -4727,8 +4727,8 @@
   "market": "A second agent advertises what the photos show to be the same house at €510,000 ($546k). The cheaper advert dates from February 2026.",
   "ppm": {
    "own": 2399,
-   "median": 1678,
-   "n": 6
+   "median": 1904,
+   "n": 7
   },
   "hazard": {
    "elev": 9,
@@ -7282,6 +7282,155 @@
      "Bajo",
      "Muy bajo"
     ]
+   },
+   "zari": {
+    "pin": false,
+    "near": false
+   },
+   "seaflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   },
+   "riverflood": {
+    "t100": {
+     "pin": false,
+     "near": false
+    },
+    "t500": {
+     "pin": false,
+     "near": false
+    }
+   }
+  }
+ },
+ "50": {
+  "why": "It is a mid-sized holiday-style villa in a resort town, half an hour from schools and the hospital, and the advert has run for about three months.",
+  "trade": "A ready, one-floor house with a working pool near beaches and the dive boats, with money left over, in exchange for a long school run.",
+  "notfor": "you want a short school run, a large house, or neighbours who live there all year.",
+  "traffic": "Little traffic. The LZ-2 from Playa Blanca to Arrecife is one road in and out: about 30 minutes to the airport.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "licence": [
+    "A",
+    ""
+   ],
+   "zone": [
+    "A",
+    ""
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "util": [
+    "A",
+    "Ask about the cistern size and how often the mains water is cut"
+   ],
+   "pool": [
+    "C",
+    "Filled in the advert photos"
+   ],
+   "debts": [
+    "A",
+    ""
+   ],
+   "ref": [
+    "A",
+    "No address, plot size or build year in the advert: ask for the registry extract and cadastral reference"
+   ],
+   "buyer": [
+    "A",
+    "Looks like a holiday let: ask about the registration and any bookings or tenant"
+   ]
+  },
+  "cost": {
+   "buy": [
+    38700,
+    44300
+   ],
+   "fix": [
+    8000,
+    20000
+   ],
+   "total": [
+    546000,
+    563000
+   ],
+   "year": [
+    6650,
+    16050
+   ],
+   "rows": [
+    [
+     "Property tax (IBI) and rubbish tax",
+     600,
+     1950
+    ],
+    [
+     "Home insurance",
+     350,
+     900
+    ],
+    [
+     "Power, water and internet",
+     2400,
+     4800
+    ],
+    [
+     "Pool upkeep",
+     800,
+     2400
+    ],
+    [
+     "Repairs and upkeep",
+     2500,
+     6000
+    ]
+   ],
+   "estate": false
+  },
+  "climate": {
+   "weather": "About 14 m above the sea. Dry and sunny all year with almost no rain, but windy: the trade wind blows hard from May to September. Very little shade or greenery, and gardens need watering.",
+   "storm": "Strong trade wind much of the summer. Calima (Saharan dust and heat) several times a year. Rain is rare but can flood roads when it comes.",
+   "salt": "high: close to the sea, so metal, paint and air conditioners wear faster"
+  },
+  "history": [
+   [
+    "2027-01-02",
+    499000
+   ]
+  ],
+  "market": "On Kyero for about three months.",
+  "ppm": {
+   "own": 3119,
+   "median": 1904,
+   "n": 7
+  },
+  "hazard": {
+   "elev": 14,
+   "volcano": {
+    "pin": "Muy bajo",
+    "near": [
+     "Bajo"
+    ]
+   },
+   "fire": {
+    "pin": "Muy bajo",
+    "near": []
+   },
+   "slope": {
+    "pin": null,
+    "near": []
    },
    "zari": {
     "pin": false,
