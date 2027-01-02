@@ -7,7 +7,10 @@
  "houses": [
   "M2",
   "S14",
-  "M5"
+  "M5",
+  "M9",
+  "M10",
+  "M11"
  ],
  "climate": {
   "station": "Inatori",
@@ -108,7 +111,7 @@
   "The city has a help desk and a guidebook for newcomers, and local groups run a yearly event for foreign remote workers."
  ],
  "hard": [
-  "The worst-case tsunami forecast is up to 15 m, the joint highest in Shizuoka Prefecture. A tsunami wrecked the town in 1854.",
+  "The government's worst-case tsunami forecast for the city is 31 m (March 2025; the earlier figure was 33 m). A tsunami wrecked the town in 1854.",
   "Specialist medical care is limited, and serious cases go to hospitals further away.",
   "Summer traffic can add hours to the drive from Tokyo.",
   "Sea wind carries sand and salt, which damage houses and cars.",
@@ -324,6 +327,11 @@
    "title": "Surf life: Izu surf spots, wind and swell directions",
    "url": "https://www.surf-life.blue/surf/spots/静岡県/伊豆/",
    "kind": "reference"
+  },
+  {
+   "title": "Shizuoka Shimbun: new worst-case tsunami forecast, March 2025",
+   "url": "https://www.at-s.com/snews/article/ats/1687790.html",
+   "kind": "news"
   }
  ]
 }
