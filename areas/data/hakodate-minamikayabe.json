@@ -1,0 +1,236 @@
+{
+ "slug": "hakodate-minamikayabe",
+ "name": "Minamikayabe coast, Hakodate (Usujiri, Kakkumi, Osatsube)",
+ "ja": "函館市 南茅部（臼尻・川汲・尾札部）",
+ "prefecture": "Hokkaido",
+ "group": "North-east and Sea of Japan",
+ "houses": [
+  "S56"
+ ],
+ "climate": {
+  "station": "Hakodate",
+  "km": 28,
+  "high": [
+   0.9,
+   1.8,
+   5.8,
+   12.0,
+   17.0,
+   20.4,
+   24.1,
+   25.9,
+   23.2,
+   17.1,
+   10.0,
+   3.2
+  ],
+  "low": [
+   -6.0,
+   -5.7,
+   -2.2,
+   2.8,
+   8.0,
+   12.6,
+   17.3,
+   18.9,
+   14.6,
+   7.8,
+   1.8,
+   -3.6
+  ],
+  "rain": [
+   77.4,
+   64.5,
+   64.1,
+   71.9,
+   88.9,
+   79.8,
+   123.6,
+   156.5,
+   150.5,
+   105.6,
+   110.8,
+   94.6
+  ],
+  "sun": null
+ },
+ "tagline": "A string of kelp fishing villages on the cold Pacific side of Hakodate, with Jomon World Heritage sites and Hokkaido's best-known shore diving",
+ "intro": [
+  "Minamikayabe (南茅部) is a former town on the north-east coast of the Kameda peninsula in southern Hokkaido. It merged into Hakodate city on 1 December 2004, but the city centre is on the other side of the mountains, about 40 minutes by car.",
+  "The land is steep, with little flat ground, so the villages sit in a line along the coast road: Ofune, Usujiri, Yasuura, Kakkumi, Osatsube, Kinaoshi and Furube, each with its own fishing port.",
+  "People here live from the sea. The coast produces true kelp (真昆布, ma-kombu), and the kelp of this shore, called Shirokuchihama (白口浜), is said to be the top grade in Japan and has been presented to the imperial family."
+ ],
+ "facts": [
+  [
+   "Population",
+   "Not confirmed for the district today; it is a small and ageing part of Hakodate city"
+  ],
+  [
+   "Nearest airport",
+   "Hakodate, about 27 km from Usujiri, 30 to 35 minutes by car"
+  ],
+  [
+   "Nearest station",
+   "Hakodate station, about 33 km; no railway on this coast"
+  ],
+  [
+   "Nearest city",
+   "Hakodate city centre, about 40 minutes by car over the Kakkumi pass"
+  ],
+  [
+   "Car",
+   "Essential, with winter tyres from about November to April"
+  ],
+  [
+   "Main work",
+   "Kelp farming and gathering, set-net fishing, seafood processing"
+  ]
+ ],
+ "good": [
+  "The sea is at the door, and kelp beds make it rich: Usujiri is one of the named dive areas of Hokkaido, with a calm bay and a dive service in the village.",
+  "For a fishing coast it has real services: a municipal hospital, a junior high and a high school, convenience stores, a hot-spring centre and a small ski hill.",
+  "Hakodate airport is about half an hour away, with flights to Tokyo.",
+  "Summers are cool. August days average about 26 degrees in Hakodate, when most of Japan is far hotter.",
+  "Houses cost very little."
+ ],
+ "hard": [
+  "The water is cold. A national tourism page gives 2 degrees in winter and 21 at most in summer for Usujiri.",
+  "Winter is long. Hakodate's normal January runs from about minus 6 at night to plus 1 by day, and an empty house must have its water drained.",
+  "The whole coast road is low and faces the Pacific. The national hazard map shows tsunami flooding of 3 to 10 m around Usujiri.",
+  "There is no sand swimming beach on this stretch. The nearest sand beach found is the surf beach at Todohokke, about 20 km south.",
+  "Public transport is thin: two buses a day were listed from the branch office to Hakodate station, taking 76 minutes."
+ ],
+ "weather": [
+  "The numbers are from Hakodate, 28 km away on the other side of the peninsula, for 1991 to 2020. This coast faces the open Pacific, so expect more wind and sea fog and somewhat cooler summer days; no local figures were found.",
+  "January days reach about 1 degree and nights fall to minus 6. Snow lies for much of the winter; how deep it gets on this coast was not confirmed. Days reach 12 degrees in April and 17 in May.",
+  "July days reach 24 degrees and August days 26, with nights of 17 to 19. August and September are the wettest months, with about 150 mm each. By November days are back to 10 degrees."
+ ],
+ "nature": [
+  "Steep wooded hills drop straight to a rocky shore. Mountains behind the coast rise to 835 m at Nakitsura-yama (泣面山). Rivers such as the Kakkumi are short and fast.",
+  "Brown bears live on the Kameda peninsula, as everywhere in Hokkaido's hills; ask locally about recent sightings before walking in the woods. Minamikayabe river park has a campsite with cherry blossom in spring and autumn colour."
+ ],
+ "sea": [
+  "Diving: PADI describes the Maehama site at Usujiri as a calm bay entered from a slope, at most about 15 m deep, with thick seaweed and seagrass. Smooth lumpsucker eggs and young appear in spring, nudibranchs and dango-uo lumpsuckers in summer, southern fish in autumn and, by the national tourism site, sea angels in winter. It is dry-suit diving. Visibility figures were not found.",
+  "Surf: none at Usujiri. Choshi surf beach (銚子サーフビーチ) at Todohokke, about 20 km south, is a beach break that works on east to south-east swell with west wind; it has free parking for about 50 cars, a free shower and a toilet. Summer is the main season. Later in the year it needs a semi-dry or dry suit.",
+  "Swimming: no guarded beach was found on this coast. The shore is rock, reef and harbour walls."
+ ],
+ "culture": [
+  "People have lived on this shore for a very long time. The Ofune site (大船遺跡), from about 5,500 to 4,000 years ago, has rebuilt pit houses, and the Kakinoshima site (垣ノ島遺跡) is next to the Hakodate Jomon Culture Center. The center shows the Hollow Clay Figure (中空土偶), a national treasure found in the district.",
+  "The branch office dates local history from 1677. It says that Hokkaido's large set-net fishery began here, and that kelp farming succeeded in the late 1960s and early 1970s. The novel and film Umineko (海猫) are set in the town."
+ ],
+ "customs": [
+  "Kelp rules the calendar. In summer whole families work at landing and drying kelp from before dawn, and the shore, slipways and drying yards are work places, not leisure space. Ask before you use a slipway or park near one.",
+  "Never take kelp, sea urchin, abalone or sea cucumber, even from the rocks in front of your own house. The rights belong to the fishing co-op and taking them is a crime.",
+  "How the neighbourhood associations work in Usujiri, and what they ask of a part-time owner, was not confirmed: ask the Minamikayabe branch office of Hakodate city."
+ ],
+ "festivals": [
+  {
+   "when": "Summer (month not confirmed)",
+   "name": "Minamikayabe Hiromebune festival (南かやべひろめ舟祭り)",
+   "what": "The district's own festival, named after kelp boats; the branch office lists its 30th edition. Dates and programme were not confirmed."
+  }
+ ],
+ "food": [
+  "Food here means kelp and fish. True kelp from this coast is sold as Hakodate ma-kombu and gives a clear, sweet stock; gagome kombu, a sticky kind once treated as a nuisance, is now farmed too. The fishing co-op's direct shop sells kelp products. Local restaurants listed by the city serve sweet shrimp rice bowls, sushi bowls and noodles in kelp stock, and the hot-spring centre's canteen serves Jomon ramen at weekends."
+ ],
+ "dishes": [
+  {
+   "name": "Ma-kombu stock (真昆布だし)",
+   "what": "Clear stock from the true kelp of this coast, the base of the noodle dishes sold here."
+  },
+  {
+   "name": "Sweet shrimp rice bowl (甘えび丼)",
+   "what": "Raw sweet shrimp over rice, served at a local diner."
+  },
+  {
+   "name": "Gagome kombu (がごめ昆布)",
+   "what": "A sticky kelp eaten shredded over rice or in soup."
+  }
+ ],
+ "transport": [
+  "By car, Hakodate airport is about 27 km from Usujiri and Hakodate station about 33 km, 35 to 45 minutes by the route planner, over the Kakkumi pass. PADI gives about an hour from the city by the coast road, Route 278. The pass and the coast road need winter tyres and care from about November to April.",
+  "By bus, route 99 of Hakodate Bus links the Minamikayabe branch office with Hakodate station. A timetable site listed two departures a day towards Hakodate, at 08:33 and 13:55, taking 76 minutes, and warned that a November 2026 revision might not be shown. Other buses run along the coast towards Shikabe and Furube.",
+  "Hakodate has flights to Tokyo and the Hokkaido Shinkansen station at Shin-Hakodate-Hokuto."
+ ],
+ "daily": [
+  "Daily needs are covered in a simple way: small village stores, a Lawson and a 7-Eleven, the municipal hospital, a post office and the branch office of the city. For a full supermarket, a home centre or a specialist doctor people drive to Hakodate, about 40 minutes.",
+  "Minamikayabe health centre has a day-use hot spring, and Kakkumi has an old hot-spring inn. Usujiri has a small ski hill. English is not commonly used. Houses near the shore take salt and wind, and heating oil is a real cost in winter."
+ ],
+ "residents": [
+  "No independent account by a resident or newcomer of Minamikayabe was found today, so this guide rests on official pages, reference works and diving and surfing guides. Treat the picture of daily life as incomplete."
+ ],
+ "see": [
+  {
+   "name": "Hakodate Jomon Culture Center (函館市縄文文化交流センター)",
+   "what": "Museum beside the Kakinoshima site and the roadside station, home of the Hollow Clay Figure, a national treasure."
+  },
+  {
+   "name": "Ofune site (大船遺跡)",
+   "what": "A Jomon village of 5,500 to 4,000 years ago with rebuilt pit houses, above the sea."
+  },
+  {
+   "name": "Roadside station Jomon Roman Minamikayabe (道の駅 縄文ロマン 南かやべ)",
+   "what": "Rest stop and information point under a kilometre from Usujiri."
+  },
+  {
+   "name": "Minamikayabe health centre hot spring (南かやべ保養センター)",
+   "what": "Day-use baths, with an inn next door."
+  },
+  {
+   "name": "Choshi surf beach (銚子サーフビーチ)",
+   "what": "Sand inlet at Todohokke, the best-known surf beach of southern Hokkaido."
+  }
+ ],
+ "sources": [
+  {
+   "title": "南茅部町 (Japanese Wikipedia)",
+   "url": "https://ja.wikipedia.org/wiki/南茅部町",
+   "kind": "reference"
+  },
+  {
+   "title": "Hakodate city: Minamikayabe branch office",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2014011701069/",
+   "kind": "official"
+  },
+  {
+   "title": "Hakodate city: East area guide (2025)",
+   "url": "https://www.city.hakodate.hokkaido.jp/docs/2021030300104/file_contents/hakodateeastariaguide20250310.pdf",
+   "kind": "official"
+  },
+  {
+   "title": "PADI: diving in Hokkaido and Tohoku",
+   "url": "https://www.padi.com/us/ja/blog/diving-in-hokkaido-and-tohoku-region",
+   "kind": "travel"
+  },
+  {
+   "title": "Japan National Tourism Organization: diving in Hokkaido",
+   "url": "https://www.japan.travel/en/sports/diving/guides/hokkaido",
+   "kind": "travel"
+  },
+  {
+   "title": "Surftrip Japan: Todohokke surf point",
+   "url": "https://surftrip-japan.com/hokkaido-todohokke/",
+   "kind": "travel"
+  },
+  {
+   "title": "Hakodate surf points and wetsuit guide",
+   "url": "https://www.christysurf.net/hakodate-surf-trip/",
+   "kind": "travel"
+  },
+  {
+   "title": "Hakodate climate normals 1991 to 2020",
+   "url": "https://weather.time-j.net/Climate/Chart/hakodate",
+   "kind": "reference"
+  },
+  {
+   "title": "Hakodate Bus route 99 timetable (Navitime)",
+   "url": "https://www.navitime.co.jp/bus/diagram/timelist?departure=00290321&arrival=00061008&line=00053561",
+   "kind": "reference"
+  },
+  {
+   "title": "Hokkaido University Usujiri Fisheries Station",
+   "url": "https://www.fsc.hokudai.ac.jp/usujiri/",
+   "kind": "official"
+  }
+ ]
+}

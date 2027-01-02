@@ -3547,5 +3547,33 @@
    "name": "松﨑区自治公民館",
    "m": 1420
   }
+ },
+ "S56": {
+  "at": [
+   41.923271,
+   140.952718
+  ],
+  "tsunami": {
+   "pin": "3 to 5 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 5.8,
+  "shelter": {
+   "name": "臼尻町６０番地裏　高台（尾札部バイパス）",
+   "m": 500
+  }
  }
 }
