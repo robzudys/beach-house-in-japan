@@ -3936,5 +3936,207 @@
    "name": "ドムス澤田Ⅱ",
    "m": 50
   }
+ },
+ "K29": {
+  "at": [
+   31.5886522,
+   131.4071435
+  ],
+  "tsunami": {
+   "pin": "under 0.3 m",
+   "near": "5 to 10 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "3 to 5 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 8.5,
+  "shelter": {
+   "name": "県営見法寺団地",
+   "m": 80
+  }
+ },
+ "K30": {
+  "at": [
+   31.44016,
+   131.256497
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 12.9,
+  "shelter": {
+   "name": "本城中学校",
+   "m": 810
+  }
+ },
+ "K31": {
+  "at": [
+   31.83295,
+   131.4303
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "5 to 10 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "steep slope"
+   ]
+  },
+  "elev": 14.7,
+  "shelter": {
+   "name": "サンライズ　ＭＩＣＨＩ",
+   "m": 110
+  }
+ },
+ "K32": {
+  "at": [
+   32.2710033,
+   131.5659436
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 32.9,
+  "shelter": {
+   "name": "岩山公民館",
+   "m": 160
+  }
+ },
+ "K33": {
+  "at": [
+   31.761378,
+   131.443792
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 64.0,
+  "shelter": {
+   "name": "青島１８区一次避難場所",
+   "m": 2070
+  }
+ },
+ "K34": {
+  "at": [
+   31.8284101,
+   131.424651
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 14.1,
+  "shelter": {
+   "name": "サンライズ　ＭＩＣＨＩ",
+   "m": 850
+  }
+ },
+ "K35": {
+  "at": [
+   31.5428306,
+   131.3658129
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": "0.5 to 3 m",
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "3 to 5 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 21.3,
+  "shelter": {
+   "name": "榎之平団地公園",
+   "m": 140
+  }
  }
 }
