@@ -2207,7 +2207,7 @@
     26
    ],
    "tide_m": 528,
-   "tide": "sea",
+   "tide": "estuary",
    "erosion": null
   }
  },
@@ -2717,7 +2717,7 @@
     30
    ],
    "tide_m": 521,
-   "tide": "sea",
+   "tide": "estuary",
    "erosion": null
   }
  },
@@ -13337,6 +13337,262 @@
     8
    ],
    "tide_m": 698,
+   "tide": "sea",
+   "erosion": null
+  }
+ },
+ "105": {
+  "why": "Far from Mandurah's hospital and secondary schools, and on sale since June.",
+  "trade": "A well-kept one-storey house with a heated pool for about A$800,000 ($521k), close to school and shops, but a 21 minute walk to the beach.",
+  "notfor": "you want a secondary school or hospital within 15 minutes.",
+  "traffic": "Old Coast Road is the only way to Mandurah and slows down on summer weekends and holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    "The advert gives three plot sizes, 585, 655 and 665 m²: check the title"
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "C",
+    "Not in the state's mapped bushfire-prone or floodplain areas"
+   ],
+   "struct": [
+    "A",
+    "Built 2003: have the roof, wet areas and pool equipment inspected"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    35300,
+    39800
+   ],
+   "fix": [
+    5000,
+    20000
+   ],
+   "total": [
+    839000,
+    859000
+   ],
+   "year": [
+    11000,
+    22800
+   ],
+   "rows": [
+    [
+     "Council rates (from the advert)",
+     2500,
+     2500
+    ],
+    [
+     "Water and sewer (from the advert)",
+     1600,
+     1600
+    ],
+    [
+     "Home insurance",
+     1700,
+     3500
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas, with solar",
+     1000,
+     3000
+    ],
+    [
+     "Repairs and upkeep",
+     3200,
+     8000
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2027-01-02",
+    799000
+   ]
+  ],
+  "market": "On the market since 8 June 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": false,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    28,
+    30
+   ],
+   "tide_m": 408,
+   "tide": "estuary",
+   "erosion": null
+  }
+ },
+ "106": {
+  "why": "On sale since May, next door to another pool house on this map.",
+  "trade": "A modern one-storey house with a pool, 9 minutes on foot from the beach and 4 minutes by car from surf, but no sea view and bushfire rules apply.",
+  "notfor": "you want a hospital or secondary school close by.",
+  "traffic": "Old Coast Road is the only way to Mandurah and slows down on summer weekends and holidays.",
+  "car": "need",
+  "checks": {
+   "land": [
+    "A",
+    ""
+   ],
+   "appr": [
+    "A",
+    ""
+   ],
+   "pool": [
+    "A",
+    "Ask for the current barrier certificate: councils inspect at least every 4 years"
+   ],
+   "zone": [
+    "P",
+    "Inside the state's mapped bushfire-prone area: ask about insurance and building rules"
+   ],
+   "struct": [
+    "A",
+    "Build year not given"
+   ],
+   "termite": [
+    "A",
+    ""
+   ],
+   "util": [
+    "A",
+    ""
+   ],
+   "alarms": [
+    "A",
+    "The seller must have mains smoke alarms no older than 10 years before the sale"
+   ],
+   "tenant": [
+    "A",
+    ""
+   ],
+   "ins": [
+    "A",
+    ""
+   ],
+   "buyer": [
+    "A",
+    "Until 30 June 2029 foreign persons, including temporary residents, may not buy an established home, with few exceptions. Citizens and permanent residents can"
+   ]
+  },
+  "cost": {
+   "buy": [
+    54400,
+    58900
+   ],
+   "fix": [
+    5000,
+    25000
+   ],
+   "total": [
+    1229000,
+    1254000
+   ],
+   "year": [
+    12900,
+    31150
+   ],
+   "rows": [
+    [
+     "Council rates",
+     2000,
+     3900
+    ],
+    [
+     "Water and sewer",
+     1000,
+     1850
+    ],
+    [
+     "Home insurance",
+     2200,
+     5000
+    ],
+    [
+     "Pool: chemicals, service, power",
+     1000,
+     4200
+    ],
+    [
+     "Electricity and gas",
+     2000,
+     4500
+    ],
+    [
+     "Repairs and upkeep",
+     4700,
+     11700
+    ]
+   ]
+  },
+  "climate": {
+   "weather": "Hot, dry summers and mild, wet winters. The sea breeze cools most summer afternoons.",
+   "storm": "Winter storms bring strong wind and heavy rain. Summer has a few days at 40°C or more.",
+   "salt": "high: metal, paint and air conditioners wear faster this close to the water"
+  },
+  "history": [
+   [
+    "2027-01-02",
+    1170000
+   ]
+  ],
+  "market": "On the market since 8 May 2026.",
+  "ppm": null,
+  "hazard": {
+   "bush": true,
+   "flood": false,
+   "noise": false,
+   "elev": [
+    12,
+    16
+   ],
+   "tide_m": 537,
    "tide": "sea",
    "erosion": null
   }

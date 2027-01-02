@@ -268,7 +268,7 @@
 26
 ],
 "tide_m": 528,
-"tide": "sea",
+"tide": "estuary",
 "erosion": null
 },
 "18": {
@@ -332,7 +332,7 @@
 30
 ],
 "tide_m": 521,
-"tide": "sea",
+"tide": "estuary",
 "erosion": null
 },
 "22": {
@@ -1648,6 +1648,38 @@
 8
 ],
 "tide_m": 698,
+"tide": "sea",
+"erosion": null
+},
+"105": {
+"at": [
+-32.627649,
+115.637274
+],
+"bush": false,
+"flood": false,
+"noise": false,
+"elev": [
+28,
+30
+],
+"tide_m": 408,
+"tide": "estuary",
+"erosion": null
+},
+"106": {
+"at": [
+-32.592672,
+115.645558
+],
+"bush": true,
+"flood": false,
+"noise": false,
+"elev": [
+12,
+16
+],
+"tide_m": 537,
 "tide": "sea",
 "erosion": null
 }
