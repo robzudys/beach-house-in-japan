@@ -1,7 +1,7 @@
 {
  "slug": "central-fuerteventura",
  "name": "Central Fuerteventura: Casillas del Ángel and Caleta de Fuste",
- "es": "Casillas del Ángel · Puerto del Rosario · Caleta de Fuste · Antigua",
+ "es": "Casillas del Ángel · Puerto del Rosario · Caleta de Fuste · Antigua · Triquivijate · Tuineje · Gran Tarajal",
  "island": "Fuerteventura",
  "group": "Fuerteventura",
  "houses": [
@@ -10,7 +10,27 @@
   "28",
   "37",
   "39",
-  "40"
+  "40",
+  "65",
+  "66",
+  "67",
+  "68",
+  "69",
+  "70",
+  "71",
+  "72",
+  "73",
+  "74",
+  "75",
+  "76",
+  "77",
+  "78",
+  "79",
+  "80",
+  "81",
+  "82",
+  "83",
+  "84"
  ],
  "climate": {
   "station": "Fuerteventura Aeropuerto",
@@ -80,7 +100,8 @@
  "intro": [
   "Fuerteventura is the second largest Canary Island and the oldest. It lies only 97 kilometres from the coast of Africa. It is long, low and almost bare, with one of the largest desert landscapes in the European Union. About 131,000 people live here, the fourth largest population among the islands. Tourism is the main business.",
   "The middle of the island holds the capital, Puerto del Rosario, the airport, the port and the only general hospital. Both houses are within 15 minutes of all of these, but they are in very different places.",
-  "Casillas del Ángel is a small village about 10 kilometres inland, on an open plain with bare hills behind. It has almost no services and is very quiet. Caleta de Fuste is a purpose-built holiday resort on the coast, 10 minutes south of the airport. It has hotels, golf courses, a sheltered beach and a large British and Irish community."
+  "Casillas del Ángel is a small village about 10 kilometres inland, on an open plain with bare hills behind. It has almost no services and is very quiet. Caleta de Fuste is a purpose-built holiday resort on the coast, 10 minutes south of the airport. It has hotels, golf courses, a sheltered beach and a large British and Irish community.",
+  "On 2 January 2027 the map gained twenty more houses that use this guide: in the golf estates behind Caleta de Fuste, in the inland villages of Antigua, Las Pocetas, Triquivijate and Casillas de Morales, in El Time in the hills behind the capital, and in the south-centre of the island around Tuineje, Tesejerague and Gran Tarajal. The south-centre has no guide of its own yet and is the far end of this one: Gran Tarajal, a working town of about 7,500 people with a long dark-sand beach, is about 47 minutes from the hospital and 45 from the airport. Each house card gives its own distances. Where this guide says 'both houses' or 'either house', it means the first two, in Casillas del Ángel and Caleta de Fuste."
  ],
  "facts": [
   [

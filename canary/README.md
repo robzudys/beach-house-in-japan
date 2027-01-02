@@ -105,3 +105,33 @@ This repository is public: no personal details go in these files.
 - Fuerteventura, held back and not opened (pool, in budget, 150+ m² or 4+ bedrooms, by Kyero number): Caleta de Fuste 21401731 (€450,000, 331 m²), 21731566 (€525,000, 210 m²), 20005835 (€525,000), 21734763 (€550,000), 20696148 and 20467541 (€429,000, 5 bed), 20632959 (€520,000), 20827041 (€499,000); Corralejo 20025337 (€329,000, 250 m²), 20664842 (€520,000, 300 m²), 21571709 (€530,000, 200 m²), 21571707 (€525,000), 20697936 (€459,000), 20647074 and 21383441 (€410,000 to €420,000, 134 m²), 21241605; Villaverde 21362828 (€395,000, 249 m²), 21390139 (€465,000, 189 m²); La Oliva 20831989 (€495,000, 8 bed, 398 m²), 20995297; Antigua 21382622 (€365,000, 211 m², probably house 40) and 21742202 (€475,000, 185 m²); Triquivijate 15327972, 21239116, 20726580; Casilla del Ángel 21201985 (€540,000, 249 m²); El Time 20780234 (€495,000, may be house 39 at a lower price: check next run); Tuineje 19484810, 21731574, 21731569, 20770720; Tindaya 20945225; Majanicho 20702137, 20702140, 20907851. They stay off the map for the same reason as the yaencontre ones: no international school is confirmed on Fuerteventura and Rob has not yet said whether he wants more houses there.
 - Not read: Kyero Tenerife villa pages 17 to 43; fotocasa; idealista's search pages; the agents' sites named in the 29 Dec section; the three leads left from 29 Dec.
 
+
+
+## Fuerteventura houses added on 2 Jan 2027 (houses 51 to 84)
+
+Rob asked for the Fuerteventura pool houses that had been held back. All 34 are near misses: every title carries "no international school confirmed on the island", and other weak points where there are any.
+
+What was read:
+- yaencontre, Fuerteventura chalets with a pool: all 249 adverts listed again, the 35 inside the budget opened through the site's own data service (all still active) and their descriptions read.
+- Kyero: 20 adverts opened one by one.
+- Photos: 38 adverts looked at for a real, filled pool and for the sea view. Pools that are not plainly a private, filled, in-ground pool are said so on the card: 56 (half empty, green), 59 (may be shared), 63 (shared only), 65 (no pool yet), 79 (above ground, not shown), 84 (not shown).
+- Road distances by OpenStreetMap routing, shops from OpenStreetMap, hazards from the same official layers as every other house, Google ratings for the Gran Tarajal and Tarajalejo shops read on 2 Jan 2027.
+- Tuineje has 17,184 residents (INE register), so there is no official crime figure for it: houses 80 to 84 use the "small towns of Fuerteventura" line.
+
+Houses 51 to 64 use the north Fuerteventura guide. Houses 65 to 84 use the central guide: the south-centre (Tuineje, Tesejerague, Gran Tarajal) has no guide of its own yet.
+
+House 76 (Triquivijate, €550,000) comes to about €1,635 over the budget with a small works allowance and is marked over budget.
+
+Same house on two sites (one card each): house 54 = Kyero 21571709, 57 = Kyero 21390139, 58 = Kyero 21571707, 65 = Kyero 21742202, 69 = Kyero 21731566, 70 = Kyero 20632959, 75 = Kyero 20726580, 80 = Kyero 21731574, 81 = Kyero 21731569. Kyero 21401731 is house 37, 21382622 is house 40, 21201985 is house 12, and 20696148 and 20467541 are probably house 20.
+
+Left off, with the reason:
+- Villaverde, yaencontre 51303-113372463: bare ownership only (the seller keeps the right to live there).
+- yaencontre 68909-113232086: occupied, sold as a court assignment.
+- Corralejo, yaencontre 44634-112439696: unfinished shell.
+- Villaverde 8-bedroom house, yaencontre 89387-111422848 and 90683-111121925 (Kyero 20831989): to renovate, no pool.
+- Los Estancos, yaencontre 67254-113245627, €540,000: to renovate, no pool seen in the photos.
+- Villaverde, Kyero 21362828: never completed, no pool.
+- Caleta de Fuste, Kyero 21734763, €550,000: small and over budget once costs are added.
+- Two-bedroom houses: Kyero 20995297 (La Oliva), 20945225 (Tindaya), 20770720 (Las Playitas), and the Majanicho duplexes (Kyero 20702137 and its siblings, bank-owned, shared pool).
+- Kyero 20827041: the page could not be opened.
+- yaencontre houses under 150 m² with three bedrooms or fewer, unless something else made up for the size.
