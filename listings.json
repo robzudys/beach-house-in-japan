@@ -466,7 +466,7 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/970/22350970/22350970_0001.jpg",
-   "category": "surfdive"
+   "category": "miyazaki"
   },
   {
    "id": "K2",
@@ -512,7 +512,7 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/793/22375793/22375793_0001.jpg",
-   "category": "surfdive"
+   "category": "miyazaki"
   },
   {
    "id": "K3",
@@ -558,7 +558,7 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/667/22356667/22356667_0001.jpg",
-   "category": "surfdive"
+   "category": "miyazaki"
   },
   {
    "id": "K16",
@@ -607,7 +607,7 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/564/21120564/21120564_0014.jpg",
-   "category": "surfdive"
+   "category": "miyazaki"
   },
   {
    "id": "K4",
@@ -653,7 +653,7 @@
    "over_budget": false,
    "status_code": "live",
    "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/305/21625305/21625305_0023.jpg",
-   "category": "surfdive"
+   "category": "miyazaki"
   },
   {
    "id": "K5",
@@ -5732,6 +5732,439 @@
     "Risk": "Unregistered building: until it is registered you cannot prove you own it, and insurance and resale are harder. Ask the seller to register it before the sale, or have a land and house surveyor and a judicial scrivener price it first; also ask whether it ever had a building permit. The road is 3.2 m wide, under the usual 4 m, so a rebuild may have to sit further back: ask the city. Tall deck posts in damp woodland rot: have them and the floor checked for rot and termites. Sewage is not stated. Two years on sale suggests other buyers were put off. Timber from 1989: after the 1981 earthquake rules, before the stricter ones of 2000. The national hazard map shows no tsunami, debris-flow or steep-slope zone at the map point. The government's worst-case tsunami forecast for Shimoda is 31 m (March 2025). In the 2012 worst-case scenario the first wave reaches the nearby surf beaches in about 9 minutes, so know the way uphill from the beach.",
     "Agent": "伊豆みらいリゾート(株) (Izu Mirai Resort), Shimoda, 0558-25-1231. Exclusive brokerage. Source: athome and Yahoo Real Estate, 2 Jan 2027."
    }
+  },
+  {
+   "id": "K20",
+   "title": "Nichinan Ibii (伊比井), 1985 single-storey house about 150 m from the Ibii surf beach, big 599 m² plot, ¥8.0M; WEAK POINTS: landslide zones and 0.5 to 3 m tsunami zone at the pin, narrow 3 m road, old bathroom",
+   "region": "Kyushu",
+   "area": "Miyazaki: Ibii, Nichinan coast",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥8.0M ($49k) / ≈¥11.6M ($72k)** with ≈¥0.6M buying costs and a ≈¥3.0M allowance for the bathroom, kitchen and general repairs (my figure, not a quote; nobody has inspected the house).",
+    "Building": "Wood, single storey, built January 1985, 5LDK (four tatami rooms, one western room), 72.72 m² registered on 598.52 m² of flat freehold land. The floor plan looks larger than the registered area: ask the agent. Parking for 2, big garden, veranda. Town water, septic tank, bottled gas. Outside city planning. Road 3.0 m on the north-east and a setback is required (listing), so part of the plot cannot be built on. Vacant. The 11 photos show a tidy, lived-in interior with wooden floors and beams, a usable kitchen and a dated tiled bathroom. Furniture and belongings are still inside.",
+    "Sea view": "None claimed and none shown in the photos, although the beach is about 150 m away.",
+    "Beach": "Ibii beach, about 150 m; the agent's headline is \"for surfers, 1 minute to the coast\". Futo beach, one of Japan's 100 selected swimming beaches with lifeguards in season, is about 2.0 km, 3 min by car. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "Ibii is a tiny fishing and surf village between Aoshima and Nichinan. Ibii station on the Nichinan line is about 150 m away, but trains are few. There is no supermarket: Aoshima is about 21 min by car and central Nichinan about 30. Miyazaki airport is about 24 km, 37 min. Route 220, the only coast road, closes in heavy rain or when rocks may fall; the closure section is 32 km long and villages can be cut off. A new tunnel at Uchiumi was broken through in May 2026 but had no opening date when I checked. The road at Miyaura, further south, also closes at night (20:00 to 05:00, Monday to Friday nights) from 1 February to 6 March 2027 for repairs. You need a car. Prefecture reports from people trying life in Nichinan describe locals as kind and open to surfers and newcomers, and say driving is unavoidable. Mild, sunny winters; June and September are very wet.",
+    "School": "Udo Elementary and Junior High, about 5.3 km, 7 min by car. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "Miyazaki Prefectural Nichinan Hospital, the area's general hospital, about 21 km, 30 min; Google 3.4 from 43 reviews. University of Miyazaki Hospital about 22 km, 33 min; 3.1 from 171. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "Bon Delice supermarket in Aoshima, about 13 km, 21 min; Google 4.0 from 698. Lawson Uchiumi is roughly 6 to 7 km north (my estimate). Tomura Agata supermarket in Nichinan, about 23 km, 29 min; 3.8 from 299. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Ibii surf break is about 2 minutes on foot: a sheltered bay that suits beginners and schools and works on north-east, east and south-east swell with south-west or west wind. Uchiumi reef 13 min, Aoshima 23 min, Kisakihama 29 min by car. Season: July to October for typhoon swell, November to February for smaller clean waves. Do not plan to surf at Futo: surfing is banned there.",
+    "Dive": "Nango Oshima (coral, tropical fish) by boat from Nango, about 45 min by car.",
+    "Water": "About 19°C in February to 29°C in August (Nichinan is about 1°C warmer than Miyazaki city); 24°C or more from about late June to October.",
+    "Visibility": "5 to 15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "Bella Casa in Uchiumi, about 7.5 km, 13 min (Google 3.5 from 4). SeaQueen Nango Dive Center (Google 4.6 from 7 reviews; boat dives round Nango Oshima all year, ¥13,750 on its price list, ¥3,000 fuel surcharge if you are the only guest, ages 13 to 60), about 35 km, 45 min. Nice Dive, Aoshima side, about 14 km, 22 min (5.0 from 8). Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled for this house. Miyazaki city average: ¥2.4M a year at 34% occupancy and ¥23.2k a night. No licence checked. Rental is a low priority for this search.",
+    "Risk": "National hazard map at the pin: 0.5 to 3 m of tsunami flooding with 5 to 10 m close by, and debris-flow and landslide zones. Ground about 8 m above sea level. The nearest emergency refuge, the hill behind Ibii (伊比井裏山・北), is about 220 m away. The listing gives only the village name, so the pin is approximate and the real zone must be checked with the address. Timber from 1985 near the sea: check termites, salt damage and the roof. The 3 m road and setback limit rebuilding. Listed since 14 April 2026, so there may be room to negotiate.",
+    "Agent": "Try-Up Fudosan (トライアップ不動産), Miyazaki, 0985-65-5331. General brokerage; fee ¥300,000 (listing). Source: athome, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "athome 6990331826",
+     "url": "https://www.athome.co.jp/kodate/6990331826/"
+    }
+   ],
+   "price_yen_m": 8.0,
+   "price_usd_k": 49,
+   "allin_yen_m": 11.6,
+   "allin_usd_k": 72,
+   "lat": 31.70985,
+   "lng": 131.457055,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://www.athome.co.jp/image_files/path/tTF3FM7tQvwS8Nw0povJWg==?width=572&height=418&margin=false",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K21",
+   "title": "Miyazaki Uchiumi (内海), 1974 concrete-block house run as a holiday let, sea view from the wide balcony, ¥10.8M; WEAK POINTS: 5 to 10 m tsunami zone, built before the 1981 earthquake rules",
+   "region": "Kyushu",
+   "area": "Miyazaki: Uchiumi, south coast of the city",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥10.8M ($67k) / ≈¥14.7M ($91k)** with ≈¥0.9M buying costs and a ≈¥3.0M allowance for waterproofing the balcony, outside paint and an earthquake survey (my figure, not a quote).",
+    "Building": "Concrete block, two storeys, built January 1974, 5DK, 126.63 m². Land 162.31 m² on athome but 131 m² on HOME'S: ask which is right. Freehold, parking for 2, 10 m road on the east, outside city planning. Kitchen with induction hob, toilet, washroom and bath all look recently renewed in the photos. Wide roof balcony. athome says it is running as a holiday let (民泊) now, yet also lists it as vacant: ask for the licence and bookings.",
+    "Sea view": "Partial. The agent says the sea seen from the wide balcony is lovely; the balcony photo looks over village roofs, so expect sea above the roofs, not an open front-row view.",
+    "Beach": "The fishing port and reef shore are in the village. Nearest swimming sand: Shirahama, about 6.5 km, 9 min by car, and Aoshima, about 6.1 km, 10 min. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "Uchiumi is a small, ageing fishing village in the south of Miyazaki city. The station is 4 minutes on foot and the bus stop 1, but trains come only every one to two hours. Miyazaki airport is about 17 km, 24 min. Route 220, the only coast road, closes in heavy rain or when rocks may fall; the closure section is 32 km long and villages can be cut off. A new tunnel at Uchiumi was broken through in May 2026 but had no opening date when I checked. The road at Miyaura, further south, also closes at night (20:00 to 05:00, Monday to Friday nights) from 1 February to 6 March 2027 for repairs. You need a car. Surfers from the cities live around here and in Aoshima.",
+    "School": "Uchiumi Elementary, about 200 m. Aoshima Junior High, about 5.2 km, 7 min by car. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "University of Miyazaki Hospital, the prefecture's top emergency hospital, about 15 km, 20 min; Google 3.1 from 171 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "Lawson Uchiumi, about 0.9 km, 2 min; Google 3.7 from 53. Bon Delice supermarket in Aoshima, about 5.5 km, 8 min; 4.0 from 698. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Uchiumi reef is in the village: a left, steep and powerful on typhoon swell, with a local crew, so not for beginners (east to south swell, west or north-west wind). Aoshima 10 min, Ibii 13 min, Kisakihama 17 min by car.",
+    "Dive": "A dive shop is in the village. Nango Oshima boats leave from Nango, about 58 min by car.",
+    "Water": "18°C in February to 28°C in August; 24°C or more July to October (Miyazaki data).",
+    "Visibility": "5 to 15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "Bella Casa (\"Nango no diving-ya-san\"), about 200 m (Google 3.5 from 4). Nice Dive, about 7.0 km, 9 min (5.0 from 8). SeaQueen Nango Dive Center (Google 4.6 from 7 reviews; boat dives round Nango Oshima all year, ¥13,750 on its price list, ¥3,000 fuel surcharge if you are the only guest, ages 13 to 60), about 43 km, 58 min. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "The agent says it is operating as a holiday let now, the only house here with that claim. Ask for the licence number and the last two years of bookings; a licence does not normally pass to a buyer by itself. Miyazaki city average: ¥2.4M a year at 34% occupancy.",
+    "Risk": "The main danger is the tsunami map: 5 to 10 m at the pin on ground only about 4 m above sea level. The city's fastest arrival estimate is about 18 minutes; evacuation stairs are about 170 m away. The HOME'S advert also states a yellow landslide warning zone. Concrete block from 1974, before the June 1981 earthquake rules: get a structural survey. Flat balcony over rooms: check for leaks. Salt air. The price was ¥13.0M on HOME'S and ¥10.8M on athome on the same day: confirm the lower one.",
+    "Agent": "(株)トータル・ホームズ (Total Homes), Miyazaki, info@totalhomes.jp, 0985-31-1399. Exclusive brokerage on athome; fee 3.3% + ¥66,000. HOME'S shows (株)ホームプランナー (Home Planner) for the same house at the older price. Source: athome, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "athome 6993005047",
+     "url": "https://www.athome.co.jp/kodate/6993005047/"
+    },
+    {
+     "label": "HOME'S b-32221550000654",
+     "url": "https://www.homes.co.jp/kodate/b-32221550000654/"
+    }
+   ],
+   "price_yen_m": 10.8,
+   "price_usd_k": 67,
+   "allin_yen_m": 14.7,
+   "allin_usd_k": 91,
+   "lat": 31.759281,
+   "lng": 131.470565,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://www.athome.co.jp/image_files/path/R346Pwk6rdzXhKFio2yduA==?width=572&height=418&margin=false",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K22",
+   "title": "Miyazaki Kumano (熊野), 1994 single-storey house plus a separate annex near Kisakihama surf, 403 m², solar panels, ¥9.8M; WEAK POINTS: no sea view, beach is a 5-minute drive, needs clearing and freshening",
+   "region": "Kyushu",
+   "area": "Miyazaki: Kibana and Kisakihama, Miyazaki city",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥9.8M ($60k) / ≈¥13.6M ($84k)** with ≈¥0.8M buying costs and a ≈¥3.0M allowance for clearing belongings, wallpaper, the bath and the annex (my figure, not a quote).",
+    "Building": "Wood, single storey, built May 1994, 5DK, 109.72 m² on 403.30 m² of flat freehold land, plus an annex building with its own rooms, small kitchen and toilet (floor plan and photos). Ask for the annex's size, age and registration. Solar panels, induction hob, wooden deck. Public road 5.0 m wide on the south-west with 9.8 m frontage. City planning area, type 1 residential zone. Vacant, but the photos show furniture and belongings. Parking is not described in words; the front yard looks big enough for cars. Water and sewer are not stated.",
+    "Sea view": "None: a residential street inland of the beach.",
+    "Beach": "Kisakihama surf beach, about 2.3 km, 5 min by car. Aoshima swimming beach, about 3.0 km, 5 min; Google 4.3 from 398 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "The most practical location of this group. Kibana station is a 5-minute walk, a supermarket about 500 m, Miyazaki airport about 7 km, 11 min, and the university hospital 7 min. Trains run about once an hour to the city. City roads are busy in the morning and evening rush. Surfers have moved here for years, so newcomers are normal. This house is north of the part of Route 220 that closes in heavy rain.",
+    "School": "Kibana Elementary, about 0.7 km. Kibana Junior High, about 1.5 km, 3 min by car. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "University of Miyazaki Hospital, the prefecture's top emergency hospital, about 4.7 km, 7 min; Google 3.1 from 171 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "A Coop Kibana supermarket, about 0.5 km; Google 3.7 from 229. Lawson Kumano, about 0.6 km; 3.5 from 6. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Kisakihama, 5 min by car: the 2019 world championship beach, for all levels, with hot showers at the surf centre (north-east and east swell, south-west or west wind). Aoshima 10 min, Uchiumi reef about 17 min, Ibii 26 min. Four surf shops within about 600 m. Kisakihama can have strong offshore drift; the coast guard lists accidents there.",
+    "Dive": "Weak as a daily activity. Nango Oshima boats are about 54 min by car.",
+    "Water": "18°C in February to 28°C in August; 24°C or more July to October (Miyazaki data).",
+    "Visibility": "5 to 15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "La Bomba Miyazaki, about 2.8 km, 6 min (Google 4.9 from 14). SeaQueen Nango Dive Center (Google 4.6 from 7 reviews; boat dives round Nango Oshima all year, ¥13,750 on its price list, ¥3,000 fuel surcharge if you are the only guest, ages 13 to 60), about 49 km, 54 min. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled for this house. Miyazaki city average: ¥2.4M a year at 34% occupancy and ¥23.2k a night. No licence checked. Rental is a low priority for this search. The annex could suit guests or friends.",
+    "Risk": "The listing itself states 0.5 to 3 m of tsunami and 0.5 to 1 m of storm-surge flooding. At the map pin the national map shows under 0.3 m of tsunami and no surge, with 3 to 5 m of tsunami nearby; the listing knows the address, so trust the listing. Ground about 5 m above sea level; a tsunami evacuation building is about 170 m away. Timber from 1994, after the 1981 rules but before the stricter 2000 ones. Ask about termites and whether the annex is registered. The pin is approximate (district only).",
+    "Agent": "(株)カワノ (Kawano), Miyazaki. Also listed by アレストホーム(株) (Arest Home). Brokerage. Phone numbers are on the listings. Source: athome, published 17 Dec 2026, read 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "athome 6993174951",
+     "url": "https://www.athome.co.jp/kodate/6993174951/"
+    },
+    {
+     "label": "athome 6992181825",
+     "url": "https://www.athome.co.jp/kodate/6992181825/"
+    }
+   ],
+   "price_yen_m": 9.8,
+   "price_usd_k": 60,
+   "allin_yen_m": 13.6,
+   "allin_usd_k": 84,
+   "lat": 31.829959,
+   "lng": 131.440032,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://www.athome.co.jp/image_files/path/oujsWSIM4LIhFjyqFELplg==?width=572&height=418&margin=false",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K23",
+   "title": "Hyuga Hiraiwa (平岩), 1991 concrete house on high ground with a rooftop sea view over Okuragahama, ¥29.5M; WEAK POINTS: all-in is right at the $200k limit, an hour north of Miyazaki airport",
+   "region": "Kyushu",
+   "area": "Miyazaki: Hyuga, Okuragahama",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥29.5M ($182k) / ≈¥32.4M ($200k)** with ≈¥2.4M buying costs and a small ≈¥0.5M allowance: bathroom, kitchen and interior were renewed in January 2021. Roof waterproofing on a 1991 flat roof could cost much more, so get it checked before an offer.",
+    "Building": "Reinforced concrete, two storeys, built June 1991, 3LDK, about 105 m² on 263 m² freehold. Raised site (listing), public road on the south with 30.9 m frontage, no setback needed. Water areas and interior renovated January 2021. Three-ring induction hob, air conditioning, intercom with screen. Town water, septic tank, bottled gas. Parking for 3 to 4. The owner lives there, so viewing is by appointment. 28 photos.",
+    "Sea view": "Open view from the roof terrace: the photos show the sea at Okuragahama beyond the houses and trees. The advert is tagged ocean view. Which rooms below see the sea is not shown.",
+    "Beach": "Okuragahama, a long sand beach, about 500 m in a straight line; the listing says a 5-minute walk. By road about 1.4 km, 2 min. Google 4.3 from 106 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "A quiet coastal district south of Hyuga city. Minami-Hyuga station is a 10-minute walk but unstaffed, with few trains. Supermarkets are about 5 min by car and a general hospital 14. Miyazaki airport is about 69 km, about 1 hour. Interviews on the city's own site, so likely positive, describe surfers who moved here and surf before dinner, but also low local pay. Few restaurants. June and September are very wet.",
+    "School": "Hiraiwa Elementary and Junior High, about 400 to 500 m. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "Saiseikai Hyuga Hospital, a general hospital with emergency cover, about 11 km, 14 min; Google 3.1 from 40 reviews. Imakiire Clinic, about 3.8 km, 4 min; 3.8 from 16. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "Maruichi Zaikoji supermarket, about 4.3 km, 5 min; Google 3.9 from 82. FamilyMart Hyuga-Kanegahama, about 2.4 km, 2 min; 3.9 from 17. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Okuragahama: a long beach break with waves all year, warm showers and lockers, host of world events (north-east to south-east swell, west or north-west wind). Kanegahama, about 1.7 km, is stronger and better for middle and advanced surfers. Surf shops are within about 1.2 km.",
+    "Dive": "Weak. There is no dive shop in Hyuga; boat diving is from Nobeoka, about 30 min north.",
+    "Water": "18°C in February to 28°C in August; 24°C or more July to October (Miyazaki data).",
+    "Visibility": "Not published for this stretch. Shimaura island off Nobeoka, the nearest regular dive area, is usually quoted at 10 to 20 m. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "June to November. Typhoon swell from August to October.",
+    "Dive shops": "Nobeoka Marine Service, about 30 km, 28 min (Google 4.4 from 24). Nobeoka Diving Service, about 40 km, 37 min (4.5 from 2). Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled for this house. Hyuga is a weak rental market: average ¥0.63M a year at 23% occupancy. Buy it only for your own use.",
+    "Risk": "National hazard map at the pin: 0.5 to 3 m of tsunami flooding with 5 to 10 m close by, on ground about 11 m above sea level. The listing calls the site raised, so the house itself may sit higher: check with the exact address. No flood or landslide zone at the pin. The Hiraiwa school ground, a listed refuge, is about 180 m away. Flat concrete roof and salt air: ask for waterproofing records and look for cracks and rust.",
+    "Agent": "富士住建 (Fuji Juken), Miyazaki; licence Miyazaki governor (3) 4791. Brokerage. Phone number is on the listing. Source: HOME'S, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "HOME'S b-1304610000027",
+     "url": "https://www.homes.co.jp/kodate/b-1304610000027/"
+    }
+   ],
+   "price_yen_m": 29.5,
+   "price_usd_k": 182,
+   "allin_yen_m": 32.4,
+   "allin_usd_k": 200,
+   "lat": 32.3742176,
+   "lng": 131.6331783,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": true,
+   "status_code": "live",
+   "photo": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F130461%2Fsale%2F27%2F2%2F2%2Fiwo3.jpg&width=600&height=450",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K24",
+   "title": "Nichinan Futo (富土), 2002 single-storey steel house about 100 m from a top-100 swimming beach, 840 m² plot, ¥22.0M; WEAK POINTS: 5 to 10 m tsunami zone and debris-flow zone, no interior photos, about $3k over the $150k budget",
+   "region": "Kyushu",
+   "area": "Miyazaki: Futo beach, Nichinan coast",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥22.0M ($136k) / ≈¥24.8M ($153k)** with ≈¥1.8M buying costs and a ≈¥1.0M allowance (my figure, not a quote; there are no interior photos, so the real need is unknown).",
+    "Building": "Light steel frame, single storey, built 2002, 4LDK, 144.89 m² on 840.25 m² freehold. All-electric, public water and public sewer. Solar panels show on the roof in the photo. Outside city planning. Only 4 photos: the outside, the plan, the beach and the seaside park.",
+    "Sea view": "Not stated, and the photos do not show one from the house. The sea is about 100 m from the pin.",
+    "Beach": "Futo beach, about 300 m: some 700 m of sand, chosen as one of Japan's 100 best swimming beaches. The 2026 season ran from 5 July to 31 August with lifeguards from 9:00 to 17:00. Google 4.2 from 43 reviews.",
+    "Living there": "A small seaside hamlet with a seaside park and a beach cafe. No supermarket: Aoshima is about 24 min by car and central Nichinan about 28. Miyazaki airport is about 26 km, 40 min. Busy with swimmers in July and August, very quiet the rest of the year. Route 220, the only coast road, closes in heavy rain or when rocks may fall; the closure section is 32 km long and villages can be cut off. A new tunnel at Uchiumi was broken through in May 2026 but had no opening date when I checked. The road at Miyaura, further south, also closes at night (20:00 to 05:00, Monday to Friday nights) from 1 February to 6 March 2027 for repairs. You need a car.",
+    "School": "Udo Elementary and Junior High, about 3.9 km, 5 min by car. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "Miyazaki Prefectural Nichinan Hospital, the area's general hospital, about 20 km, 28 min; Google 3.4 from 43 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "Lawson Uchiumi, about 8.2 km, 14 min; Google 3.7 from 53. Bon Delice supermarket in Aoshima, about 15 km, 24 min; 4.0 from 698. Tomura Hoshikura in Nichinan, about 21 km, 26 min; 3.7 from 192. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Surfing is banned at Futo beach itself. Ibii surf break is in the next bay, about 1.8 km, 3 min (sheltered, good for learning). Aoshima 26 min, Kisakihama 32 min, Odotsu 35 min by car.",
+    "Dive": "Nango Oshima (coral, tropical fish) by boat, about 43 min by car.",
+    "Water": "About 19°C in February to 29°C in August (Nichinan is about 1°C warmer than Miyazaki city); 24°C or more from about late June to October.",
+    "Visibility": "5 to 15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "Bella Casa in Uchiumi, about 9.2 km, 16 min (Google 3.5 from 4). SeaQueen Nango Dive Center (Google 4.6 from 7 reviews; boat dives round Nango Oshima all year, ¥13,750 on its price list, ¥3,000 fuel surcharge if you are the only guest, ages 13 to 60), about 34 km, 43 min. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled for this house. Miyazaki city average: ¥2.4M a year at 34% occupancy and ¥23.2k a night. No licence checked. Rental is a low priority for this search. The swimming season is the draw here.",
+    "Risk": "National hazard map at the pin: 5 to 10 m of tsunami flooding (10 to 20 m nearby) and a debris-flow zone, on ground about 4 m above sea level. The nearest refuge, the hill behind Futo (富土裏山１), is about 200 m away. This is the most serious risk here and may raise insurance costs. Salt air on a steel frame: check for rust. See the inside before anything else. On the listings since 5 July 2026, so there may be room to negotiate.",
+    "Agent": "(株)クボタ住宅 (Kubota Jutaku), Tsunehisa 5068-1, Miyazaki. Exclusive brokerage. Phone number is on the listing. Source: SUUMO and HOME'S, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_21221634",
+     "url": "https://suumo.jp/chukoikkodate/miyazaki/sc_nichinan/nc_21221634/"
+    },
+    {
+     "label": "HOME'S b-1411970000750",
+     "url": "https://www.homes.co.jp/kodate/b-1411970000750/"
+    }
+   ],
+   "price_yen_m": 22.0,
+   "price_usd_k": 136,
+   "allin_yen_m": 24.8,
+   "allin_usd_k": 153,
+   "lat": 31.698107,
+   "lng": 131.455088,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": true,
+   "status_code": "live",
+   "photo": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F141197%2Fsale%2F750%2F2%2F1%2Fo65p.jpg&width=600&height=450",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K25",
+   "title": "Takanabe Kaguchiura (蚊口浦), nearly new 2017 single-storey house with deck and loft, 10-minute walk to the station, ¥17.0M; WEAK POINTS: low ground with 3 to 5 m river-flood zone and tsunami zone, no sea view",
+   "region": "Kyushu",
+   "area": "Miyazaki: Takanabe, north of the city",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥17.0M ($105k) / ≈¥18.9M ($117k)** with ≈¥1.4M buying costs and a ≈¥0.5M allowance for small works (my figure; the house is vacant and looks new in the photos).",
+    "Building": "Wood, single storey, built 2017 (the two adverts differ slightly on the date), 3LDK, 85.29 m² on 209.42 m² freehold. SUUMO prints 212 m² of floor area, which looks like an error: HOME'S gives 85.29. Deck, high ceiling with a loft or storage space, island-style kitchen. Corner plot on public roads: 6 m wide with 13 m frontage, and 4 m wide with 12.7 m. Town water, bottled gas, septic tank. Vacant, handover at once.",
+    "Sea view": "None claimed and none shown.",
+    "Beach": "Takanabe beach, about 1.3 km, 3 min by car; Google 4.0 from 49 reviews. Swimming was open from 1 to 23 August in 2026 over a 100 m stretch. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "Takanabe is a small, flat town with everything close: station about 800 m, supermarkets 2 min by car. Miyazaki airport is about 37 km, 38 min, and trains run along the Nippo line. Away from the landslide-prone coast road, so access is more reliable than on the Nichinan side. Quiet in the evening. I found no independent accounts from newcomers in this district.",
+    "School": "Takanabe Higashi Elementary, about 1.3 km, 2 min by car. Takanabe Higashi Junior High, about 1.3 km. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "Ebihara General Hospital, about 3.9 km, 6 min; no overall Google rating shown (its outpatient centre has 2.4 from 46). Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "Naganoya Takanabe supermarket, about 1.2 km, 2 min; Google 3.5 from 266. MaxValu Takanabe, about 1.7 km; 3.5 from 393. Lawson Kita-Takanabe, about 0.9 km; 3.2 from 19. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Kaguchi, on the south side of Takanabe beach, is a known surf point about 3 min by car; a surf shop and school (East River, Google 4.7 from 18) is about 1.1 km away. Wave quality and best wind are not confirmed. Okuragahama in Hyuga is 27 min and Kisakihama 45 min by car.",
+    "Dive": "Weak. Dive shops are in Miyazaki city (about 25 min) or Nobeoka (53 min); the Nango Oshima boats are about 83 min away.",
+    "Water": "18°C in February to 28°C in August; 24°C or more July to October (Miyazaki data).",
+    "Visibility": "Not published for this stretch. Shimaura island off Nobeoka, the nearest regular dive area, is usually quoted at 10 to 20 m. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "Blue Ocean and Rum Jungle, north side of Miyazaki city, about 27 km, 24 min (each 5.0 from 3). Nobeoka Marine Service, about 63 km, 53 min (4.4 from 24). Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled, and no figures found for Takanabe. Treat it as a house for your own use.",
+    "Risk": "Low, flat ground about 3 m above sea level. National hazard map at the pin: 3 to 5 m of river flooding in the worst case, 0.5 to 3 m of tsunami and 0.5 to 3 m of storm surge. A single-storey house gives no upper floor to escape to; a tsunami tower is about 120 m away. Ask for an insurance quote with flood cover first.",
+    "Seller": "河野木材産業合資会社 (Kono Mokuzai Sangyo), the builder, sells directly as the owner (売主), so no agent's fee is expected: confirm. Advertised since 19 December 2026. Phone number is on the listing. Source: SUUMO and HOME'S, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_21818256",
+     "url": "https://suumo.jp/chukoikkodate/miyazaki/sc_koyugun/nc_21818256/"
+    },
+    {
+     "label": "HOME'S b-1528740000002",
+     "url": "https://www.homes.co.jp/kodate/b-1528740000002/"
+    }
+   ],
+   "price_yen_m": 17.0,
+   "price_usd_k": 105,
+   "allin_yen_m": 18.9,
+   "allin_usd_k": 117,
+   "lat": 32.124321,
+   "lng": 131.526257,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/256/21818256/21818256_0001.jpg",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K26",
+   "title": "Takanabe Kaguchiura (蚊口浦), fully renovated single-storey house about 700 m from the beach, 407 m² corner plot, ¥12.98M; WEAK POINTS: flood and tsunami zone on low ground, no sea view",
+   "region": "Kyushu",
+   "area": "Miyazaki: Takanabe, north of the city",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥12.98M ($80k) / ≈¥14.3M ($88k)** with ≈¥1.0M buying costs and a ≈¥0.3M allowance: kitchen, bath, toilet, interior, outside and roof were redone by May 2025 (listing).",
+    "Building": "Wood, single storey, built 1983, 3LDK, 97.04 m² on 406.61 m² freehold. Renovated May 2025: kitchen, bath, toilet, interior, outside walls and roof. Sold with defect insurance (listing). Corner plot on 5 m and 3.9 m roads, septic tank, type 1 residential zone.",
+    "Sea view": "None claimed and none shown.",
+    "Beach": "Takanabe beach, about 600 m in a straight line, 700 m by road, a 10-minute walk; Google 4.0 from 49 reviews. Kaguchi Seaside Park, about 600 m; 4.1 from 77. Swimming was open from 1 to 23 August in 2026. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "The best mix of beach on foot and daily convenience in this group: Takanabe station about 400 m, a Lawson about 900 m, supermarkets 2 to 3 min by car. Miyazaki airport is about 36 km, 37 min. Away from the landslide-prone coast road. A small, quiet town. I found no independent accounts from newcomers in this district.",
+    "School": "Takanabe Higashi Elementary, about 1.8 km, 3 min by car. Takanabe Higashi Junior High, about 1.8 km. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "Ebihara General Hospital and its outpatient centre, about 4.5 km, 7 min; Google 2.4 from 46 for the centre. Uchida Clinic, about 2.8 km; 3.9 from 12. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "Naganoya Takanabe supermarket, about 1.9 km, 2 min; Google 3.5 from 266. MaxValu Takanabe, about 2.2 km; 3.5 from 393. Lawson Kaguchiura, about 0.9 km; 3.3 from 20. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Kaguchi, on the south side of Takanabe beach, is a known surf point within a walk; a surf shop and school (East River, Google 4.7 from 18) is about 1.4 km away. Wave quality and best wind are not confirmed. Okuragahama in Hyuga is 27 min and Kisakihama 44 min by car.",
+    "Dive": "Weak. Dive shops are in Miyazaki city (about 23 min) or Nobeoka (53 min); the Nango Oshima boats are about 82 min away.",
+    "Water": "18°C in February to 28°C in August; 24°C or more July to October (Miyazaki data).",
+    "Visibility": "Not published for this stretch. Shimaura island off Nobeoka, the nearest regular dive area, is usually quoted at 10 to 20 m. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "Blue Ocean and Rum Jungle, north side of Miyazaki city, about 26 km, 23 min (each 5.0 from 3). Nobeoka Marine Service, about 64 km, 53 min (4.4 from 24). Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled, and no figures found for Takanabe. Treat it as a house for your own use.",
+    "Risk": "Ground about 5 m above sea level. National hazard map at the pin: 0.5 to 1 m of tsunami (5 to 10 m nearby), 0.5 to 3 m of river flood and 0.5 to 1 m of storm surge. A single-storey house gives no upper floor to escape to: walk to the nearest tower before deciding. Timber from 1983, after the 1981 rules but before the stricter 2000 ones. Ask what the defect insurance covers and for how long. The price was ¥14.98M on 20 December 2026 and is ¥12.98M now.",
+    "Agent": "ヤマダホームズ (Yamada Homes, resale desk) and サンテル (Suntel, Century 21) both list it. Phone numbers are on the listings. Source: SUUMO and HOME'S, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_21857498",
+     "url": "https://suumo.jp/chukoikkodate/miyazaki/sc_koyugun/nc_21857498/"
+    },
+    {
+     "label": "SUUMO nc_20149521",
+     "url": "https://suumo.jp/chukoikkodate/miyazaki/sc_koyugun/nc_20149521/"
+    },
+    {
+     "label": "HOME'S b-1574570000004",
+     "url": "https://www.homes.co.jp/kodate/b-1574570000004/"
+    }
+   ],
+   "price_yen_m": 12.98,
+   "price_usd_k": 80,
+   "allin_yen_m": 14.3,
+   "allin_usd_k": 88,
+   "lat": 32.121692,
+   "lng": 131.530504,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2026-12-20",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://img01.suumo.com/front/gazo/bukken/090/N010000/img/498/21857498/21857498_0001.jpg",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K27",
+   "title": "Nichinan Nango (南郷), 1980 steel house on high ground outside the tsunami zone, roof terrace, closest to the best diving, ¥11.5M; WEAK POINTS: built before the 1981 earthquake rules, dated, no sea view shown",
+   "region": "Kyushu",
+   "area": "Miyazaki: Nango, south Nichinan",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥11.5M ($71k) / ≈¥17.4M ($107k)** with ≈¥0.9M buying costs and a ≈¥5.0M allowance for the roof, bath, kitchen and an earthquake survey (my figure, not a quote).",
+    "Building": "Steel frame, two storeys, built 1980, 6SDK, 158.71 m² on 334 m². High ground (listing), roof terrace, built-in parking for 1. Vacant. Water and sewer are not stated on the advert: ask the agent.",
+    "Sea view": "Not stated, and no photo shows one. It has a roof terrace on high ground, so ask the agent for a photo from the roof.",
+    "Beach": "Odotsu beach, about 3.1 km, 7 min by car; Google 3.9 from 119 reviews. Sakaematsu beach, a small cove with coral close to shore, about 3.2 km, 6 min; 4.2 from 133. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "Nango is a fishing port town in the south of Nichinan with its own shops: a supermarket, a 7-Eleven and the station are within about 1.2 km. Miyazaki airport is about 49 km, 55 min; coming from the north, Route 220 can close in heavy rain, and the expressway side is the way round. Trains are few. Prefecture reports from people trying life in Nichinan describe locals as kind and say driving is unavoidable. Mild winters; typhoons from August to October.",
+    "School": "Nango Elementary, about 0.5 km. Nango Junior High, about 1.3 km, 2 min by car. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "Nango Hospital, about 1.4 km, 3 min; Google 2.5 from 8 reviews. Nichinan Municipal Chubu Hospital, about 2.7 km, 6 min; 3.2 from 25. Miyazaki Prefectural Nichinan Hospital, about 10 km, 15 min; 3.4 from 43. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "A Coop Nango supermarket, about 0.7 km; Google 3.8 from 157. Tomura, by the station, about 1.1 km; 3.8 from 104. 7-Eleven Nango, about 1.2 km; 4.0 from 26. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Odotsu surf point, about 3.7 km, 8 min by car (east swell, west wind). Umegahama in Nichinan works on north-east and east swell with south-west or west wind (distance not measured). Ibii is 42 min and Kisakihama 54 min by car.",
+    "Dive": "The best house here for diving. The Nango Oshima boats (coral, tropical fish) leave about 5 min away by car, and Sakaematsu beach has table coral for snorkelling.",
+    "Water": "About 19°C in February to 29°C in August (Nichinan is about 1°C warmer than Miyazaki city); 24°C or more from about late June to October.",
+    "Visibility": "5 to 15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "SeaQueen Nango Dive Center (Google 4.6 from 7 reviews; boat dives round Nango Oshima all year, ¥13,750 on its price list, ¥3,000 fuel surcharge if you are the only guest, ages 13 to 60), about 4.0 km, 5 min. Bella Casa's Nango base, about 7.1 km, 7 min (no rating). Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled, and no figures found for Nango. Treat it as a house for your own use.",
+    "Risk": "The safest of this group from the sea: no tsunami zone at the pin (0.5 to 1 m nearby), on ground about 17 m above sea level. A steep-slope zone is close by. Built in 1980, before the June 1981 earthquake rules: get a structural survey. A steel frame with a flat roof in salt air: check for rust and leaks. On the market since about November 2025, so there may be room to negotiate.",
+    "Agent": "ハウスドゥ清武加納, (有)こだま (HouseDo Kiyotake Kano). Brokerage. Phone number is on the listing. Source: HOME'S, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "HOME'S b-1526030000772",
+     "url": "https://www.homes.co.jp/kodate/b-1526030000772/"
+    }
+   ],
+   "price_yen_m": 11.5,
+   "price_usd_k": 71,
+   "allin_yen_m": 17.4,
+   "allin_usd_k": 107,
+   "lat": 31.539612,
+   "lng": 131.371682,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F152603%2Fsale%2F772%2F2%2F1%2Ffcj7.jpg&width=600&height=450",
+   "category": "miyazaki"
+  },
+  {
+   "id": "K28",
+   "title": "Miyazaki Kumano (熊野), well-kept 1990 two-storey house near Kisakihama surf, garden, sunroom and carport, ¥18.0M; WEAK POINTS: no sea view, tsunami zone, reached by a private road",
+   "region": "Kyushu",
+   "area": "Miyazaki: Kibana and Kisakihama, Miyazaki city",
+   "area_notes": "",
+   "fields": {
+    "Price / all-in": "**¥18.0M ($111k) / ≈¥20.9M ($129k)** with ≈¥1.4M buying costs and a ≈¥1.5M allowance for refreshing (my figure, not a quote; the last renovation was in 2010).",
+    "Building": "Wood, two storeys, built 1990, 4LDK plus storage, 115.92 m² on 300.34 m² freehold, with a further 17 m² share of the private road. Renovated 2010. Built by Mitsui Home. Barrier-free, all-electric, public water and sewer, sunroom, carport and a storage shed. The listing says termites were checked every 5 years. Frontage only 4 m. Type 1 low-rise residential zone, so no tall neighbours.",
+    "Sea view": "None claimed and none shown.",
+    "Beach": "Kisakihama surf beach, about 2.7 km, 6 min by car. Aoshima swimming beach, about 3.6 km, 6 min; Google 4.3 from 398 reviews. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Living there": "A quiet residential street in Kibana. The station is an 8 to 9 minute walk (listing), a supermarket about 200 m, Miyazaki airport about 7 km, 12 min. Trains run about once an hour to the city. City roads are busy in the morning and evening rush. Surfers have moved here for years, so newcomers are normal. North of the part of Route 220 that closes in heavy rain.",
+    "School": "Kibana Elementary, about 0.6 km. Kibana Junior High, about 1.5 km, 3 min by car. Google shows no rating for these public schools. Catchment not confirmed: ask the city. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Hospital": "University of Miyazaki Hospital, the prefecture's top emergency hospital, about 4.7 km, 7 min; Google 3.1 from 171 reviews. Hospital scores on Google are low across Japan and mostly reflect waiting times. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Shops": "A Coop Kibana supermarket, about 0.2 km; Google 3.7 from 229. Lawson Kumano, about 0.2 km; 3.5 from 6. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Surf": "Kisakihama, 6 min by car: the 2019 world championship beach, for all levels, with hot showers at the surf centre (north-east and east swell, south-west or west wind). Aoshima 11 min, Ibii 27 min. Several surf shops within about 1.1 km. Kisakihama can have strong offshore drift; the coast guard lists accidents there.",
+    "Dive": "Weak as a daily activity. Nango Oshima boats are about 54 min by car.",
+    "Water": "18°C in February to 28°C in August; 24°C or more July to October (Miyazaki data).",
+    "Visibility": "5 to 15 m on the Nichinan coast; up to about 20 m at Nango Oshima on good autumn and winter days. General figure from dive guides and operators, not a measurement; ask the shop for recent logs.",
+    "Best dive months": "July to November for warm water. Clearest from late autumn into winter. Typhoon swell from August to October often cancels boats.",
+    "Dive shops": "La Bomba Miyazaki, about 3.1 km, 6 min (Google 4.9 from 14). SeaQueen Nango Dive Center (Google 4.6 from 7 reviews; boat dives round Nango Oshima all year, ¥13,750 on its price list, ¥3,000 fuel surcharge if you are the only guest, ages 13 to 60), about 49 km, 54 min. Road distances by OSRM from the map pin; ratings from Google Maps, 2 Jan 2027.",
+    "Rental": "Not modelled for this house. Miyazaki city average: ¥2.4M a year at 34% occupancy and ¥23.2k a night. No licence checked. Rental is a low priority for this search.",
+    "Risk": "National hazard map: 0.5 to 1 m of tsunami at the address pin (3 to 5 m nearby), and 0.5 to 3 m at the slightly different point SUUMO shows. Ground about 4 m above sea level; a tsunami evacuation building is about 50 m away. A steep-slope zone is close by. Timber from 1990, after the 1981 rules but before the stricter 2000 ones. Get written rights to use and dig up the private road.",
+    "Agent": "(株)カラープラス (Colour Plus), Miyazaki. Brokerage. Phone number is on the listing. Source: SUUMO and HOME'S, 2 Jan 2027."
+   },
+   "links": [
+    {
+     "label": "SUUMO nc_22479823",
+     "url": "https://suumo.jp/chukoikkodate/miyazaki/sc_miyazaki/nc_22479823/"
+    },
+    {
+     "label": "HOME'S b-32221990000011",
+     "url": "https://www.homes.co.jp/kodate/b-32221990000011/"
+    }
+   ],
+   "price_yen_m": 18.0,
+   "price_usd_k": 111,
+   "allin_yen_m": 20.9,
+   "allin_usd_k": 129,
+   "lat": 31.828382,
+   "lng": 131.434387,
+   "status": "listed (checked 2 Jan 2027)",
+   "found": "2027-01-02",
+   "added": "2027-01-02",
+   "over_budget": false,
+   "status_code": "live",
+   "photo": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3222199%2Fsale%2F11%2F2%2F1%2F0qoy.jpg&width=600&height=450",
+   "category": "miyazaki"
   }
  ]
 }
