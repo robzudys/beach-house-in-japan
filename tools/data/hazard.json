@@ -3575,5 +3575,95 @@
    "name": "臼尻町６０番地裏　高台（尾札部バイパス）",
    "m": 500
   }
+ },
+ "M9": {
+  "at": [
+   34.667,
+   138.9085
+  ],
+  "tsunami": {
+   "pin": "0.5 to 3 m",
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": "0.5 to 1 m",
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 5.1,
+  "shelter": {
+   "name": "大賀茂小学校（グラウンド）",
+   "m": 1110
+  }
+ },
+ "M10": {
+  "at": [
+   34.667625,
+   138.908192
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": "0.5 to 3 m"
+  },
+  "slide": {
+   "pin": [],
+   "near": [
+    "debris flow",
+    "steep slope"
+   ]
+  },
+  "elev": 11.3,
+  "shelter": {
+   "name": "大賀茂小学校（グラウンド）",
+   "m": 1030
+  }
+ },
+ "M11": {
+  "at": [
+   34.670422,
+   138.929132
+  ],
+  "tsunami": {
+   "pin": null,
+   "near": null
+  },
+  "surge": {
+   "pin": null,
+   "near": null,
+   "covered": true
+  },
+  "flood": {
+   "pin": null,
+   "near": null
+  },
+  "slide": {
+   "pin": [],
+   "near": []
+  },
+  "elev": 71.9,
+  "shelter": {
+   "name": "天理教下田分教会",
+   "m": 760
+  }
  }
 }

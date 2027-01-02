@@ -19,11 +19,11 @@ FIXED = {'B2': (36, 'common fee ¥3,000 a month'), 'S22': (24, 'parking ¥2,000 
          'S38': (60, 'parking ¥5,000 a month'), 'W1': (120, 'parking about ¥10,000 a month')}
 ESTATE = {'S23', 'S24', 'S25', 'S31', 'S41', 'X1', '10'}          # estate fee exists or is likely, amount unknown
 MARKET = {'1': 'On sale since September 2026.', 'S42': 'On sale since March 2024.', 'S43': 'On sale since July 2025.',
-          'S32': 'On sale since 2023.', 'B1': 'The listing is dated 11 August 2026.'}
+          'S32': 'On sale since 2023.', 'M11': 'On sale since December 2024.', 'B1': 'The listing is dated 11 August 2026.'}
 HISTORY = {'B7': [['2026-12-21', 4.0], ['2026-12-22', 2.5]], 'S17': [['earlier', 11.3], ['2026-12-22', 10.8]],
            'S19': [['earlier', 17.0], ['2026-12-22', 13.0]]}
 # the pin's height does not match, or cannot be matched with, what the listing says about the place
-PIN_DOUBT = {'K4', 'K7a', 'K12b', 'K13', 'M2', 'M3', 'S10', 'S43', 'X1'}
+PIN_DOUBT = {'K4', 'K7a', 'K12b', 'K13', 'M2', 'M3', 'M9', 'S10', 'S43', 'X1'}
 SNOW = {'S11', 'S42'}
 CALM = {'B2', 'B7', 'B8', 'S12', 'S31', 'W5', 'W1', 'W6', 'S23', 'S29', 'S41', 'S43', 'S44'}
 CARETAKER = {'B4': 'The agency says a local cleaner can be introduced once a contract is being made.'}
